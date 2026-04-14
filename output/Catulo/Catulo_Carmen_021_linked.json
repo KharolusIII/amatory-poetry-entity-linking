@@ -1,0 +1,161 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_021.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Aureli",
+      "lemma": "Aurelius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 6,
+      "qid": "Q113578770",
+      "same_as": [],
+      "wikidata_label": "Aurelien Demilly",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "French particle physicist",
+      "score": 0.4289781858975237,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q113578770",
+      "candidates": [
+        {
+          "qid": "Q113578770",
+          "label": "Aurelien Demilly",
+          "description": "French particle physicist",
+          "score": 0.4289781858975237,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q116035874",
+          "label": "Aurelio F. Grillo",
+          "description": "Italian physicist",
+          "score": 0.4284500934507536,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37559011",
+          "label": "Aureli",
+          "description": "nomen gentilicium",
+          "score": 0.411235950741503,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q6548",
+          "label": "Aurelianum",
+          "description": "large city and commune in Loiret, Centre-Val de Loire, France",
+          "score": 0.39031189217832357,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170",
+            "http://www.wikidata.org/entity/Q1549591"
+          ]
+        },
+        {
+          "qid": "Q8018",
+          "label": "Augustinus",
+          "description": "Christian theologian, philosopher, and saint (354–430)",
+          "score": 0.38403615703185395,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11686996",
+          "label": "Aureli",
+          "description": "praenomen masculinum",
+          "score": 0.38194183295302925,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q32978882",
+          "label": "Aurelius",
+          "description": "Romanum nomen",
+          "score": 0.3745639417833752,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q46780",
+          "label": "Aurelianus",
+          "description": "imperator Romanus",
+          "score": 0.3726434481806225,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q174234",
+          "label": "Aureliacum",
+          "description": "commune in Cantal, France",
+          "score": 0.3696193331612481,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q2484382",
+          "label": "Aurelio",
+          "description": "praenomen masculinum",
+          "score": 0.3633035019182751,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q21034949",
+          "label": "Aurelia",
+          "description": "praenomen femininum",
+          "score": 0.3201106402089453,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q236058",
+          "label": "Aureliacum",
+          "description": "commune Francicum praefecturae Valle Matronae",
+          "score": 0.31347681954171924,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q15635195",
+          "label": "Aurélien",
+          "description": "praenomen masculinum",
+          "score": 0.3071684753516364,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444",
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q775244",
+          "label": "Aurélie",
+          "description": "praenomen femininum",
+          "score": 0.29917928212524475,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q26864",
+          "label": "Aurelia aurita",
+          "description": "species of cnidarian",
+          "score": 0.29397044674194217,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

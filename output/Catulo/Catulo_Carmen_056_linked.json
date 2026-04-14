@@ -1,0 +1,630 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_056.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Cato",
+      "lemma": "Cato",
+      "ner_label": "PERSON",
+      "start": 17,
+      "end": 21,
+      "qid": "Q116496285",
+      "same_as": [],
+      "wikidata_label": "Cato",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "scribe of medieval manuscript",
+      "score": 0.5577291786670685,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q116496285",
+      "candidates": [
+        {
+          "qid": "Q116496285",
+          "label": "Cato",
+          "description": "scribe of medieval manuscript",
+          "score": 0.5577291786670685,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110867806",
+          "label": "CATO",
+          "description": "Record producer",
+          "score": 0.5421247839927673,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q23022911",
+          "label": "Cato",
+          "description": "nomen gentilicium",
+          "score": 0.4138424306458031,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q486913",
+          "label": "Catodaix",
+          "description": "urbs Kazachstaniae",
+          "score": 0.4056599267500212,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q129725870"
+          ]
+        },
+        {
+          "qid": "Q5053592",
+          "label": "Cato",
+          "description": "town in Cayuga County, New York, United States",
+          "score": 0.4020741635997348,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15127012",
+            "http://www.wikidata.org/entity/Q106071004"
+          ]
+        },
+        {
+          "qid": "Q10981563",
+          "label": "Cato",
+          "description": "unisex given name",
+          "score": 0.37024087194248895,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444",
+            "http://www.wikidata.org/entity/Q3409032"
+          ]
+        },
+        {
+          "qid": "Q180081",
+          "label": "Marcus Porcius Cato maior",
+          "description": "Romanus politicus, miles et scriptor",
+          "score": 0.36797191168384996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11015791",
+          "label": "Cato",
+          "description": "Romanum cognomen",
+          "score": 0.3496729193168266,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q2450100",
+          "label": "Catocala",
+          "description": "Genus of moths",
+          "score": 0.3349630667227451,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2271225",
+          "label": "Catostomus",
+          "description": "genus of fishes",
+          "score": 0.31727952376226876,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q260871",
+          "label": "Catoosa Comitatus",
+          "description": "county in Georgia, United States",
+          "score": 0.30865721284653486,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13410428"
+          ]
+        },
+        {
+          "qid": "Q1936472",
+          "label": "Catoptria",
+          "description": "genus of insects",
+          "score": 0.3079295099906404,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q135644",
+          "label": "Catopsis",
+          "description": "genus of plants",
+          "score": 0.3016080581278445,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q826807",
+          "label": "Catostomidae",
+          "description": "taxon",
+          "score": 0.2799504999523965,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q283676",
+          "label": "Robert R. Livingston",
+          "description": "(1746-1813) American lawyer, politician, diplomat and founding father",
+          "score": 0.19485607804539046,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cato",
+      "lemma": "Cato",
+      "ner_label": "PERSON",
+      "start": 90,
+      "end": 94,
+      "qid": "Q116496285",
+      "same_as": [],
+      "wikidata_label": "Cato",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "scribe of medieval manuscript",
+      "score": 0.547462111711502,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q116496285",
+      "candidates": [
+        {
+          "qid": "Q116496285",
+          "label": "Cato",
+          "description": "scribe of medieval manuscript",
+          "score": 0.547462111711502,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110867806",
+          "label": "CATO",
+          "description": "Record producer",
+          "score": 0.5441052198410035,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q486913",
+          "label": "Catodaix",
+          "description": "urbs Kazachstaniae",
+          "score": 0.4111481421368887,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q129725870"
+          ]
+        },
+        {
+          "qid": "Q23022911",
+          "label": "Cato",
+          "description": "nomen gentilicium",
+          "score": 0.40581675165353165,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q5053592",
+          "label": "Cato",
+          "description": "town in Cayuga County, New York, United States",
+          "score": 0.3931516343791537,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15127012",
+            "http://www.wikidata.org/entity/Q106071004"
+          ]
+        },
+        {
+          "qid": "Q10981563",
+          "label": "Cato",
+          "description": "unisex given name",
+          "score": 0.3788852829103158,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444",
+            "http://www.wikidata.org/entity/Q3409032"
+          ]
+        },
+        {
+          "qid": "Q11015791",
+          "label": "Cato",
+          "description": "Romanum cognomen",
+          "score": 0.35270986388498377,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q180081",
+          "label": "Marcus Porcius Cato maior",
+          "description": "Romanus politicus, miles et scriptor",
+          "score": 0.35201264734583343,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2450100",
+          "label": "Catocala",
+          "description": "Genus of moths",
+          "score": 0.34037965371786993,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2271225",
+          "label": "Catostomus",
+          "description": "genus of fishes",
+          "score": 0.3231611789784858,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q260871",
+          "label": "Catoosa Comitatus",
+          "description": "county in Georgia, United States",
+          "score": 0.3132703173091585,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13410428"
+          ]
+        },
+        {
+          "qid": "Q135644",
+          "label": "Catopsis",
+          "description": "genus of plants",
+          "score": 0.3118808515996577,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1936472",
+          "label": "Catoptria",
+          "description": "genus of insects",
+          "score": 0.3088558779291589,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q826807",
+          "label": "Catostomidae",
+          "description": "taxon",
+          "score": 0.2931468878393975,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q283676",
+          "label": "Robert R. Livingston",
+          "description": "(1746-1813) American lawyer, politician, diplomat and founding father",
+          "score": 0.19566164599540076,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catullum",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 96,
+      "end": 104,
+      "qid": "Q163079",
+      "same_as": [],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8477537649100826,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8477537649100826,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37131171",
+          "label": "Catullo",
+          "description": "nomen gentilicium",
+          "score": 0.3693154988282144,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352",
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.3365010645177405,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q10444099",
+          "label": "Catullia",
+          "description": "genus of insects",
+          "score": 0.3315584822478941,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q971215",
+          "label": "Catulle Mendès",
+          "description": "French poet and man of letters (1841–1909)",
+          "score": 0.3145691327716243,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2667148",
+          "label": "Catulli carmen 85",
+          "description": "Catullus's expression of the unexplained agony of both loving & loathing another",
+          "score": 0.3092616572147709,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q104412852",
+          "label": "Catullo",
+          "description": "praenomen masculinum",
+          "score": 0.3064386755025993,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q10444106",
+          "label": "Catulliaria",
+          "description": "genus of insects",
+          "score": 0.2964457503833162,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5054183",
+          "label": "Ad Fabullum",
+          "description": "poem written by Catullus",
+          "score": 0.2928278002206712,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3779919",
+          "label": "Liber Catullianus",
+          "description": "poetry collection by Gaius Valerius Catullus",
+          "score": 0.2916888393325321,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.27259350257256215,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2779133",
+          "label": "Catull",
+          "description": "old style serif typeface",
+          "score": 0.2710551367328473,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25416675"
+          ]
+        },
+        {
+          "qid": "Q5054184",
+          "label": "Carmina IV",
+          "description": "poem by Catullus",
+          "score": 0.2620268176167698,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660199",
+          "label": "Carmina I",
+          "description": "poem by Catullus",
+          "score": 0.2611242944138832,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q19764130",
+          "label": "Carmina VI",
+          "description": "poem by Catullus",
+          "score": 0.2599044797784191,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660201",
+          "label": "Carmina III",
+          "description": "poem by Catullus",
+          "score": 0.2560526035732717,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.24608779586286655,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q10444111",
+          "label": "Catullioides rubrolineata",
+          "description": "species of insect",
+          "score": 0.22703267210643904,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3660202",
+          "label": "Carmina XLIX",
+          "description": "poem",
+          "score": 0.18030579552812093,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Dionae",
+      "lemma": "Dione",
+      "ner_label": "PERSON",
+      "start": 201,
+      "end": 207,
+      "qid": "Q60172446",
+      "same_as": [],
+      "wikidata_label": "Dione",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "una e Nereidibus in mythologia Graeca",
+      "score": 0.5326873566477727,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q60172446",
+      "candidates": [
+        {
+          "qid": "Q60172446",
+          "label": "Dione",
+          "description": "una e Nereidibus in mythologia Graeca",
+          "score": 0.5326873566477727,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q15040",
+          "label": "Dione",
+          "description": "moon of Saturn",
+          "score": 0.4357569649815559,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1972",
+            "http://www.wikidata.org/entity/Q1086783"
+          ]
+        },
+        {
+          "qid": "Q199923",
+          "label": "Dione",
+          "description": "Greek goddess, mother of Aphrodite",
+          "score": 0.3870419895801789,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q45713",
+            "http://www.wikidata.org/entity/Q1916821"
+          ]
+        },
+        {
+          "qid": "Q5279316",
+          "label": "Dione",
+          "description": "nomen gentilicium",
+          "score": 0.3540738385457259,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1757756",
+          "label": "Dione",
+          "description": "genus of insects",
+          "score": 0.35129449772529114,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q426296",
+          "label": "Diketonum",
+          "description": "any organic compound containing two ketone groups",
+          "score": 0.3453813405263991,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q47154513"
+          ]
+        },
+        {
+          "qid": "Q132884",
+          "label": "106 Dione",
+          "description": "asteroides",
+          "score": 0.3224313359666657,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q3028724",
+          "label": "Dione",
+          "description": "genus of algae",
+          "score": 0.31802953966917136,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2441485",
+          "label": "Dione",
+          "description": "praenomen femininum",
+          "score": 0.30912956759715693,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q1226931",
+          "label": "Dioné",
+          "description": "one of the Hyades, daughters of Atlas",
+          "score": 0.29975466885627844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3346693"
+          ]
+        },
+        {
+          "qid": "Q2276627",
+          "label": "Thanos",
+          "description": "fictional character in Marvel Comics",
+          "score": 0.29064174889476146,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1114461",
+            "http://www.wikidata.org/entity/Q89050960"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,513 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_038.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Cornifici",
+      "lemma": "Cornifici",
+      "ner_label": "PERSON",
+      "start": 10,
+      "end": 19,
+      "qid": "Q1245175",
+      "same_as": [
+        "Q11915676"
+      ],
+      "wikidata_label": "Cornificia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman poet",
+      "score": 0.8916095782659557,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1245175",
+      "candidates": [
+        {
+          "qid": "Q1245175",
+          "label": "Cornificia",
+          "description": "Roman poet",
+          "score": 0.8916095782659557,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11944250",
+          "label": "Quintus Cornificius",
+          "description": "Roman politician and poet",
+          "score": 0.8823453318930807,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1243817",
+          "label": "Quintus Cornificius",
+          "description": "Roman rhetorician, alleged author of Rhetorica ad Herennium",
+          "score": 0.5642768669979914,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q98270710",
+          "label": "Cornificius Longus",
+          "description": "Roman grammarian",
+          "score": 0.47847260832786564,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q82679117",
+          "label": "Cornificius Gallus",
+          "description": "Roman poet",
+          "score": 0.4691377699375152,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5171760",
+          "label": "Cornificii",
+          "description": "gens Romana",
+          "score": 0.31865886468113513,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q11915673",
+          "label": "Cornifici",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.31497664044300716,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        },
+        {
+          "qid": "Q32979044",
+          "label": "Cornificius",
+          "description": "Romanum nomen",
+          "score": 0.3105618984500567,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q32979043",
+          "label": "Cornificia",
+          "description": "Romanum nomen",
+          "score": 0.3033526948930924,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q19994784",
+          "label": "Cornificius (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2798492028315862,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q55869290",
+          "label": "Cornificius 8 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27274738226543394,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q55869298",
+          "label": "Cornificius 12 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2723688568213047,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q55869294",
+          "label": "Cornificius 11 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2717145587542118,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q55580707",
+          "label": "Cornificius 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2707471114815327,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q55869279",
+          "label": "Cornificius 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2666946155251118,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q55870052",
+          "label": "Cornificius 9 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2623836350859257,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q55869302",
+          "label": "Cornificius 13 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2622365976908268,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q55869285",
+          "label": "Cornificius 7 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.262023119372234,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catullo",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 25,
+      "end": 32,
+      "qid": "Q163079",
+      "same_as": [],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8335884558385418,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8335884558385418,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37131171",
+          "label": "Catullo",
+          "description": "nomen gentilicium",
+          "score": 0.351267345308584,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352",
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q971215",
+          "label": "Catulle Mendès",
+          "description": "French poet and man of letters (1841–1909)",
+          "score": 0.34002273305906167,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q104412852",
+          "label": "Catullo",
+          "description": "praenomen masculinum",
+          "score": 0.3203312861717353,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q10444099",
+          "label": "Catullia",
+          "description": "genus of insects",
+          "score": 0.31437514533430844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.3052490379598181,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q2667148",
+          "label": "Catulli carmen 85",
+          "description": "Catullus's expression of the unexplained agony of both loving & loathing another",
+          "score": 0.30123789886296803,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2779133",
+          "label": "Catull",
+          "description": "old style serif typeface",
+          "score": 0.2923672325472011,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25416675"
+          ]
+        },
+        {
+          "qid": "Q3779919",
+          "label": "Liber Catullianus",
+          "description": "poetry collection by Gaius Valerius Catullus",
+          "score": 0.29113523139185826,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q10444106",
+          "label": "Catulliaria",
+          "description": "genus of insects",
+          "score": 0.2886101796212843,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5054183",
+          "label": "Ad Fabullum",
+          "description": "poem written by Catullus",
+          "score": 0.2643000733602483,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q5054184",
+          "label": "Carmina IV",
+          "description": "poem by Catullus",
+          "score": 0.24716576947231714,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660199",
+          "label": "Carmina I",
+          "description": "poem by Catullus",
+          "score": 0.24158153756190157,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660201",
+          "label": "Carmina III",
+          "description": "poem by Catullus",
+          "score": 0.2386058532753907,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.23814294754953708,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.23472856032309558,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q19764130",
+          "label": "Carmina VI",
+          "description": "poem by Catullus",
+          "score": 0.23350164484407232,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q10444111",
+          "label": "Catullioides rubrolineata",
+          "description": "species of insect",
+          "score": 0.22320696328908707,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3660202",
+          "label": "Carmina XLIX",
+          "description": "poem",
+          "score": 0.2017440588299075,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Simonideis",
+      "lemma": "simonideus",
+      "ner_label": "PERSON",
+      "start": 255,
+      "end": 265,
+      "qid": "Q20101832",
+      "same_as": [],
+      "wikidata_label": "Simonides",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Greek historian of the 4th century BCE",
+      "score": 0.5644964751444365,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q20101832",
+      "candidates": [
+        {
+          "qid": "Q20101832",
+          "label": "Simonides",
+          "description": "ancient Greek historian of the 4th century BCE",
+          "score": 0.5644964751444365,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q99641315",
+          "label": "Simonides",
+          "description": "Greek painter, active 2nd-1st centuries BCE",
+          "score": 0.5633223321877028,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q21899348",
+          "label": "Simonides",
+          "description": "Greek painter of the 5nd century BCE",
+          "score": 0.5526543286285902,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11949818",
+          "label": "Simonides Magnes",
+          "description": "ancient Greek poet",
+          "score": 0.5185387881902548,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q137782564",
+          "label": "Simonides minor",
+          "description": "writer of geographical works on Ethiopia",
+          "score": 0.5024155648350715,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q125846021",
+          "label": "Simonides of Zacynthus",
+          "description": "ancient Greek rhapsode",
+          "score": 0.4976228058338166,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q273003",
+          "label": "Simonides",
+          "description": "Greek lyric poet (c. 556–468 BC)",
+          "score": 0.4708151635370756,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q60578157",
+          "label": "Simonides",
+          "description": "nomen gentilicium",
+          "score": 0.3743074960353082,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q381049",
+          "label": "Semonides Amorginus",
+          "description": "lyricus",
+          "score": 0.32949217886760324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110342699",
+          "label": "Simonides 9 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2690017012593983,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110342700",
+          "label": "Simonides 8 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26445629575231056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110342696",
+          "label": "Simonides 10 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2615084939619951,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q137796083",
+          "label": "Simonides 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2550144312618015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    }
+  ]
+}

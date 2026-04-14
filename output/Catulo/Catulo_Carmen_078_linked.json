@@ -1,0 +1,352 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_078.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gallus",
+      "lemma": "Gallus",
+      "ner_label": "NORP",
+      "start": 0,
+      "end": 6,
+      "qid": "Q780",
+      "same_as": [],
+      "wikidata_label": "Gallus",
+      "wikidata_type": [
+        "Q16521",
+        "Q213907",
+        "Q55983715"
+      ],
+      "description": "subspecie",
+      "score": 0.4090335197746754,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q780",
+      "candidates": [
+        {
+          "qid": "Q780",
+          "label": "Gallus",
+          "description": "subspecie",
+          "score": 0.4090335197746754,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521",
+            "http://www.wikidata.org/entity/Q213907",
+            "http://www.wikidata.org/entity/Q55983715"
+          ]
+        },
+        {
+          "qid": "Q861",
+          "label": "gallium",
+          "description": "chemical element with symbol Ga and atomic number 31",
+          "score": 0.3689106393423546,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11344",
+            "http://www.wikidata.org/entity/Q1929547"
+          ]
+        },
+        {
+          "qid": "Q21510801",
+          "label": "Gall",
+          "description": "nomen gentilicium",
+          "score": 0.3469265900550212,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q38060",
+          "label": "Gallia",
+          "description": "historical region of Western Europe inhabited by Celtic tribes",
+          "score": 0.34141646590222957,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6266",
+            "http://www.wikidata.org/entity/Q1620908",
+            "http://www.wikidata.org/entity/Q19953632",
+            "http://www.wikidata.org/entity/Q28171280"
+          ]
+        },
+        {
+          "qid": "Q224107",
+          "label": "Galla",
+          "description": "insect-induced growth on plant. often very distinctive and even species-specific structures developed when insects, fungi or bacteria stimulate abnormal growth of a plant",
+          "score": 0.323654184612136,
+          "instance_of": []
+        },
+        {
+          "qid": "Q19967506",
+          "label": "Gall",
+          "description": "praenomen masculinum",
+          "score": 0.3015631836900078,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q1492185",
+          "label": "Gallagher",
+          "description": "nomen gentilicium",
+          "score": 0.29973695566215625,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q3908",
+          "label": "Gallaecia",
+          "description": "Communitas autonoma Hispaniae",
+          "score": 0.28888178831128664,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10742"
+          ]
+        },
+        {
+          "qid": "Q184774",
+          "label": "Gallus gallus",
+          "description": "taxon",
+          "score": 0.27892011685268825,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521",
+            "http://www.wikidata.org/entity/Q55983715"
+          ]
+        },
+        {
+          "qid": "Q65979",
+          "label": "Bilis",
+          "description": "fluid produced by the liver of most vertebrates that aids the process of digestion",
+          "score": 0.274690688256721,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1058795",
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q9307",
+          "label": "Gallaice",
+          "description": "lingua",
+          "score": 0.2706570495447783,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q34770",
+            "http://www.wikidata.org/entity/Q1288568"
+          ]
+        },
+        {
+          "qid": "Q1492436",
+          "label": "Gallica",
+          "description": "digital library of Bibliothèque Nationale de France",
+          "score": 0.25411696688461616,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q35127",
+            "http://www.wikidata.org/entity/Q212805"
+          ]
+        },
+        {
+          "qid": "Q40854",
+          "label": "Glareatum",
+          "description": "Italiae municipium",
+          "score": 0.2307274365103591,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q841208",
+          "label": "Gallaeciae Wikipedia",
+          "description": "Galician-language edition of Wikipedia",
+          "score": 0.21031819183440054,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10876391"
+          ]
+        },
+        {
+          "qid": "Q3094813",
+          "label": "Gallia",
+          "description": "academic journal",
+          "score": 0.2029584132876881,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q737498",
+            "http://www.wikidata.org/entity/Q773668",
+            "http://www.wikidata.org/entity/Q5633421",
+            "http://www.wikidata.org/entity/Q21834496"
+          ]
+        },
+        {
+          "qid": "Q761648",
+          "label": "Galleria mellonella",
+          "description": "species of insect",
+          "score": 0.18651220088380996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Gallus",
+      "lemma": "gallus",
+      "ner_label": "NORP",
+      "start": 183,
+      "end": 189,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q780",
+          "label": "Gallus",
+          "description": "subspecie",
+          "score": 0.3710864245891571,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521",
+            "http://www.wikidata.org/entity/Q213907",
+            "http://www.wikidata.org/entity/Q55983715"
+          ]
+        },
+        {
+          "qid": "Q861",
+          "label": "gallium",
+          "description": "chemical element with symbol Ga and atomic number 31",
+          "score": 0.3536466840472687,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11344",
+            "http://www.wikidata.org/entity/Q1929547"
+          ]
+        },
+        {
+          "qid": "Q224107",
+          "label": "Galla",
+          "description": "insect-induced growth on plant. often very distinctive and even species-specific structures developed when insects, fungi or bacteria stimulate abnormal growth of a plant",
+          "score": 0.32182954487452997,
+          "instance_of": []
+        },
+        {
+          "qid": "Q21510801",
+          "label": "Gall",
+          "description": "nomen gentilicium",
+          "score": 0.31728541776517283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q38060",
+          "label": "Gallia",
+          "description": "historical region of Western Europe inhabited by Celtic tribes",
+          "score": 0.3028529789685214,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6266",
+            "http://www.wikidata.org/entity/Q1620908",
+            "http://www.wikidata.org/entity/Q19953632",
+            "http://www.wikidata.org/entity/Q28171280"
+          ]
+        },
+        {
+          "qid": "Q19967506",
+          "label": "Gall",
+          "description": "praenomen masculinum",
+          "score": 0.2968420532593094,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q1492185",
+          "label": "Gallagher",
+          "description": "nomen gentilicium",
+          "score": 0.26850851913251983,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q3908",
+          "label": "Gallaecia",
+          "description": "Communitas autonoma Hispaniae",
+          "score": 0.26094887470988815,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10742"
+          ]
+        },
+        {
+          "qid": "Q9307",
+          "label": "Gallaice",
+          "description": "lingua",
+          "score": 0.2516459074399142,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q34770",
+            "http://www.wikidata.org/entity/Q1288568"
+          ]
+        },
+        {
+          "qid": "Q1492436",
+          "label": "Gallica",
+          "description": "digital library of Bibliothèque Nationale de France",
+          "score": 0.24132396311688734,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q35127",
+            "http://www.wikidata.org/entity/Q212805"
+          ]
+        },
+        {
+          "qid": "Q65979",
+          "label": "Bilis",
+          "description": "fluid produced by the liver of most vertebrates that aids the process of digestion",
+          "score": 0.24002648279498046,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1058795",
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q184774",
+          "label": "Gallus gallus",
+          "description": "taxon",
+          "score": 0.2369718766023392,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521",
+            "http://www.wikidata.org/entity/Q55983715"
+          ]
+        },
+        {
+          "qid": "Q40854",
+          "label": "Glareatum",
+          "description": "Italiae municipium",
+          "score": 0.2178725139475215,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q841208",
+          "label": "Gallaeciae Wikipedia",
+          "description": "Galician-language edition of Wikipedia",
+          "score": 0.18283337477655257,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10876391"
+          ]
+        },
+        {
+          "qid": "Q3094813",
+          "label": "Gallia",
+          "description": "academic journal",
+          "score": 0.1805681404468306,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q737498",
+            "http://www.wikidata.org/entity/Q773668",
+            "http://www.wikidata.org/entity/Q5633421",
+            "http://www.wikidata.org/entity/Q21834496"
+          ]
+        },
+        {
+          "qid": "Q761648",
+          "label": "Galleria mellonella",
+          "description": "species of insect",
+          "score": 0.1461610819913787,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_105.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Musae",
+      "lemma": "Musa",
+      "ner_label": "LOC",
+      "start": 42,
+      "end": 47,
+      "qid": "Q7987",
+      "same_as": [],
+      "wikidata_label": "mus",
+      "wikidata_type": null,
+      "description": "hand-held device used to move a pointer on a computer display",
+      "score": 0.4204807880428621,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7987",
+      "candidates": [
+        {
+          "qid": "Q7987",
+          "label": "mus",
+          "description": "hand-held device used to move a pointer on a computer display",
+          "score": 0.4204807880428621,
+          "instance_of": []
+        },
+        {
+          "qid": "Q10435",
+          "label": "Musca",
+          "description": "constellation in the southern celestial hemisphere",
+          "score": 0.3446565817970379,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8928"
+          ]
+        },
+        {
+          "qid": "Q83310",
+          "label": "Mus",
+          "description": "species of mammal",
+          "score": 0.3259437170038991,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q39275",
+          "label": "Mus",
+          "description": "taxon",
+          "score": 0.3242168683575651,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q638",
+          "label": "musica",
+          "description": "ars",
+          "score": 0.32261880531907083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1047113",
+            "http://www.wikidata.org/entity/Q2267705",
+            "http://www.wikidata.org/entity/Q11862829",
+            "http://www.wikidata.org/entity/Q56055944"
+          ]
+        },
+        {
+          "qid": "Q33506",
+          "label": "museum",
+          "description": "institution that holds artifacts and other objects of scientific, artistic, cultural, historical, or other importance",
+          "score": 0.3058265935743932,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q117023459"
+          ]
+        },
+        {
+          "qid": "Q131387",
+          "label": "Muş",
+          "description": "province in east Turkey",
+          "score": 0.28691574907371553,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q48336"
+          ]
+        },
+        {
+          "qid": "Q160112",
+          "label": "Museum Pratense",
+          "description": "Spanish national art museum in Madrid, Spain",
+          "score": 0.27643482895477056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q43229",
+            "http://www.wikidata.org/entity/Q207694",
+            "http://www.wikidata.org/entity/Q570116",
+            "http://www.wikidata.org/entity/Q1200957",
+            "http://www.wikidata.org/entity/Q17431399"
+          ]
+        },
+        {
+          "qid": "Q778685",
+          "label": "Mus",
+          "description": "commune in Gard, France",
+          "score": 0.2701991166003119,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q2360683",
+          "label": "Mus",
+          "description": "subgenus",
+          "score": 0.26857102828827417,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q188740",
+          "label": "Museum Artis Modernae",
+          "description": "art museum in Manhattan in New York City, New York, United States",
+          "score": 0.19945352793131682,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q33506",
+            "http://www.wikidata.org/entity/Q163740",
+            "http://www.wikidata.org/entity/Q207694",
+            "http://www.wikidata.org/entity/Q11396960",
+            "http://www.wikidata.org/entity/Q24699794",
+            "http://www.wikidata.org/entity/Q108860593"
+          ]
+        },
+        {
+          "qid": "Q371803",
+          "label": "Ipiranga Museum",
+          "description": "history museum of São Paulo state, Brazil",
+          "score": 0.16928259634762813,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q33506",
+            "http://www.wikidata.org/entity/Q16735822"
+          ]
+        },
+        {
+          "qid": "Q679527",
+          "label": "Museum Boijmans Van Beuningen",
+          "description": "art museum in Rotterdam, Netherlands",
+          "score": 0.1337159152514981,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3196771"
+          ]
+        },
+        {
+          "qid": "Q523014",
+          "label": "lingua Crica",
+          "description": "lingua",
+          "score": 0.12240340897018553,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q33742",
+            "http://www.wikidata.org/entity/Q1288568"
+          ]
+        }
+      ]
+    }
+  ]
+}

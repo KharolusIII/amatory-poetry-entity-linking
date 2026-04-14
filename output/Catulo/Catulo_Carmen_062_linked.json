@@ -1,0 +1,4974 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_062.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Uesper",
+      "lemma": "uesper",
+      "ner_label": "LOC",
+      "start": 0,
+      "end": 6,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q20572396",
+          "label": "Asselborn-Kehmen",
+          "description": "",
+          "score": 0.20924549651416866,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q181307"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Olympo",
+      "lemma": "Olympus",
+      "ner_label": "LOC",
+      "start": 43,
+      "end": 49,
+      "qid": "Q38888",
+      "same_as": [],
+      "wikidata_label": "Olympia",
+      "wikidata_type": [
+        "Q148837",
+        "Q1617500",
+        "Q93342462",
+        "Q102202066",
+        "Q120964921"
+      ],
+      "description": "town on the Peloponnese peninsula in Greece, site of the ancient Olympic Games",
+      "score": 0.41815477223903613,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q38888",
+      "candidates": [
+        {
+          "qid": "Q38888",
+          "label": "Olympia",
+          "description": "town on the Peloponnese peninsula in Greece, site of the ancient Olympic Games",
+          "score": 0.41815477223903613,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q148837",
+            "http://www.wikidata.org/entity/Q1617500",
+            "http://www.wikidata.org/entity/Q93342462",
+            "http://www.wikidata.org/entity/Q102202066",
+            "http://www.wikidata.org/entity/Q120964921"
+          ]
+        },
+        {
+          "qid": "Q5389",
+          "label": "Olympia",
+          "description": "major international multi-sport event organised by International Olympic Committee",
+          "score": 0.40831099095252843,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q18608583"
+          ]
+        },
+        {
+          "qid": "Q42735",
+          "label": "Olympia",
+          "description": "urbs Vasingtoniae civitatis Civitatum Foederatarum",
+          "score": 0.3763562316598903,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q62049",
+            "http://www.wikidata.org/entity/Q1093829",
+            "http://www.wikidata.org/entity/Q21518270"
+          ]
+        },
+        {
+          "qid": "Q221956",
+          "label": "Olympias",
+          "description": "period of four years associated with the Olympic Games of the Ancient Greeks",
+          "score": 0.375865377825291,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q186081",
+            "http://www.wikidata.org/entity/Q1790144",
+            "http://www.wikidata.org/entity/Q6313217"
+          ]
+        },
+        {
+          "qid": "Q520",
+          "label": "Olympus mons",
+          "description": "mons ignifer in planeta Marte",
+          "score": 0.3654162942801324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q429088"
+          ]
+        },
+        {
+          "qid": "Q188468",
+          "label": "Olympia antiqua",
+          "description": "athletic competitions in ancient Greece",
+          "score": 0.34191074780775627,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q375011",
+            "http://www.wikidata.org/entity/Q18608583"
+          ]
+        },
+        {
+          "qid": "Q688619",
+          "label": "Olympus",
+          "description": "Japanese company",
+          "score": 0.3346285501819345,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4830453",
+            "http://www.wikidata.org/entity/Q6881511",
+            "http://www.wikidata.org/entity/Q11294827"
+          ]
+        },
+        {
+          "qid": "Q181278",
+          "label": "2020 Olympia Aestiva",
+          "description": "games of the XXXII Olympiad, in Tokyo, Japan, held in 2021",
+          "score": 0.32756399077003684,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q135976384"
+          ]
+        },
+        {
+          "qid": "Q9672",
+          "label": "2006 Olympia hiemalia",
+          "description": "20th edition of Winter Olympics, in Turin, Italy",
+          "score": 0.32083332939428677,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q137592217"
+          ]
+        },
+        {
+          "qid": "Q212434",
+          "label": "Olympic sport",
+          "description": "Type of sport with events contested at the Olympic Games",
+          "score": 0.3195101414583028,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12379553"
+          ]
+        },
+        {
+          "qid": "Q159821",
+          "label": "Olympia aestiva",
+          "description": "major international multi-sport event",
+          "score": 0.3009422746633246,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q18608583"
+          ]
+        },
+        {
+          "qid": "Q995653",
+          "label": "Olympia aestiva 2024",
+          "description": "games of the XXXIII Olympiad, in Paris, France",
+          "score": 0.29168205934263397,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q135976384"
+          ]
+        },
+        {
+          "qid": "Q704",
+          "label": "Olympique lyonnais",
+          "description": "association football club in Lyon, France",
+          "score": 0.2680804765571409,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q476028"
+          ]
+        },
+        {
+          "qid": "Q8418",
+          "label": "manufollium",
+          "description": "team sport played with a thrown ball and goals",
+          "score": 0.26377501339200016,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q31629",
+            "http://www.wikidata.org/entity/Q212434"
+          ]
+        },
+        {
+          "qid": "Q18536594",
+          "label": "Olympic sporting event",
+          "description": "individual event at the Olympic Games",
+          "score": 0.2632962964724037,
+          "instance_of": []
+        },
+        {
+          "qid": "Q807",
+          "label": "Lausanna",
+          "description": "urbs Helvetiae",
+          "score": 0.26078139231350295,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q70208",
+            "http://www.wikidata.org/entity/Q1187811",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q14770218",
+            "http://www.wikidata.org/entity/Q54935504"
+          ]
+        },
+        {
+          "qid": "Q132885",
+          "label": "Olympique de Marseille",
+          "description": "association football club in Marseille, France",
+          "score": 0.22732049483779693,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q476028"
+          ]
+        },
+        {
+          "qid": "Q230188",
+          "label": "Olympia Dukakis",
+          "description": "American actress (1931-2021)",
+          "score": 0.049914294253576685,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 181,
+      "end": 186,
+      "qid": "Q506770",
+      "same_as": [
+        "Q63532530"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q13405593",
+        "Q22989102"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.606695682595494,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.606695682595494,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13405593",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.4423496936277677,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.38643782387177145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.3618536442518234,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.3097926008162206,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.30696696767620013,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.2946478401460955,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.2894089927436203,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.2863069616258145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.2834164781916526,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.27847518045598274,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.23143656939054474,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.19188510897484692,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 189,
+      "end": 197,
+      "qid": "Q1640630",
+      "same_as": [],
+      "wikidata_label": "Hymenaeus Hierosolymitanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "bishop of Jerusalem (Aelia Capitolina)",
+      "score": 0.5208548502411161,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1640630",
+      "candidates": [
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5208548502411161,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q290340",
+          "label": "Hymenaea",
+          "description": "genus of plants",
+          "score": 0.41077081390789577,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.36282620698213575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q12119802"
+          ]
+        },
+        {
+          "qid": "Q2234016",
+          "label": "Hymenaea courbaril",
+          "description": "species of plant",
+          "score": 0.31316767571555393,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3775503",
+          "label": "Hymenaea protera",
+          "description": "species of plant",
+          "score": 0.3011229536363057,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q3817637",
+          "label": "Hymenaea verrucosa",
+          "description": "species of plant",
+          "score": 0.291491925822837,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15488584",
+          "label": "Hymenaea stigonocarpa",
+          "description": "species of plant",
+          "score": 0.28276653042861394,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13921008",
+          "label": "Hymenaea martiana",
+          "description": "species of plant",
+          "score": 0.27912195310422355,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905674",
+          "label": "Hymenaea oblongifolia",
+          "description": "species of plant",
+          "score": 0.2757683976457037,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905677",
+          "label": "Hymenaea parvifolia",
+          "description": "species of plant",
+          "score": 0.26006424720325166,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109957776",
+          "label": "Hymenaea oblongifolia var. palustris",
+          "description": "Varietät der Art Hymenaea oblongifolia",
+          "score": 0.24361467123031616,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50901335",
+          "label": "Hymenaea courbaril var. stilbocarpa",
+          "description": "variety of plant",
+          "score": 0.19609405608339744,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 189,
+      "end": 194,
+      "qid": "Q506770",
+      "same_as": [
+        "Q63532530"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q13405593",
+        "Q22989102"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5985167019469764,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5985167019469764,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13405593",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.43911895945828444,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.3761218468348185,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.3481776438653469,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.3024443002996153,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.2990683449249642,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.28440939236071805,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.282499796664843,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.2817373156547547,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.2775327576744941,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.2682136924951673,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.221689582762966,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.1878558945926753,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 212,
+      "end": 220,
+      "qid": "Q1640630",
+      "same_as": [],
+      "wikidata_label": "Hymenaeus Hierosolymitanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "bishop of Jerusalem (Aelia Capitolina)",
+      "score": 0.4972820953811918,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1640630",
+      "candidates": [
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.4972820953811918,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q290340",
+          "label": "Hymenaea",
+          "description": "genus of plants",
+          "score": 0.4063052175300463,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.335228770673275,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q12119802"
+          ]
+        },
+        {
+          "qid": "Q2234016",
+          "label": "Hymenaea courbaril",
+          "description": "species of plant",
+          "score": 0.31719107640968575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3775503",
+          "label": "Hymenaea protera",
+          "description": "species of plant",
+          "score": 0.3016918769904545,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q3817637",
+          "label": "Hymenaea verrucosa",
+          "description": "species of plant",
+          "score": 0.297573224561555,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13921008",
+          "label": "Hymenaea martiana",
+          "description": "species of plant",
+          "score": 0.2835602445943015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15488584",
+          "label": "Hymenaea stigonocarpa",
+          "description": "species of plant",
+          "score": 0.28079727939196997,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905674",
+          "label": "Hymenaea oblongifolia",
+          "description": "species of plant",
+          "score": 0.2629171161816038,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905677",
+          "label": "Hymenaea parvifolia",
+          "description": "species of plant",
+          "score": 0.25455504353084263,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109957776",
+          "label": "Hymenaea oblongifolia var. palustris",
+          "description": "Varietät der Art Hymenaea oblongifolia",
+          "score": 0.22479469686746598,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50901335",
+          "label": "Hymenaea courbaril var. stilbocarpa",
+          "description": "variety of plant",
+          "score": 0.19288152070208028,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 199,
+      "end": 204,
+      "qid": "Q506770",
+      "same_as": [
+        "Q63532530"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q13405593",
+        "Q22989102"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.582362762878659,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.582362762878659,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13405593",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.43721361205142034,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.38036695222059885,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.3437092512845993,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.303415380662412,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.300309590790786,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.2816680073738098,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.2752324952233222,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.273772156751284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.272196195010216,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.26981104184085136,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.20999165117526994,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.1825021316382018,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 417,
+      "end": 425,
+      "qid": "Q1640630",
+      "same_as": [],
+      "wikidata_label": "Hymenaeus Hierosolymitanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "bishop of Jerusalem (Aelia Capitolina)",
+      "score": 0.4957562000836645,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1640630",
+      "candidates": [
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.4957562000836645,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q290340",
+          "label": "Hymenaea",
+          "description": "genus of plants",
+          "score": 0.3943185863750322,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.32730269551277164,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q12119802"
+          ]
+        },
+        {
+          "qid": "Q2234016",
+          "label": "Hymenaea courbaril",
+          "description": "species of plant",
+          "score": 0.3174554483412386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3775503",
+          "label": "Hymenaea protera",
+          "description": "species of plant",
+          "score": 0.30539234642471585,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q3817637",
+          "label": "Hymenaea verrucosa",
+          "description": "species of plant",
+          "score": 0.3045817160180637,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13921008",
+          "label": "Hymenaea martiana",
+          "description": "species of plant",
+          "score": 0.2941649077875274,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15488584",
+          "label": "Hymenaea stigonocarpa",
+          "description": "species of plant",
+          "score": 0.28117746910878594,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905674",
+          "label": "Hymenaea oblongifolia",
+          "description": "species of plant",
+          "score": 0.2656958042547621,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905677",
+          "label": "Hymenaea parvifolia",
+          "description": "species of plant",
+          "score": 0.26188718373813324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109957776",
+          "label": "Hymenaea oblongifolia var. palustris",
+          "description": "Varietät der Art Hymenaea oblongifolia",
+          "score": 0.22543771624565123,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50901335",
+          "label": "Hymenaea courbaril var. stilbocarpa",
+          "description": "variety of plant",
+          "score": 0.19553372250361875,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 212,
+      "end": 217,
+      "qid": "Q506770",
+      "same_as": [
+        "Q63532530"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q13405593",
+        "Q22989102"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5777680717809226,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5777680717809226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13405593",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.43683808937829033,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.36657304863135015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.3402901187539101,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.30257187957140863,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.2948830393891709,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.28143451437354083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.2754977656948951,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.2715625529648155,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.26852450567868447,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.2634604292004705,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.2111815193274115,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.18317298564043913,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 440,
+      "end": 448,
+      "qid": "Q1640630",
+      "same_as": [],
+      "wikidata_label": "Hymenaeus Hierosolymitanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "bishop of Jerusalem (Aelia Capitolina)",
+      "score": 0.49222674829619273,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1640630",
+      "candidates": [
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.49222674829619273,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q290340",
+          "label": "Hymenaea",
+          "description": "genus of plants",
+          "score": 0.39461637863091065,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3347302016615868,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q12119802"
+          ]
+        },
+        {
+          "qid": "Q2234016",
+          "label": "Hymenaea courbaril",
+          "description": "species of plant",
+          "score": 0.3209310145496012,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3817637",
+          "label": "Hymenaea verrucosa",
+          "description": "species of plant",
+          "score": 0.3059635498694011,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3775503",
+          "label": "Hymenaea protera",
+          "description": "species of plant",
+          "score": 0.3006856999226979,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q13921008",
+          "label": "Hymenaea martiana",
+          "description": "species of plant",
+          "score": 0.2934242291791099,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15488584",
+          "label": "Hymenaea stigonocarpa",
+          "description": "species of plant",
+          "score": 0.2855089550358909,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905674",
+          "label": "Hymenaea oblongifolia",
+          "description": "species of plant",
+          "score": 0.26561211933349743,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905677",
+          "label": "Hymenaea parvifolia",
+          "description": "species of plant",
+          "score": 0.2606794520739525,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109957776",
+          "label": "Hymenaea oblongifolia var. palustris",
+          "description": "Varietät der Art Hymenaea oblongifolia",
+          "score": 0.22190813034772872,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50901335",
+          "label": "Hymenaea courbaril var. stilbocarpa",
+          "description": "variety of plant",
+          "score": 0.19573660479350521,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 409,
+      "end": 414,
+      "qid": "Q506770",
+      "same_as": [
+        "Q63532530"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q13405593",
+        "Q22989102"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.564813283870938,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.564813283870938,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13405593",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.4103769977406789,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.3375603179136912,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.327006907761097,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.28906309480044307,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.27871352732181554,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.278575932775058,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.2687599225390342,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.2603659128309578,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.2454356962829233,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.2443114002385447,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.20172306462908732,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.16767610731449994,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 825,
+      "end": 833,
+      "qid": "Q1640630",
+      "same_as": [],
+      "wikidata_label": "Hymenaeus Hierosolymitanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "bishop of Jerusalem (Aelia Capitolina)",
+      "score": 0.50906597835677,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1640630",
+      "candidates": [
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.50906597835677,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q290340",
+          "label": "Hymenaea",
+          "description": "genus of plants",
+          "score": 0.39500842371157247,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3496438202261925,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q12119802"
+          ]
+        },
+        {
+          "qid": "Q2234016",
+          "label": "Hymenaea courbaril",
+          "description": "species of plant",
+          "score": 0.3107150235592009,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3775503",
+          "label": "Hymenaea protera",
+          "description": "species of plant",
+          "score": 0.29301763315285956,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q3817637",
+          "label": "Hymenaea verrucosa",
+          "description": "species of plant",
+          "score": 0.28583733971629827,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13921008",
+          "label": "Hymenaea martiana",
+          "description": "species of plant",
+          "score": 0.28178234234877997,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15488584",
+          "label": "Hymenaea stigonocarpa",
+          "description": "species of plant",
+          "score": 0.2576838260037559,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905674",
+          "label": "Hymenaea oblongifolia",
+          "description": "species of plant",
+          "score": 0.2471155590281404,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905677",
+          "label": "Hymenaea parvifolia",
+          "description": "species of plant",
+          "score": 0.24415051336326296,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109957776",
+          "label": "Hymenaea oblongifolia var. palustris",
+          "description": "Varietät der Art Hymenaea oblongifolia",
+          "score": 0.2146092964708805,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50901335",
+          "label": "Hymenaea courbaril var. stilbocarpa",
+          "description": "variety of plant",
+          "score": 0.1776967777447267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 417,
+      "end": 422,
+      "qid": "Q506770",
+      "same_as": [
+        "Q63532530"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q13405593",
+        "Q22989102"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5733254351122404,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5733254351122404,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13405593",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.4122016374782849,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.3457503760854403,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.33063022345304494,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.28910363638970316,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.28282088393382,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.277346807718277,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.26816857591752086,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.26466973177207415,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.2505347030251623,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.2444218804278681,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.20250151544595704,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.17223856496539983,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 848,
+      "end": 856,
+      "qid": "Q1640630",
+      "same_as": [],
+      "wikidata_label": "Hymenaeus Hierosolymitanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "bishop of Jerusalem (Aelia Capitolina)",
+      "score": 0.502888783940247,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1640630",
+      "candidates": [
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.502888783940247,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q290340",
+          "label": "Hymenaea",
+          "description": "genus of plants",
+          "score": 0.38533830919436046,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3395044666528702,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q12119802"
+          ]
+        },
+        {
+          "qid": "Q2234016",
+          "label": "Hymenaea courbaril",
+          "description": "species of plant",
+          "score": 0.30760109288679377,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3775503",
+          "label": "Hymenaea protera",
+          "description": "species of plant",
+          "score": 0.2840589343437127,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q3817637",
+          "label": "Hymenaea verrucosa",
+          "description": "species of plant",
+          "score": 0.28002717207585065,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13921008",
+          "label": "Hymenaea martiana",
+          "description": "species of plant",
+          "score": 0.2770298971278327,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15488584",
+          "label": "Hymenaea stigonocarpa",
+          "description": "species of plant",
+          "score": 0.25476393303700856,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905674",
+          "label": "Hymenaea oblongifolia",
+          "description": "species of plant",
+          "score": 0.24147038747524394,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905677",
+          "label": "Hymenaea parvifolia",
+          "description": "species of plant",
+          "score": 0.24016579682864844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109957776",
+          "label": "Hymenaea oblongifolia var. palustris",
+          "description": "Varietät der Art Hymenaea oblongifolia",
+          "score": 0.21031213611364363,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50901335",
+          "label": "Hymenaea courbaril var. stilbocarpa",
+          "description": "variety of plant",
+          "score": 0.18014092059297995,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hespere",
+      "lemma": "Hesperus",
+      "ner_label": "PERSON",
+      "start": 859,
+      "end": 866,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q40816",
+          "label": "Hesperides",
+          "description": "second largest city in Libya",
+          "score": 0.39370396600342267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q2264924",
+            "http://www.wikidata.org/entity/Q16124843"
+          ]
+        },
+        {
+          "qid": "Q232936",
+          "label": "Hesperiidae",
+          "description": "family of butterflies commonly called skippers",
+          "score": 0.3602944870025684,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q165938",
+          "label": "Hesperides",
+          "description": "nymphs in Greek mythology",
+          "score": 0.34694168761395044,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28061975"
+          ]
+        },
+        {
+          "qid": "Q5745788",
+          "label": "Hesper",
+          "description": "bulk-freighter steamship that sank in Lake Superior",
+          "score": 0.3275481407076884,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15276",
+            "http://www.wikidata.org/entity/Q852190"
+          ]
+        },
+        {
+          "qid": "Q116819",
+          "label": "Hesperia",
+          "description": "Italiae municipium",
+          "score": 0.32353842452168463,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q4040613",
+          "label": "Hesperus",
+          "description": "genus of insects",
+          "score": 0.3190821480865662,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3303714",
+          "label": "Hesperis",
+          "description": "genus of plants",
+          "score": 0.3119285862606306,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14631248",
+          "label": "Hespera",
+          "description": "genus of flea beetles",
+          "score": 0.2999065717661774,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q281418",
+          "label": "Hesperiinae",
+          "description": "subfamily of insects",
+          "score": 0.29573480013089304,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q754596",
+          "label": "Hesperia",
+          "description": "genus of insects",
+          "score": 0.2900054854154587,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14456095",
+          "label": "Hesperapis",
+          "description": "genus of insects",
+          "score": 0.2803278489372669,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q149336",
+          "label": "Hesperantha",
+          "description": "genus of plants",
+          "score": 0.27397042742142313,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14689574",
+          "label": "Hesper",
+          "description": "unincorporated community in Douglas County, Kansas",
+          "score": 0.27114863449182264,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17343829"
+          ]
+        },
+        {
+          "qid": "Q104789878",
+          "label": "Hesper",
+          "description": "Boston Pilot boat",
+          "score": 0.2662385323872933,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q1579604",
+          "label": "Hesperia",
+          "description": "academic journal",
+          "score": 0.2532014400225419,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q627517",
+            "http://www.wikidata.org/entity/Q1002697"
+          ]
+        },
+        {
+          "qid": "Q1857886",
+          "label": "Hesperis matronalis",
+          "description": "species of plant",
+          "score": 0.24727770817330763,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 427,
+      "end": 432,
+      "qid": "Q506770",
+      "same_as": [
+        "Q63532530"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q13405593",
+        "Q22989102"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5591944851381804,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5591944851381804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13405593",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.4030756627039243,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.33750828305880226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.3187756642699242,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.2827752324399656,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.2777728257518189,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.2728396639227867,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.26327959284667046,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.2621482876600117,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.2457225786536337,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.23978245008376337,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.2030221523323153,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.17838614108887585,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 1078,
+      "end": 1086,
+      "qid": "Q1640630",
+      "same_as": [],
+      "wikidata_label": "Hymenaeus Hierosolymitanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "bishop of Jerusalem (Aelia Capitolina)",
+      "score": 0.5047097892846379,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1640630",
+      "candidates": [
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5047097892846379,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q290340",
+          "label": "Hymenaea",
+          "description": "genus of plants",
+          "score": 0.3808363957064493,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.35285068273544307,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q12119802"
+          ]
+        },
+        {
+          "qid": "Q2234016",
+          "label": "Hymenaea courbaril",
+          "description": "species of plant",
+          "score": 0.2885290914593817,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3817637",
+          "label": "Hymenaea verrucosa",
+          "description": "species of plant",
+          "score": 0.27267170335565294,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3775503",
+          "label": "Hymenaea protera",
+          "description": "species of plant",
+          "score": 0.27068731103624616,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q13921008",
+          "label": "Hymenaea martiana",
+          "description": "species of plant",
+          "score": 0.26697659552523073,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15488584",
+          "label": "Hymenaea stigonocarpa",
+          "description": "species of plant",
+          "score": 0.23788750744291715,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905677",
+          "label": "Hymenaea parvifolia",
+          "description": "species of plant",
+          "score": 0.2289989627424687,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905674",
+          "label": "Hymenaea oblongifolia",
+          "description": "species of plant",
+          "score": 0.22881003905986916,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109957776",
+          "label": "Hymenaea oblongifolia var. palustris",
+          "description": "Varietät der Art Hymenaea oblongifolia",
+          "score": 0.2020999698340893,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50901335",
+          "label": "Hymenaea courbaril var. stilbocarpa",
+          "description": "variety of plant",
+          "score": 0.16521969126029448,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 440,
+      "end": 445,
+      "qid": "Q506770",
+      "same_as": [
+        "Q63532530"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q13405593",
+        "Q22989102"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5657110058171775,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5657110058171775,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13405593",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.4104177539066602,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.34851175049940747,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.32048626318573953,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.2814287973385231,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.2807457255778021,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.27354614436626434,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.2662313504565147,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.2658076455355972,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.25053206775480513,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.24165348533180453,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.1949551069715117,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.17416813942519102,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 1101,
+      "end": 1109,
+      "qid": "Q1640630",
+      "same_as": [],
+      "wikidata_label": "Hymenaeus Hierosolymitanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "bishop of Jerusalem (Aelia Capitolina)",
+      "score": 0.5047022254552159,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1640630",
+      "candidates": [
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5047022254552159,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q290340",
+          "label": "Hymenaea",
+          "description": "genus of plants",
+          "score": 0.39044602641037535,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.34976572662591937,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q12119802"
+          ]
+        },
+        {
+          "qid": "Q2234016",
+          "label": "Hymenaea courbaril",
+          "description": "species of plant",
+          "score": 0.2957242579578043,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3775503",
+          "label": "Hymenaea protera",
+          "description": "species of plant",
+          "score": 0.28397395525659835,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q3817637",
+          "label": "Hymenaea verrucosa",
+          "description": "species of plant",
+          "score": 0.2820282944611141,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13921008",
+          "label": "Hymenaea martiana",
+          "description": "species of plant",
+          "score": 0.27272558197804864,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15488584",
+          "label": "Hymenaea stigonocarpa",
+          "description": "species of plant",
+          "score": 0.2465806005043643,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905674",
+          "label": "Hymenaea oblongifolia",
+          "description": "species of plant",
+          "score": 0.23688346137260566,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905677",
+          "label": "Hymenaea parvifolia",
+          "description": "species of plant",
+          "score": 0.23668434987702067,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109957776",
+          "label": "Hymenaea oblongifolia var. palustris",
+          "description": "Varietät der Art Hymenaea oblongifolia",
+          "score": 0.20482028633356095,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50901335",
+          "label": "Hymenaea courbaril var. stilbocarpa",
+          "description": "variety of plant",
+          "score": 0.17015797333283858,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hespere",
+      "lemma": "Hesperus",
+      "ner_label": "PERSON",
+      "start": 1112,
+      "end": 1119,
+      "qid": "Q40816",
+      "same_as": [],
+      "wikidata_label": "Hesperides",
+      "wikidata_type": [
+        "Q515",
+        "Q1549591",
+        "Q2264924",
+        "Q16124843"
+      ],
+      "description": "second largest city in Libya",
+      "score": 0.4278880024073171,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q40816",
+      "candidates": [
+        {
+          "qid": "Q40816",
+          "label": "Hesperides",
+          "description": "second largest city in Libya",
+          "score": 0.4278880024073171,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q2264924",
+            "http://www.wikidata.org/entity/Q16124843"
+          ]
+        },
+        {
+          "qid": "Q165938",
+          "label": "Hesperides",
+          "description": "nymphs in Greek mythology",
+          "score": 0.35100525438808033,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28061975"
+          ]
+        },
+        {
+          "qid": "Q232936",
+          "label": "Hesperiidae",
+          "description": "family of butterflies commonly called skippers",
+          "score": 0.34210471105881235,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q116819",
+          "label": "Hesperia",
+          "description": "Italiae municipium",
+          "score": 0.3358351793885231,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q4040613",
+          "label": "Hesperus",
+          "description": "genus of insects",
+          "score": 0.30162599654151845,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5745788",
+          "label": "Hesper",
+          "description": "bulk-freighter steamship that sank in Lake Superior",
+          "score": 0.2992561597854663,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15276",
+            "http://www.wikidata.org/entity/Q852190"
+          ]
+        },
+        {
+          "qid": "Q14631248",
+          "label": "Hespera",
+          "description": "genus of flea beetles",
+          "score": 0.2951518600786125,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3303714",
+          "label": "Hesperis",
+          "description": "genus of plants",
+          "score": 0.2891685340266962,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14689574",
+          "label": "Hesper",
+          "description": "unincorporated community in Douglas County, Kansas",
+          "score": 0.2890263085946058,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17343829"
+          ]
+        },
+        {
+          "qid": "Q281418",
+          "label": "Hesperiinae",
+          "description": "subfamily of insects",
+          "score": 0.28512333753781444,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q754596",
+          "label": "Hesperia",
+          "description": "genus of insects",
+          "score": 0.27632051303982735,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14456095",
+          "label": "Hesperapis",
+          "description": "genus of insects",
+          "score": 0.27594506576275213,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q104789878",
+          "label": "Hesper",
+          "description": "Boston Pilot boat",
+          "score": 0.25865992399362414,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q149336",
+          "label": "Hesperantha",
+          "description": "genus of plants",
+          "score": 0.25373596331247916,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1579604",
+          "label": "Hesperia",
+          "description": "academic journal",
+          "score": 0.24778916467840856,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q627517",
+            "http://www.wikidata.org/entity/Q1002697"
+          ]
+        },
+        {
+          "qid": "Q1857886",
+          "label": "Hesperis matronalis",
+          "description": "species of plant",
+          "score": 0.21113082785955353,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 817,
+      "end": 822,
+      "qid": "Q506770",
+      "same_as": [
+        "Q63532530"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q13405593",
+        "Q22989102"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5876040138704802,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5876040138704802,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13405593",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.4293821518139173,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.37796889642874404,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.33977962732315065,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.30678075924515724,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.2817315446791357,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.27443499097637103,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.26083560422543556,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.2564946049838663,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.2537684833170265,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.24905150729802344,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.1863168650844191,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.16817899468270214,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 1336,
+      "end": 1344,
+      "qid": "Q1640630",
+      "same_as": [],
+      "wikidata_label": "Hymenaeus Hierosolymitanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "bishop of Jerusalem (Aelia Capitolina)",
+      "score": 0.4924724788750921,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1640630",
+      "candidates": [
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.4924724788750921,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q290340",
+          "label": "Hymenaea",
+          "description": "genus of plants",
+          "score": 0.3947049854057176,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3661333438754082,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q12119802"
+          ]
+        },
+        {
+          "qid": "Q3775503",
+          "label": "Hymenaea protera",
+          "description": "species of plant",
+          "score": 0.29955544386591226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q2234016",
+          "label": "Hymenaea courbaril",
+          "description": "species of plant",
+          "score": 0.2903814115940215,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3817637",
+          "label": "Hymenaea verrucosa",
+          "description": "species of plant",
+          "score": 0.28387669857059206,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13921008",
+          "label": "Hymenaea martiana",
+          "description": "species of plant",
+          "score": 0.26465991124936517,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15488584",
+          "label": "Hymenaea stigonocarpa",
+          "description": "species of plant",
+          "score": 0.2495742475134986,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905677",
+          "label": "Hymenaea parvifolia",
+          "description": "species of plant",
+          "score": 0.24326947475709612,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905674",
+          "label": "Hymenaea oblongifolia",
+          "description": "species of plant",
+          "score": 0.24173889000867974,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109957776",
+          "label": "Hymenaea oblongifolia var. palustris",
+          "description": "Varietät der Art Hymenaea oblongifolia",
+          "score": 0.23034280598163603,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50901335",
+          "label": "Hymenaea courbaril var. stilbocarpa",
+          "description": "variety of plant",
+          "score": 0.16257544891400771,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 825,
+      "end": 830,
+      "qid": "Q506770",
+      "same_as": [
+        "Q63532530"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q13405593",
+        "Q22989102"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.589056698272946,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.589056698272946,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13405593",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.43055940017264377,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.3786599407593409,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.33898663222789766,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.3098600089550019,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.28070407087180077,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.27578754851631093,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.2598255111325172,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.25877933073931936,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.25509300506723825,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.2497312461176226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.18312211274887072,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.16533321115103636,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 1359,
+      "end": 1367,
+      "qid": "Q1640630",
+      "same_as": [],
+      "wikidata_label": "Hymenaeus Hierosolymitanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "bishop of Jerusalem (Aelia Capitolina)",
+      "score": 0.4976322980012213,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1640630",
+      "candidates": [
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.4976322980012213,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q290340",
+          "label": "Hymenaea",
+          "description": "genus of plants",
+          "score": 0.3926657689469201,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3600670856237411,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q12119802"
+          ]
+        },
+        {
+          "qid": "Q3775503",
+          "label": "Hymenaea protera",
+          "description": "species of plant",
+          "score": 0.2952842942305973,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q2234016",
+          "label": "Hymenaea courbaril",
+          "description": "species of plant",
+          "score": 0.2904455566226126,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3817637",
+          "label": "Hymenaea verrucosa",
+          "description": "species of plant",
+          "score": 0.2859608688524791,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13921008",
+          "label": "Hymenaea martiana",
+          "description": "species of plant",
+          "score": 0.2610592065794128,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15488584",
+          "label": "Hymenaea stigonocarpa",
+          "description": "species of plant",
+          "score": 0.249322897706713,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905677",
+          "label": "Hymenaea parvifolia",
+          "description": "species of plant",
+          "score": 0.24356090347208678,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905674",
+          "label": "Hymenaea oblongifolia",
+          "description": "species of plant",
+          "score": 0.24137099822019706,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109957776",
+          "label": "Hymenaea oblongifolia var. palustris",
+          "description": "Varietät der Art Hymenaea oblongifolia",
+          "score": 0.22614631563425064,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50901335",
+          "label": "Hymenaea courbaril var. stilbocarpa",
+          "description": "variety of plant",
+          "score": 0.16525932089848952,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hespere",
+      "lemma": "Hesperus",
+      "ner_label": "PERSON",
+      "start": 1508,
+      "end": 1515,
+      "qid": "Q40816",
+      "same_as": [],
+      "wikidata_label": "Hesperides",
+      "wikidata_type": [
+        "Q515",
+        "Q1549591",
+        "Q2264924",
+        "Q16124843"
+      ],
+      "description": "second largest city in Libya",
+      "score": 0.4254207053897428,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q40816",
+      "candidates": [
+        {
+          "qid": "Q40816",
+          "label": "Hesperides",
+          "description": "second largest city in Libya",
+          "score": 0.4254207053897428,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q2264924",
+            "http://www.wikidata.org/entity/Q16124843"
+          ]
+        },
+        {
+          "qid": "Q232936",
+          "label": "Hesperiidae",
+          "description": "family of butterflies commonly called skippers",
+          "score": 0.41698992145367164,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q165938",
+          "label": "Hesperides",
+          "description": "nymphs in Greek mythology",
+          "score": 0.40349295333050317,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28061975"
+          ]
+        },
+        {
+          "qid": "Q4040613",
+          "label": "Hesperus",
+          "description": "genus of insects",
+          "score": 0.39224408612801476,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q116819",
+          "label": "Hesperia",
+          "description": "Italiae municipium",
+          "score": 0.37490005165338514,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q3303714",
+          "label": "Hesperis",
+          "description": "genus of plants",
+          "score": 0.3677366453867692,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q281418",
+          "label": "Hesperiinae",
+          "description": "subfamily of insects",
+          "score": 0.35252543959097987,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q754596",
+          "label": "Hesperia",
+          "description": "genus of insects",
+          "score": 0.3517069679498673,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14456095",
+          "label": "Hesperapis",
+          "description": "genus of insects",
+          "score": 0.3515206901690899,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14631248",
+          "label": "Hespera",
+          "description": "genus of flea beetles",
+          "score": 0.3439662402475273,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5745788",
+          "label": "Hesper",
+          "description": "bulk-freighter steamship that sank in Lake Superior",
+          "score": 0.33930073571510805,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15276",
+            "http://www.wikidata.org/entity/Q852190"
+          ]
+        },
+        {
+          "qid": "Q14689574",
+          "label": "Hesper",
+          "description": "unincorporated community in Douglas County, Kansas",
+          "score": 0.30849126034822216,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17343829"
+          ]
+        },
+        {
+          "qid": "Q149336",
+          "label": "Hesperantha",
+          "description": "genus of plants",
+          "score": 0.30429711869129766,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1579604",
+          "label": "Hesperia",
+          "description": "academic journal",
+          "score": 0.29844094519431774,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q627517",
+            "http://www.wikidata.org/entity/Q1002697"
+          ]
+        },
+        {
+          "qid": "Q1857886",
+          "label": "Hesperis matronalis",
+          "description": "species of plant",
+          "score": 0.29078173023513243,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q104789878",
+          "label": "Hesper",
+          "description": "Boston Pilot boat",
+          "score": 0.2815745184054741,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 835,
+      "end": 840,
+      "qid": "Q506770",
+      "same_as": [
+        "Q63532530"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q13405593",
+        "Q22989102"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5815828033192183,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5815828033192183,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13405593",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.4330770288423826,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.3664152006308237,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.33008451461791993,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.30279936194419865,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.2769108506498045,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.26686656156591343,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.25342948869351417,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.2497978800922037,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.24941257587684096,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.2447105867007086,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.18219164773608193,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.17000535773960027,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 1651,
+      "end": 1659,
+      "qid": "Q1640630",
+      "same_as": [],
+      "wikidata_label": "Hymenaeus Hierosolymitanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "bishop of Jerusalem (Aelia Capitolina)",
+      "score": 0.5034251586880002,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1640630",
+      "candidates": [
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5034251586880002,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q290340",
+          "label": "Hymenaea",
+          "description": "genus of plants",
+          "score": 0.4259597344057901,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2234016",
+          "label": "Hymenaea courbaril",
+          "description": "species of plant",
+          "score": 0.34181201173053993,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3383613494038582,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q12119802"
+          ]
+        },
+        {
+          "qid": "Q3817637",
+          "label": "Hymenaea verrucosa",
+          "description": "species of plant",
+          "score": 0.3191028871706554,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3775503",
+          "label": "Hymenaea protera",
+          "description": "species of plant",
+          "score": 0.3190647593566349,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q13921008",
+          "label": "Hymenaea martiana",
+          "description": "species of plant",
+          "score": 0.2957977829916137,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15488584",
+          "label": "Hymenaea stigonocarpa",
+          "description": "species of plant",
+          "score": 0.2897679006201881,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905674",
+          "label": "Hymenaea oblongifolia",
+          "description": "species of plant",
+          "score": 0.2731970040962614,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905677",
+          "label": "Hymenaea parvifolia",
+          "description": "species of plant",
+          "score": 0.26434262539186176,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109957776",
+          "label": "Hymenaea oblongifolia var. palustris",
+          "description": "Varietät der Art Hymenaea oblongifolia",
+          "score": 0.2448674640059471,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50901335",
+          "label": "Hymenaea courbaril var. stilbocarpa",
+          "description": "variety of plant",
+          "score": 0.21039597676558927,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 848,
+      "end": 853,
+      "qid": "Q506770",
+      "same_as": [
+        "Q63532530"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q13405593",
+        "Q22989102"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5849992804629828,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5849992804629828,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13405593",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.4376642768101026,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.37208382139603297,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.3265328273177147,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.3024946227669716,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.27684327239367423,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.26772509643844533,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.25496695772294076,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.2527787012518734,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.2513655440896154,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.2469142024555514,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.18258114471817957,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.17159429836002263,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 1674,
+      "end": 1682,
+      "qid": "Q1640630",
+      "same_as": [],
+      "wikidata_label": "Hymenaeus Hierosolymitanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "bishop of Jerusalem (Aelia Capitolina)",
+      "score": 0.49943902058260786,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1640630",
+      "candidates": [
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.49943902058260786,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q290340",
+          "label": "Hymenaea",
+          "description": "genus of plants",
+          "score": 0.42717253544500905,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2234016",
+          "label": "Hymenaea courbaril",
+          "description": "species of plant",
+          "score": 0.3414623857854487,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3363860097527504,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q12119802"
+          ]
+        },
+        {
+          "qid": "Q3775503",
+          "label": "Hymenaea protera",
+          "description": "species of plant",
+          "score": 0.31475318883146564,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q3817637",
+          "label": "Hymenaea verrucosa",
+          "description": "species of plant",
+          "score": 0.3142844327858516,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13921008",
+          "label": "Hymenaea martiana",
+          "description": "species of plant",
+          "score": 0.298197541986193,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15488584",
+          "label": "Hymenaea stigonocarpa",
+          "description": "species of plant",
+          "score": 0.2892895554644721,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905674",
+          "label": "Hymenaea oblongifolia",
+          "description": "species of plant",
+          "score": 0.27705772210811747,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905677",
+          "label": "Hymenaea parvifolia",
+          "description": "species of plant",
+          "score": 0.2548368498209923,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109957776",
+          "label": "Hymenaea oblongifolia var. palustris",
+          "description": "Varietät der Art Hymenaea oblongifolia",
+          "score": 0.24033626079559328,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50901335",
+          "label": "Hymenaea courbaril var. stilbocarpa",
+          "description": "variety of plant",
+          "score": 0.20255125300450758,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 1070,
+      "end": 1075,
+      "qid": "Q506770",
+      "same_as": [
+        "Q63532530"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q13405593",
+        "Q22989102"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.598606676648381,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.598606676648381,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13405593",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.43254465058606156,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.3629645521442096,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.31347096562385557,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.28267862349748607,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.2805332141575521,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.2575695691447632,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.2570810346353439,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.24688876170304513,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.23902273080361786,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.23491116408401738,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.18555983841205584,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.18485262515870007,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 2086,
+      "end": 2094,
+      "qid": "Q1640630",
+      "same_as": [],
+      "wikidata_label": "Hymenaeus Hierosolymitanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "bishop of Jerusalem (Aelia Capitolina)",
+      "score": 0.521371550985745,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1640630",
+      "candidates": [
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.521371550985745,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q290340",
+          "label": "Hymenaea",
+          "description": "genus of plants",
+          "score": 0.46407582887581417,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2234016",
+          "label": "Hymenaea courbaril",
+          "description": "species of plant",
+          "score": 0.37496479911791103,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3775503",
+          "label": "Hymenaea protera",
+          "description": "species of plant",
+          "score": 0.359948866707938,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q3817637",
+          "label": "Hymenaea verrucosa",
+          "description": "species of plant",
+          "score": 0.35673401142869676,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3460874524712563,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q12119802"
+          ]
+        },
+        {
+          "qid": "Q13921008",
+          "label": "Hymenaea martiana",
+          "description": "species of plant",
+          "score": 0.33900233641692573,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15488584",
+          "label": "Hymenaea stigonocarpa",
+          "description": "species of plant",
+          "score": 0.32356500825711665,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905674",
+          "label": "Hymenaea oblongifolia",
+          "description": "species of plant",
+          "score": 0.32147872437690866,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905677",
+          "label": "Hymenaea parvifolia",
+          "description": "species of plant",
+          "score": 0.30919331754483875,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109957776",
+          "label": "Hymenaea oblongifolia var. palustris",
+          "description": "Varietät der Art Hymenaea oblongifolia",
+          "score": 0.2608961707353592,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50901335",
+          "label": "Hymenaea courbaril var. stilbocarpa",
+          "description": "variety of plant",
+          "score": 0.24462296204133469,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 1078,
+      "end": 1083,
+      "qid": "Q506770",
+      "same_as": [
+        "Q63532530"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q13405593",
+        "Q22989102"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5986126445634391,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5986126445634391,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13405593",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.4378603865222264,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.3614598999420802,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.31274342983961106,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.28058818355202675,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.276867895072431,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.25373489538244176,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.2518398842263606,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.24468924302247264,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.23465210474146309,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.23204778526121386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.18387695821848782,
+          "instance_of": []
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.18176507591987595,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 2109,
+      "end": 2117,
+      "qid": "Q1640630",
+      "same_as": [],
+      "wikidata_label": "Hymenaeus Hierosolymitanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "bishop of Jerusalem (Aelia Capitolina)",
+      "score": 0.5062156887139593,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1640630",
+      "candidates": [
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5062156887139593,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q290340",
+          "label": "Hymenaea",
+          "description": "genus of plants",
+          "score": 0.4513764543192728,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2234016",
+          "label": "Hymenaea courbaril",
+          "description": "species of plant",
+          "score": 0.3589828969358088,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3775503",
+          "label": "Hymenaea protera",
+          "description": "species of plant",
+          "score": 0.3403550214001111,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q3817637",
+          "label": "Hymenaea verrucosa",
+          "description": "species of plant",
+          "score": 0.3342157938650676,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3321599078178406,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q12119802"
+          ]
+        },
+        {
+          "qid": "Q13921008",
+          "label": "Hymenaea martiana",
+          "description": "species of plant",
+          "score": 0.3225167287928718,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15488584",
+          "label": "Hymenaea stigonocarpa",
+          "description": "species of plant",
+          "score": 0.309260157261576,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905674",
+          "label": "Hymenaea oblongifolia",
+          "description": "species of plant",
+          "score": 0.3004147737190641,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905677",
+          "label": "Hymenaea parvifolia",
+          "description": "species of plant",
+          "score": 0.28805280323066407,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109957776",
+          "label": "Hymenaea oblongifolia var. palustris",
+          "description": "Varietät der Art Hymenaea oblongifolia",
+          "score": 0.24156928569078445,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50901335",
+          "label": "Hymenaea courbaril var. stilbocarpa",
+          "description": "variety of plant",
+          "score": 0.22520677284760907,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 1088,
+      "end": 1093,
+      "qid": "Q506770",
+      "same_as": [
+        "Q63532530"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q13405593",
+        "Q22989102"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.6077693842752006,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.6077693842752006,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13405593",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.4403386805967618,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.37027943233648936,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.31590985804796223,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.28642060930106106,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.28033334016799927,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.2636964922588246,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.26179344788674386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.2543953393736193,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.24243232808125914,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.24215864706927545,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.18755215453830631,
+          "instance_of": []
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.18373378380919442,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 2911,
+      "end": 2919,
+      "qid": "Q1640630",
+      "same_as": [],
+      "wikidata_label": "Hymenaeus Hierosolymitanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "bishop of Jerusalem (Aelia Capitolina)",
+      "score": 0.5008335412825856,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1640630",
+      "candidates": [
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5008335412825856,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q290340",
+          "label": "Hymenaea",
+          "description": "genus of plants",
+          "score": 0.40453870126179287,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.35642416298389434,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q12119802"
+          ]
+        },
+        {
+          "qid": "Q3775503",
+          "label": "Hymenaea protera",
+          "description": "species of plant",
+          "score": 0.30829762135233196,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q2234016",
+          "label": "Hymenaea courbaril",
+          "description": "species of plant",
+          "score": 0.30693829221712365,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13921008",
+          "label": "Hymenaea martiana",
+          "description": "species of plant",
+          "score": 0.29607378229924614,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3817637",
+          "label": "Hymenaea verrucosa",
+          "description": "species of plant",
+          "score": 0.2892148913017341,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15488584",
+          "label": "Hymenaea stigonocarpa",
+          "description": "species of plant",
+          "score": 0.2617775341016906,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905674",
+          "label": "Hymenaea oblongifolia",
+          "description": "species of plant",
+          "score": 0.26061690737461224,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905677",
+          "label": "Hymenaea parvifolia",
+          "description": "species of plant",
+          "score": 0.25682034338750537,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109957776",
+          "label": "Hymenaea oblongifolia var. palustris",
+          "description": "Varietät der Art Hymenaea oblongifolia",
+          "score": 0.24752113431692124,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50901335",
+          "label": "Hymenaea courbaril var. stilbocarpa",
+          "description": "variety of plant",
+          "score": 0.17181781814856964,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 1101,
+      "end": 1106,
+      "qid": "Q506770",
+      "same_as": [
+        "Q63532530"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q13405593",
+        "Q22989102"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.6105691545112159,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.6105691545112159,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13405593",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.44601748034518257,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.3768611172835032,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.3146342933177948,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.2874329018053716,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.28573797792196276,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.26575120518020556,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.2645837901580718,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.25220529559639193,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.24676591954244081,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.24197335336500417,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.18938957500186834,
+          "instance_of": []
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.18684288650537476,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 2934,
+      "end": 2942,
+      "qid": "Q1640630",
+      "same_as": [],
+      "wikidata_label": "Hymenaeus Hierosolymitanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "bishop of Jerusalem (Aelia Capitolina)",
+      "score": 0.5067586080517087,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1640630",
+      "candidates": [
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5067586080517087,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q290340",
+          "label": "Hymenaea",
+          "description": "genus of plants",
+          "score": 0.39294250586203167,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3541160550713539,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q12119802"
+          ]
+        },
+        {
+          "qid": "Q2234016",
+          "label": "Hymenaea courbaril",
+          "description": "species of plant",
+          "score": 0.3023145662068011,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3775503",
+          "label": "Hymenaea protera",
+          "description": "species of plant",
+          "score": 0.2977288327046803,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q13921008",
+          "label": "Hymenaea martiana",
+          "description": "species of plant",
+          "score": 0.28866110876628337,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3817637",
+          "label": "Hymenaea verrucosa",
+          "description": "species of plant",
+          "score": 0.2858023368886539,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905674",
+          "label": "Hymenaea oblongifolia",
+          "description": "species of plant",
+          "score": 0.2528996220693506,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15488584",
+          "label": "Hymenaea stigonocarpa",
+          "description": "species of plant",
+          "score": 0.2514637296540397,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5905677",
+          "label": "Hymenaea parvifolia",
+          "description": "species of plant",
+          "score": 0.24620848516859709,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109957776",
+          "label": "Hymenaea oblongifolia var. palustris",
+          "description": "Varietät der Art Hymenaea oblongifolia",
+          "score": 0.24312506079673768,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50901335",
+          "label": "Hymenaea courbaril var. stilbocarpa",
+          "description": "variety of plant",
+          "score": 0.16835857318206268,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

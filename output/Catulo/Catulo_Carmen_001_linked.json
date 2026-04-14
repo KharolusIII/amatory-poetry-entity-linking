@@ -1,0 +1,726 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_001.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Corneli",
+      "lemma": "Cornelius",
+      "ner_label": "PERSON",
+      "start": 61,
+      "end": 68,
+      "qid": "Q109594",
+      "same_as": [],
+      "wikidata_label": "Cornelius Nepos",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman historian and biographer (c.110 BC–c.25 BC)",
+      "score": 0.8705271204034766,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q109594",
+      "candidates": [
+        {
+          "qid": "Q109594",
+          "label": "Cornelius Nepos",
+          "description": "Roman historian and biographer (c.110 BC–c.25 BC)",
+          "score": 0.8705271204034766,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2161",
+          "label": "Cornelius Tacitus",
+          "description": "Roman historian and senator (c. 56 – c. 120)",
+          "score": 0.426898336639771,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1133302",
+          "label": "Cornelia Denz",
+          "description": "German physicist",
+          "score": 0.42346542919536573,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q28321102",
+          "label": "Cornelia M. van Duijn",
+          "description": "epidemiologist",
+          "score": 0.41055967354065886,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q54798",
+          "label": "Cornelius",
+          "description": "pope Saint (251 to 253)",
+          "score": 0.4089386040930982,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q747",
+          "label": "Petrus Corneille",
+          "description": "French tragedian (1606–1684)",
+          "score": 0.40184001436933775,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q111507246",
+          "label": "Corneli",
+          "description": "nomen gentilicium",
+          "score": 0.37947686115900675,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q17518364",
+          "label": "Cornelius",
+          "description": "praenomen masculinum",
+          "score": 0.3724135782960411,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q21147629",
+          "label": "Corneli",
+          "description": "male given name",
+          "score": 0.37122471332550044,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q11915639",
+          "label": "Cornelius",
+          "description": "Romanum nomen",
+          "score": 0.3685256114928594,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q221312",
+          "label": "Cornelii",
+          "description": "gens Romana",
+          "score": 0.36481587508341645,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q850449",
+          "label": "Cornelis",
+          "description": "praenomen masculinum",
+          "score": 0.3481963857021513,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q347685",
+          "label": "Cornelius Čukovskij",
+          "description": "Russian children's poet (1882–1969)",
+          "score": 0.3378234526762119,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1133546",
+          "label": "Cornelis Dusart",
+          "description": "Dutch painter (1660-1704)",
+          "score": 0.3256035202345648,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q592396",
+          "label": "Cornelis Schut",
+          "description": "Flemish painter, engraver and tapestry designer (1597-1655)",
+          "score": 0.32093991157348195,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1119228",
+          "label": "Cornelia",
+          "description": "praenomen femininum",
+          "score": 0.31260879993021906,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444",
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q336095",
+          "label": "Cornelius Iohannes van Houten",
+          "description": "Dutch astronomer (1920–2002)",
+          "score": 0.3080832236603775,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q247183",
+          "label": "Cornelius van Poelenburgh",
+          "description": "Dutch painter (1594–1667)",
+          "score": 0.30320538397263913,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q442484",
+          "label": "Cornelis van Haarlem",
+          "description": "Dutch painter (1562-1638)",
+          "score": 0.28235467837601075,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q474934",
+          "label": "Cornelis de Vos",
+          "description": "Flemish painter",
+          "score": 0.27063551636842575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q723907",
+          "label": "Cornelis Rugier Willem Karel van Alderwerelt van Rosenburgh",
+          "description": "Dutch botanist (1863–1936)",
+          "score": 0.2205721355285089,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5171231",
+          "label": "Cornelis Eliza Bertus Bremekamp",
+          "description": "Dutch botanist (1888–1986)",
+          "score": 0.22050533439729597,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Italorum",
+      "lemma": "Itali",
+      "ner_label": "NORP",
+      "start": 152,
+      "end": 160,
+      "qid": "Q38",
+      "same_as": [],
+      "wikidata_label": "Italia",
+      "wikidata_type": [
+        "Q6256",
+        "Q3624078"
+      ],
+      "description": "civitas Europae",
+      "score": 0.6056311983953823,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q38",
+      "candidates": [
+        {
+          "qid": "Q38",
+          "label": "Italia",
+          "description": "civitas Europae",
+          "score": 0.6056311983953823,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6256",
+            "http://www.wikidata.org/entity/Q3624078"
+          ]
+        },
+        {
+          "qid": "Q3617880",
+          "label": "Itali",
+          "description": "peoples who are or were native speakers of an Italic language, and are or were related to one of them",
+          "score": 0.5712513055624785,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4204501",
+            "http://www.wikidata.org/entity/Q55208590"
+          ]
+        },
+        {
+          "qid": "Q50001",
+          "label": "Italiani",
+          "description": "ethnic group native to Italy",
+          "score": 0.5318420359390414,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q33829",
+            "http://www.wikidata.org/entity/Q41710",
+            "http://www.wikidata.org/entity/Q2472587"
+          ]
+        },
+        {
+          "qid": "Q3804085",
+          "label": "Itali",
+          "description": "antico popolo italico",
+          "score": 0.35809975832332797,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28171280"
+          ]
+        },
+        {
+          "qid": "Q652",
+          "label": "Italiane",
+          "description": "lingua romanica",
+          "score": 0.3510481341890743,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q33742",
+            "http://www.wikidata.org/entity/Q1288568"
+          ]
+        },
+        {
+          "qid": "Q172579",
+          "label": "Regnum Italiae",
+          "description": "kingdom in Southern Europe from 1861 to 1946",
+          "score": 0.31736370196982,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
+        },
+        {
+          "qid": "Q536346",
+          "label": "Italia 1",
+          "description": "Italian television channel",
+          "score": 0.30270343927774446,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1616075"
+          ]
+        },
+        {
+          "qid": "Q214195",
+          "label": "ISTAT",
+          "description": "Italy's principal government institution in charge of statistics and census data",
+          "score": 0.2917584477199448,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q480242",
+            "http://www.wikidata.org/entity/Q130367871"
+          ]
+        },
+        {
+          "qid": "Q60623206",
+          "label": "Itali",
+          "description": "human settlement in Budge Budge II community development block, Alipore Sadar subdivision, South 24 Parganas district, India",
+          "score": 0.2772798524281861,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q56436498"
+          ]
+        },
+        {
+          "qid": "Q15762166",
+          "label": "The Italianist",
+          "description": "academic journal",
+          "score": 0.2719886364121186,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q15764180",
+          "label": "Italian Studies",
+          "description": "academic journal",
+          "score": 0.26690967082977296,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q131848",
+          "label": "linguae Italicae",
+          "description": "subfamily of the Indo-European language family spoken by Italic peoples",
+          "score": 0.26317860685801375,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25295"
+          ]
+        },
+        {
+          "qid": "Q26971668",
+          "label": "hereditas Italiana",
+          "description": "cultural property of Italy",
+          "score": 0.25696685810915837,
+          "instance_of": []
+        },
+        {
+          "qid": "Q11920",
+          "label": "Italian Wikipedia",
+          "description": "Italian-language edition of Wikipedia",
+          "score": 0.24574125979685224,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10876391"
+          ]
+        },
+        {
+          "qid": "Q244207",
+          "label": "Italiae Campilionum",
+          "description": "Italiae municipium",
+          "score": 0.24419816346080217,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q171441",
+            "http://www.wikidata.org/entity/Q747074",
+            "http://www.wikidata.org/entity/Q933394"
+          ]
+        },
+        {
+          "qid": "Q833040",
+          "label": "Italian Navy",
+          "description": "maritime warfare branch of Italy's military",
+          "score": 0.2439163997563748,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4508"
+          ]
+        },
+        {
+          "qid": "Q747074",
+          "label": "commune",
+          "description": "municipal divisions of Italy",
+          "score": 0.239112968036422,
+          "instance_of": []
+        },
+        {
+          "qid": "Q1477177",
+          "label": "Certamen Mundanum Pedilusorium (1934)",
+          "description": "2nd FIFA World Cup, held in Italy",
+          "score": 0.23807546306539465,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q27020041"
+          ]
+        },
+        {
+          "qid": "Q21281274",
+          "label": "Italian Wikinews",
+          "description": "Italian language edition of Wikinews",
+          "score": 0.23548724897902265,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20671729"
+          ]
+        },
+        {
+          "qid": "Q4345530",
+          "label": "Italia septentrionalis",
+          "description": "geographic region of Italy",
+          "score": 0.22756849820047248,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794"
+          ]
+        },
+        {
+          "qid": "Q201897",
+          "label": "Foederatio Italica Ioci Calcis",
+          "description": "governing body of association football in Italy",
+          "score": 0.22599827470340006,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q43229",
+            "http://www.wikidata.org/entity/Q1478443",
+            "http://www.wikidata.org/entity/Q130405942"
+          ]
+        },
+        {
+          "qid": "Q207989",
+          "label": "Italia meridiana",
+          "description": "macroregion of Italy",
+          "score": 0.21961941939497748,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794",
+            "http://www.wikidata.org/entity/Q3434769"
+          ]
+        },
+        {
+          "qid": "Q15281537",
+          "label": "Italice Vicfons",
+          "description": "Italian version of Wikisource",
+          "score": 0.21090579598774142,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15156455"
+          ]
+        },
+        {
+          "qid": "Q13653224",
+          "label": "member of the Senate of the Italian Republic",
+          "description": "membro del Senato della Repubblica Italiana",
+          "score": 0.2107325175633797,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4164871"
+          ]
+        },
+        {
+          "qid": "Q27711320",
+          "label": "Italian journal of neurological sciences",
+          "description": "journal",
+          "score": 0.20681225806474685,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q1517242",
+          "label": "Royal Italian Air Force",
+          "description": "air force of the Kingdom of Italy",
+          "score": 0.20561948345714567,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q61883"
+          ]
+        },
+        {
+          "qid": "Q913582",
+          "label": "Regiones Italicae Augustae",
+          "description": "Italy under ancient Roman rule",
+          "score": 0.20496380866837902,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1620908"
+          ]
+        },
+        {
+          "qid": "Q15762169",
+          "label": "Italian Journal of Paediatrics",
+          "description": "journal",
+          "score": 0.2049003731655447,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q737498",
+            "http://www.wikidata.org/entity/Q773668",
+            "http://www.wikidata.org/entity/Q5633421",
+            "http://www.wikidata.org/entity/Q73364223"
+          ]
+        },
+        {
+          "qid": "Q132529",
+          "label": "Certamen Mundanum Pedilusorium",
+          "description": "14th FIFA World Cup, held in Italy",
+          "score": 0.20073706736477107,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q27020041"
+          ]
+        },
+        {
+          "qid": "Q52116343",
+          "label": "Italian School Data Portal",
+          "description": "Italian data set based on education",
+          "score": 0.1983796918655143,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3947",
+            "http://www.wikidata.org/entity/Q1172284"
+          ]
+        },
+        {
+          "qid": "Q15762168",
+          "label": "Italian Journal of Anatomy and Embryology",
+          "description": "journal",
+          "score": 0.1773878561762981,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421",
+            "http://www.wikidata.org/entity/Q16024164"
+          ]
+        },
+        {
+          "qid": "Q27714662",
+          "label": "Italian heart journal : official journal of the Italian Federation of Cardiology",
+          "description": "journal",
+          "score": 0.16738271604884755,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Iuppiter",
+      "lemma": "Iuppiter",
+      "ner_label": "PERSON",
+      "start": 206,
+      "end": 214,
+      "qid": "Q4649",
+      "same_as": [
+        "Q34201",
+        "Q42952",
+        "Q128335",
+        "Q206561",
+        "Q2110728",
+        "Q126635165",
+        "Q126642565",
+        "Q126642802",
+        "Q126666979",
+        "Q126667121",
+        "Q126680685",
+        "Q126924968"
+      ],
+      "wikidata_label": "Iuppiter",
+      "wikidata_type": [
+        "Q1589492",
+        "Q6058157",
+        "Q11688446"
+      ],
+      "description": "Maximus deus Romanorum",
+      "score": 0.5162343187652334,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4649",
+      "candidates": [
+        {
+          "qid": "Q4649",
+          "label": "Iuppiter",
+          "description": "Maximus deus Romanorum",
+          "score": 0.5162343187652334,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1589492",
+            "http://www.wikidata.org/entity/Q6058157",
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q319",
+          "label": "Iuppiter",
+          "description": "fifth planet in the Solar System and largest among all; gaseous giant mainly composed of hydrogen and helium",
+          "score": 0.4352090934912363,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30014",
+            "http://www.wikidata.org/entity/Q121750",
+            "http://www.wikidata.org/entity/Q844911"
+          ]
+        },
+        {
+          "qid": "Q3768510",
+          "label": "Iuppiter Latiaris",
+          "description": "aspect of the Roman god Jupiter",
+          "score": 0.415524406389676,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q16685255"
+          ]
+        },
+        {
+          "qid": "Q890208",
+          "label": "Jupiter Dolichenus",
+          "description": "roman deity",
+          "score": 0.3967956178365416,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q16685255"
+          ]
+        },
+        {
+          "qid": "Q986329",
+          "label": "Iupiter",
+          "description": "town located in Palm Beach County, Florida, United States",
+          "score": 0.29356962441419426,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q107372650",
+          "label": "Iuppiter Arborator",
+          "description": "a shrine of the god Iuppiter located in Regio XI of ancient Rome",
+          "score": 0.28135089629735704,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q697295",
+            "http://www.wikidata.org/entity/Q27916659"
+          ]
+        },
+        {
+          "qid": "Q15615462",
+          "label": "Iuppiter",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.27315780048199745,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q98821818",
+          "label": "Iuppiter (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24951385855305447,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q937369",
+          "label": "Iuppiter Hammon",
+          "description": "American writer and first known published African-American author",
+          "score": 0.24909304157525652,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11903183",
+          "label": "Iuppiter tragoedus",
+          "description": "opera di Luciano",
+          "score": 0.2330712445425432,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q11903181",
+          "label": "Iuppiter confutatus",
+          "description": "opera di Luciano",
+          "score": 0.22844554094435363,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q104843770",
+          "label": "Iuppiter Victor, Templum",
+          "description": "temple on the Palatine Hill of ancient Rome",
+          "score": 0.22351396256940073,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q44539",
+            "http://www.wikidata.org/entity/Q867143"
+          ]
+        },
+        {
+          "qid": "Q2579576",
+          "label": "Temple of Jupiter Stator",
+          "description": "an ancient Rome temple supposedly vowed by Romulus during the battle between the Romans and the Sabines",
+          "score": 0.21224380280116234,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q44539",
+            "http://www.wikidata.org/entity/Q867143"
+          ]
+        },
+        {
+          "qid": "Q108189051",
+          "label": "Iuppitersäulen (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20906669152041107,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q11345762",
+          "label": "Iuppiter et Callisto (Boucher)",
+          "description": "painting by François Boucher",
+          "score": 0.1797791841169307,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q19946846",
+          "label": "Iuppiter iratus ergo nefas",
+          "description": "",
+          "score": 0.1331890041993476,
+          "instance_of": []
+        }
+      ]
+    }
+  ]
+}

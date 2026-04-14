@@ -1,0 +1,498 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_012.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Marrucine Asini",
+      "lemma": "marrucinus Asinius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 15,
+      "qid": "Q4140662",
+      "same_as": [],
+      "wikidata_label": "Gnaeus Asinius Marrucinus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "proconsul of Asia in 34 BC",
+      "score": 0.8668605144033136,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4140662",
+      "candidates": [
+        {
+          "qid": "Q4140662",
+          "label": "Gnaeus Asinius Marrucinus",
+          "description": "proconsul of Asia in 34 BC",
+          "score": 0.8668605144033136,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Pollioni",
+      "lemma": "Pollio",
+      "ner_label": "PERSON",
+      "start": 200,
+      "end": 208,
+      "qid": "Q319273",
+      "same_as": [],
+      "wikidata_label": "Gaius Asinius Pollio",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman politician, historian and writer (75 BC–AD 4)",
+      "score": 0.7469203206438284,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q319273",
+      "candidates": [
+        {
+          "qid": "Q319273",
+          "label": "Gaius Asinius Pollio",
+          "description": "Roman politician, historian and writer (75 BC–AD 4)",
+          "score": 0.7469203206438284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q4370322",
+          "label": "Pollio Cibalitanus",
+          "description": "Croatian saint",
+          "score": 0.44342531114816663,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1388871",
+          "label": "Pollionnay",
+          "description": "commune in Rhône, France",
+          "score": 0.3933789377411207,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q37512131",
+          "label": "Pollion",
+          "description": "nomen gentilicium",
+          "score": 0.34835659752289455,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q36914883",
+          "label": "Pollio",
+          "description": "nomen gentilicium",
+          "score": 0.33796429733435307,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q63893061",
+          "label": "Pollio",
+          "description": "musical character in the musical The Pretty Druidess; a Roman Pro",
+          "score": 0.3120533282558123,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15632617",
+            "http://www.wikidata.org/entity/Q63975020"
+          ]
+        },
+        {
+          "qid": "Q100525562",
+          "label": "Polliotti",
+          "description": "nomen gentilicium",
+          "score": 0.3068883442995595,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q119544",
+          "label": "Pollio",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.3023732826113701,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q122955358",
+          "label": "Polliotto",
+          "description": "family name",
+          "score": 0.29362141609191894,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q7225697",
+          "label": "Pollio",
+          "description": "Romanum cognomen",
+          "score": 0.28559729456901545,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q124851241",
+          "label": "Pollio 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24547833214203515,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108411819",
+          "label": "Pollio 10 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23865557510846402,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q109403612",
+          "label": "Pollio 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23512740592161813,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q669971",
+          "label": "Trebellius Pollio",
+          "description": "one of the supposed authors of Historia Augusta",
+          "score": 0.06320981347560883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21070568"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hiberis",
+      "lemma": "Hiberus",
+      "ner_label": "LOC",
+      "start": 464,
+      "end": 471,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q10965",
+          "label": "Hiberus",
+          "description": "river in Spain",
+          "score": 0.3395748926308263,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q22890",
+          "label": "Hibernia",
+          "description": "island in the North Atlantic Ocean",
+          "score": 0.33293842370311416,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23442",
+            "http://www.wikidata.org/entity/Q3502482"
+          ]
+        },
+        {
+          "qid": "Q27",
+          "label": "Hibernia",
+          "description": "civitas Europae",
+          "score": 0.3234969437867403,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6256",
+            "http://www.wikidata.org/entity/Q112099",
+            "http://www.wikidata.org/entity/Q3624078",
+            "http://www.wikidata.org/entity/Q127693126"
+          ]
+        },
+        {
+          "qid": "Q37259304",
+          "label": "Hiber",
+          "description": "nomen gentilicium",
+          "score": 0.3046498666206996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q170826",
+          "label": "Hiberni",
+          "description": "Celtic people",
+          "score": 0.29384227641625926,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41710"
+          ]
+        },
+        {
+          "qid": "Q26",
+          "label": "Hibernia Septentrionalis",
+          "description": "part of the United Kingdom situated on the island of Ireland",
+          "score": 0.28346454765641255,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3336843"
+          ]
+        },
+        {
+          "qid": "Q377916",
+          "label": "Hibero-America",
+          "description": "countries in the Americas which were formerly colonies of Spain or Portugal",
+          "score": 0.2832046785306581,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q137186904"
+          ]
+        },
+        {
+          "qid": "Q936187",
+          "label": "Hibernians F.C.",
+          "description": "association football club in Malta",
+          "score": 0.278833854233992,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q476028"
+          ]
+        },
+        {
+          "qid": "Q41735",
+          "label": "Mare Hibernicum",
+          "description": "sea that separates the islands of Ireland and Great Britain",
+          "score": 0.27591229101834336,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        },
+        {
+          "qid": "Q159408",
+          "label": "hibernation",
+          "description": "physiological state of dormant inactivity in order to pass the winter season",
+          "score": 0.2705395428092757,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2996394"
+          ]
+        },
+        {
+          "qid": "Q499857",
+          "label": "hibernoma",
+          "description": "rare benign slow growing adipose tissue tumor, characterized by the presence of polygonal brown fat cells with multivacuolated and/or granular cytoplasm. The tumor is usually painless and is most often seen in young adults",
+          "score": 0.2686913252111958,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12136"
+          ]
+        },
+        {
+          "qid": "Q1075293",
+          "label": "Hibernus Americanus",
+          "description": "ethnic group; Americans of Irish birth or descent",
+          "score": 0.2680863123144624,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25380035"
+          ]
+        },
+        {
+          "qid": "Q302980",
+          "label": "Hibernia",
+          "description": "Classical Latin name for Ireland",
+          "score": 0.2619190402302516,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q134607850"
+          ]
+        },
+        {
+          "qid": "Q192597",
+          "label": "Hibernian F.C.",
+          "description": "association football club in Edinburgh, Scotland",
+          "score": 0.25595783761968305,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q476028"
+          ]
+        },
+        {
+          "qid": "Q190992",
+          "label": "Hibērī",
+          "description": "historical ethnical group of the Iberian peninsula",
+          "score": 0.25220809955392365,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4204501"
+          ]
+        },
+        {
+          "qid": "Q683732",
+          "label": "Hiberniae scripta",
+          "description": "writings from the island of Ireland",
+          "score": 0.2420532261302485,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q109551565"
+          ]
+        },
+        {
+          "qid": "Q2834369",
+          "label": "hibernating myocardium",
+          "description": "state when some segments of the myocardium exhibit abnormalities of contractile function",
+          "score": 0.18061593969125844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112193867"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ueranius",
+      "lemma": "Ueranius",
+      "ner_label": "PERSON",
+      "start": 518,
+      "end": 526,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Ueraniolum",
+      "lemma": "Ueraniolus",
+      "ner_label": "PERSON",
+      "start": 554,
+      "end": 564,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Fabullum",
+      "lemma": "Fabullus",
+      "ner_label": "PERSON",
+      "start": 559,
+      "end": 567,
+      "qid": "Q1395422",
+      "same_as": [],
+      "wikidata_label": "Famulus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman painter under Nero",
+      "score": 0.5650837463140488,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1395422",
+      "candidates": [
+        {
+          "qid": "Q1395422",
+          "label": "Famulus",
+          "description": "Roman painter under Nero",
+          "score": 0.5650837463140488,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q112126633",
+          "label": "Fabulla",
+          "description": "medical writer of the Roman Empire",
+          "score": 0.49911875396966937,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109040645",
+          "label": "Fabullinus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.29056551082461485,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040629",
+          "label": "Fabullus 2 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27310162110655917,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q109040617",
+          "label": "Fabullus 4 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26952186448901305,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q116812827",
+          "label": "Fabullus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26602599395840776,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812828",
+          "label": "Fabullus 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2611787058266939,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812829",
+          "label": "Fabulla 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24199216153585548,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040661",
+          "label": "Fabulla 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23803163852655526,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040676",
+          "label": "Fabulla 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23596746411287425,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812830",
+          "label": "Fabulla 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2317613513406479,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    }
+  ]
+}

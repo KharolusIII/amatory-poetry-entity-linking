@@ -1,0 +1,5008 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_068b.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Allius",
+      "lemma": "Allius",
+      "ner_label": "PERSON",
+      "start": 36,
+      "end": 42,
+      "qid": "Q229487",
+      "same_as": [],
+      "wikidata_label": "Allison Janney",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "American actress (born 1959)",
+      "score": 0.4580462079626232,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q229487",
+      "candidates": [
+        {
+          "qid": "Q229487",
+          "label": "Allison Janney",
+          "description": "American actress (born 1959)",
+          "score": 0.4580462079626232,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q112796207",
+          "label": "Allison McCarn Deiana",
+          "description": "particle physicist",
+          "score": 0.35021886858675216,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q23400",
+          "label": "Allium sativum",
+          "description": "species of plant (for the food, use Q21546392)",
+          "score": 0.30948913314833715,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q23485",
+          "label": "Allium cepa",
+          "description": "species of plant",
+          "score": 0.29328613211126886,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q49391",
+          "label": "Allium",
+          "description": "genus of flowering plants",
+          "score": 0.28826503254585534,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521",
+            "http://www.wikidata.org/entity/Q5368822"
+          ]
+        },
+        {
+          "qid": "Q21513170",
+          "label": "Alli",
+          "description": "nomen gentilicium",
+          "score": 0.26206564289890544,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q11905003",
+          "label": "Ali",
+          "description": "Arabic male given name",
+          "score": 0.24995227642918952,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q11850966",
+          "label": "Alli",
+          "description": "female given name",
+          "score": 0.24660434755248642,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q530397",
+          "label": "Alligator",
+          "description": "genus of large reptiles",
+          "score": 0.23826837960349856,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q148995",
+          "label": "Allium ampeloprasum",
+          "description": "Species of plant in family Amaryllidaceae",
+          "score": 0.2315474906353096,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q193327",
+          "label": "Alligator mississippiensis",
+          "description": "species of alligator",
+          "score": 0.17083355611817322,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Alli",
+      "lemma": "Allus",
+      "ner_label": "PERSON",
+      "start": 355,
+      "end": 359,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q23400",
+          "label": "Allium sativum",
+          "description": "species of plant (for the food, use Q21546392)",
+          "score": 0.29094325712799163,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1",
+          "label": "universum",
+          "description": "res quae omnem materiam et spatium continet",
+          "score": 0.28214360606812294,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q36906466"
+          ]
+        },
+        {
+          "qid": "Q23485",
+          "label": "Allium cepa",
+          "description": "species of plant",
+          "score": 0.27731666016681444,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q49391",
+          "label": "Allium",
+          "description": "genus of flowering plants",
+          "score": 0.2766667740201128,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521",
+            "http://www.wikidata.org/entity/Q5368822"
+          ]
+        },
+        {
+          "qid": "Q530397",
+          "label": "Alligator",
+          "description": "genus of large reptiles",
+          "score": 0.2722054039649369,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q655020",
+          "label": "allativus",
+          "description": "casus grammaticus",
+          "score": 0.24454333978920736,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q128234"
+          ]
+        },
+        {
+          "qid": "Q2648323",
+          "label": "Allen",
+          "description": "nomen gentilicium",
+          "score": 0.2359391578740772,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q37555006",
+          "label": "All",
+          "description": "nomen gentilicium",
+          "score": 0.21815031268350987,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q31181",
+          "label": "AllMusic",
+          "description": "American online music database",
+          "score": 0.21673981858076483,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q35127",
+            "http://www.wikidata.org/entity/Q59825643"
+          ]
+        },
+        {
+          "qid": "Q294453",
+          "label": "All",
+          "description": "American musical group; punk band",
+          "score": 0.20864130309392961,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q180664",
+          "label": "lymphadenosis leucaemica acuta",
+          "description": "leukemia that is characterized by over production of lymphoblasts.",
+          "score": 0.1934957562305381,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112193867"
+          ]
+        },
+        {
+          "qid": "Q125999",
+          "label": "Albanian lek",
+          "description": "Albanian currency",
+          "score": 0.16531431701291224,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8142"
+          ]
+        },
+        {
+          "qid": "Q16868672",
+          "label": "whole",
+          "description": "complete or total extent of an item",
+          "score": 0.15312316202740558,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q71533077"
+          ]
+        },
+        {
+          "qid": "Q590208",
+          "label": "Allgemeine Deutsche Biographie",
+          "description": "biographical reference work",
+          "score": 0.11017339615417378,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1787111",
+            "http://www.wikidata.org/entity/Q47461344"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Amathusia",
+      "lemma": "Amathusia",
+      "ner_label": "PERSON",
+      "start": 410,
+      "end": 419,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q4740606",
+          "label": "Amathusia",
+          "description": "genus of insects",
+          "score": 0.3894927503033118,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3375240",
+          "label": "Amathusia phidippus",
+          "description": "species of insect",
+          "score": 0.3785209817545755,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2181633",
+          "label": "Amathusiini",
+          "description": "tribe of insects",
+          "score": 0.3415013547377153,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13311103",
+          "label": "Amathusia duponti",
+          "description": "species of insect",
+          "score": 0.3348277411260805,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4740605",
+          "label": "Amathusia andamanensis",
+          "description": "species of insect",
+          "score": 0.33103626914475326,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13311111",
+          "label": "Amathusia masina",
+          "description": "species of insect",
+          "score": 0.3294482830329375,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11685555",
+          "label": "Amathusiidae",
+          "description": "family of insects",
+          "score": 0.32685173893129676,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q16275748",
+          "label": "Amathusia kuehni",
+          "description": "species of insect, use Amathusia phidippus kuehni",
+          "score": 0.31308314344015986,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13311101",
+          "label": "Amathusia binghami",
+          "description": "species of insect",
+          "score": 0.3053733350201087,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13311117",
+          "label": "Amathusia perakana",
+          "description": "species of insect",
+          "score": 0.2946270201693882,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15772693",
+          "label": "Amathusia friderici",
+          "description": "species of insect",
+          "score": 0.2924818252201204,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q19986029",
+          "label": "Amathusia (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27000463256436447,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Trinacria",
+      "lemma": "trinacrius",
+      "ner_label": "LOC",
+      "start": 494,
+      "end": 503,
+      "qid": "Q14925689",
+      "same_as": [],
+      "wikidata_label": "Trinacria",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of insects",
+      "score": 0.4628223568201065,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q14925689",
+      "candidates": [
+        {
+          "qid": "Q14925689",
+          "label": "Trinacria",
+          "description": "genus of insects",
+          "score": 0.4628223568201065,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q10703903",
+          "label": "Trinacrium",
+          "description": "genus of fungi",
+          "score": 0.4383146366477013,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q20720402",
+          "label": "Trinacria",
+          "description": "genus of algae (fossil)",
+          "score": 0.4233248561620712,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q10703905",
+          "label": "Trinacrium subtile",
+          "description": "species of fungus",
+          "score": 0.41547971644571846,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4309818",
+          "label": "Trinacriomeris archimedis",
+          "description": "species of myriapod",
+          "score": 0.3774712161506925,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q67883942",
+          "label": "Trinacria simulacrum",
+          "description": "Art der Gattung Trinacria",
+          "score": 0.3372257910411934,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q18520346",
+          "label": "Trinacriomeris",
+          "description": "genus of myriapods",
+          "score": 0.3366353526711464,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q67883893",
+          "label": "Trinacria excavata",
+          "description": "Art der Gattung Trinacria",
+          "score": 0.3335852175951004,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q108449864",
+          "label": "Trinacrium iride",
+          "description": "Art der Gattung Trinacrium",
+          "score": 0.3310399087575766,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q108449898",
+          "label": "Trinacrium robustum",
+          "description": "Art der Gattung Trinacrium",
+          "score": 0.3296455614011864,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q67883934",
+          "label": "Trinacria regina",
+          "description": "Art der Gattung Trinacria",
+          "score": 0.32346846479177477,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Thermopylis",
+      "lemma": "Thermopylae",
+      "ner_label": "LOC",
+      "start": 537,
+      "end": 548,
+      "qid": "Q194450",
+      "same_as": [],
+      "wikidata_label": "Thermopylae",
+      "wikidata_type": [
+        "Q839954",
+        "Q1544071"
+      ],
+      "description": "ancient fortified passage in central Greece",
+      "score": 0.45757245020366016,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q194450",
+      "candidates": [
+        {
+          "qid": "Q194450",
+          "label": "Thermopylae",
+          "description": "ancient fortified passage in central Greece",
+          "score": 0.45757245020366016,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q1544071"
+          ]
+        },
+        {
+          "qid": "Q77894687",
+          "label": "Thermopylae",
+          "description": "sculpture in Boston, Massachusetts, U.S.",
+          "score": 0.3658229569410101,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q860861"
+          ]
+        },
+        {
+          "qid": "Q131969",
+          "label": "Pugna ad Thermopylas",
+          "description": "battle of 480 BCE during Persian invasion of Greece",
+          "score": 0.36501799663228374,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q178561",
+            "http://www.wikidata.org/entity/Q3817498"
+          ]
+        },
+        {
+          "qid": "Q691663",
+          "label": "Thermopylae",
+          "description": "poema",
+          "score": 0.3626794516856288,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q1432113",
+          "label": "Thermopylae",
+          "description": "an extreme composite clipper ship built in 1868 by Walter Hood & Co of Aberdeen,",
+          "score": 0.3563250185714828,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q273081",
+            "http://www.wikidata.org/entity/Q660668"
+          ]
+        },
+        {
+          "qid": "Q21533414",
+          "label": "Thermopiles",
+          "description": "modern village in Greece",
+          "score": 0.34006114556432177,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q123573486",
+          "label": "Thermopylarum",
+          "description": "suppressed titular see",
+          "score": 0.3341098725795746,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q136373999"
+          ]
+        },
+        {
+          "qid": "Q1699511",
+          "label": "Thermopylae",
+          "description": "painting triptych by Oskar Kokoschka",
+          "score": 0.33112464469892006,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q138364166",
+          "label": "Thermopylae",
+          "description": "episode of Halo (S2 E7)",
+          "score": 0.29242590516805644,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21191270"
+          ]
+        },
+        {
+          "qid": "Q126949407",
+          "label": "Thermopylen (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.28264529148602036,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110808070",
+          "label": "Thermopylon & Peiraios",
+          "description": "rescue excavation in Athens, 1967",
+          "score": 0.2764963046167836,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101008619"
+          ]
+        },
+        {
+          "qid": "Q521432",
+          "label": "Saint-Marcellin",
+          "description": "commune in Isère, France",
+          "score": 0.2176757402955099,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Pollucis",
+      "lemma": "Pollux",
+      "ner_label": "PERSON",
+      "start": 969,
+      "end": 977,
+      "qid": "Q12046224",
+      "same_as": [],
+      "wikidata_label": "Pollux",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "Greek mythical figure, brother of Castor",
+      "score": 0.5122744102246505,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q12046224",
+      "candidates": [
+        {
+          "qid": "Q12046224",
+          "label": "Pollux",
+          "description": "Greek mythical figure, brother of Castor",
+          "score": 0.5122744102246505,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q106874471",
+          "label": "Pollux Durantes",
+          "description": "giureconsulto",
+          "score": 0.42176973660077366,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q58734",
+          "label": "pollutio",
+          "description": "introduction of contaminants into the natural environment that cause adverse change",
+          "score": 0.4024165213108063,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q574376"
+          ]
+        },
+        {
+          "qid": "Q13028",
+          "label": "Pollux",
+          "description": "star in the northern constellation of Gemini",
+          "score": 0.37018879741512384,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6243",
+            "http://www.wikidata.org/entity/Q13890",
+            "http://www.wikidata.org/entity/Q50081",
+            "http://www.wikidata.org/entity/Q1547772",
+            "http://www.wikidata.org/entity/Q2247863",
+            "http://www.wikidata.org/entity/Q3037794",
+            "http://www.wikidata.org/entity/Q66521853",
+            "http://www.wikidata.org/entity/Q67206785",
+            "http://www.wikidata.org/entity/Q71798788"
+          ]
+        },
+        {
+          "qid": "Q131123",
+          "label": "Inquinatio aëris",
+          "description": "presence of dangerous substances in the atmosphere",
+          "score": 0.30602697413158153,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q574376",
+            "http://www.wikidata.org/entity/Q129676813"
+          ]
+        },
+        {
+          "qid": "Q23858624",
+          "label": "Polluce",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.28679785158844356,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q419274",
+          "label": "pollucite",
+          "description": "zeolite mineral",
+          "score": 0.2568358294651325,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12089225"
+          ]
+        },
+        {
+          "qid": "Q125586755",
+          "label": "Polluck Creek",
+          "description": "stream in New Zealand",
+          "score": 0.24924937755760831,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q47521"
+          ]
+        },
+        {
+          "qid": "Q12203192",
+          "label": "nutrient pollution",
+          "description": "contamination of water by excessive inputs of nutrients",
+          "score": 0.24236037328564583,
+          "instance_of": []
+        },
+        {
+          "qid": "Q212734",
+          "label": "soil contamination",
+          "description": "pollution of land by human-made chemicals or other alteration",
+          "score": 0.2407674012664239,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q129676813"
+          ]
+        },
+        {
+          "qid": "Q2102452",
+          "label": "Pollutio (medicina)",
+          "description": "spontaneous sleep orgasm",
+          "score": 0.23682954981512602,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3736076"
+          ]
+        },
+        {
+          "qid": "Q17882",
+          "label": "Polydeuces",
+          "description": "moon of Saturn",
+          "score": 0.22197388247394365,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1972",
+            "http://www.wikidata.org/entity/Q1086783"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Castoris",
+      "lemma": "Castor",
+      "ner_label": "PERSON",
+      "start": 984,
+      "end": 992,
+      "qid": "Q11294144",
+      "same_as": [],
+      "wikidata_label": "Castor",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "Greek mythical figure, brother of Pollux",
+      "score": 0.5249594827167323,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11294144",
+      "candidates": [
+        {
+          "qid": "Q11294144",
+          "label": "Castor",
+          "description": "Greek mythical figure, brother of Pollux",
+          "score": 0.5249594827167323,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q47542",
+          "label": "Castor",
+          "description": "genus animalium",
+          "score": 0.3739491466453167,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2311667",
+          "label": "Castor",
+          "description": "village and civil parish in Peterborough, Cambridgeshire, England",
+          "score": 0.3579408176772581,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532",
+            "http://www.wikidata.org/entity/Q1115575"
+          ]
+        },
+        {
+          "qid": "Q18648002",
+          "label": "Castor",
+          "description": "nomen gentilicium",
+          "score": 0.3473645713485656,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q13029",
+          "label": "Castor",
+          "description": "star in the constellation Gemini",
+          "score": 0.339716612673848,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q878367"
+          ]
+        },
+        {
+          "qid": "Q18648001",
+          "label": "Castor",
+          "description": "praenomen masculinum",
+          "score": 0.31223762289829593,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q2941483",
+          "label": "Castor River",
+          "description": "watercourse in Ontario, Canada",
+          "score": 0.2912410816338544,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q181191",
+          "label": "Castor fiber",
+          "description": "species of beaver",
+          "score": 0.2707382099476994,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q7197",
+          "label": "Simona de Beauvoir",
+          "description": "French philosopher, social theorist and activist (1908–1986)",
+          "score": 0.23781078509413284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q16038836",
+          "label": "Belgian patrol vessel Castor",
+          "description": "2014 Castor-class patrol vessel",
+          "score": 0.22557635716890376,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q331795"
+          ]
+        },
+        {
+          "qid": "Q589790",
+          "label": "Ariadne",
+          "description": "genus of insects",
+          "score": 0.19522136055462347,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q313737",
+          "label": "Drusus Iulius Caesar",
+          "description": "son of Emperor Tiberius",
+          "score": 0.18864173053776162,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Allius",
+      "lemma": "Allius",
+      "ner_label": "PERSON",
+      "start": 1021,
+      "end": 1027,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q229487",
+          "label": "Allison Janney",
+          "description": "American actress (born 1959)",
+          "score": 0.37654512786685523,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q112796207",
+          "label": "Allison McCarn Deiana",
+          "description": "particle physicist",
+          "score": 0.328834013413224,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q23400",
+          "label": "Allium sativum",
+          "description": "species of plant (for the food, use Q21546392)",
+          "score": 0.31824519106640886,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q49391",
+          "label": "Allium",
+          "description": "genus of flowering plants",
+          "score": 0.29649814687781606,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521",
+            "http://www.wikidata.org/entity/Q5368822"
+          ]
+        },
+        {
+          "qid": "Q23485",
+          "label": "Allium cepa",
+          "description": "species of plant",
+          "score": 0.2888819281450089,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q530397",
+          "label": "Alligator",
+          "description": "genus of large reptiles",
+          "score": 0.2686533485697442,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q21513170",
+          "label": "Alli",
+          "description": "nomen gentilicium",
+          "score": 0.24955146146379723,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q148995",
+          "label": "Allium ampeloprasum",
+          "description": "Species of plant in family Amaryllidaceae",
+          "score": 0.2401937322107891,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11850966",
+          "label": "Alli",
+          "description": "female given name",
+          "score": 0.23383209737701033,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q193327",
+          "label": "Alligator mississippiensis",
+          "description": "species of alligator",
+          "score": 0.20709705552713356,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11905003",
+          "label": "Ali",
+          "description": "Arabic male given name",
+          "score": 0.20248461664284595,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Laodamia",
+      "lemma": "Laodamia",
+      "ner_label": "PERSON",
+      "start": 1328,
+      "end": 1336,
+      "qid": "Q754476",
+      "same_as": [],
+      "wikidata_label": "Laodamia",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "Greek mythology character, wife of Protesilaus",
+      "score": 0.6288807965210967,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q754476",
+      "candidates": [
+        {
+          "qid": "Q754476",
+          "label": "Laodamia",
+          "description": "Greek mythology character, wife of Protesilaus",
+          "score": 0.6288807965210967,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q1601938",
+          "label": "Laodamia",
+          "description": "Greek mythology character, daughter of Bellerophon",
+          "score": 0.5692056628095137,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q2468258",
+          "label": "Hippodamia",
+          "description": "mythical character, wife of Pirithous",
+          "score": 0.4757240605314036,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q6487852",
+          "label": "Laodamia",
+          "description": "genus of insects",
+          "score": 0.3490676348273819,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q21440434",
+          "label": "Laodamia",
+          "description": "subgenus of insects",
+          "score": 0.3369475723521129,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11546",
+          "label": "(1011) Laodamie",
+          "description": "asteroides",
+          "score": 0.32869406358703324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q6487853",
+          "label": "Laodamia faecella",
+          "description": "species of insect",
+          "score": 0.28096832311958875,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13382870",
+          "label": "Laodamia affinis",
+          "description": "species of insect",
+          "score": 0.2764403017791542,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13382887",
+          "label": "Laodamia horrens",
+          "description": "species of insect",
+          "score": 0.2746902676852974,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13382892",
+          "label": "Laodamia ignicephalis",
+          "description": "species of insect",
+          "score": 0.24918628315487312,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13382898",
+          "label": "Laodamia karkloofensis",
+          "description": "species of insect",
+          "score": 0.2472102036508354,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13382881",
+          "label": "Laodamia glaucocephalis",
+          "description": "species of insect",
+          "score": 0.2362159784295399,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Rhamnusia",
+      "lemma": "rhamnusia",
+      "ner_label": "PERSON",
+      "start": 1454,
+      "end": 1463,
+      "qid": "Q185747",
+      "same_as": [
+        "Q742680"
+      ],
+      "wikidata_label": "Nemesis",
+      "wikidata_type": [
+        "Q182406",
+        "Q22989102"
+      ],
+      "description": "goddess of Greek mythology",
+      "score": 0.5377716094255447,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q185747",
+      "candidates": [
+        {
+          "qid": "Q185747",
+          "label": "Nemesis",
+          "description": "goddess of Greek mythology",
+          "score": 0.5377716094255447,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182406",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q4048239",
+          "label": "Rhamnusium",
+          "description": "genus of insects",
+          "score": 0.32776939232509844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22955790",
+          "label": "Rhamnusiini",
+          "description": "tribe of insects",
+          "score": 0.28747481338069086,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1767778",
+          "label": "Rhamnusium bicolor",
+          "description": "species of insect",
+          "score": 0.27562837019047015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q110063414",
+          "label": "Rhamnusium (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25905989217907077,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q50368314",
+          "label": "Rhamnusium graecum",
+          "description": "species of beetle",
+          "score": 0.2490381740861469,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14733818",
+          "label": "Rhamnusium testaceipenne",
+          "description": "species of insect",
+          "score": 0.24567160538429653,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q101532864",
+          "label": "Rhamnusium bicolor juglandis",
+          "description": "Unterart von Rhamnusium bicolor",
+          "score": 0.24341322370979393,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14733817",
+          "label": "Rhamnusium algericum",
+          "description": "species of insect",
+          "score": 0.23927415564462517,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50615145",
+          "label": "Rhamnusium bicolor demaggii",
+          "description": "Unterart der Art Rhamnusium bicolor",
+          "score": 0.2281848574678103,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50615153",
+          "label": "Rhamnusium graecum italicum",
+          "description": "Unterart der Art Rhamnusium graecum",
+          "score": 0.2277042257289092,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50615147",
+          "label": "Rhamnusium graecum graecum",
+          "description": "Unterart der Art Rhamnusium graecum",
+          "score": 0.22657781652041842,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Laodamia",
+      "lemma": "Laodamia",
+      "ner_label": "PERSON",
+      "start": 1567,
+      "end": 1575,
+      "qid": "Q754476",
+      "same_as": [],
+      "wikidata_label": "Laodamia",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "Greek mythology character, wife of Protesilaus",
+      "score": 0.6290458998970083,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q754476",
+      "candidates": [
+        {
+          "qid": "Q754476",
+          "label": "Laodamia",
+          "description": "Greek mythology character, wife of Protesilaus",
+          "score": 0.6290458998970083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q1601938",
+          "label": "Laodamia",
+          "description": "Greek mythology character, daughter of Bellerophon",
+          "score": 0.5687688650714384,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q2468258",
+          "label": "Hippodamia",
+          "description": "mythical character, wife of Pirithous",
+          "score": 0.49684812619879437,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q6487852",
+          "label": "Laodamia",
+          "description": "genus of insects",
+          "score": 0.3516057287519042,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q21440434",
+          "label": "Laodamia",
+          "description": "subgenus of insects",
+          "score": 0.33876570773285786,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11546",
+          "label": "(1011) Laodamie",
+          "description": "asteroides",
+          "score": 0.3176689708362455,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q13382870",
+          "label": "Laodamia affinis",
+          "description": "species of insect",
+          "score": 0.2918375896843704,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13382887",
+          "label": "Laodamia horrens",
+          "description": "species of insect",
+          "score": 0.2818229051860603,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q6487853",
+          "label": "Laodamia faecella",
+          "description": "species of insect",
+          "score": 0.27904027081341354,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13382898",
+          "label": "Laodamia karkloofensis",
+          "description": "species of insect",
+          "score": 0.2516987999709877,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13382892",
+          "label": "Laodamia ignicephalis",
+          "description": "species of insect",
+          "score": 0.24514692331710267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13382881",
+          "label": "Laodamia glaucocephalis",
+          "description": "species of insect",
+          "score": 0.22904718475125618,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Parcae",
+      "lemma": "Parca",
+      "ner_label": "PERSON",
+      "start": 1764,
+      "end": 1770,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q266982",
+          "label": "Parcines",
+          "description": "Italiae municipium",
+          "score": 0.34787324184005347,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q1049686",
+          "label": "J",
+          "description": "Japanese musician and singer-songwriter (born 1970)",
+          "score": 0.3400340852397744,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q22746",
+          "label": "parcus urbanus",
+          "description": "park in a city or other incorporated place",
+          "score": 0.33143653382199867,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q137393561"
+          ]
+        },
+        {
+          "qid": "Q750428",
+          "label": "PARC",
+          "description": "company",
+          "score": 0.3132074232864123,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4830453"
+          ]
+        },
+        {
+          "qid": "Q842948",
+          "label": "Parcieux",
+          "description": "commune in Ain, France",
+          "score": 0.30865228360493063,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1356987",
+          "label": "Parc",
+          "description": "metro station on the Blue Line, Montreal, Quebec, Canada",
+          "score": 0.2733866575584617,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q928830",
+            "http://www.wikidata.org/entity/Q22808403"
+          ]
+        },
+        {
+          "qid": "Q377592",
+          "label": "Parc Astérix",
+          "description": "amusement park in France",
+          "score": 0.27249688563148555,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q194195"
+          ]
+        },
+        {
+          "qid": "Q1414059",
+          "label": "parc Monceau",
+          "description": "urban park in Paris, France",
+          "score": 0.2712674448501076,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12783",
+            "http://www.wikidata.org/entity/Q22746"
+          ]
+        },
+        {
+          "qid": "Q7136361",
+          "label": "Parc",
+          "description": "census-designated place in Clinton County, New York",
+          "score": 0.27080988578338133,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q498162",
+            "http://www.wikidata.org/entity/Q17343829"
+          ]
+        },
+        {
+          "qid": "Q22698",
+          "label": "viridarium",
+          "description": "permanently dedicated recreation area, often open to the public and generally characterized by natural, historic, or landscape features",
+          "score": 0.27009176701307297,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q137393561"
+          ]
+        },
+        {
+          "qid": "Q226697",
+          "label": "Membrana",
+          "description": "animal skin processed for writing or painting on",
+          "score": 0.25107086211430624,
+          "instance_of": []
+        },
+        {
+          "qid": "Q912273",
+          "label": "Parcé-sur-Sarthe",
+          "description": "commune in Sarthe, France",
+          "score": 0.23833897764032536,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1166242",
+          "label": "Parc-d'Anxtot",
+          "description": "commune in Seine-Maritime, France",
+          "score": 0.23787813795510157,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q4069478",
+          "label": "Arctic Village Airport",
+          "description": "airport in Alaska, United States of America",
+          "score": 0.22331250467196037,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1248784",
+            "http://www.wikidata.org/entity/Q94993988"
+          ]
+        },
+        {
+          "qid": "Q976313",
+          "label": "Parçay-sur-Vienne",
+          "description": "commune in Indre-et-Loire, France",
+          "score": 0.22220024736393498,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q443740",
+          "label": "Altus Fons",
+          "description": "comune of Italy",
+          "score": 0.19184002069375847,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q15052206",
+          "label": "Bannau Brycheiniog National Park",
+          "description": "National park in the south of Wales, UK",
+          "score": 0.17217870620207898,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q485098",
+            "http://www.wikidata.org/entity/Q1324355"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Helenae",
+      "lemma": "Helena",
+      "ner_label": "PERSON",
+      "start": 1840,
+      "end": 1847,
+      "qid": "Q164061",
+      "same_as": [],
+      "wikidata_label": "Helena",
+      "wikidata_type": [
+        "Q6517872",
+        "Q22988604"
+      ],
+      "description": "daughter of Zeus in Greek mythology",
+      "score": 0.6707786212364834,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q164061",
+      "candidates": [
+        {
+          "qid": "Q164061",
+          "label": "Helena",
+          "description": "daughter of Zeus in Greek mythology",
+          "score": 0.6707786212364834,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6517872",
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q349391",
+          "label": "Helena Mirren",
+          "description": "English actress (born 1945)",
+          "score": 0.5719233918190003,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q467223",
+          "label": "Helen",
+          "description": "Indian film actress and dancer of Anglo-Burmese descent",
+          "score": 0.5227918040346016,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110325821",
+          "label": "Helen",
+          "description": "",
+          "score": 0.5088885669003833,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110519933",
+          "label": "Helen",
+          "description": "",
+          "score": 0.5088885669003833,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q116025943",
+          "label": "Helen",
+          "description": "",
+          "score": 0.5088885669003833,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q170164",
+          "label": "Helena",
+          "description": "saint, first wife of Roman emperor Constantius Chlorus, and mother of Emperor Constantine the Great (250-330)",
+          "score": 0.45789246261119837,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1248812",
+          "label": "Helena",
+          "description": "tragoedia quam Euripides docuit",
+          "score": 0.4016885071992874,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q116476516"
+          ]
+        },
+        {
+          "qid": "Q1035239",
+          "label": "Helena",
+          "description": "praenomen femininum",
+          "score": 0.36913288086652757,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q971710",
+          "label": "Helene",
+          "description": "praenomen femininum",
+          "score": 0.3615495242751562,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q37260829",
+          "label": "Helen",
+          "description": "nomen gentilicium",
+          "score": 0.35107810190229705,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q13376892",
+          "label": "Helen",
+          "description": "praenomen femininum",
+          "score": 0.34585035483945503,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q38733",
+          "label": "Helenopolis",
+          "description": "state capital of Montana, United States and seat of Lewis and Clark County",
+          "score": 0.31665496532531345,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q62049",
+            "http://www.wikidata.org/entity/Q1093829",
+            "http://www.wikidata.org/entity/Q21518270"
+          ]
+        },
+        {
+          "qid": "Q3129981",
+          "label": "Helen",
+          "description": "energy company in Helsinki, Finland",
+          "score": 0.3099338426282911,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1341478",
+            "http://www.wikidata.org/entity/Q4830453"
+          ]
+        },
+        {
+          "qid": "Q1601823",
+          "label": "Helen",
+          "description": "city in White County, Georgia, United States",
+          "score": 0.309553576170495,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829",
+            "http://www.wikidata.org/entity/Q76514543"
+          ]
+        },
+        {
+          "qid": "Q12364182",
+          "label": "Hélène",
+          "description": "praenomen femininum",
+          "score": 0.2912204648439701,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Troia",
+      "lemma": "Troia",
+      "ner_label": "LOC",
+      "start": 1890,
+      "end": 1895,
+      "qid": "Q22647",
+      "same_as": [],
+      "wikidata_label": "Ilium",
+      "wikidata_type": [
+        "Q133442",
+        "Q148837",
+        "Q839954",
+        "Q15661340"
+      ],
+      "description": "ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war",
+      "score": 0.6169476954142253,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q22647",
+      "candidates": [
+        {
+          "qid": "Q22647",
+          "label": "Ilium",
+          "description": "ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war",
+          "score": 0.6169476954142253,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q133442",
+            "http://www.wikidata.org/entity/Q148837",
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q15661340"
+          ]
+        },
+        {
+          "qid": "Q52286",
+          "label": "Troilia",
+          "description": "Italiae municipium",
+          "score": 0.3719120876725056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q87199313",
+          "label": "Troi",
+          "description": "nomen gentilicium",
+          "score": 0.32887264639139174,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q95629759",
+          "label": "Troi",
+          "description": "river in the Basque Country",
+          "score": 0.315280619263649,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q31614566",
+          "label": "Troi",
+          "description": "hill in Norway",
+          "score": 0.311751667724168,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q54050"
+          ]
+        },
+        {
+          "qid": "Q512289",
+          "label": "Troisvaux",
+          "description": "commune in Pas-de-Calais, France",
+          "score": 0.29437079910205044,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1417139",
+          "label": "Troides",
+          "description": "genus of insects",
+          "score": 0.28950259505717224,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q838752",
+          "label": "Trois-Villes",
+          "description": "commune in Pyrénées-Atlantiques, France",
+          "score": 0.28299319881193064,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q4461",
+          "label": "Troian Bellisario",
+          "description": "American actress",
+          "score": 0.26746734857312904,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q44012",
+          "label": "Trifluvium",
+          "description": "urbs Canadae",
+          "score": 0.26678201575991867,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q27676416"
+          ]
+        },
+        {
+          "qid": "Q51965",
+          "label": "Aecae",
+          "description": "Italiae municipium",
+          "score": 0.2583022041163169,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q22224",
+          "label": "Troisfontaines",
+          "description": "commune in Moselle, France",
+          "score": 0.2493682560029541,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q103310575",
+          "label": "Troi",
+          "description": "print by Katja Meirowsky",
+          "score": 0.2484197167058786,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11060274"
+          ]
+        },
+        {
+          "qid": "Q539756",
+          "label": "Trois-Rivières",
+          "description": "commune in Guadeloupe, France",
+          "score": 0.21539109567172443,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1325749",
+          "label": "Troisfontaines-la-Ville",
+          "description": "commune in Haute-Marne, France",
+          "score": 0.2064497169316847,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1103661",
+          "label": "Trois-Fontaines-l'Abbaye",
+          "description": "commune in Marne, France",
+          "score": 0.19396429050268243,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Troia",
+      "lemma": "Troia",
+      "ner_label": "LOC",
+      "start": 1910,
+      "end": 1915,
+      "qid": "Q22647",
+      "same_as": [],
+      "wikidata_label": "Ilium",
+      "wikidata_type": [
+        "Q133442",
+        "Q148837",
+        "Q839954",
+        "Q15661340"
+      ],
+      "description": "ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war",
+      "score": 0.6071530861655872,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q22647",
+      "candidates": [
+        {
+          "qid": "Q22647",
+          "label": "Ilium",
+          "description": "ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war",
+          "score": 0.6071530861655872,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q133442",
+            "http://www.wikidata.org/entity/Q148837",
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q15661340"
+          ]
+        },
+        {
+          "qid": "Q52286",
+          "label": "Troilia",
+          "description": "Italiae municipium",
+          "score": 0.3750553684170582,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q87199313",
+          "label": "Troi",
+          "description": "nomen gentilicium",
+          "score": 0.3238821685314179,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q31614566",
+          "label": "Troi",
+          "description": "hill in Norway",
+          "score": 0.31291778491548267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q54050"
+          ]
+        },
+        {
+          "qid": "Q95629759",
+          "label": "Troi",
+          "description": "river in the Basque Country",
+          "score": 0.3100487895309925,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q512289",
+          "label": "Troisvaux",
+          "description": "commune in Pas-de-Calais, France",
+          "score": 0.2915021631495777,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1417139",
+          "label": "Troides",
+          "description": "genus of insects",
+          "score": 0.28755649148432677,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q838752",
+          "label": "Trois-Villes",
+          "description": "commune in Pyrénées-Atlantiques, France",
+          "score": 0.2814725069998922,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q4461",
+          "label": "Troian Bellisario",
+          "description": "American actress",
+          "score": 0.2683596390461133,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q44012",
+          "label": "Trifluvium",
+          "description": "urbs Canadae",
+          "score": 0.2665298076462483,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q27676416"
+          ]
+        },
+        {
+          "qid": "Q51965",
+          "label": "Aecae",
+          "description": "Italiae municipium",
+          "score": 0.25854644606921295,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q103310575",
+          "label": "Troi",
+          "description": "print by Katja Meirowsky",
+          "score": 0.25621414234240847,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11060274"
+          ]
+        },
+        {
+          "qid": "Q22224",
+          "label": "Troisfontaines",
+          "description": "commune in Moselle, France",
+          "score": 0.24725392428069456,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q539756",
+          "label": "Trois-Rivières",
+          "description": "commune in Guadeloupe, France",
+          "score": 0.21543214688069734,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1325749",
+          "label": "Troisfontaines-la-Ville",
+          "description": "commune in Haute-Marne, France",
+          "score": 0.20456380883465597,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1103661",
+          "label": "Trois-Fontaines-l'Abbaye",
+          "description": "commune in Marne, France",
+          "score": 0.1946673477769048,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Asiae",
+      "lemma": "Asia",
+      "ner_label": "LOC",
+      "start": 1944,
+      "end": 1949,
+      "qid": "Q48",
+      "same_as": [],
+      "wikidata_label": "Asia",
+      "wikidata_type": [
+        "Q5107",
+        "Q82794",
+        "Q2418896"
+      ],
+      "description": "continens",
+      "score": 0.6181389287114143,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q48",
+      "candidates": [
+        {
+          "qid": "Q48",
+          "label": "Asia",
+          "description": "continens",
+          "score": 0.6181389287114143,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5107",
+            "http://www.wikidata.org/entity/Q82794",
+            "http://www.wikidata.org/entity/Q2418896"
+          ]
+        },
+        {
+          "qid": "Q11708",
+          "label": "Asia Meridiorientalis",
+          "description": "south-eastern region of Asia",
+          "score": 0.4992914519621367,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794"
+          ]
+        },
+        {
+          "qid": "Q51614",
+          "label": "Asia Minor",
+          "description": "peninsula in Western Asia",
+          "score": 0.3287107264106921,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q34763"
+          ]
+        },
+        {
+          "qid": "Q47066",
+          "label": "Asiagum",
+          "description": "Italiae municipium",
+          "score": 0.3127234529184069,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q20103",
+          "label": "Asisium",
+          "description": "Italian commune in Umbria",
+          "score": 0.27569396814960784,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q191415",
+          "label": "Asinariae",
+          "description": "commune in Hauts-de-Seine, France",
+          "score": 0.2674426422079491,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q37073580",
+          "label": "Asi",
+          "description": "nomen gentilicium",
+          "score": 0.264773735176218,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q837089",
+          "label": "Asilidae",
+          "description": "taxon",
+          "score": 0.25282164785906414,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q63994211",
+          "label": "Asi",
+          "description": "given name",
+          "score": 0.24713504524776247,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444"
+          ]
+        },
+        {
+          "qid": "Q1283086",
+          "label": "Asi",
+          "description": "Turkish telenovela",
+          "score": 0.2396699236888977,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5398426"
+          ]
+        },
+        {
+          "qid": "Q730285",
+          "label": "Asikkala",
+          "description": "municipality in the region of Päijänne Tavastia in Finland",
+          "score": 0.22073736227979623,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q856076"
+          ]
+        },
+        {
+          "qid": "Q243032",
+          "label": "Asiacus Ridelli",
+          "description": "commune in Indre-et-Loire, France",
+          "score": 0.2198266422384684,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q188822",
+          "label": "Asian Development Bank",
+          "description": "regional development bank",
+          "score": 0.1937102326392869,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q891723",
+            "http://www.wikidata.org/entity/Q1345691",
+            "http://www.wikidata.org/entity/Q2085381",
+            "http://www.wikidata.org/entity/Q105758271"
+          ]
+        },
+        {
+          "qid": "Q6923",
+          "label": "UTC+6:30",
+          "description": "Identifier for a time offset from UTC of +6:30",
+          "score": 0.19170499451064135,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17272482"
+          ]
+        },
+        {
+          "qid": "Q632235",
+          "label": "Archaeological Survey of India",
+          "description": "Indian Government organisation responsible for archaeological studies and preservation of heritage monuments and sites.",
+          "score": 0.1693893384067746,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q43229",
+            "http://www.wikidata.org/entity/Q327333"
+          ]
+        },
+        {
+          "qid": "Q392953",
+          "label": "Italian Space Agency",
+          "description": "national space agency of Italy",
+          "score": 0.16777946303141483,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17505024"
+          ]
+        },
+        {
+          "qid": "Q909085",
+          "label": "Japan Standard Time",
+          "description": "time zone",
+          "score": 0.15672462588503006,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12143"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Europae",
+      "lemma": "Europa",
+      "ner_label": "LOC",
+      "start": 1950,
+      "end": 1957,
+      "qid": "Q27468",
+      "same_as": [],
+      "wikidata_label": "Europa Orientalis",
+      "wikidata_type": [
+        "Q82794"
+      ],
+      "description": "eastern part of Europe",
+      "score": 0.5302128434774295,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q27468",
+      "candidates": [
+        {
+          "qid": "Q27468",
+          "label": "Europa Orientalis",
+          "description": "eastern part of Europe",
+          "score": 0.5302128434774295,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794"
+          ]
+        },
+        {
+          "qid": "Q27509",
+          "label": "Europa Media",
+          "description": "region of Europe",
+          "score": 0.5179339662003062,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794"
+          ]
+        },
+        {
+          "qid": "Q27496",
+          "label": "Europa Occidentalis",
+          "description": "western part of the European continent",
+          "score": 0.5175654903305157,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794"
+          ]
+        },
+        {
+          "qid": "Q27449",
+          "label": "Europa Meridiana",
+          "description": "southern region of the European continent",
+          "score": 0.5108917346815256,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794"
+          ]
+        },
+        {
+          "qid": "Q27479",
+          "label": "Europa Septentrionalis",
+          "description": "northern region of the European continent",
+          "score": 0.5043896212516876,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794"
+          ]
+        },
+        {
+          "qid": "Q46",
+          "label": "Europa",
+          "description": "continens",
+          "score": 0.42472097575664514,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5107",
+            "http://www.wikidata.org/entity/Q2418896"
+          ]
+        },
+        {
+          "qid": "Q165170",
+          "label": "Europa",
+          "description": "Phoenician character in Greek mythology, daughter of Agenor",
+          "score": 0.402156540054587,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15632617",
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q3143",
+          "label": "Europa",
+          "description": "Galilean moon of Jupiter",
+          "score": 0.3565015277385119,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1086783",
+            "http://www.wikidata.org/entity/Q61702557"
+          ]
+        },
+        {
+          "qid": "Q230",
+          "label": "Georgia",
+          "description": "country in the Caucasus region of Europe and Asia",
+          "score": 0.33806077253474065,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6256",
+            "http://www.wikidata.org/entity/Q7270",
+            "http://www.wikidata.org/entity/Q179164",
+            "http://www.wikidata.org/entity/Q236036",
+            "http://www.wikidata.org/entity/Q1323642",
+            "http://www.wikidata.org/entity/Q3624078",
+            "http://www.wikidata.org/entity/Q4209223"
+          ]
+        },
+        {
+          "qid": "Q1396",
+          "label": "europium",
+          "description": "chemical element with symbol Eu and atomic number 63",
+          "score": 0.29153859608600813,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11344"
+          ]
+        },
+        {
+          "qid": "Q234110",
+          "label": "Europeana",
+          "description": "digital collection of European cultural heritage operated by the Europeana Foundation",
+          "score": 0.2833582744209921,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q212805"
+          ]
+        },
+        {
+          "qid": "Q1344",
+          "label": "melodrama",
+          "description": "artform combining sung text and musical score in a theatrical setting",
+          "score": 0.24900409947283825,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q188451",
+            "http://www.wikidata.org/entity/Q7777573",
+            "http://www.wikidata.org/entity/Q112248470"
+          ]
+        },
+        {
+          "qid": "Q868940",
+          "label": "Consociatio universitatum Europaearum",
+          "description": "association and interest group of universities in Europe",
+          "score": 0.2443437973334745,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q163740",
+            "http://www.wikidata.org/entity/Q1622296"
+          ]
+        },
+        {
+          "qid": "Q5412157",
+          "label": "Europe PubMed Central",
+          "description": "database of biomedical research",
+          "score": 0.17186642821902026,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1789476",
+            "http://www.wikidata.org/entity/Q1916557",
+            "http://www.wikidata.org/entity/Q4117139",
+            "http://www.wikidata.org/entity/Q7096323"
+          ]
+        },
+        {
+          "qid": "Q374924",
+          "label": "European Nature Information System",
+          "description": "base dati dell'Agenzia europea dell'ambiente",
+          "score": 0.16607731118411306,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8513",
+            "http://www.wikidata.org/entity/Q4117139",
+            "http://www.wikidata.org/entity/Q7094076"
+          ]
+        },
+        {
+          "qid": "Q899383",
+          "label": "European Telecommunications Standards Institute",
+          "description": "European tech standards organization",
+          "score": 0.16232889387787477,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q163740",
+            "http://www.wikidata.org/entity/Q1328899",
+            "http://www.wikidata.org/entity/Q51885731"
+          ]
+        },
+        {
+          "qid": "Q8418",
+          "label": "manufollium",
+          "description": "team sport played with a thrown ball and goals",
+          "score": 0.16053981424056113,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q31629",
+            "http://www.wikidata.org/entity/Q212434"
+          ]
+        },
+        {
+          "qid": "Q899286",
+          "label": "European Journal of Organic Chemistry",
+          "description": "journal",
+          "score": 0.13327757686921382,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q737498",
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q899591",
+          "label": "European Journal of Inorganic Chemistry",
+          "description": "peer-reviewed scientific journal",
+          "score": 0.13087801066908375,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q737498",
+            "http://www.wikidata.org/entity/Q5633421",
+            "http://www.wikidata.org/entity/Q73364223"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Troia",
+      "lemma": "Troia",
+      "ner_label": "LOC",
+      "start": 1963,
+      "end": 1968,
+      "qid": "Q22647",
+      "same_as": [],
+      "wikidata_label": "Ilium",
+      "wikidata_type": [
+        "Q133442",
+        "Q148837",
+        "Q839954",
+        "Q15661340"
+      ],
+      "description": "ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war",
+      "score": 0.5847627965609233,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q22647",
+      "candidates": [
+        {
+          "qid": "Q22647",
+          "label": "Ilium",
+          "description": "ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war",
+          "score": 0.5847627965609233,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q133442",
+            "http://www.wikidata.org/entity/Q148837",
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q15661340"
+          ]
+        },
+        {
+          "qid": "Q87199313",
+          "label": "Troi",
+          "description": "nomen gentilicium",
+          "score": 0.3448359608650207,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q52286",
+          "label": "Troilia",
+          "description": "Italiae municipium",
+          "score": 0.34339662509516256,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q95629759",
+          "label": "Troi",
+          "description": "river in the Basque Country",
+          "score": 0.32314422577619556,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q31614566",
+          "label": "Troi",
+          "description": "hill in Norway",
+          "score": 0.31470711337140767,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q54050"
+          ]
+        },
+        {
+          "qid": "Q512289",
+          "label": "Troisvaux",
+          "description": "commune in Pas-de-Calais, France",
+          "score": 0.2969944957272831,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1417139",
+          "label": "Troides",
+          "description": "genus of insects",
+          "score": 0.29078876792399355,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q838752",
+          "label": "Trois-Villes",
+          "description": "commune in Pyrénées-Atlantiques, France",
+          "score": 0.27397018063060663,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q44012",
+          "label": "Trifluvium",
+          "description": "urbs Canadae",
+          "score": 0.2681153485667443,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q27676416"
+          ]
+        },
+        {
+          "qid": "Q4461",
+          "label": "Troian Bellisario",
+          "description": "American actress",
+          "score": 0.2625582757567571,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q22224",
+          "label": "Troisfontaines",
+          "description": "commune in Moselle, France",
+          "score": 0.25113379326491697,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q103310575",
+          "label": "Troi",
+          "description": "print by Katja Meirowsky",
+          "score": 0.2488700126608213,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11060274"
+          ]
+        },
+        {
+          "qid": "Q539756",
+          "label": "Trois-Rivières",
+          "description": "commune in Guadeloupe, France",
+          "score": 0.22564172068602956,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q51965",
+          "label": "Aecae",
+          "description": "Italiae municipium",
+          "score": 0.21296884845110997,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q1325749",
+          "label": "Troisfontaines-la-Ville",
+          "description": "commune in Haute-Marne, France",
+          "score": 0.2102052185894091,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1103661",
+          "label": "Trois-Fontaines-l'Abbaye",
+          "description": "commune in Marne, France",
+          "score": 0.20974379319252084,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hei",
+      "lemma": "Hei",
+      "ner_label": "PERSON",
+      "start": 2063,
+      "end": 2066,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q44403",
+          "label": "Henricus Heine",
+          "description": "German poet, writer and literary critic (1797–1856)",
+          "score": 0.3470224441850887,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2966",
+          "label": "Heidelberga",
+          "description": "urbs Badeniae et Virtembergiae (Germania)",
+          "score": 0.3322009366892633,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q134626",
+            "http://www.wikidata.org/entity/Q253030",
+            "http://www.wikidata.org/entity/Q1180262",
+            "http://www.wikidata.org/entity/Q1547289",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q2327515",
+            "http://www.wikidata.org/entity/Q42744322"
+          ]
+        },
+        {
+          "qid": "Q106402536",
+          "label": "Hei",
+          "description": "nomen gentilicium",
+          "score": 0.3113838243342581,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q715",
+          "label": "Hailprunna",
+          "description": "German city in the state of Baden-Württemberg",
+          "score": 0.26362613352772957,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q134626",
+            "http://www.wikidata.org/entity/Q253030",
+            "http://www.wikidata.org/entity/Q1187811",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q2327515",
+            "http://www.wikidata.org/entity/Q42744322"
+          ]
+        },
+        {
+          "qid": "Q41257",
+          "label": "Heinrich Rudolf Hertz",
+          "description": "German physicist (1857–1894)",
+          "score": 0.25638280681201386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q112238162",
+          "label": "Hei",
+          "description": "2019 video game",
+          "score": 0.25243548303842545,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q6869",
+          "label": "Heidenheim an der Brenz",
+          "description": "town in Baden-Württemberg in southern Germany",
+          "score": 0.24374048462062528,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q134626",
+            "http://www.wikidata.org/entity/Q42744322",
+            "http://www.wikidata.org/entity/Q116621859"
+          ]
+        },
+        {
+          "qid": "Q2018484",
+          "label": "Heinrich",
+          "description": "praenomen masculinum",
+          "score": 0.23766974825492668,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q38723",
+          "label": "schola superior",
+          "description": "institution that provides higher education (e.g., universities, vocational universities, community colleges, liberal arts colleges, institutes of technology, and others)",
+          "score": 0.23589177614166623,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112872396"
+          ]
+        },
+        {
+          "qid": "Q11682369",
+          "label": "Heinz",
+          "description": "praenomen masculinum",
+          "score": 0.23515045213557423,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q19206",
+          "label": "Heilongjiang",
+          "description": "provincia Sericae",
+          "score": 0.22456224098801614,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1615742"
+          ]
+        },
+        {
+          "qid": "Q62891",
+          "label": "Heike Kamerlingh Onnes",
+          "description": "Dutch physicist, Nobel prize winner (1853-1926)",
+          "score": 0.2170043441752592,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1938638",
+          "label": "Heidi",
+          "description": "praenomen femininum",
+          "score": 0.2100096894516831,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q62820",
+          "label": "Heinrich Gustav Reichenbach",
+          "description": "German botanist (1824–1889)",
+          "score": 0.20516235875941452,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q112191",
+          "label": "Heinrich Wilhelm Schott",
+          "description": "botanicus",
+          "score": 0.1939014308918745,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q215466",
+          "label": "Heinrich Friedrich Link",
+          "description": "botanista",
+          "score": 0.1856731201975773,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q317032",
+          "label": "University of Düsseldorf",
+          "description": "university in Germany",
+          "score": 0.15321958126529817,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q875538",
+            "http://www.wikidata.org/entity/Q1767829"
+          ]
+        },
+        {
+          "qid": "Q1502191",
+          "label": "Graduate Institute of International Studies",
+          "description": "organization",
+          "score": 0.057217276846801036,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q43229",
+            "http://www.wikidata.org/entity/Q3803846",
+            "http://www.wikidata.org/entity/Q4671277"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Troia",
+      "lemma": "Troia",
+      "ner_label": "LOC",
+      "start": 2351,
+      "end": 2356,
+      "qid": "Q22647",
+      "same_as": [],
+      "wikidata_label": "Ilium",
+      "wikidata_type": [
+        "Q133442",
+        "Q148837",
+        "Q839954",
+        "Q15661340"
+      ],
+      "description": "ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war",
+      "score": 0.5387528804937999,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q22647",
+      "candidates": [
+        {
+          "qid": "Q22647",
+          "label": "Ilium",
+          "description": "ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war",
+          "score": 0.5387528804937999,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q133442",
+            "http://www.wikidata.org/entity/Q148837",
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q15661340"
+          ]
+        },
+        {
+          "qid": "Q52286",
+          "label": "Troilia",
+          "description": "Italiae municipium",
+          "score": 0.35544203686073794,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q87199313",
+          "label": "Troi",
+          "description": "nomen gentilicium",
+          "score": 0.3356152504682541,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q512289",
+          "label": "Troisvaux",
+          "description": "commune in Pas-de-Calais, France",
+          "score": 0.3155350911991421,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q95629759",
+          "label": "Troi",
+          "description": "river in the Basque Country",
+          "score": 0.31005187407135965,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q31614566",
+          "label": "Troi",
+          "description": "hill in Norway",
+          "score": 0.3091969239871856,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q54050"
+          ]
+        },
+        {
+          "qid": "Q1417139",
+          "label": "Troides",
+          "description": "genus of insects",
+          "score": 0.2934451204439825,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22224",
+          "label": "Troisfontaines",
+          "description": "commune in Moselle, France",
+          "score": 0.2699658308628117,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q44012",
+          "label": "Trifluvium",
+          "description": "urbs Canadae",
+          "score": 0.2695144491386151,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q27676416"
+          ]
+        },
+        {
+          "qid": "Q838752",
+          "label": "Trois-Villes",
+          "description": "commune in Pyrénées-Atlantiques, France",
+          "score": 0.26902839156977554,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q103310575",
+          "label": "Troi",
+          "description": "print by Katja Meirowsky",
+          "score": 0.2652585042019685,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11060274"
+          ]
+        },
+        {
+          "qid": "Q4461",
+          "label": "Troian Bellisario",
+          "description": "American actress",
+          "score": 0.24353462114683852,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q539756",
+          "label": "Trois-Rivières",
+          "description": "commune in Guadeloupe, France",
+          "score": 0.23684311503536615,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q51965",
+          "label": "Aecae",
+          "description": "Italiae municipium",
+          "score": 0.2111122367820464,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q1103661",
+          "label": "Trois-Fontaines-l'Abbaye",
+          "description": "commune in Marne, France",
+          "score": 0.20800649959148476,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1325749",
+          "label": "Troisfontaines-la-Ville",
+          "description": "commune in Haute-Marne, France",
+          "score": 0.2022158801765282,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Troia",
+      "lemma": "Troia",
+      "ner_label": "LOC",
+      "start": 2367,
+      "end": 2372,
+      "qid": "Q22647",
+      "same_as": [],
+      "wikidata_label": "Ilium",
+      "wikidata_type": [
+        "Q133442",
+        "Q148837",
+        "Q839954",
+        "Q15661340"
+      ],
+      "description": "ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war",
+      "score": 0.548176298836867,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q22647",
+      "candidates": [
+        {
+          "qid": "Q22647",
+          "label": "Ilium",
+          "description": "ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war",
+          "score": 0.548176298836867,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q133442",
+            "http://www.wikidata.org/entity/Q148837",
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q15661340"
+          ]
+        },
+        {
+          "qid": "Q52286",
+          "label": "Troilia",
+          "description": "Italiae municipium",
+          "score": 0.35999872105673336,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q87199313",
+          "label": "Troi",
+          "description": "nomen gentilicium",
+          "score": 0.33157422095537187,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q512289",
+          "label": "Troisvaux",
+          "description": "commune in Pas-de-Calais, France",
+          "score": 0.3184839520232502,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q95629759",
+          "label": "Troi",
+          "description": "river in the Basque Country",
+          "score": 0.31316054761409756,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q31614566",
+          "label": "Troi",
+          "description": "hill in Norway",
+          "score": 0.311017111257827,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q54050"
+          ]
+        },
+        {
+          "qid": "Q1417139",
+          "label": "Troides",
+          "description": "genus of insects",
+          "score": 0.29535699902979795,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q838752",
+          "label": "Trois-Villes",
+          "description": "commune in Pyrénées-Atlantiques, France",
+          "score": 0.27672353523961923,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q22224",
+          "label": "Troisfontaines",
+          "description": "commune in Moselle, France",
+          "score": 0.2766700592341934,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q44012",
+          "label": "Trifluvium",
+          "description": "urbs Canadae",
+          "score": 0.2704227389883732,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q27676416"
+          ]
+        },
+        {
+          "qid": "Q103310575",
+          "label": "Troi",
+          "description": "print by Katja Meirowsky",
+          "score": 0.2563866352041563,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11060274"
+          ]
+        },
+        {
+          "qid": "Q539756",
+          "label": "Trois-Rivières",
+          "description": "commune in Guadeloupe, France",
+          "score": 0.2424711808002702,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q4461",
+          "label": "Troian Bellisario",
+          "description": "American actress",
+          "score": 0.23506158992401824,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q51965",
+          "label": "Aecae",
+          "description": "Italiae municipium",
+          "score": 0.2161532876929961,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q1103661",
+          "label": "Trois-Fontaines-l'Abbaye",
+          "description": "commune in Marne, France",
+          "score": 0.21389939996899676,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1325749",
+          "label": "Troisfontaines-la-Ville",
+          "description": "commune in Haute-Marne, France",
+          "score": 0.21028631517897436,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Graeca",
+      "lemma": "graecum",
+      "ner_label": "NORP",
+      "start": 2476,
+      "end": 2482,
+      "qid": "Q41",
+      "same_as": [
+        "Q17765809"
+      ],
+      "wikidata_label": "Graecia",
+      "wikidata_type": [
+        "Q6256",
+        "Q3624078"
+      ],
+      "description": "civitas Europae",
+      "score": 0.615845424739214,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q41",
+      "candidates": [
+        {
+          "qid": "Q41",
+          "label": "Graecia",
+          "description": "civitas Europae",
+          "score": 0.615845424739214,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6256",
+            "http://www.wikidata.org/entity/Q3624078"
+          ]
+        },
+        {
+          "qid": "Q539051",
+          "label": "Graeci",
+          "description": "ethnic group native to Greece, Cyprus, Albania, Italy, Turkey, Egypt and, to a lesser extent, other countries surrounding the Mediterranean Sea",
+          "score": 0.5602917797903326,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41710"
+          ]
+        },
+        {
+          "qid": "Q50756365",
+          "label": "Graeca",
+          "description": "subgenus of molluscs",
+          "score": 0.318608395755291,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13298",
+          "label": "Graecia",
+          "description": "capital of Styria, Austria",
+          "score": 0.31535646288066865,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q262882",
+            "http://www.wikidata.org/entity/Q667509",
+            "http://www.wikidata.org/entity/Q871419",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q13539802"
+          ]
+        },
+        {
+          "qid": "Q199580",
+          "label": "Graecia Media",
+          "description": "one of the 13 regions of Greece",
+          "score": 0.28333764100474035,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q207299"
+          ]
+        },
+        {
+          "qid": "Q11772",
+          "label": "Graecia antiqua",
+          "description": "Graeci omnes ab anno 1200 a.C.n. usque ad 600 AD",
+          "score": 0.27729250233794,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11042",
+            "http://www.wikidata.org/entity/Q1620908",
+            "http://www.wikidata.org/entity/Q1792644",
+            "http://www.wikidata.org/entity/Q3502482",
+            "http://www.wikidata.org/entity/Q11514315",
+            "http://www.wikidata.org/entity/Q28171280"
+          ]
+        },
+        {
+          "qid": "Q271834",
+          "label": "Graecia archaica",
+          "description": "period of ancient Greek history",
+          "score": 0.2725797302821741,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11042",
+            "http://www.wikidata.org/entity/Q1247086",
+            "http://www.wikidata.org/entity/Q1792644",
+            "http://www.wikidata.org/entity/Q6428674",
+            "http://www.wikidata.org/entity/Q11514315"
+          ]
+        },
+        {
+          "qid": "Q35497",
+          "label": "lingua Graeca antiqua",
+          "description": "lingua",
+          "score": 0.2574163247849427,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q34770",
+            "http://www.wikidata.org/entity/Q2315359"
+          ]
+        },
+        {
+          "qid": "Q842337",
+          "label": "Vitae Parallelae",
+          "description": "biographies of famous Greeks and Romans by Plutarch",
+          "score": 0.2510730024805681,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q170291",
+          "label": "Graecia Occidentalis",
+          "description": "administrative region of Greece",
+          "score": 0.24877273033046268,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q207299"
+          ]
+        },
+        {
+          "qid": "Q5592170",
+          "label": "Graecopithecus",
+          "description": "genus of mammals (fossil)",
+          "score": 0.2446505385616793,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q105747718",
+          "label": "Greco-Roman Egypt",
+          "description": "period of Egyptian history",
+          "score": 0.22225241247747315,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11514315"
+          ]
+        },
+        {
+          "qid": "Q6500479",
+          "label": "Graeconiscus",
+          "description": "genus of isopods",
+          "score": 0.21807577737051098,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5592171",
+          "label": "Graecoanatolica",
+          "description": "genus of molluscs",
+          "score": 0.21501288457145393,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q502710",
+          "label": "Graecia Variscorum",
+          "description": "municipality of Germany",
+          "score": 0.21388325535135477,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q134626",
+            "http://www.wikidata.org/entity/Q42744322"
+          ]
+        },
+        {
+          "qid": "Q777614",
+          "label": "Graecophalangium",
+          "description": "genus of arachnids",
+          "score": 0.21146384616926145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q93795035",
+          "label": "Graecobolanthus",
+          "description": "genus of plants",
+          "score": 0.20394463204558883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q19860",
+          "label": "linguae Indoeuropaeae",
+          "description": "language family native to western and southern Eurasia— Europe, Iran and India",
+          "score": 0.20003391490696942,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25295"
+          ]
+        },
+        {
+          "qid": "Q105581499",
+          "label": "Graeconiscus gevi",
+          "description": "species of crustacean",
+          "score": 0.1994688047922869,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Paris",
+      "lemma": "Paris",
+      "ner_label": "PERSON",
+      "start": 2516,
+      "end": 2521,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q90",
+          "label": "Lutetia",
+          "description": "urbs Franciae",
+          "score": 0.33434315423170724,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q174844",
+            "http://www.wikidata.org/entity/Q200250",
+            "http://www.wikidata.org/entity/Q208511",
+            "http://www.wikidata.org/entity/Q22923920",
+            "http://www.wikidata.org/entity/Q51929311",
+            "http://www.wikidata.org/entity/Q108178728"
+          ]
+        },
+        {
+          "qid": "Q733",
+          "label": "Paraquaria",
+          "description": "sovereign state in South America",
+          "score": 0.30114116348526826,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6256",
+            "http://www.wikidata.org/entity/Q3624078"
+          ]
+        },
+        {
+          "qid": "Q36989",
+          "label": "Pardubice",
+          "description": "city in Czechia",
+          "score": 0.29726458842786935,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515",
+            "http://www.wikidata.org/entity/Q257978",
+            "http://www.wikidata.org/entity/Q2085381",
+            "http://www.wikidata.org/entity/Q5153359",
+            "http://www.wikidata.org/entity/Q7819319",
+            "http://www.wikidata.org/entity/Q7841907",
+            "http://www.wikidata.org/entity/Q8452914",
+            "http://www.wikidata.org/entity/Q12031379",
+            "http://www.wikidata.org/entity/Q15978299"
+          ]
+        },
+        {
+          "qid": "Q2683",
+          "label": "Parma",
+          "description": "Italiae municipium",
+          "score": 0.29344027066629247,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515",
+            "http://www.wikidata.org/entity/Q747074",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q5107861"
+          ]
+        },
+        {
+          "qid": "Q39517",
+          "label": "civitas Paraensis",
+          "description": "civitas Brasiliae",
+          "score": 0.2769645767268968,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q485258"
+          ]
+        },
+        {
+          "qid": "Q3001",
+          "label": "Paramaribo",
+          "description": "capital city of Suriname",
+          "score": 0.272808683229024,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515",
+            "http://www.wikidata.org/entity/Q56061",
+            "http://www.wikidata.org/entity/Q1549591"
+          ]
+        },
+        {
+          "qid": "Q12129",
+          "label": "Parsec",
+          "description": "unit of length used in astronomy",
+          "score": 0.2692839711097647,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1978718",
+            "http://www.wikidata.org/entity/Q82047057"
+          ]
+        },
+        {
+          "qid": "Q8132",
+          "label": "1924 Olympia Aestiva",
+          "description": "Games of the VIII Olympiad, in Paris, France",
+          "score": 0.26358658761688153,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q135976384"
+          ]
+        },
+        {
+          "qid": "Q15499",
+          "label": "civitas Paranensis",
+          "description": "civitas Brasiliae",
+          "score": 0.2626888102064182,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q485258"
+          ]
+        },
+        {
+          "qid": "Q102496",
+          "label": "Paroecia",
+          "description": "type of ecclesiastical subdivision of a diocese",
+          "score": 0.23972025210453302,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15617994",
+            "http://www.wikidata.org/entity/Q121144515"
+          ]
+        },
+        {
+          "qid": "Q57055",
+          "label": "paracetamolum",
+          "description": "compositum chemicum",
+          "score": 0.23479131344591675,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q113145171"
+          ]
+        },
+        {
+          "qid": "Q22698",
+          "label": "viridarium",
+          "description": "permanently dedicated recreation area, often open to the public and generally characterized by natural, historic, or landscape features",
+          "score": 0.2214552475491274,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q137393561"
+          ]
+        },
+        {
+          "qid": "Q228036",
+          "label": "Partum caesareum",
+          "description": "quoddam puerperium chirurgicum, quo uerperae abdomen et uterus inciduntur infantuli extrahendi causa",
+          "score": 0.2179826437835985,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q796194"
+          ]
+        },
+        {
+          "qid": "Q275441",
+          "label": "Labour Party",
+          "description": "Dutch social-democratic political party",
+          "score": 0.18230126881265413,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7278"
+          ]
+        },
+        {
+          "qid": "Q159846",
+          "label": "Paramount Pictures",
+          "description": "American film studio, subsidiary of Paramount Global",
+          "score": 0.1757438243206952,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1762059",
+            "http://www.wikidata.org/entity/Q2537117"
+          ]
+        },
+        {
+          "qid": "Q11010",
+          "label": "Parlamentum Britannicum",
+          "description": "supreme legislative body of the United Kingdom",
+          "score": 0.16545556047364293,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q35749",
+            "http://www.wikidata.org/entity/Q189445"
+          ]
+        },
+        {
+          "qid": "Q29468",
+          "label": "Factio Republicana",
+          "description": "American political party",
+          "score": 0.1522111636486441,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7278"
+          ]
+        },
+        {
+          "qid": "Q29552",
+          "label": "Factio democratica Civitatum Foederatarum",
+          "description": "Factio politica Civitatum Foederatarum",
+          "score": 0.12318433609804523,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7278"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Laodamia",
+      "lemma": "Laodamia",
+      "ner_label": "PERSON",
+      "start": 2617,
+      "end": 2625,
+      "qid": "Q754476",
+      "same_as": [],
+      "wikidata_label": "Laodamia",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "Greek mythology character, wife of Protesilaus",
+      "score": 0.5840328268102697,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q754476",
+      "candidates": [
+        {
+          "qid": "Q754476",
+          "label": "Laodamia",
+          "description": "Greek mythology character, wife of Protesilaus",
+          "score": 0.5840328268102697,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q1601938",
+          "label": "Laodamia",
+          "description": "Greek mythology character, daughter of Bellerophon",
+          "score": 0.556545314394139,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q2468258",
+          "label": "Hippodamia",
+          "description": "mythical character, wife of Pirithous",
+          "score": 0.468327728356864,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q6487852",
+          "label": "Laodamia",
+          "description": "genus of insects",
+          "score": 0.33696719754386595,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q21440434",
+          "label": "Laodamia",
+          "description": "subgenus of insects",
+          "score": 0.3314126865283863,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11546",
+          "label": "(1011) Laodamie",
+          "description": "asteroides",
+          "score": 0.31900810392006584,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q6487853",
+          "label": "Laodamia faecella",
+          "description": "species of insect",
+          "score": 0.26838373369783963,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13382870",
+          "label": "Laodamia affinis",
+          "description": "species of insect",
+          "score": 0.2585042225750717,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13382887",
+          "label": "Laodamia horrens",
+          "description": "species of insect",
+          "score": 0.2540018061729702,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13382898",
+          "label": "Laodamia karkloofensis",
+          "description": "species of insect",
+          "score": 0.23130801672065582,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13382892",
+          "label": "Laodamia ignicephalis",
+          "description": "species of insect",
+          "score": 0.2299065848723929,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13382881",
+          "label": "Laodamia glaucocephalis",
+          "description": "species of insect",
+          "score": 0.224228924826606,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Amphitryoniades",
+      "lemma": "Amphitryoniades",
+      "ner_label": "PERSON",
+      "start": 2893,
+      "end": 2908,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q19986700",
+          "label": "Amphitryoniades (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.3498866577727207,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hebe",
+      "lemma": "Hebe",
+      "ner_label": "PERSON",
+      "start": 3032,
+      "end": 3036,
+      "qid": "Q131125",
+      "same_as": [
+        "Q1367680"
+      ],
+      "wikidata_label": "Hebe",
+      "wikidata_type": [
+        "Q205985",
+        "Q22989102",
+        "Q113103481"
+      ],
+      "description": "ancient Greek goddess of youth",
+      "score": 0.615092949807644,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q131125",
+      "candidates": [
+        {
+          "qid": "Q131125",
+          "label": "Hebe",
+          "description": "ancient Greek goddess of youth",
+          "score": 0.615092949807644,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q205985",
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q113103481"
+          ]
+        },
+        {
+          "qid": "Q113297161",
+          "label": "Heberth Torres",
+          "description": "particle physicist",
+          "score": 0.3853469284872214,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q21208",
+          "label": "Hebei",
+          "description": "provincia Sericae",
+          "score": 0.35396060021718345,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1615742"
+          ]
+        },
+        {
+          "qid": "Q43536241",
+          "label": "Hebe",
+          "description": "given name",
+          "score": 0.3395131609241167,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444"
+          ]
+        },
+        {
+          "qid": "Q6105",
+          "label": "Hebe Camargo",
+          "description": "Brazilian recording artist, television host, actress and singer (1929–2012)",
+          "score": 0.32796518281102177,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q117024040",
+          "label": "Hebe",
+          "description": "crude oil tanker built in 2002",
+          "score": 0.31603111128012334,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14928"
+          ]
+        },
+        {
+          "qid": "Q24740967",
+          "label": "Hébert",
+          "description": "nomen gentilicium",
+          "score": 0.31346184033155444,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q111802539",
+          "label": "Hebe",
+          "description": "Schaufelraddampfer der Ersten Donau-Dampfschiffahrtsgesellschaft",
+          "score": 0.27983944543202716,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q509243",
+          "label": "Hebertshausen",
+          "description": "municipality in the district of Dachau in Bavaria in Germany",
+          "score": 0.2783052963766397,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q116457956"
+          ]
+        },
+        {
+          "qid": "Q107509",
+          "label": "6 Hebe",
+          "description": "asteroides",
+          "score": 0.2730907775958379,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q1303743",
+          "label": "Hebeloma",
+          "description": "genus of fungi",
+          "score": 0.2634934284289678,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q311749",
+          "label": "Veronica subg. Hebe",
+          "description": "genus of plants",
+          "score": 0.22934671473675883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3144536",
+          "label": "Hébé",
+          "description": "1782 Hébé-class frigate",
+          "score": 0.22223915659387908,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3090405"
+          ]
+        },
+        {
+          "qid": "Q133994210",
+          "label": "Q133994210",
+          "description": "ship built in 1962",
+          "score": 0.14883266637722653,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1752434"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cupido",
+      "lemma": "Cupido",
+      "ner_label": "PERSON",
+      "start": 3749,
+      "end": 3755,
+      "qid": "Q5011",
+      "same_as": [
+        "Q121973"
+      ],
+      "wikidata_label": "Amor",
+      "wikidata_type": [
+        "Q1470705",
+        "Q2239243",
+        "Q11688446"
+      ],
+      "description": "Roman deity, counterpart of Eros",
+      "score": 0.4418489302694797,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5011",
+      "candidates": [
+        {
+          "qid": "Q5011",
+          "label": "Amor",
+          "description": "Roman deity, counterpart of Eros",
+          "score": 0.4418489302694797,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1470705",
+            "http://www.wikidata.org/entity/Q2239243",
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q21509655",
+          "label": "Christopher N. Cupido",
+          "description": "botanist",
+          "score": 0.4418046504781957,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q775842",
+          "label": "Cupido",
+          "description": "emotion of longing or hoping for a person, object, or outcome",
+          "score": 0.4210137775069789,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9415"
+          ]
+        },
+        {
+          "qid": "Q286700",
+          "label": "Cupido",
+          "description": "genus of insects",
+          "score": 0.3792060284238113,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q37461191",
+          "label": "Cupido",
+          "description": "nomen gentilicium",
+          "score": 0.3623535147361588,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q50754405",
+          "label": "Cupido",
+          "description": "taxon subgenus of Cupido",
+          "score": 0.3569063037633896,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q42330030",
+          "label": "Cupido",
+          "description": "praenomen masculinum",
+          "score": 0.3430616577989177,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q243913",
+          "label": "Cupido minimus",
+          "description": "species of insect",
+          "score": 0.3249720970580453,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3699549",
+          "label": "Cupid",
+          "description": "fresco by Piero della Francesca in the Basilica of San Francesco in Arezzo",
+          "score": 0.3242406208929643,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22669139"
+          ]
+        },
+        {
+          "qid": "Q286921",
+          "label": "Cupido argiades",
+          "description": "species of insect",
+          "score": 0.30852782703880083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q156988",
+          "label": "(763) Cupidon",
+          "description": "asteroides",
+          "score": 0.2855451690523248,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q123903663",
+          "label": "Cupido",
+          "description": "vocal track by Bankzitters; 2023 studio recording",
+          "score": 0.26196346059441566,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catullo",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 3830,
+      "end": 3837,
+      "qid": "Q163079",
+      "same_as": [],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8429372014826344,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8429372014826344,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37131171",
+          "label": "Catullo",
+          "description": "nomen gentilicium",
+          "score": 0.3629284501665056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352",
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q104412852",
+          "label": "Catullo",
+          "description": "praenomen masculinum",
+          "score": 0.3585698771274696,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q10444099",
+          "label": "Catullia",
+          "description": "genus of insects",
+          "score": 0.3356683309856108,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.31628321669364384,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q971215",
+          "label": "Catulle Mendès",
+          "description": "French poet and man of letters (1841–1909)",
+          "score": 0.3111920438672435,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q10444106",
+          "label": "Catulliaria",
+          "description": "genus of insects",
+          "score": 0.2985062166038206,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3779919",
+          "label": "Liber Catullianus",
+          "description": "poetry collection by Gaius Valerius Catullus",
+          "score": 0.2923547781867496,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2779133",
+          "label": "Catull",
+          "description": "old style serif typeface",
+          "score": 0.29164519529143706,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25416675"
+          ]
+        },
+        {
+          "qid": "Q2667148",
+          "label": "Catulli carmen 85",
+          "description": "Catullus's expression of the unexplained agony of both loving & loathing another",
+          "score": 0.28446041325391347,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q5054183",
+          "label": "Ad Fabullum",
+          "description": "poem written by Catullus",
+          "score": 0.26566144195680214,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q19764130",
+          "label": "Carmina VI",
+          "description": "poem by Catullus",
+          "score": 0.24084531855012703,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660199",
+          "label": "Carmina I",
+          "description": "poem by Catullus",
+          "score": 0.2391214556865773,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.23665235012264574,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q10444111",
+          "label": "Catullioides rubrolineata",
+          "description": "species of insect",
+          "score": 0.23421947647959496,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3660201",
+          "label": "Carmina III",
+          "description": "poem by Catullus",
+          "score": 0.23323632563743213,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q5054184",
+          "label": "Carmina IV",
+          "description": "poem by Catullus",
+          "score": 0.23006049109955254,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.22334613698182132,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660202",
+          "label": "Carmina XLIX",
+          "description": "poem",
+          "score": 0.17187458361423408,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Iuno",
+      "lemma": "Iuno",
+      "ner_label": "PERSON",
+      "start": 3930,
+      "end": 3934,
+      "qid": "Q125046",
+      "same_as": [
+        "Q38012",
+        "Q604898",
+        "Q650410",
+        "Q3769839"
+      ],
+      "wikidata_label": "Iuno",
+      "wikidata_type": [
+        "Q205985",
+        "Q11688446"
+      ],
+      "description": "antiquae Romae dea",
+      "score": 0.6104291535913944,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q125046",
+      "candidates": [
+        {
+          "qid": "Q125046",
+          "label": "Iuno",
+          "description": "antiquae Romae dea",
+          "score": 0.6104291535913944,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q205985",
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q4640",
+          "label": "Vulcanus",
+          "description": "god of both beneficial and hindering fire",
+          "score": 0.4806675683368336,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6058157",
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q134946061",
+          "label": "Iuno",
+          "description": "fictional character in Wuthering Waves",
+          "score": 0.3265632944802443,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1569167",
+            "http://www.wikidata.org/entity/Q15632617"
+          ]
+        },
+        {
+          "qid": "Q289902",
+          "label": "Iuno",
+          "description": "band",
+          "score": 0.2945887770165097,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q135254778",
+          "label": "Iuno Iuga",
+          "description": "altar of Juno",
+          "score": 0.25640041484282566,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101687"
+          ]
+        },
+        {
+          "qid": "Q3769839",
+          "label": "Iuno Sospita",
+          "description": "epithet of Juno meaning \"savior\"",
+          "score": 0.24395559755238622,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16685255"
+          ]
+        },
+        {
+          "qid": "Q951089",
+          "label": "Iuno Moneta, aedes",
+          "description": "building in Rome, Italy",
+          "score": 0.23197871085369226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q867143",
+            "http://www.wikidata.org/entity/Q14752696"
+          ]
+        },
+        {
+          "qid": "Q135254805",
+          "label": "Iuno Curitis",
+          "description": "shrine in the Campus Martius of Ancient Rome",
+          "score": 0.22667209977904956,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q697295"
+          ]
+        },
+        {
+          "qid": "Q16612723",
+          "label": "Iuno Regina",
+          "description": "Roman temple dedicated in 179 BC",
+          "score": 0.21641790081605766,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41176",
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q867143"
+          ]
+        },
+        {
+          "qid": "Q98690674",
+          "label": "Iuno 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20625179594769066,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q98690668",
+          "label": "Iunonius (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20575707570943996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q98690673",
+          "label": "Iuno 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2027191724480588,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q98690672",
+          "label": "Iuno 3 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1936760376991231,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q98690671",
+          "label": "Iunonia 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1909219026526625,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q98690670",
+          "label": "Iunonia 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.18486411347596,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q137465625",
+          "label": "Iuno Lucina, aedes",
+          "description": "",
+          "score": 0.1738821266727014,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q44539",
+            "http://www.wikidata.org/entity/Q27916659"
+          ]
+        },
+        {
+          "qid": "Q98690669",
+          "label": "Iunonis promontorium (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.167062588921099,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Iouis",
+      "lemma": "Iuppiter",
+      "ner_label": "PERSON",
+      "start": 4032,
+      "end": 4037,
+      "qid": "Q4649",
+      "same_as": [
+        "Q34201",
+        "Q42952",
+        "Q128335",
+        "Q206561",
+        "Q2110728",
+        "Q126635165",
+        "Q126642565",
+        "Q126642802",
+        "Q126666979",
+        "Q126667121",
+        "Q126680685",
+        "Q126924968"
+      ],
+      "wikidata_label": "Iuppiter",
+      "wikidata_type": [
+        "Q1589492",
+        "Q6058157",
+        "Q11688446"
+      ],
+      "description": "Maximus deus Romanorum",
+      "score": 0.5932875715196132,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4649",
+      "candidates": [
+        {
+          "qid": "Q4649",
+          "label": "Iuppiter",
+          "description": "Maximus deus Romanorum",
+          "score": 0.5932875715196132,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1589492",
+            "http://www.wikidata.org/entity/Q6058157",
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q105343761",
+          "label": "Iouri Vassiliev",
+          "description": "physicist in Frankfurt, Germany",
+          "score": 0.3926559361318747,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q113296091",
+          "label": "Yuri A. Tikhonov",
+          "description": "Russian particle physicist",
+          "score": 0.37516530049698693,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q67651009",
+          "label": "Ioulian A. Budagov",
+          "description": "particle physicist at JINR, Russia",
+          "score": 0.341717177402714,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q534910",
+          "label": "IOU",
+          "description": "informal document acknowledging debt",
+          "score": 0.2944528674828672,
+          "instance_of": []
+        },
+        {
+          "qid": "Q1654325",
+          "label": "Ioudine",
+          "description": "nomen gentilicium",
+          "score": 0.27597545796651335,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q612090"
+          ]
+        },
+        {
+          "qid": "Q106400896",
+          "label": "Ioujina",
+          "description": "nomen gentilicium",
+          "score": 0.2556297192970912,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q107415261",
+          "label": "IOU",
+          "description": "vocal track by Kikki Danielsson; 1983 studio recording",
+          "score": 0.24464762657880784,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q136691894",
+          "label": "IOU",
+          "description": "",
+          "score": 0.24310304022559498,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q91726245",
+          "label": "Iouea",
+          "description": "genus of sponges",
+          "score": 0.22488649725914003,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11259019",
+          "label": "Iou",
+          "description": "",
+          "score": 0.22475960052737565,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202527"
+          ]
+        },
+        {
+          "qid": "Q6064171",
+          "label": "Iounane",
+          "description": "rural commune in Morocco",
+          "score": 0.22004519473076609,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2989400",
+            "http://www.wikidata.org/entity/Q17318027"
+          ]
+        },
+        {
+          "qid": "Q865360",
+          "label": "Jaccard index",
+          "description": "measure of similarity and diversity between sets",
+          "score": 0.1929463202907183,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9050568"
+          ]
+        },
+        {
+          "qid": "Q16850113",
+          "label": "International Open University",
+          "description": "online, distance-learning institute in the Gambia",
+          "score": 0.11501212633459454,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3918"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Assyrio",
+      "lemma": "assyrius",
+      "ner_label": "PERSON",
+      "start": 4184,
+      "end": 4191,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q41137",
+          "label": "Assyria",
+          "description": "major Mesopotamian East Semitic kingdom",
+          "score": 0.32678761242755827,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
+        },
+        {
+          "qid": "Q377085",
+          "label": "Assyrii (praesens aetas)",
+          "description": "Ethnic group native to Mesopotamia",
+          "score": 0.292975179449105,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41710",
+            "http://www.wikidata.org/entity/Q11197007"
+          ]
+        },
+        {
+          "qid": "Q746046",
+          "label": "Assyriska FF",
+          "description": "association football club in Södertälje, Sweden",
+          "score": 0.2663011369074898,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q476028"
+          ]
+        },
+        {
+          "qid": "Q40169",
+          "label": "Assyria",
+          "description": "Roman province (116–118 AD)",
+          "score": 0.2659515046941236,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q35518",
+          "label": "lingua Accadica",
+          "description": "extinct Semitic language of Mesopotamia",
+          "score": 0.25473596831669154,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q45762",
+            "http://www.wikidata.org/entity/Q436240"
+          ]
+        },
+        {
+          "qid": "Q156859",
+          "label": "Assyriology",
+          "description": "study of ancient Mesopotamian cultures and languages",
+          "score": 0.23467270172276034,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11862829"
+          ]
+        },
+        {
+          "qid": "Q19361459",
+          "label": "assyriologist",
+          "description": "person who studies ancient Mesopotamian cultures and languages",
+          "score": 0.2257635760564229,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28640"
+          ]
+        },
+        {
+          "qid": "Q4810478",
+          "label": "Assyriella",
+          "description": "genus of molluscs",
+          "score": 0.22564841376931138,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q745718",
+          "label": "Assyrii (antiquitas)",
+          "description": "ancient Mesopotamian people of Assyria",
+          "score": 0.22422764924750932,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41710",
+            "http://www.wikidata.org/entity/Q4204501"
+          ]
+        },
+        {
+          "qid": "Q34213216",
+          "label": "Assyria 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.19336564444947515,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q21246940",
+          "label": "Assyriella thospitis",
+          "description": "species of mollusc",
+          "score": 0.1864430673277698,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4810480",
+          "label": "Assyriella guttata",
+          "description": "species of mollusc",
+          "score": 0.18027668061915694,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14594371",
+          "label": "Assyriella rechingeri",
+          "description": "species of mollusc",
+          "score": 0.17147099414629305,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14594370",
+          "label": "Assyriella bellardii",
+          "description": "species of mollusc",
+          "score": 0.1615807832871703,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Alli",
+      "lemma": "Allus",
+      "ner_label": "PERSON",
+      "start": 4432,
+      "end": 4436,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q1",
+          "label": "universum",
+          "description": "res quae omnem materiam et spatium continet",
+          "score": 0.3410516282632237,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q36906466"
+          ]
+        },
+        {
+          "qid": "Q49391",
+          "label": "Allium",
+          "description": "genus of flowering plants",
+          "score": 0.3100328104352129,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521",
+            "http://www.wikidata.org/entity/Q5368822"
+          ]
+        },
+        {
+          "qid": "Q2648323",
+          "label": "Allen",
+          "description": "nomen gentilicium",
+          "score": 0.2995402411825356,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q37555006",
+          "label": "All",
+          "description": "nomen gentilicium",
+          "score": 0.29191995882146266,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q530397",
+          "label": "Alligator",
+          "description": "genus of large reptiles",
+          "score": 0.28879628158730286,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q23485",
+          "label": "Allium cepa",
+          "description": "species of plant",
+          "score": 0.287311704189613,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q23400",
+          "label": "Allium sativum",
+          "description": "species of plant (for the food, use Q21546392)",
+          "score": 0.28103055021642775,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q655020",
+          "label": "allativus",
+          "description": "casus grammaticus",
+          "score": 0.25340545225172795,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q128234"
+          ]
+        },
+        {
+          "qid": "Q294453",
+          "label": "All",
+          "description": "American musical group; punk band",
+          "score": 0.22629694058169875,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q31181",
+          "label": "AllMusic",
+          "description": "American online music database",
+          "score": 0.2198410607281509,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q35127",
+            "http://www.wikidata.org/entity/Q59825643"
+          ]
+        },
+        {
+          "qid": "Q125999",
+          "label": "Albanian lek",
+          "description": "Albanian currency",
+          "score": 0.20547491692263503,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8142"
+          ]
+        },
+        {
+          "qid": "Q16868672",
+          "label": "whole",
+          "description": "complete or total extent of an item",
+          "score": 0.20046855666856656,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q71533077"
+          ]
+        },
+        {
+          "qid": "Q180664",
+          "label": "lymphadenosis leucaemica acuta",
+          "description": "leukemia that is characterized by over production of lymphoblasts.",
+          "score": 0.20045508279580376,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112193867"
+          ]
+        },
+        {
+          "qid": "Q590208",
+          "label": "Allgemeine Deutsche Biographie",
+          "description": "biographical reference work",
+          "score": 0.17184811191899438,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1787111",
+            "http://www.wikidata.org/entity/Q47461344"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Themis",
+      "lemma": "Themis",
+      "ner_label": "LOC",
+      "start": 4580,
+      "end": 4586,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q1053916",
+          "label": "thema",
+          "description": "central topic, subject, or message within a narrative",
+          "score": 0.3242301728796165,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6647660"
+          ]
+        },
+        {
+          "qid": "Q18582546",
+          "label": "Themus",
+          "description": "genus of insects",
+          "score": 0.31422937455523114,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q210523",
+          "label": "thema verbi",
+          "description": "word part responsible for a word's lexical meaning",
+          "score": 0.3122728678032749,
+          "instance_of": []
+        },
+        {
+          "qid": "Q37545106",
+          "label": "Them",
+          "description": "nomen gentilicium",
+          "score": 0.3024562216798464,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1624962",
+          "label": "Théméricourt",
+          "description": "commune in Val-d'Oise, France",
+          "score": 0.2884038950271582,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q483394",
+          "label": "genus",
+          "description": "category of creative works based on stylistic, thematic or technical criteria",
+          "score": 0.2796558721271511,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q19478619"
+          ]
+        },
+        {
+          "qid": "Q609828",
+          "label": "Themistoclesia",
+          "description": "genus of plants",
+          "score": 0.2671036205514697,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q49233",
+          "label": "Orlando",
+          "description": "city in and county seat of Orange County, Florida, United States",
+          "score": 0.2664900707701842,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829",
+            "http://www.wikidata.org/entity/Q1549591"
+          ]
+        },
+        {
+          "qid": "Q135076255",
+          "label": "Them",
+          "description": "video game developed by Lexip Games",
+          "score": 0.2644962084293365,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q379817",
+          "label": "Thema",
+          "description": "Byzantine district",
+          "score": 0.26273804952718166,
+          "instance_of": []
+        },
+        {
+          "qid": "Q1112469",
+          "label": "Them",
+          "description": "2006 French horror film directed by David Moreau",
+          "score": 0.23626988123846418,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q578809",
+          "label": "Them!",
+          "description": "1954 film by Gordon Douglas",
+          "score": 0.23132821795744543,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q2703335",
+          "label": "Themeda",
+          "description": "genus of plants",
+          "score": 0.2295527267284556,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1756739",
+          "label": "\"Them\"",
+          "description": "album by King Diamond",
+          "score": 0.22416354399601013,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
+          ]
+        },
+        {
+          "qid": "Q1338638",
+          "label": "Them",
+          "description": "Northern Irish rock band",
+          "score": 0.2150746221752226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q1038150",
+          "label": "Themeda triandra",
+          "description": "species of plant",
+          "score": 0.20969270278210447,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3437264",
+          "label": "singular they",
+          "description": "gender-neutral English pronoun",
+          "score": 0.18025166980949162,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1189745",
+            "http://www.wikidata.org/entity/Q5378616"
+          ]
+        },
+        {
+          "qid": "Q20828898",
+          "label": "The Movie Database",
+          "description": "free, collaborative database about films",
+          "score": 0.15365930413756207,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q35127",
+            "http://www.wikidata.org/entity/Q130735522"
+          ]
+        }
+      ]
+    }
+  ]
+}

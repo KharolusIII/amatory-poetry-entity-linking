@@ -1,0 +1,218 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_005.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Lesbia",
+      "lemma": "Lesbia",
+      "ner_label": "PERSON",
+      "start": 13,
+      "end": 19,
+      "qid": "Q1102155",
+      "same_as": [
+        "Q1235482"
+      ],
+      "wikidata_label": "Clodia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Metelli uxor",
+      "score": 0.731611472616593,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1102155",
+      "candidates": [
+        {
+          "qid": "Q1102155",
+          "label": "Clodia",
+          "description": "Metelli uxor",
+          "score": 0.731611472616593,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1235482",
+          "label": "Lesbia",
+          "description": "nomen puellae in carminibus Catulli",
+          "score": 0.6014719212339038,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q61002",
+            "http://www.wikidata.org/entity/Q3658341"
+          ]
+        },
+        {
+          "qid": "Q9800899",
+          "label": "lesbian",
+          "description": "homosexual woman or girl",
+          "score": 0.4172406653781514,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16334295"
+          ]
+        },
+        {
+          "qid": "Q128087",
+          "label": "Lesbos",
+          "description": "Greek island located in the northeastern Aegean Sea",
+          "score": 0.4155630651684035,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q1039385",
+          "label": "Lesbia",
+          "description": "genus of birds",
+          "score": 0.38287403796400343,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q6649",
+          "label": "lesbiana",
+          "description": "mulier homophylophila",
+          "score": 0.3351471289992333,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17888",
+            "http://www.wikidata.org/entity/Q115870510"
+          ]
+        },
+        {
+          "qid": "Q18536564",
+          "label": "Lesbiinae",
+          "description": "subfamily of birds",
+          "score": 0.32525399340050565,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1270091",
+          "label": "Lesbia nuna",
+          "description": "species of bird",
+          "score": 0.31655311151212,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1820995",
+          "label": "Lesbi",
+          "description": "catholic titular bishopric",
+          "score": 0.30958782581539895,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15217609"
+          ]
+        },
+        {
+          "qid": "Q56342559",
+          "label": "Lesbiini",
+          "description": "tribe of birds",
+          "score": 0.30906010525567196,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q931643",
+          "label": "Lesbia victoriae",
+          "description": "species of bird",
+          "score": 0.30426920578851324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q17422",
+          "label": "matrimonium hominum eiusdem sexus",
+          "description": "matrimonium binorum virorum vel binarum mulierum",
+          "score": 0.29574930851276104,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1367590"
+          ]
+        },
+        {
+          "qid": "Q109581585",
+          "label": "lesbian fiction",
+          "description": "fiction genre addressing lesbian themes and experiences",
+          "score": 0.2729403402124132,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q108465955"
+          ]
+        },
+        {
+          "qid": "Q3294465",
+          "label": "lesbian literature",
+          "description": "subgenre of literature addressing lesbian themes",
+          "score": 0.25825191012450627,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q20442589",
+          "label": "LGBTQ-related film",
+          "description": "film genre dealing with homosexuality, bisexuality, trans, or related topics",
+          "score": 0.232824116732393,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q201658",
+            "http://www.wikidata.org/entity/Q59825918"
+          ]
+        },
+        {
+          "qid": "Q4612907",
+          "label": "LGBTQ movements",
+          "description": "social identity movements",
+          "score": 0.2169912434050015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q49773"
+          ]
+        },
+        {
+          "qid": "Q936017",
+          "label": "Lesbian Vampire Killers",
+          "description": "2009 film directed by Phil Claydon",
+          "score": 0.21576548039619559,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q6530271",
+          "label": "Lesbians and Gays Support the Miners",
+          "description": "alliance of lesbians and gay men who came together to support the striking British miners during the year long UK miners strike of 1984–1985",
+          "score": 0.2106380779828344,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6458277"
+          ]
+        },
+        {
+          "qid": "Q43096126",
+          "label": "lesbian pornography",
+          "description": "pornography genre",
+          "score": 0.19340117213129998,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q49148153"
+          ]
+        },
+        {
+          "qid": "Q1820625",
+          "label": "LGBT chorus",
+          "description": "ensemble of LGBT singers",
+          "score": 0.18852570756894202,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105756498"
+          ]
+        },
+        {
+          "qid": "Q85133165",
+          "label": "LGBT-related television series",
+          "description": "TV series featuring LGBTI+ characters and topics",
+          "score": 0.18797978510459262,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12343431"
+          ]
+        }
+      ]
+    }
+  ]
+}

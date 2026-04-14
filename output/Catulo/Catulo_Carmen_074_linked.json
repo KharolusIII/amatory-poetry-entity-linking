@@ -1,0 +1,293 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_074.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gellius",
+      "lemma": "Gellius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 7,
+      "qid": "Q5530466",
+      "same_as": [],
+      "wikidata_label": "Gelli de Belen",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Filipino actress",
+      "score": 0.4145040813710663,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5530466",
+      "candidates": [
+        {
+          "qid": "Q5530466",
+          "label": "Gelli de Belen",
+          "description": "Filipino actress",
+          "score": 0.4145040813710663,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q294800",
+          "label": "Aulus Gellius",
+          "description": "2nd century Roman author and grammarian",
+          "score": 0.39985672116279597,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q29504165",
+          "label": "Gelli",
+          "description": "Grade II listed building in Anglesey. A walled enclosure set well back from the NE side of the A5025 between the junctions to Marianglas and Llanallgo.",
+          "score": 0.32370071212450663,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q19904042",
+          "label": "Gelli",
+          "description": "village in Pembrokeshire, Wales, United Kingdom",
+          "score": 0.3212222709869727,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5084"
+          ]
+        },
+        {
+          "qid": "Q947213",
+          "label": "Gellin",
+          "description": "commune in Doubs, France",
+          "score": 0.3162761865518032,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q21449892",
+          "label": "Gelli",
+          "description": "nomen gentilicium",
+          "score": 0.3070210736149397,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q61480358",
+          "label": "Gellius",
+          "description": "subgenus of sponges",
+          "score": 0.30227369603056176,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q20596973",
+          "label": "Gelli",
+          "description": "hamlet in Powys, Wales, United Kingdom",
+          "score": 0.2964345622712221,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5084"
+          ]
+        },
+        {
+          "qid": "Q32979209",
+          "label": "Gellius",
+          "description": "Romanum nomen",
+          "score": 0.29299988100926083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q5530463",
+          "label": "Gelli",
+          "description": "village in Rhondda Cynon Taf, Wales",
+          "score": 0.2879251673435554,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q29507028",
+          "label": "Gelli",
+          "description": "Grade II listed building in Gwynedd. A terraced house fronting the street to the W of Market Square.",
+          "score": 0.28376126537720364,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q37056751",
+          "label": "Gelling",
+          "description": "nomen gentilicium",
+          "score": 0.28263672818139796,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q17744077",
+          "label": "Gelli",
+          "description": "building in Nantcwnlle, United Kingdom",
+          "score": 0.2816571931044261,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41176"
+          ]
+        },
+        {
+          "qid": "Q4118440",
+          "label": "Gelliodes",
+          "description": "genus of sponges",
+          "score": 0.26252344416884277,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q29500486",
+          "label": "Gelli",
+          "description": "Grade II listed building in Llandygai. Located opposite churchyard of Eglwys y Santes Fawr at junction of Lon-y-Wern (minor road to Bryn-twrw) and B 4409; low rubblestone wall with decorated iron gates and cobbled paths in front of cottage.",
+          "score": 0.25624008427063627,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q2287323",
+          "label": "Gelliodes callista",
+          "description": "species of sponge",
+          "score": 0.22002775996235702,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q20586616",
+          "label": "Y Gaer, Pencarreg",
+          "description": "hillfort in Carmarthenshire",
+          "score": 0.16457706726132293,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28045079"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Harpocratem",
+      "lemma": "Harpocrates",
+      "ner_label": "PERSON",
+      "start": 158,
+      "end": 169,
+      "qid": "Q787492",
+      "same_as": [
+        "Q84122"
+      ],
+      "wikidata_label": "Harpocrates",
+      "wikidata_type": [
+        "Q146083",
+        "Q22989102"
+      ],
+      "description": "God-child in Egyptian mythology",
+      "score": 0.5357175242209781,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q787492",
+      "candidates": [
+        {
+          "qid": "Q787492",
+          "label": "Harpocrates",
+          "description": "God-child in Egyptian mythology",
+          "score": 0.5357175242209781,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q146083",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q64570766",
+          "label": "Harpocrates",
+          "description": "drawing in the National Gallery of Art (NGA 53110)",
+          "score": 0.3238961930076281,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q93184"
+          ]
+        },
+        {
+          "qid": "Q74038703",
+          "label": "Harpocrates",
+          "description": "print in the National Gallery of Art (NGA 61237)",
+          "score": 0.31500089491407074,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11060274"
+          ]
+        },
+        {
+          "qid": "Q116444710",
+          "label": "Harpocrates",
+          "description": "amulet, child deity at the Metropolitan Museum of Art (MET, 08.202.40d)",
+          "score": 0.3109036833047867,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q131557"
+          ]
+        },
+        {
+          "qid": "Q116429378",
+          "label": "Harpocrates",
+          "description": "amulet, child deity at the Metropolitan Museum of Art (MET, 08.202.40a)",
+          "score": 0.31051261723041534,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q131557"
+          ]
+        },
+        {
+          "qid": "Q26720973",
+          "label": "Harpocrates Ra 40",
+          "description": "sculpture stored in the musée Saint-Raymond of Toulouse",
+          "score": 0.2819019087476513,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q220659",
+            "http://www.wikidata.org/entity/Q860861"
+          ]
+        },
+        {
+          "qid": "Q117395186",
+          "label": "Harpocrates statuette",
+          "description": "bronze figurine of the Egyptian Late Period, 722–332 BCE, in the collection of Museo Egizio, Turin, Italy (Cat.409)",
+          "score": 0.2777857949444349,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1066288",
+            "http://www.wikidata.org/entity/Q10855061"
+          ]
+        },
+        {
+          "qid": "Q84122",
+          "label": "Horus",
+          "description": "Egyptian sky deity",
+          "score": 0.27455322146415706,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41863069"
+          ]
+        },
+        {
+          "qid": "Q63439462",
+          "label": "Harpocrates-MAHG A 2004-56",
+          "description": "statuette of Harpocrates",
+          "score": 0.22423788435695874,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q220659",
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q63438503",
+          "label": "Harpocrates-MAHG A 1998-318dt",
+          "description": "statuette of Harpocrates",
+          "score": 0.21287077512430108,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q220659",
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        }
+      ]
+    }
+  ]
+}

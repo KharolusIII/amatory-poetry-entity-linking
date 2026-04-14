@@ -1,0 +1,151 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_060.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Scylla",
+      "lemma": "Scylla",
+      "ner_label": "PERSON",
+      "start": 38,
+      "end": 44,
+      "qid": "Q19629308",
+      "same_as": [],
+      "wikidata_label": "Scylla",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Belgian hip-hop rapper",
+      "score": 0.5017768823135067,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q19629308",
+      "candidates": [
+        {
+          "qid": "Q19629308",
+          "label": "Scylla",
+          "description": "Belgian hip-hop rapper",
+          "score": 0.5017768823135067,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1415180",
+          "label": "Scylla (Nisi filia)",
+          "description": "Greek mythological figure, daughter of Nisos",
+          "score": 0.49652147844391814,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q193115",
+          "label": "Scylla",
+          "description": "nymph transformed into a sea monster by Circe in Greek mythology",
+          "score": 0.42046946911184996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q920028",
+            "http://www.wikidata.org/entity/Q3059255"
+          ]
+        },
+        {
+          "qid": "Q3544834",
+          "label": "Scylla serrata",
+          "description": "species of crustacean in Africa, Asia",
+          "score": 0.35512701048257767,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q134705",
+          "label": "Siculum fretum",
+          "description": "strait between Sicily and Calabria",
+          "score": 0.3460226771235466,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q37901"
+          ]
+        },
+        {
+          "qid": "Q54666",
+          "label": "Scylleum",
+          "description": "Italiae municipium",
+          "score": 0.3451460362590055,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q1019149",
+          "label": "Scyllaridae",
+          "description": "family of crustaceans",
+          "score": 0.31634596178451646,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3476562",
+          "label": "Scyllarus",
+          "description": "genus of crustaceans",
+          "score": 0.3056910235865015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q28455",
+          "label": "Scyllarus arctus",
+          "description": "species of slipper lobster",
+          "score": 0.2911637618889729,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2704325",
+          "label": "Scyllarides",
+          "description": "genus of crustaceans",
+          "score": 0.2779153629865839,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q42370373",
+          "label": "Scyllium",
+          "description": "genus of fishes",
+          "score": 0.2733344350542341,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1493127",
+          "label": "Scyllarides latus",
+          "description": "species of crustacean",
+          "score": 0.27093850951470705,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14325349",
+          "label": "Scylla olivacea",
+          "description": "species of crab",
+          "score": 0.26222739642414766,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q387364",
+          "label": "Scylla paramamosain",
+          "description": "species of crab",
+          "score": 0.2092063177991921,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

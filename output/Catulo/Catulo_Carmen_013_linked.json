@@ -1,0 +1,565 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_013.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Fabulle",
+      "lemma": "Fabullus",
+      "ner_label": "PERSON",
+      "start": 17,
+      "end": 24,
+      "qid": "Q1395422",
+      "same_as": [],
+      "wikidata_label": "Famulus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman painter under Nero",
+      "score": 0.5901062619686127,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1395422",
+      "candidates": [
+        {
+          "qid": "Q1395422",
+          "label": "Famulus",
+          "description": "Roman painter under Nero",
+          "score": 0.5901062619686127,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q112126633",
+          "label": "Fabulla",
+          "description": "medical writer of the Roman Empire",
+          "score": 0.5223357143146652,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109040645",
+          "label": "Fabullinus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27965975625842227,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040617",
+          "label": "Fabullus 4 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27163831515639436,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q116812827",
+          "label": "Fabullus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2651016242656053,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812828",
+          "label": "Fabullus 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26388635559409274,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040629",
+          "label": "Fabullus 2 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25776627881854186,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q109040661",
+          "label": "Fabulla 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2554000566403071,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812830",
+          "label": "Fabulla 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24415069768826167,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040676",
+          "label": "Fabulla 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24382583523790044,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812829",
+          "label": "Fabulla 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24169129977623624,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catulli",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 241,
+      "end": 248,
+      "qid": "Q163079",
+      "same_as": [],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8174273955052898,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8174273955052898,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37131171",
+          "label": "Catullo",
+          "description": "nomen gentilicium",
+          "score": 0.338187739524849,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352",
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q10444099",
+          "label": "Catullia",
+          "description": "genus of insects",
+          "score": 0.3266779564800909,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q971215",
+          "label": "Catulle Mendès",
+          "description": "French poet and man of letters (1841–1909)",
+          "score": 0.30853287502778887,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.3068098153855841,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q104412852",
+          "label": "Catullo",
+          "description": "praenomen masculinum",
+          "score": 0.2938024943013457,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q10444106",
+          "label": "Catulliaria",
+          "description": "genus of insects",
+          "score": 0.291779340205893,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2667148",
+          "label": "Catulli carmen 85",
+          "description": "Catullus's expression of the unexplained agony of both loving & loathing another",
+          "score": 0.2772010622388225,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3779919",
+          "label": "Liber Catullianus",
+          "description": "poetry collection by Gaius Valerius Catullus",
+          "score": 0.2744481362266056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.27008403807373377,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2779133",
+          "label": "Catull",
+          "description": "old style serif typeface",
+          "score": 0.266447947130598,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25416675"
+          ]
+        },
+        {
+          "qid": "Q5054183",
+          "label": "Ad Fabullum",
+          "description": "poem written by Catullus",
+          "score": 0.2597077157843549,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660201",
+          "label": "Carmina III",
+          "description": "poem by Catullus",
+          "score": 0.24838710164619704,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q5054184",
+          "label": "Carmina IV",
+          "description": "poem by Catullus",
+          "score": 0.2483446818524795,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q19764130",
+          "label": "Carmina VI",
+          "description": "poem by Catullus",
+          "score": 0.24739149210163033,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660199",
+          "label": "Carmina I",
+          "description": "poem by Catullus",
+          "score": 0.2425438381605229,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.23897426572896668,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660202",
+          "label": "Carmina XLIX",
+          "description": "poem",
+          "score": 0.20160336343839055,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q10444111",
+          "label": "Catullioides rubrolineata",
+          "description": "species of insect",
+          "score": 0.1941031179311922,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ueneres",
+      "lemma": "uenus",
+      "ner_label": "PERSON",
+      "start": 409,
+      "end": 416,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q835545",
+          "label": "Union for Europe of the Nations",
+          "description": "former Eurosceptic political group of the European Parliament (1999-2009)",
+          "score": 0.29967461874087653,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q779079"
+          ]
+        },
+        {
+          "qid": "Q26446483",
+          "label": "Ueno",
+          "description": "nomen gentilicium (植野, うえの)",
+          "score": 0.2750775451461474,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1953309",
+          "label": "Uenoidae",
+          "description": "family of insects",
+          "score": 0.2671583081781864,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q20727194",
+          "label": "Ueno",
+          "description": "nomen gentilicium",
+          "score": 0.26453478693058996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q7877466",
+          "label": "Uenotrechus",
+          "description": "genus of insects",
+          "score": 0.25465777448632504,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14850062",
+          "label": "Uenobrium",
+          "description": "genus of insects",
+          "score": 0.25380096167519495,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q86677723",
+          "label": "Uen",
+          "description": "river in Novosibirsk Oblast, Russia, upper tributary of Ob",
+          "score": 0.2513045058783257,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q36217644",
+          "label": "Uen",
+          "description": "river in Novosibirsk Oblast, Russia, lower tributary of Ob",
+          "score": 0.2497420990105831,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q4130148",
+          "label": "Weng",
+          "description": "Seres cognomen (翁)",
+          "score": 0.2469068788443551,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352",
+            "http://www.wikidata.org/entity/Q1093580"
+          ]
+        },
+        {
+          "qid": "Q10708481",
+          "label": "Uenoa",
+          "description": "genus of insects",
+          "score": 0.2418779062412002,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q60322632",
+          "label": "Uenoites",
+          "description": "genus of insects",
+          "score": 0.24074436968023127,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q106871296",
+          "label": "Rong",
+          "description": "Seres praenomen (榮 / 荣)",
+          "score": 0.1497074452539285,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444",
+            "http://www.wikidata.org/entity/Q22809413"
+          ]
+        },
+        {
+          "qid": "Q18922917",
+          "label": "Shun´ichi Ueno",
+          "description": "entomologus",
+          "score": 0.1448898352539995,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Fabulle",
+      "lemma": "Fabullus",
+      "ner_label": "PERSON",
+      "start": 473,
+      "end": 480,
+      "qid": "Q1395422",
+      "same_as": [],
+      "wikidata_label": "Famulus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman painter under Nero",
+      "score": 0.5426128160953522,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1395422",
+      "candidates": [
+        {
+          "qid": "Q1395422",
+          "label": "Famulus",
+          "description": "Roman painter under Nero",
+          "score": 0.5426128160953522,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q112126633",
+          "label": "Fabulla",
+          "description": "medical writer of the Roman Empire",
+          "score": 0.5131869809968131,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109040645",
+          "label": "Fabullinus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2661584012064279,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040617",
+          "label": "Fabullus 4 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2572220049652399,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q116812828",
+          "label": "Fabullus 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2456609733256639,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040661",
+          "label": "Fabulla 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24528556714455288,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040629",
+          "label": "Fabullus 2 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24405018611281526,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q116812827",
+          "label": "Fabullus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24142323060362947,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812829",
+          "label": "Fabulla 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23208413670460384,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812830",
+          "label": "Fabulla 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22680892224113147,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040676",
+          "label": "Fabulla 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22136934871474903,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    }
+  ]
+}

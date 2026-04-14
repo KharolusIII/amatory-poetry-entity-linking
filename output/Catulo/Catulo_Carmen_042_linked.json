@@ -1,0 +1,152 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_042.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gallicani",
+      "lemma": "gallicanus",
+      "ner_label": "NORP",
+      "start": 294,
+      "end": 303,
+      "qid": "Q217269",
+      "same_as": [],
+      "wikidata_label": "Gallicanus",
+      "wikidata_type": [
+        "Q747074"
+      ],
+      "description": "Italiae municipium",
+      "score": 0.4354841120676561,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q217269",
+      "candidates": [
+        {
+          "qid": "Q217269",
+          "label": "Gallicanus",
+          "description": "Italiae municipium",
+          "score": 0.4354841120676561,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q740931",
+          "label": "Gallicanism",
+          "description": "the belief that popular civil authority—often represented by the monarchs' authority or the state's authority—over the Catholic Church is comparable to that of the Pope's",
+          "score": 0.3723293095285243,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9174",
+            "http://www.wikidata.org/entity/Q879146",
+            "http://www.wikidata.org/entity/Q9357091"
+          ]
+        },
+        {
+          "qid": "Q63315998",
+          "label": "Gallicanus",
+          "description": "1923 English translation of Hrotsvitha's drama",
+          "score": 0.3380445199662989,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q63315683",
+          "label": "Gallicanus",
+          "description": "10th-century drama by Hrotsvitha",
+          "score": 0.3279268994927407,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q116476516"
+          ]
+        },
+        {
+          "qid": "Q10502258",
+          "label": "Gallicana",
+          "description": "genus of insects",
+          "score": 0.32174027137684097,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q722678",
+          "label": "Historia Augusta",
+          "description": "late Roman collection of biographies, written in Latin, of the Roman Emperors, their junior colleagues, designated heirs and usurpers of the period 117–284; much of its content is regarded as fictional",
+          "score": 0.3071833825319102,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3094821",
+          "label": "Gallican",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.2972205668305331,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q109146837",
+          "label": "Gallicanus 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.28398723294670314,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q13534036",
+          "label": "Gallicana grisea",
+          "description": "species of insect",
+          "score": 0.2796566572406075,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109146836",
+          "label": "Gallicanus 5 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2763187303178999,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q118114849",
+          "label": "Gallicanus 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.272459661864588,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q242661",
+          "label": "Pedum",
+          "description": "Italiae municipium",
+          "score": 0.264987253844738,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q10502259",
+          "label": "Gallicana royeri",
+          "description": "species of insect",
+          "score": 0.26471740346334194,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109146839",
+          "label": "Gallicanus 1 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2638946040504667,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    }
+  ]
+}

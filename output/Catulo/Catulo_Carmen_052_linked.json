@@ -1,0 +1,554 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_052.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Catulle",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 10,
+      "end": 17,
+      "qid": "Q163079",
+      "same_as": [],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8824655460542248,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8824655460542248,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q971215",
+          "label": "Catulle Mendès",
+          "description": "French poet and man of letters (1841–1909)",
+          "score": 0.3549499189954693,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37131171",
+          "label": "Catullo",
+          "description": "nomen gentilicium",
+          "score": 0.3517153802251893,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352",
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q3779919",
+          "label": "Liber Catullianus",
+          "description": "poetry collection by Gaius Valerius Catullus",
+          "score": 0.33511747790999336,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.3317068573024314,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q10444099",
+          "label": "Catullia",
+          "description": "genus of insects",
+          "score": 0.3314304005089453,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5054183",
+          "label": "Ad Fabullum",
+          "description": "poem written by Catullus",
+          "score": 0.3220053595054586,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2667148",
+          "label": "Catulli carmen 85",
+          "description": "Catullus's expression of the unexplained agony of both loving & loathing another",
+          "score": 0.3145818887120586,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q104412852",
+          "label": "Catullo",
+          "description": "praenomen masculinum",
+          "score": 0.31076773454144274,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q2779133",
+          "label": "Catull",
+          "description": "old style serif typeface",
+          "score": 0.2945647328654899,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25416675"
+          ]
+        },
+        {
+          "qid": "Q10444106",
+          "label": "Catulliaria",
+          "description": "genus of insects",
+          "score": 0.28609239001900466,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.264947777683452,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.2609236572927001,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q19764130",
+          "label": "Carmina VI",
+          "description": "poem by Catullus",
+          "score": 0.25433999490167425,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q5054184",
+          "label": "Carmina IV",
+          "description": "poem by Catullus",
+          "score": 0.25305842174549525,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660201",
+          "label": "Carmina III",
+          "description": "poem by Catullus",
+          "score": 0.24544622387084586,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660199",
+          "label": "Carmina I",
+          "description": "poem by Catullus",
+          "score": 0.23989244325686312,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q10444111",
+          "label": "Catullioides rubrolineata",
+          "description": "species of insect",
+          "score": 0.22305773188502098,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3660202",
+          "label": "Carmina XLIX",
+          "description": "poem",
+          "score": 0.18069847459829244,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Nonius",
+      "lemma": "Nonius",
+      "ner_label": "PERSON",
+      "start": 62,
+      "end": 68,
+      "qid": "Q113056304",
+      "same_as": [],
+      "wikidata_label": "Noni",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Indonesian singer",
+      "score": 0.417214013338089,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q113056304",
+      "candidates": [
+        {
+          "qid": "Q113056304",
+          "label": "Noni",
+          "description": "Indonesian singer",
+          "score": 0.417214013338089,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q23657",
+          "label": "Nonium",
+          "description": "Italiae municipium",
+          "score": 0.3613713073478618,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q22997420",
+          "label": "Rohini Nilekani",
+          "description": "Indian author of children's books and philanthropist",
+          "score": 0.3340963570907022,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18506605",
+          "label": "Noni",
+          "description": "human settlement in Italy",
+          "score": 0.3068704374687213,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q3141352",
+          "label": "Nonington",
+          "description": "village in Kent, England, UK",
+          "score": 0.2981538039599786,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532",
+            "http://www.wikidata.org/entity/Q1115575"
+          ]
+        },
+        {
+          "qid": "Q21507985",
+          "label": "Noni",
+          "description": "nomen gentilicium",
+          "score": 0.2575395471851031,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1173777",
+          "label": "Noni",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.25267389993432543,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        },
+        {
+          "qid": "Q22944804",
+          "label": "Nonion",
+          "description": "genus of protists",
+          "score": 0.2508121990192105,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q18654459",
+          "label": "Noni",
+          "description": "given name",
+          "score": 0.245260286431917,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444"
+          ]
+        },
+        {
+          "qid": "Q36072",
+          "label": "Noni",
+          "description": "lingua",
+          "score": 0.23640524661666912,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q34770",
+            "http://www.wikidata.org/entity/Q1288568"
+          ]
+        },
+        {
+          "qid": "Q111303348",
+          "label": "noninvasive method",
+          "description": "method that does not involve a physical change of or the introduction of foreign matter into an object of inspection",
+          "score": 0.2356128588318825,
+          "instance_of": []
+        },
+        {
+          "qid": "Q234238",
+          "label": "Morinda citrifolia",
+          "description": "species of plant",
+          "score": 0.2163147360086441,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q104126213",
+          "label": "noni fruit",
+          "description": "fruit of Morinda citrifolia",
+          "score": 0.20992661232889537,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3314483"
+          ]
+        },
+        {
+          "qid": "Q22944805",
+          "label": "Nonionella",
+          "description": "genus of foraminifers",
+          "score": 0.20572744240643276,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q16423268",
+          "label": "Nóni",
+          "description": "praenomen masculinum",
+          "score": 0.20246803368271238,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Uatinius",
+      "lemma": "Uatinius",
+      "ner_label": "PERSON",
+      "start": 104,
+      "end": 112,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Catulle",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 120,
+      "end": 127,
+      "qid": "Q163079",
+      "same_as": [],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8824655460542248,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8824655460542248,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q971215",
+          "label": "Catulle Mendès",
+          "description": "French poet and man of letters (1841–1909)",
+          "score": 0.3549499189954693,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37131171",
+          "label": "Catullo",
+          "description": "nomen gentilicium",
+          "score": 0.3517153802251893,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352",
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q3779919",
+          "label": "Liber Catullianus",
+          "description": "poetry collection by Gaius Valerius Catullus",
+          "score": 0.33511747790999336,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.3317068573024314,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q10444099",
+          "label": "Catullia",
+          "description": "genus of insects",
+          "score": 0.3314304005089453,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5054183",
+          "label": "Ad Fabullum",
+          "description": "poem written by Catullus",
+          "score": 0.3220053595054586,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2667148",
+          "label": "Catulli carmen 85",
+          "description": "Catullus's expression of the unexplained agony of both loving & loathing another",
+          "score": 0.3145818887120586,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q104412852",
+          "label": "Catullo",
+          "description": "praenomen masculinum",
+          "score": 0.31076773454144274,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q2779133",
+          "label": "Catull",
+          "description": "old style serif typeface",
+          "score": 0.2945647328654899,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25416675"
+          ]
+        },
+        {
+          "qid": "Q10444106",
+          "label": "Catulliaria",
+          "description": "genus of insects",
+          "score": 0.28609239001900466,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.264947777683452,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.2609236572927001,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q19764130",
+          "label": "Carmina VI",
+          "description": "poem by Catullus",
+          "score": 0.25433999490167425,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q5054184",
+          "label": "Carmina IV",
+          "description": "poem by Catullus",
+          "score": 0.25305842174549525,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660201",
+          "label": "Carmina III",
+          "description": "poem by Catullus",
+          "score": 0.24544622387084586,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660199",
+          "label": "Carmina I",
+          "description": "poem by Catullus",
+          "score": 0.23989244325686312,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q10444111",
+          "label": "Catullioides rubrolineata",
+          "description": "species of insect",
+          "score": 0.22305773188502098,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3660202",
+          "label": "Carmina XLIX",
+          "description": "poem",
+          "score": 0.18069847459829244,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        }
+      ]
+    }
+  ]
+}

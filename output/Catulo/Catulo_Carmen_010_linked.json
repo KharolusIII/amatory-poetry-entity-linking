@@ -1,0 +1,948 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_010.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Uarus",
+      "lemma": "Uarus",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 5,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q170468",
+          "label": "Res publica Arabica Unita",
+          "description": "Middle Eastern state between 1958 and 1961 in the present territories of Egypt and Syria",
+          "score": 0.310181534687678,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
+        },
+        {
+          "qid": "Q96782625",
+          "label": "Uni-Air",
+          "description": "former airline (France, 1969-1994)",
+          "score": 0.2096396013910388,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q46970"
+          ]
+        },
+        {
+          "qid": "Q1070333",
+          "label": "Universitas Arcansasensis",
+          "description": "universitas in Arcansia",
+          "score": 0.19543493809247459,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q615150",
+            "http://www.wikidata.org/entity/Q23002039",
+            "http://www.wikidata.org/entity/Q62078547"
+          ]
+        },
+        {
+          "qid": "Q1068615",
+          "label": "The University of the Arts",
+          "description": "University in Philadelphia, USA, accredited in 1987. Successor to the Philadelphia Colleges of the Arts.",
+          "score": 0.18310359027852388,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3918",
+            "http://www.wikidata.org/entity/Q23002054"
+          ]
+        },
+        {
+          "qid": "Q19420817",
+          "label": "Bouarfa Airport",
+          "description": "airport in Morocco",
+          "score": 0.18096215936136836,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1248784",
+            "http://www.wikidata.org/entity/Q94993988"
+          ]
+        },
+        {
+          "qid": "Q3550863",
+          "label": "mixed service unit",
+          "description": "French administrative unit in higher education and research",
+          "score": 0.14212316585243773,
+          "instance_of": []
+        },
+        {
+          "qid": "Q109640556",
+          "label": "Unité d'Appui et de Recherche",
+          "description": "type de structure d'appui à la recherche en France",
+          "score": 0.13866234492583604,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q43229"
+          ]
+        },
+        {
+          "qid": "Q23038563",
+          "label": "University Alliance Ruhr",
+          "description": "education organization in Bochum, Germany",
+          "score": 0.12472042870934197,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q131421938"
+          ]
+        },
+        {
+          "qid": "Q1145557",
+          "label": "Argentine Rugby Union",
+          "description": "governing body for rugby union in Argentina",
+          "score": 0.1241156689850976,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q58973026"
+          ]
+        },
+        {
+          "qid": "Q1542119",
+          "label": "United Artists Records",
+          "description": "American record label",
+          "score": 0.10089077466673413,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q18127"
+          ]
+        },
+        {
+          "qid": "Q22567039",
+          "label": "peptide chain release factor 1 YPO2017",
+          "description": "microbial gene found in Yersinia pestis CO92",
+          "score": 0.09884993867053427,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q105653349",
+          "label": "Universal Academy Records",
+          "description": "Record label",
+          "score": 0.07352875392884017,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q18127",
+            "http://www.wikidata.org/entity/Q41176"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Bithynia",
+      "lemma": "Bithynia",
+      "ner_label": "LOC",
+      "start": 213,
+      "end": 221,
+      "qid": "Q373189",
+      "same_as": [],
+      "wikidata_label": "Bithynia",
+      "wikidata_type": [
+        "Q34876",
+        "Q1414991",
+        "Q1620908",
+        "Q3024240"
+      ],
+      "description": "ancient region of Asia Minor",
+      "score": 0.6423682481050491,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q373189",
+      "candidates": [
+        {
+          "qid": "Q373189",
+          "label": "Bithynia",
+          "description": "ancient region of Asia Minor",
+          "score": 0.6423682481050491,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q34876",
+            "http://www.wikidata.org/entity/Q1414991",
+            "http://www.wikidata.org/entity/Q1620908",
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
+        },
+        {
+          "qid": "Q913382",
+          "label": "Bithynia et Pontus",
+          "description": "provincia Romana",
+          "score": 0.5162821137946181,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q151256",
+          "label": "Bithynia",
+          "description": "genus of molluscs",
+          "score": 0.38100886771928016,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1509697",
+          "label": "Bithyniidae",
+          "description": "family of molluscs",
+          "score": 0.34081520473076804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2610423",
+          "label": "Bithyni",
+          "description": "ancient Thracian tribe",
+          "score": 0.33321307468770156,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3117863"
+          ]
+        },
+        {
+          "qid": "Q835427",
+          "label": "Bithynia tentaculata",
+          "description": "species of gastropod",
+          "score": 0.32546521818269286,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3762571",
+          "label": "Bithynia (regnum)",
+          "description": "hellenistic kingdom that existed from the 4th century BC to 74 BC",
+          "score": 0.31341055626032954,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3932025"
+          ]
+        },
+        {
+          "qid": "Q4918878",
+          "label": "Bithynia siamensis",
+          "description": "species of mollusc",
+          "score": 0.2989858419233431,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3202448",
+          "label": "Bithynia leachii",
+          "description": "species of mollusc",
+          "score": 0.2940295075747504,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q16842533",
+          "label": "Bithynia walkeri",
+          "description": "species of mollusc",
+          "score": 0.2935747767562297,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5388575",
+          "label": "Bithynia funiculata",
+          "description": "species of mollusc",
+          "score": 0.29351266756480804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4918881",
+          "label": "Bithynia troschelii",
+          "description": "species of mollusc",
+          "score": 0.28444158346399934,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q19993839",
+          "label": "Bithynia (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2546589411832207,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19993841",
+          "label": "Bithynicus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24053327437203495,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catulle",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 874,
+      "end": 881,
+      "qid": "Q163079",
+      "same_as": [],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8289625773554847,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8289625773554847,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37131171",
+          "label": "Catullo",
+          "description": "nomen gentilicium",
+          "score": 0.3642106386756974,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352",
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q2779133",
+          "label": "Catull",
+          "description": "old style serif typeface",
+          "score": 0.3459841213683261,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25416675"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.3452422629978697,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q104412852",
+          "label": "Catullo",
+          "description": "praenomen masculinum",
+          "score": 0.3353720669884947,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q10444099",
+          "label": "Catullia",
+          "description": "genus of insects",
+          "score": 0.33396495391756803,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q971215",
+          "label": "Catulle Mendès",
+          "description": "French poet and man of letters (1841–1909)",
+          "score": 0.30333960414943045,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q10444106",
+          "label": "Catulliaria",
+          "description": "genus of insects",
+          "score": 0.2990468962970426,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3779919",
+          "label": "Liber Catullianus",
+          "description": "poetry collection by Gaius Valerius Catullus",
+          "score": 0.28771155251688885,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q5054183",
+          "label": "Ad Fabullum",
+          "description": "poem written by Catullus",
+          "score": 0.28160364744548394,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2667148",
+          "label": "Catulli carmen 85",
+          "description": "Catullus's expression of the unexplained agony of both loving & loathing another",
+          "score": 0.26150126735032614,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660199",
+          "label": "Carmina I",
+          "description": "poem by Catullus",
+          "score": 0.25143121256161544,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660201",
+          "label": "Carmina III",
+          "description": "poem by Catullus",
+          "score": 0.24740348543319324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q19764130",
+          "label": "Carmina VI",
+          "description": "poem by Catullus",
+          "score": 0.24358852099801825,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q5054184",
+          "label": "Carmina IV",
+          "description": "poem by Catullus",
+          "score": 0.24316997541447108,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.2396530714580568,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.23461380201039345,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q10444111",
+          "label": "Catullioides rubrolineata",
+          "description": "species of insect",
+          "score": 0.2333557917657545,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3660202",
+          "label": "Carmina XLIX",
+          "description": "poem",
+          "score": 0.17176956172025595,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Sarapim",
+      "lemma": "Sarapis",
+      "ner_label": "PERSON",
+      "start": 917,
+      "end": 924,
+      "qid": "Q214554",
+      "same_as": [],
+      "wikidata_label": "Serapis",
+      "wikidata_type": [
+        "Q146083",
+        "Q22989102"
+      ],
+      "description": "Graeco-Egyptian god",
+      "score": 0.45314501640678645,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q214554",
+      "candidates": [
+        {
+          "qid": "Q214554",
+          "label": "Serapis",
+          "description": "Graeco-Egyptian god",
+          "score": 0.45314501640678645,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q146083",
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q47482885",
+          "label": "Sarap",
+          "description": "nomen gentilicium",
+          "score": 0.3254705861733671,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q39228611",
+          "label": "Sarapidus",
+          "description": "genus of insects",
+          "score": 0.3164383802497597,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q28323391",
+          "label": "Sarapuu",
+          "description": "nomen gentilicium",
+          "score": 0.3062649493229419,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q60498660",
+          "label": "Sarap",
+          "description": "human settlement in Polba-Dadpur community development block, Chinsurah subdivision, Hooghly district, India",
+          "score": 0.28820397580663365,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q56436498"
+          ]
+        },
+        {
+          "qid": "Q282",
+          "label": "vinum",
+          "description": "alcoholic drink typically made from grapes through the fermentation process",
+          "score": 0.2846432089805603,
+          "instance_of": []
+        },
+        {
+          "qid": "Q18060145",
+          "label": "SAR1AP1",
+          "description": "pseudogene in the species Homo sapiens",
+          "score": 0.2809654503351166,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187",
+            "http://www.wikidata.org/entity/Q277338"
+          ]
+        },
+        {
+          "qid": "Q193505",
+          "label": "Sarapul",
+          "description": "human settlement in Russia, in the Udmurt Republic",
+          "score": 0.27347254002266064,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q192287",
+            "http://www.wikidata.org/entity/Q7930989"
+          ]
+        },
+        {
+          "qid": "Q16166386",
+          "label": "Šarapatka",
+          "description": "nomen gentilicium",
+          "score": 0.26940845685047016,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q20517865",
+          "label": "Sarapony",
+          "description": "village in Belarus",
+          "score": 0.2693083767305341,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q65661087"
+          ]
+        },
+        {
+          "qid": "Q2416939",
+          "label": "Sarapidus australis",
+          "description": "species of insect",
+          "score": 0.2550943711387966,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q24841990",
+          "label": "Sarappo Keke Island",
+          "description": "island in Pangkajene and Islands Regency, South Sulawesi Province, Indonesia",
+          "score": 0.23493271577354222,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q207524"
+          ]
+        },
+        {
+          "qid": "Q26758260",
+          "label": "Sarap Island",
+          "description": "island in Pelalawan Regency, Riau Province, Indonesia",
+          "score": 0.23097666635325081,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q19905027",
+          "label": "Säräpäle",
+          "description": "human settlement in Zäy District, Tatarstan",
+          "score": 0.19486197167321256,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cinna",
+      "lemma": "Cinna",
+      "ner_label": "PERSON",
+      "start": 1026,
+      "end": 1031,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q28165",
+          "label": "Cinnamum",
+          "description": "spice obtained from the inner bark of several tree species from the genus Cinnamomum",
+          "score": 0.39976159723905413,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q735160",
+            "http://www.wikidata.org/entity/Q25403900",
+            "http://www.wikidata.org/entity/Q95997873"
+          ]
+        },
+        {
+          "qid": "Q27282",
+          "label": "Cinnamomum",
+          "description": "genus of plants",
+          "score": 0.32840013559591974,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q20772016",
+          "label": "CINN",
+          "description": "genetic element in the species Homo sapiens",
+          "score": 0.3151111170649528,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q867433",
+          "label": "Cinnyris",
+          "description": "genus of birds",
+          "score": 0.3011634193953355,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q370239",
+          "label": "Cinnamomum verum",
+          "description": "species of flowering plant",
+          "score": 0.29524325613681107,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q158722",
+          "label": "Cinnamomum camphora",
+          "description": "species",
+          "score": 0.29163660591436646,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q204148",
+          "label": "Cinnamomum cassia",
+          "description": "species of plant",
+          "score": 0.2909842601404719,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1661611",
+          "label": "Cinnamomum tamala",
+          "description": "species of plant",
+          "score": 0.2809803665327181,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q766717",
+          "label": "Cinnyris jugularis",
+          "description": "species of bird",
+          "score": 0.27222451506156475,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q28917",
+          "label": "styrene",
+          "description": "compositum chemicum",
+          "score": 0.25048100539183216,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q113145171"
+          ]
+        },
+        {
+          "qid": "Q21156956",
+          "label": "Cinnamomum aromaticum",
+          "description": "species of plant",
+          "score": 0.23563350419255247,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11324437",
+          "label": "Cinnamomum sieboldii",
+          "description": "species of plant",
+          "score": 0.23398287290233674,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q12892282",
+          "label": "Cinnamomum zeylanicum",
+          "description": "species of plant",
+          "score": 0.23182298316677358,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13127112",
+          "label": "Cinnamon Press",
+          "description": "UK publisher",
+          "score": 0.2191461150224564,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q7780503",
+          "label": "Nanomaterials and Nanotechnology Research Center",
+          "description": "",
+          "score": 0.14073979076192253,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7315155"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Gaius",
+      "lemma": "Gaius",
+      "ner_label": "PERSON",
+      "start": 1036,
+      "end": 1041,
+      "qid": "Q1048",
+      "same_as": [],
+      "wikidata_label": "Gaius Iulius Caesar",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "vir publicus Romanus",
+      "score": 0.7853215293398972,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1048",
+      "candidates": [
+        {
+          "qid": "Q1048",
+          "label": "Gaius Iulius Caesar",
+          "description": "vir publicus Romanus",
+          "score": 0.7853215293398972,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.7380739403792325,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1405",
+          "label": "Augustus",
+          "description": "princeps civitatis",
+          "score": 0.5288577008839288,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q313439",
+          "label": "Gaius",
+          "description": "Roman jurist (2nd century AD)",
+          "score": 0.3441958626925619,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5517401",
+          "label": "Gaius",
+          "description": "Romanus praenomen",
+          "score": 0.3181320680132329,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1240901"
+          ]
+        },
+        {
+          "qid": "Q391789",
+          "label": "GAIS",
+          "description": "sports club in Gothenburg, Sweden",
+          "score": 0.3098726122390703,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q476028"
+          ]
+        },
+        {
+          "qid": "Q37457560",
+          "label": "Gai",
+          "description": "nomen gentilicium",
+          "score": 0.2917131509937224,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q2",
+          "label": "Tellus",
+          "description": "tertius planeta a Sole in systemate solari",
+          "score": 0.288911016398307,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q128207",
+            "http://www.wikidata.org/entity/Q3504248"
+          ]
+        },
+        {
+          "qid": "Q83363387",
+          "label": "Gai",
+          "description": "praenomen femininum",
+          "score": 0.28815316491113985,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q19819754",
+          "label": "Gail",
+          "description": "praenomen femininum",
+          "score": 0.28711820275731426,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3409032"
+          ]
+        },
+        {
+          "qid": "Q129610",
+          "label": "Galvia",
+          "description": "city in Ireland",
+          "score": 0.2675604416580266,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515",
+            "http://www.wikidata.org/entity/Q2264924"
+          ]
+        },
+        {
+          "qid": "Q752719",
+          "label": "Gaithersburgum",
+          "description": "city in Montgomery County, Maryland, United States, Suburb of Washington DC",
+          "score": 0.2573789984737795,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829"
+          ]
+        },
+        {
+          "qid": "Q134371",
+          "label": "Gai",
+          "description": "town in Orenburg Oblast, Russia",
+          "score": 0.2531714907272266,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q192287",
+            "http://www.wikidata.org/entity/Q15078955"
+          ]
+        },
+        {
+          "qid": "Q117246174",
+          "label": "generative artificial intelligence",
+          "description": "artificial intelligence model capable of generating content in response to a prompt",
+          "score": 0.2292835947995228,
+          "instance_of": []
+        },
+        {
+          "qid": "Q487999",
+          "label": "Gainesville",
+          "description": "city and county seat of Alachua County, Florida, United States",
+          "score": 0.22896013616538438,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q62049",
+            "http://www.wikidata.org/entity/Q1093829",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q27702623"
+          ]
+        },
+        {
+          "qid": "Q37859523",
+          "label": "Gaia Data Release 1",
+          "description": "first release of the Gaia star catalogue",
+          "score": 0.18555068255610804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q550089",
+            "http://www.wikidata.org/entity/Q850950"
+          ]
+        },
+        {
+          "qid": "Q2264109",
+          "label": "artificial general intelligence",
+          "description": "theoretical class of AI able to perform any intelligence-based task humans can",
+          "score": 0.14838119446009887,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17028492"
+          ]
+        }
+      ]
+    }
+  ]
+}

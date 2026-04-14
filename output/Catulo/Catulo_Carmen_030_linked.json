@@ -1,0 +1,343 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_030.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Alfene",
+      "lemma": "Alfenus",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 6,
+      "qid": "Q1241376",
+      "same_as": [],
+      "wikidata_label": "Publius Alfenus Varus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Roman jurist and writer",
+      "score": 0.7562159359660642,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1241376",
+      "candidates": [
+        {
+          "qid": "Q1241376",
+          "label": "Publius Alfenus Varus",
+          "description": "ancient Roman jurist and writer",
+          "score": 0.7562159359660642,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106490262",
+          "label": "Alfengo Carducci",
+          "description": "Italian politician",
+          "score": 0.43731372919732303,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1755151",
+          "label": "Alfenas",
+          "description": "municipality of Minas Gerais state, Brazil",
+          "score": 0.3740106480462211,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3184121"
+          ]
+        },
+        {
+          "qid": "Q176533",
+          "label": "Alfentanilum",
+          "description": "compositum chemicum",
+          "score": 0.3716415460902636,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q113145171"
+          ]
+        },
+        {
+          "qid": "Q1971893",
+          "label": "Alfena",
+          "description": "city and civil parish in Valongo",
+          "score": 0.3635242809680687,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1131296"
+          ]
+        },
+        {
+          "qid": "Q52504528",
+          "label": "Alfen",
+          "description": "cargo/passenger ship built in 1893",
+          "score": 0.354403546002529,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q1540641",
+          "label": "Alfenus",
+          "description": "genus of arachnids",
+          "score": 0.349793917094839,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q130969485",
+          "label": "Alfen",
+          "description": "family name",
+          "score": 0.316329484094273,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q991347",
+          "label": "Alfen",
+          "description": "human settlement in Germany",
+          "score": 0.31288792150505784,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q253019"
+          ]
+        },
+        {
+          "qid": "Q103916538",
+          "label": "Alfen",
+          "description": "shipwreck off the Scottish coast",
+          "score": 0.3095012773167003,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446",
+            "http://www.wikidata.org/entity/Q852190"
+          ]
+        },
+        {
+          "qid": "Q56683055",
+          "label": "Alfen",
+          "description": "Dutch manufacturer of charging stations",
+          "score": 0.2982675724455556,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q891723",
+            "http://www.wikidata.org/entity/Q4830453",
+            "http://www.wikidata.org/entity/Q6881511"
+          ]
+        },
+        {
+          "qid": "Q1838195",
+          "label": "Alfen",
+          "description": "Ortsteil von Borchen",
+          "score": 0.2893984325954159,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q253019"
+          ]
+        },
+        {
+          "qid": "Q3655720",
+          "label": "Alfeni",
+          "description": "gens Romana",
+          "score": 0.2847119846220674,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q2406095",
+          "label": "Alfenus calamistratus",
+          "description": "species of arachnid",
+          "score": 0.2718340021782908,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q19985311",
+          "label": "Alfenus 3 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23486327666832113,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q19985313",
+          "label": "Alfenus 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23442419905258322,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Fides",
+      "lemma": "Fides",
+      "ner_label": "PERSON",
+      "start": 534,
+      "end": 539,
+      "qid": "Q50313974",
+      "same_as": [],
+      "wikidata_label": "Fides",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "christian saint",
+      "score": 0.514230829583747,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q50313974",
+      "candidates": [
+        {
+          "qid": "Q50313974",
+          "label": "Fides",
+          "description": "christian saint",
+          "score": 0.514230829583747,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q605139",
+          "label": "Fides",
+          "description": "Roman goddess of trust",
+          "score": 0.4863907785287925,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q207174",
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q5410500",
+          "label": "fides",
+          "description": "basic attitude of trust, especially in the context of religious convictions",
+          "score": 0.4406667719284693,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3968640"
+          ]
+        },
+        {
+          "qid": "Q1577278",
+          "label": "fides",
+          "description": "faith in Christianity",
+          "score": 0.37758552552688696,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1147007"
+          ]
+        },
+        {
+          "qid": "Q101403734",
+          "label": "Foy",
+          "description": "wife of Bernard, Viscount of Narbonne",
+          "score": 0.36255269423127173,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q25999849",
+          "label": "Fides",
+          "description": "praenomen femininum (Вера)",
+          "score": 0.33595922717026305,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q131361011",
+          "label": "Fides",
+          "description": "engraving by Philip Galle after Pieter Bruegel (I) from the series 'The Seven Virtues'",
+          "score": 0.32463324069976807,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11060274"
+          ]
+        },
+        {
+          "qid": "Q206982",
+          "label": "37 Fides",
+          "description": "asteroides",
+          "score": 0.3195308516723114,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q387006",
+          "label": "Fidesz",
+          "description": "Hungarian political party",
+          "score": 0.3137630419878216,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7278"
+          ]
+        },
+        {
+          "qid": "Q130213525",
+          "label": "Fides",
+          "description": "drawing by Pieter Bruegel the Elder",
+          "score": 0.30367417452590806,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q93184"
+          ]
+        },
+        {
+          "qid": "Q21675932",
+          "label": "Fides",
+          "description": "painting by Erasmus (II) Quellinus",
+          "score": 0.29882147163152695,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q1301730",
+          "label": "FIDeS",
+          "description": "German early warning system",
+          "score": 0.2892205011631761,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5326904"
+          ]
+        },
+        {
+          "qid": "Q43382382",
+          "label": "Fides",
+          "description": "praenomen femininum",
+          "score": 0.2829384424856731,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q16115025",
+          "label": "Fides",
+          "description": "Croatian musical group",
+          "score": 0.2789876558950969,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q11859530",
+          "label": "Fides",
+          "description": "Finnish catholic magazine",
+          "score": 0.2780658577169691,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41298"
+          ]
+        },
+        {
+          "qid": "Q131282841",
+          "label": "Fides",
+          "description": "tapestry from the series 'Los Honores'",
+          "score": 0.248759907909802,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q184296"
+          ]
+        },
+        {
+          "qid": "Q28541632",
+          "label": "Fidès Devriès",
+          "description": "American opera singer",
+          "score": 0.151953352757153,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

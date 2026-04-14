@@ -1,0 +1,149 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_024.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Iuuentiorum",
+      "lemma": "Iuuentiorum",
+      "ner_label": "NORP",
+      "start": 19,
+      "end": 30,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Midae",
+      "lemma": "Midas",
+      "ner_label": "PERSON",
+      "start": 119,
+      "end": 124,
+      "qid": "Q308398",
+      "same_as": [],
+      "wikidata_label": "Midas",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "king with the power to turn whatever he touches to gold",
+      "score": 0.6041825234889984,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q308398",
+      "candidates": [
+        {
+          "qid": "Q308398",
+          "label": "Midas",
+          "description": "king with the power to turn whatever he touches to gold",
+          "score": 0.6041825234889984,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q20098682",
+          "label": "Midas",
+          "description": "mythological Greek character",
+          "score": 0.5051359933785727,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q37575889",
+          "label": "Midas",
+          "description": "nomen gentilicium",
+          "score": 0.3402716423074404,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q41155651",
+          "label": "Midas",
+          "description": "later homonym",
+          "score": 0.31373712867498393,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q101427479",
+          "label": "Midas",
+          "description": "given name",
+          "score": 0.3074602146617702,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444"
+          ]
+        },
+        {
+          "qid": "Q492687",
+          "label": "Midas",
+          "description": "2011 South Korean TV series",
+          "score": 0.2889700256165911,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5398426"
+          ]
+        },
+        {
+          "qid": "Q146531",
+          "label": "1981 Midas",
+          "description": "asteroides",
+          "score": 0.2867623738333827,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q217526",
+            "http://www.wikidata.org/entity/Q265392",
+            "http://www.wikidata.org/entity/Q59423687"
+          ]
+        },
+        {
+          "qid": "Q182617",
+          "label": "Il-78",
+          "description": "inflight refueling tanker model by Ilyushin",
+          "score": 0.1376776365306778,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15056995"
+          ]
+        },
+        {
+          "qid": "Q1160983",
+          "label": "Missile Defense Alarm System",
+          "description": "Satellite early warning system",
+          "score": 0.117238445310741,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5326904"
+          ]
+        },
+        {
+          "qid": "Q121984463",
+          "label": "Q121984463",
+          "description": "book edition published in 2016",
+          "score": 0.11710478911797206,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q17119392",
+          "label": "GOLPH3",
+          "description": "protein-coding gene in the species Homo sapiens",
+          "score": 0.08837098606093659,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q21202979",
+          "label": "Golgi phosphoprotein 3",
+          "description": "mammalian protein found in Homo sapiens",
+          "score": 0.08109658722662264,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8054"
+          ]
+        }
+      ]
+    }
+  ]
+}

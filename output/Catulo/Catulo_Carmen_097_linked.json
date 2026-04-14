@@ -1,0 +1,205 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_097.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Aemilio",
+      "lemma": "Aemilius",
+      "ner_label": "PERSON",
+      "start": 78,
+      "end": 85,
+      "qid": "Q4531640",
+      "same_as": [],
+      "wikidata_label": "Aemilius Sura",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Roman writer",
+      "score": 0.4559832470460888,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4531640",
+      "candidates": [
+        {
+          "qid": "Q4531640",
+          "label": "Aemilius Sura",
+          "description": "ancient Roman writer",
+          "score": 0.4559832470460888,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q504",
+          "label": "Aemilius Zola",
+          "description": "scriptor Francicus (1840–1902)",
+          "score": 0.383138647036893,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q32979107",
+          "label": "Aemilius",
+          "description": "Romanum nomen",
+          "score": 0.3738669405380885,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q25915587",
+          "label": "Aemilianus",
+          "description": "Romani cognomen et agnomen",
+          "score": 0.37260251458847166,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342",
+            "http://www.wikidata.org/entity/Q2596516"
+          ]
+        },
+        {
+          "qid": "Q4441",
+          "label": "Aemilia Dickinson",
+          "description": "American poet (1830-1886)",
+          "score": 0.36444177870497557,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1263",
+          "label": "Aemilia et Romania",
+          "description": "regio Italiae",
+          "score": 0.3567932998989568,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16110"
+          ]
+        },
+        {
+          "qid": "Q23773657",
+          "label": "Aemilius",
+          "description": "praenomen masculinum",
+          "score": 0.3539305847521984,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q4687725",
+          "label": "Aemilia",
+          "description": "genus of insects",
+          "score": 0.3391455510761831,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q80137",
+          "label": "Aemilia Brontë",
+          "description": "English novelist and poet (1818–1848)",
+          "score": 0.3362970027327538,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q152788",
+          "label": "Aemilius Nolde",
+          "description": "German artist (1867–1956)",
+          "score": 0.3253297262480765,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q193680",
+          "label": "Aemilius Verhaeren",
+          "description": "Belgian poet (1855-1916)",
+          "score": 0.3128788919271011,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18180952",
+          "label": "Aemilia",
+          "description": "praenomen femininum",
+          "score": 0.311391430393958,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q68483",
+          "label": "Aemilius Hübler",
+          "description": "German classical philologist and epigrapher (1834-1901)",
+          "score": 0.2934044931673878,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q203278",
+          "label": "Amiliavum",
+          "description": "commune Franciae",
+          "score": 0.29298234929933265,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q315765",
+          "label": "Aemilius Papinianus",
+          "description": "Roman jurist (142–212)",
+          "score": 0.27767192640689886,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q299165",
+          "label": "Aemilius Garrastazu Médici",
+          "description": "Brazilian politician (1905–1985), president of Brazil (1969–1974)",
+          "score": 0.2723111300927432,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q255037",
+          "label": "Aemilian Schoepfer",
+          "description": "Austrian politician (1858-1936)",
+          "score": 0.26089094476627583,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q57999",
+          "label": "Aemilius Iohannes Gulielmus Henning",
+          "description": "German biologist (1913–1976)",
+          "score": 0.24764345014658168,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3492603",
+          "label": "Aemilia Lepida",
+          "description": "wife of Drusus Caesar",
+          "score": 0.2342368710873189,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3656783",
+          "label": "Emilia Lanier",
+          "description": "English poet",
+          "score": 0.23223844788291242,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2117 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_045.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Septimius",
+      "lemma": "Septimius",
+      "ner_label": "PERSON",
+      "start": 6,
+      "end": 15,
+      "qid": "Q107401878",
+      "same_as": [],
+      "wikidata_label": "Septimia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "cousin of emperor Septimius Severus",
+      "score": 0.5354198767858394,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q107401878",
+      "candidates": [
+        {
+          "qid": "Q107401878",
+          "label": "Septimia",
+          "description": "cousin of emperor Septimius Severus",
+          "score": 0.5354198767858394,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q107401784",
+          "label": "Septimia Polla",
+          "description": "aunt of emperor Septimius Severus",
+          "score": 0.4740805336962576,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1442",
+          "label": "Septimius Seuerus",
+          "description": "Roman emperor from 193 to 211",
+          "score": 0.37125273220814187,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q887042",
+          "label": "Septimius",
+          "description": "usurper of the Roman Empire during 271 or 272",
+          "score": 0.37006648437844386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q32979408",
+          "label": "Septimius",
+          "description": "Romanum nomen",
+          "score": 0.3585961650477515,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q96478754",
+          "label": "Septimiu",
+          "description": "praenomen masculinum",
+          "score": 0.3267005514144118,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q53720",
+          "label": "Septimianum",
+          "description": "Italiae municipium",
+          "score": 0.319799358099699,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q111724889",
+          "label": "Septimia",
+          "description": "genus of plants, synonym of Crassula",
+          "score": 0.31799997529562785,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3479020",
+          "label": "Septimii",
+          "description": "gens Romana",
+          "score": 0.3175632599775308,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q12740653",
+          "label": "Septimiu Sever",
+          "description": "Romanian actor",
+          "score": 0.30999938684097234,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q348583",
+          "label": "Septimius Odaenathus",
+          "description": "King of Palmyra from 260 to 267",
+          "score": 0.3041302161986344,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q889264",
+          "label": "Septimius Antiochus",
+          "description": "late 3rd century Palmyrene rebel leader",
+          "score": 0.3004997721172514,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q781686",
+          "label": "Septimius Acindynus",
+          "description": "Roman politician, consul 340 AD",
+          "score": 0.2996707221061465,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11893055",
+          "label": "Septimi",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.2769109362198247,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        },
+        {
+          "qid": "Q736267",
+          "label": "Septimius Herodes",
+          "description": "co-king of Palmyra from 263 to 267",
+          "score": 0.25115660693655667,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1446",
+          "label": "Caracalla",
+          "description": "Roman emperor from 198 to 217",
+          "score": 0.21171416403518784,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Acme",
+      "lemma": "Acme",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 4,
+      "qid": "Q1510236",
+      "same_as": [],
+      "wikidata_label": "Acme",
+      "wikidata_type": [
+        "Q498162"
+      ],
+      "description": "census-designated place (CDP) in Whatcom County, Washington, United States",
+      "score": 0.46362473608232013,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1510236",
+      "candidates": [
+        {
+          "qid": "Q1510236",
+          "label": "Acme",
+          "description": "census-designated place (CDP) in Whatcom County, Washington, United States",
+          "score": 0.46362473608232013,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q498162"
+          ]
+        },
+        {
+          "qid": "Q2597964",
+          "label": "Acmella",
+          "description": "genus of flowering plants",
+          "score": 0.39004024152449746,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q341970",
+          "label": "acme",
+          "description": "text editor",
+          "score": 0.38646418233128155,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q341",
+            "http://www.wikidata.org/entity/Q131212"
+          ]
+        },
+        {
+          "qid": "Q341968",
+          "label": "Acme",
+          "description": "village in Alberta, Canada",
+          "score": 0.3779011600449973,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q41150130",
+          "label": "Acme",
+          "description": "genus of molluscs",
+          "score": 0.346788689494133,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15766484",
+          "label": "Acme",
+          "description": "academic journal",
+          "score": 0.3347633138298989,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q737498",
+            "http://www.wikidata.org/entity/Q773668",
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q2655304",
+          "label": "Acmena",
+          "description": "former genus of plants, synonym of Syzygium Gaertn.",
+          "score": 0.33398725684951336,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15753194",
+          "label": "ACME",
+          "description": "journal",
+          "score": 0.3330513536930084,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q737498",
+            "http://www.wikidata.org/entity/Q773668",
+            "http://www.wikidata.org/entity/Q5633421",
+            "http://www.wikidata.org/entity/Q124435065"
+          ]
+        },
+        {
+          "qid": "Q2097498",
+          "label": "Acmella oleracea",
+          "description": "species of plant",
+          "score": 0.3136870591342449,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q288523",
+          "label": "Acme Corporation",
+          "description": "fictional company",
+          "score": 0.31342554818181434,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5446565"
+          ]
+        },
+        {
+          "qid": "Q21769877",
+          "label": "Acmella",
+          "description": "genus of molluscs",
+          "score": 0.31214067996504474,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q7866966",
+          "label": "Acme",
+          "description": "1916 Design 1013 ship",
+          "score": 0.2928717020679923,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14970"
+          ]
+        },
+        {
+          "qid": "Q10939690",
+          "label": "Acmella ciliata",
+          "description": "species of plant",
+          "score": 0.26105237976869927,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q20311482",
+          "label": "Automated Certificate Management Environment",
+          "description": "protocol for automating interactions between certificate authorities and web servers",
+          "score": 0.19712179158540333,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Libya",
+      "lemma": "Libya",
+      "ner_label": "LOC",
+      "start": 178,
+      "end": 183,
+      "qid": "Q1016",
+      "same_as": [],
+      "wikidata_label": "Libya",
+      "wikidata_type": [
+        "Q6256",
+        "Q3624078",
+        "Q51576574"
+      ],
+      "description": "sovereign state in North Africa",
+      "score": 0.4702492843071619,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1016",
+      "candidates": [
+        {
+          "qid": "Q1016",
+          "label": "Libya",
+          "description": "sovereign state in North Africa",
+          "score": 0.4702492843071619,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6256",
+            "http://www.wikidata.org/entity/Q3624078",
+            "http://www.wikidata.org/entity/Q51576574"
+          ]
+        },
+        {
+          "qid": "Q1129914",
+          "label": "Libya",
+          "description": "goddess in Roman and Greek mythology",
+          "score": 0.35859281666351084,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q37533443",
+          "label": "Liby",
+          "description": "nomen gentilicium",
+          "score": 0.32720714211463925,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q25448",
+          "label": "Linguae Libycae",
+          "description": "branch of the Afroasiatic language family indigenous to North Africa",
+          "score": 0.3172031069704981,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25295"
+          ]
+        },
+        {
+          "qid": "Q10288406",
+          "label": "Liby",
+          "description": "",
+          "score": 0.31010915922396115,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4830453"
+          ]
+        },
+        {
+          "qid": "Q876551",
+          "label": "Libythea",
+          "description": "genus of insects",
+          "score": 0.3079694261111858,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q206116",
+          "label": "Libyssa",
+          "description": "district and town of Kocaeli Province, Turkey",
+          "score": 0.3035794965832523,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3957",
+            "http://www.wikidata.org/entity/Q15284",
+            "http://www.wikidata.org/entity/Q149621"
+          ]
+        },
+        {
+          "qid": "Q65656887",
+          "label": "Liby",
+          "description": "village in Saltvik, Åland Islands, Finland",
+          "score": 0.303338848054409,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532",
+            "http://www.wikidata.org/entity/Q18691318"
+          ]
+        },
+        {
+          "qid": "Q56503",
+          "label": "Libyan Arabic",
+          "description": "dialect of the language as spoken in the North African country",
+          "score": 0.3024695546067122,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q33384",
+            "http://www.wikidata.org/entity/Q33742",
+            "http://www.wikidata.org/entity/Q1288568"
+          ]
+        },
+        {
+          "qid": "Q738028",
+          "label": "Libycum mare",
+          "description": "sea, part of the Mediterranean Sea between Libya and Crete, Greece",
+          "score": 0.2864104598792479,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        },
+        {
+          "qid": "Q10561130",
+          "label": "Libyastus",
+          "description": "genus of insects",
+          "score": 0.28589227924873306,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2449237",
+          "label": "Libytheana",
+          "description": "genus of insects",
+          "score": 0.27219553311665856,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q876561",
+          "label": "Libytheinae",
+          "description": "subfamily of insects",
+          "score": 0.26277058942751447,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q2992848",
+          "label": "Libythea celtis",
+          "description": "species of insect",
+          "score": 0.250812178913391,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15766029",
+          "label": "Libyan Studies",
+          "description": "academic journal",
+          "score": 0.22479828222564158,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q2379519",
+          "label": "Libya–Niger border",
+          "description": "international border",
+          "score": 0.17089512552943312,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q133346",
+            "http://www.wikidata.org/entity/Q12413618",
+            "http://www.wikidata.org/entity/Q15104814"
+          ]
+        },
+        {
+          "qid": "Q203824",
+          "label": "Bellum Italo-Turcicum",
+          "description": "1911–12 war between the Ottoman Empire and the Kingdom of Italy",
+          "score": 0.1691427110267547,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q198"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "India",
+      "lemma": "India",
+      "ner_label": "LOC",
+      "start": 184,
+      "end": 189,
+      "qid": "Q668",
+      "same_as": [
+        "Q3179625"
+      ],
+      "wikidata_label": "India",
+      "wikidata_type": [
+        "Q6256",
+        "Q7270",
+        "Q512187",
+        "Q1520223",
+        "Q3624078",
+        "Q5255892"
+      ],
+      "description": "country in South Asia",
+      "score": 0.5000801558295886,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q668",
+      "candidates": [
+        {
+          "qid": "Q668",
+          "label": "India",
+          "description": "country in South Asia",
+          "score": 0.5000801558295886,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6256",
+            "http://www.wikidata.org/entity/Q7270",
+            "http://www.wikidata.org/entity/Q512187",
+            "http://www.wikidata.org/entity/Q1520223",
+            "http://www.wikidata.org/entity/Q3624078",
+            "http://www.wikidata.org/entity/Q5255892"
+          ]
+        },
+        {
+          "qid": "Q129286",
+          "label": "India Britannica",
+          "description": "British colonial rule on the Indian subcontinent (1858–1947)",
+          "score": 0.48343473754048394,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q133156",
+            "http://www.wikidata.org/entity/Q1351282",
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
+        },
+        {
+          "qid": "Q188161",
+          "label": "India orientalis Batava",
+          "description": "Dutch colony in Southeast Asia and Oceania (1800–1949)",
+          "score": 0.477803335345891,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
+        },
+        {
+          "qid": "Q1415",
+          "label": "Indiana",
+          "description": "state of the United States of America",
+          "score": 0.35405675305677603,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q35657"
+          ]
+        },
+        {
+          "qid": "Q10450",
+          "label": "Indus",
+          "description": "constellation in the southern celestial hemisphere",
+          "score": 0.31655792600286803,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8928"
+          ]
+        },
+        {
+          "qid": "Q68729686",
+          "label": "Indi",
+          "description": "nomen gentilicium",
+          "score": 0.3136977299447324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q3519720",
+          "label": "India Post",
+          "description": "government-operated postal system in India",
+          "score": 0.30191121962669015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q327333",
+            "http://www.wikidata.org/entity/Q1529128",
+            "http://www.wikidata.org/entity/Q4830453"
+          ]
+        },
+        {
+          "qid": "Q1094",
+          "label": "indium",
+          "description": "elementum chemicum cum numerus atomicus 49",
+          "score": 0.28999316390507385,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11344",
+            "http://www.wikidata.org/entity/Q1929547"
+          ]
+        },
+        {
+          "qid": "Q1079140",
+          "label": "Indianensis Universitas",
+          "description": "public research university located in Bloomington, Indiana, U.S. (flagship campus of the Indiana University system)",
+          "score": 0.27657457451368817,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23002039",
+            "http://www.wikidata.org/entity/Q62078547"
+          ]
+        },
+        {
+          "qid": "Q6346",
+          "label": "Indianapolis",
+          "description": "caput Indianae (CFA)",
+          "score": 0.27097021117872677,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q62049",
+            "http://www.wikidata.org/entity/Q1074523",
+            "http://www.wikidata.org/entity/Q1093829",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q3301053"
+          ]
+        },
+        {
+          "qid": "Q819425",
+          "label": "Indian Railways",
+          "description": "state-owned enterprise operating India's national railway system",
+          "score": 0.2544223548558257,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q249556",
+            "http://www.wikidata.org/entity/Q2324835"
+          ]
+        },
+        {
+          "qid": "Q682111",
+          "label": "indicativus",
+          "description": "grammatical mood, used principally to indicate that something is a statement of fact",
+          "score": 0.24126239843309977,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q184932"
+          ]
+        },
+        {
+          "qid": "Q310648",
+          "label": "Indigofera",
+          "description": "genus of plants",
+          "score": 0.24078232405768235,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q6608367",
+          "label": "Indianensis Universitas",
+          "description": "university system, Indiana, United States",
+          "score": 0.2364948265112403,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3914",
+            "http://www.wikidata.org/entity/Q1075106",
+            "http://www.wikidata.org/entity/Q2385804"
+          ]
+        },
+        {
+          "qid": "Q5",
+          "label": "homo",
+          "description": "any single member of Homo sapiens, unique extant species of the genus Homo",
+          "score": 0.21589824401911922,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55983715"
+          ]
+        },
+        {
+          "qid": "Q6828",
+          "label": "UTC+5:30",
+          "description": "identifier for a time offset from UTC of +5:30",
+          "score": 0.1473174507244108,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17272482"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Amor",
+      "lemma": "amor",
+      "ner_label": "PERSON",
+      "start": 242,
+      "end": 246,
+      "qid": "Q5011",
+      "same_as": [
+        "Q121973"
+      ],
+      "wikidata_label": "Amor",
+      "wikidata_type": [
+        "Q1470705",
+        "Q2239243",
+        "Q11688446"
+      ],
+      "description": "Roman deity, counterpart of Eros",
+      "score": 0.5004093574179757,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5011",
+      "candidates": [
+        {
+          "qid": "Q5011",
+          "label": "Amor",
+          "description": "Roman deity, counterpart of Eros",
+          "score": 0.5004093574179757,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1470705",
+            "http://www.wikidata.org/entity/Q2239243",
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q316",
+          "label": "amor",
+          "description": "motus animi",
+          "score": 0.423558560013771,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1053916",
+            "http://www.wikidata.org/entity/Q16748888"
+          ]
+        },
+        {
+          "qid": "Q20519061",
+          "label": "Amor",
+          "description": "nomen gentilicium",
+          "score": 0.3540393459540542,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q62826429",
+          "label": "Amor",
+          "description": "praenomen masculinum",
+          "score": 0.3382657382757433,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590",
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q12471831",
+          "label": "Amor",
+          "description": "village in Asmat Regency, South Papua, Indonesia",
+          "score": 0.320901122961634,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12488913",
+            "http://www.wikidata.org/entity/Q26211545"
+          ]
+        },
+        {
+          "qid": "Q17998074",
+          "label": "Amor",
+          "description": "village in Bener Meriah Regency, Aceh, Indonesia",
+          "score": 0.3188276237858239,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4285979"
+          ]
+        },
+        {
+          "qid": "Q474000",
+          "label": "Amor",
+          "description": "civil parish in Leiria",
+          "score": 0.31480953062093386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1131296"
+          ]
+        },
+        {
+          "qid": "Q10408441",
+          "label": "Amor",
+          "description": "2001 studio album by Flamingokvintetten",
+          "score": 0.2916902113826045,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
+          ]
+        },
+        {
+          "qid": "Q142147",
+          "label": "Amou",
+          "description": "commune in Landes, France",
+          "score": 0.27562467117783845,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1048303",
+          "label": "Amor asteroid",
+          "description": "asteroid that has an orbital semi-major axis greater than 1 AU (a > 1.0 AU) and a perihelion greater than Earth's aphelion distance (q > 1.017 AU), but is also a near-Earth object (q < 1.3 AU)",
+          "score": 0.24211489029610403,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2332332"
+          ]
+        },
+        {
+          "qid": "Q137114",
+          "label": "1221 Amor",
+          "description": "asteroides",
+          "score": 0.22802397767197408,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863",
+            "http://www.wikidata.org/entity/Q265392"
+          ]
+        },
+        {
+          "qid": "Q474051",
+          "label": "Amorbach",
+          "description": "urban municipality of Germany",
+          "score": 0.21114268956645843,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q42744322"
+          ]
+        },
+        {
+          "qid": "Q23501",
+          "label": "Solanum lycopersicum",
+          "description": "species geni Solani",
+          "score": 0.1948182026465093,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521",
+            "http://www.wikidata.org/entity/Q31839438"
+          ]
+        },
+        {
+          "qid": "Q132651",
+          "label": "Amorphophallus",
+          "description": "genus of plants",
+          "score": 0.18071241603102736,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q474080",
+          "label": "Amorebieta-Echano",
+          "description": "municipality of Spain",
+          "score": 0.1616186870613955,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2074737"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Acme",
+      "lemma": "Acme",
+      "ner_label": "PERSON",
+      "start": 61,
+      "end": 65,
+      "qid": "Q1510236",
+      "same_as": [],
+      "wikidata_label": "Acme",
+      "wikidata_type": [
+        "Q498162"
+      ],
+      "description": "census-designated place (CDP) in Whatcom County, Washington, United States",
+      "score": 0.4289962777612256,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1510236",
+      "candidates": [
+        {
+          "qid": "Q1510236",
+          "label": "Acme",
+          "description": "census-designated place (CDP) in Whatcom County, Washington, United States",
+          "score": 0.4289962777612256,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q498162"
+          ]
+        },
+        {
+          "qid": "Q341968",
+          "label": "Acme",
+          "description": "village in Alberta, Canada",
+          "score": 0.3788270720079834,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q2597964",
+          "label": "Acmella",
+          "description": "genus of flowering plants",
+          "score": 0.36864312027386803,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q341970",
+          "label": "acme",
+          "description": "text editor",
+          "score": 0.3683064856073436,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q341",
+            "http://www.wikidata.org/entity/Q131212"
+          ]
+        },
+        {
+          "qid": "Q41150130",
+          "label": "Acme",
+          "description": "genus of molluscs",
+          "score": 0.32640009224414823,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15753194",
+          "label": "ACME",
+          "description": "journal",
+          "score": 0.30893246084451675,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q737498",
+            "http://www.wikidata.org/entity/Q773668",
+            "http://www.wikidata.org/entity/Q5633421",
+            "http://www.wikidata.org/entity/Q124435065"
+          ]
+        },
+        {
+          "qid": "Q15766484",
+          "label": "Acme",
+          "description": "academic journal",
+          "score": 0.3079552046954632,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q737498",
+            "http://www.wikidata.org/entity/Q773668",
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q2655304",
+          "label": "Acmena",
+          "description": "former genus of plants, synonym of Syzygium Gaertn.",
+          "score": 0.3024756326920846,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2097498",
+          "label": "Acmella oleracea",
+          "description": "species of plant",
+          "score": 0.2926471880078316,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q7866966",
+          "label": "Acme",
+          "description": "1916 Design 1013 ship",
+          "score": 0.2875950056840392,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14970"
+          ]
+        },
+        {
+          "qid": "Q21769877",
+          "label": "Acmella",
+          "description": "genus of molluscs",
+          "score": 0.28756740749838516,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q288523",
+          "label": "Acme Corporation",
+          "description": "fictional company",
+          "score": 0.28140101860551275,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5446565"
+          ]
+        },
+        {
+          "qid": "Q10939690",
+          "label": "Acmella ciliata",
+          "description": "species of plant",
+          "score": 0.24561809079012267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q20311482",
+          "label": "Automated Certificate Management Environment",
+          "description": "protocol for automating interactions between certificate authorities and web servers",
+          "score": 0.1830179185113486,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Septimille",
+      "lemma": "Septimillus",
+      "ner_label": "PERSON",
+      "start": 413,
+      "end": 423,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Amor",
+      "lemma": "amor",
+      "ner_label": "PERSON",
+      "start": 537,
+      "end": 541,
+      "qid": "Q5011",
+      "same_as": [
+        "Q121973"
+      ],
+      "wikidata_label": "Amor",
+      "wikidata_type": [
+        "Q1470705",
+        "Q2239243",
+        "Q11688446"
+      ],
+      "description": "Roman deity, counterpart of Eros",
+      "score": 0.5660800734354604,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5011",
+      "candidates": [
+        {
+          "qid": "Q5011",
+          "label": "Amor",
+          "description": "Roman deity, counterpart of Eros",
+          "score": 0.5660800734354604,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1470705",
+            "http://www.wikidata.org/entity/Q2239243",
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q316",
+          "label": "amor",
+          "description": "motus animi",
+          "score": 0.4817532420158386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1053916",
+            "http://www.wikidata.org/entity/Q16748888"
+          ]
+        },
+        {
+          "qid": "Q20519061",
+          "label": "Amor",
+          "description": "nomen gentilicium",
+          "score": 0.3941824394208129,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q62826429",
+          "label": "Amor",
+          "description": "praenomen masculinum",
+          "score": 0.37030145266363695,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590",
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q12471831",
+          "label": "Amor",
+          "description": "village in Asmat Regency, South Papua, Indonesia",
+          "score": 0.35086803612529593,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12488913",
+            "http://www.wikidata.org/entity/Q26211545"
+          ]
+        },
+        {
+          "qid": "Q17998074",
+          "label": "Amor",
+          "description": "village in Bener Meriah Regency, Aceh, Indonesia",
+          "score": 0.34702097988256847,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4285979"
+          ]
+        },
+        {
+          "qid": "Q474000",
+          "label": "Amor",
+          "description": "civil parish in Leiria",
+          "score": 0.33952726686513546,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1131296"
+          ]
+        },
+        {
+          "qid": "Q10408441",
+          "label": "Amor",
+          "description": "2001 studio album by Flamingokvintetten",
+          "score": 0.3120621789366968,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
+          ]
+        },
+        {
+          "qid": "Q1048303",
+          "label": "Amor asteroid",
+          "description": "asteroid that has an orbital semi-major axis greater than 1 AU (a > 1.0 AU) and a perihelion greater than Earth's aphelion distance (q > 1.017 AU), but is also a near-Earth object (q < 1.3 AU)",
+          "score": 0.27485077523076784,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2332332"
+          ]
+        },
+        {
+          "qid": "Q142147",
+          "label": "Amou",
+          "description": "commune in Landes, France",
+          "score": 0.2664781909155589,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q474051",
+          "label": "Amorbach",
+          "description": "urban municipality of Germany",
+          "score": 0.24791007546647903,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q42744322"
+          ]
+        },
+        {
+          "qid": "Q23501",
+          "label": "Solanum lycopersicum",
+          "description": "species geni Solani",
+          "score": 0.2286875220556413,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521",
+            "http://www.wikidata.org/entity/Q31839438"
+          ]
+        },
+        {
+          "qid": "Q137114",
+          "label": "1221 Amor",
+          "description": "asteroides",
+          "score": 0.22159626493346013,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863",
+            "http://www.wikidata.org/entity/Q265392"
+          ]
+        },
+        {
+          "qid": "Q132651",
+          "label": "Amorphophallus",
+          "description": "genus of plants",
+          "score": 0.21760829315390637,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q474080",
+          "label": "Amorebieta-Echano",
+          "description": "municipality of Spain",
+          "score": 0.1925697965899371,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2074737"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Septimius",
+      "lemma": "Septimius",
+      "ner_label": "PERSON",
+      "start": 657,
+      "end": 666,
+      "qid": "Q107401878",
+      "same_as": [],
+      "wikidata_label": "Septimia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "cousin of emperor Septimius Severus",
+      "score": 0.534304265590275,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q107401878",
+      "candidates": [
+        {
+          "qid": "Q107401878",
+          "label": "Septimia",
+          "description": "cousin of emperor Septimius Severus",
+          "score": 0.534304265590275,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q107401784",
+          "label": "Septimia Polla",
+          "description": "aunt of emperor Septimius Severus",
+          "score": 0.4700379350911016,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1442",
+          "label": "Septimius Seuerus",
+          "description": "Roman emperor from 193 to 211",
+          "score": 0.3608142653910013,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q887042",
+          "label": "Septimius",
+          "description": "usurper of the Roman Empire during 271 or 272",
+          "score": 0.34719151960478895,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q96478754",
+          "label": "Septimiu",
+          "description": "praenomen masculinum",
+          "score": 0.34299495776883915,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q32979408",
+          "label": "Septimius",
+          "description": "Romanum nomen",
+          "score": 0.32482968153225056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q3479020",
+          "label": "Septimii",
+          "description": "gens Romana",
+          "score": 0.3037602502886766,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q12740653",
+          "label": "Septimiu Sever",
+          "description": "Romanian actor",
+          "score": 0.2996385632692904,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q53720",
+          "label": "Septimianum",
+          "description": "Italiae municipium",
+          "score": 0.299111198335886,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q11893055",
+          "label": "Septimi",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.28686760453714266,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        },
+        {
+          "qid": "Q889264",
+          "label": "Septimius Antiochus",
+          "description": "late 3rd century Palmyrene rebel leader",
+          "score": 0.282171446666831,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q111724889",
+          "label": "Septimia",
+          "description": "genus of plants, synonym of Crassula",
+          "score": 0.2819103031474001,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q348583",
+          "label": "Septimius Odaenathus",
+          "description": "King of Palmyra from 260 to 267",
+          "score": 0.27642523671932145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q781686",
+          "label": "Septimius Acindynus",
+          "description": "Roman politician, consul 340 AD",
+          "score": 0.26587342671458686,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q736267",
+          "label": "Septimius Herodes",
+          "description": "co-king of Palmyra from 263 to 267",
+          "score": 0.21940811354826145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1446",
+          "label": "Caracalla",
+          "description": "Roman emperor from 198 to 217",
+          "score": 0.17146333796696533,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Acmen",
+      "lemma": "Acme",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 5,
+      "qid": "Q1510236",
+      "same_as": [],
+      "wikidata_label": "Acme",
+      "wikidata_type": [
+        "Q498162"
+      ],
+      "description": "census-designated place (CDP) in Whatcom County, Washington, United States",
+      "score": 0.4595982575533437,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1510236",
+      "candidates": [
+        {
+          "qid": "Q1510236",
+          "label": "Acme",
+          "description": "census-designated place (CDP) in Whatcom County, Washington, United States",
+          "score": 0.4595982575533437,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q498162"
+          ]
+        },
+        {
+          "qid": "Q2597964",
+          "label": "Acmella",
+          "description": "genus of flowering plants",
+          "score": 0.38496713821581974,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q341970",
+          "label": "acme",
+          "description": "text editor",
+          "score": 0.38223987747641164,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q341",
+            "http://www.wikidata.org/entity/Q131212"
+          ]
+        },
+        {
+          "qid": "Q341968",
+          "label": "Acme",
+          "description": "village in Alberta, Canada",
+          "score": 0.37287867002043074,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q2655304",
+          "label": "Acmena",
+          "description": "former genus of plants, synonym of Syzygium Gaertn.",
+          "score": 0.3548888958233563,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q41150130",
+          "label": "Acme",
+          "description": "genus of molluscs",
+          "score": 0.3397043585777283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15753194",
+          "label": "ACME",
+          "description": "journal",
+          "score": 0.3290838569402694,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q737498",
+            "http://www.wikidata.org/entity/Q773668",
+            "http://www.wikidata.org/entity/Q5633421",
+            "http://www.wikidata.org/entity/Q124435065"
+          ]
+        },
+        {
+          "qid": "Q15766484",
+          "label": "Acme",
+          "description": "academic journal",
+          "score": 0.32781125605106354,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q737498",
+            "http://www.wikidata.org/entity/Q773668",
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q288523",
+          "label": "Acme Corporation",
+          "description": "fictional company",
+          "score": 0.3148231541033552,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5446565"
+          ]
+        },
+        {
+          "qid": "Q21769877",
+          "label": "Acmella",
+          "description": "genus of molluscs",
+          "score": 0.3067736870146053,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2097498",
+          "label": "Acmella oleracea",
+          "description": "species of plant",
+          "score": 0.30668210819363595,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q7866966",
+          "label": "Acme",
+          "description": "1916 Design 1013 ship",
+          "score": 0.28992241879596425,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14970"
+          ]
+        },
+        {
+          "qid": "Q10939690",
+          "label": "Acmella ciliata",
+          "description": "species of plant",
+          "score": 0.25432843045553555,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q20311482",
+          "label": "Automated Certificate Management Environment",
+          "description": "protocol for automating interactions between certificate authorities and web servers",
+          "score": 0.20289590109188876,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Britannias",
+      "lemma": "britannia",
+      "ner_label": "LOC",
+      "start": 701,
+      "end": 711,
+      "qid": "Q185103",
+      "same_as": [],
+      "wikidata_label": "Britannia",
+      "wikidata_type": [
+        "Q182547"
+      ],
+      "description": "Britain under Roman rule (43 AD - c.410 AD)",
+      "score": 0.5643387590551744,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q185103",
+      "candidates": [
+        {
+          "qid": "Q185103",
+          "label": "Britannia",
+          "description": "Britain under Roman rule (43 AD - c.410 AD)",
+          "score": 0.5643387590551744,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q161885",
+          "label": "Britannia",
+          "description": "regnum 1707-1801",
+          "score": 0.5368815159659766,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
+        },
+        {
+          "qid": "Q174193",
+          "label": "Britanniarum Regnum",
+          "description": "historical sovereign state (1801–1922)",
+          "score": 0.4827374244465181,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
+        },
+        {
+          "qid": "Q327",
+          "label": "Britannia Minor",
+          "description": "regio Franciae",
+          "score": 0.45397836483804305,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1620908",
+            "http://www.wikidata.org/entity/Q3024240",
+            "http://www.wikidata.org/entity/Q3502482"
+          ]
+        },
+        {
+          "qid": "Q849967",
+          "label": "Britanni",
+          "description": "ancient Celtic people who lived in Great Britain from the Iron Age through the Roman and Sub-Roman periods",
+          "score": 0.3782428320470047,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4204501"
+          ]
+        },
+        {
+          "qid": "Q145",
+          "label": "Britanniarum Regnum",
+          "description": "civitas Europae",
+          "score": 0.3590464008705957,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6256",
+            "http://www.wikidata.org/entity/Q112099",
+            "http://www.wikidata.org/entity/Q3624078",
+            "http://www.wikidata.org/entity/Q20181813"
+          ]
+        },
+        {
+          "qid": "Q23666",
+          "label": "Britannia Maior",
+          "description": "island in the North Atlantic Ocean off the northwest coast of continental Europe",
+          "score": 0.3395203444497036,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q34640",
+          "label": "Oceanus Britannicus",
+          "description": "arm of the Atlantic Ocean that separates southern England from northern France",
+          "score": 0.329590926804332,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q165",
+            "http://www.wikidata.org/entity/Q37901"
+          ]
+        },
+        {
+          "qid": "Q38272",
+          "label": "Insulae Britannicae",
+          "description": "group of islands in northwest Europe",
+          "score": 0.32192681385970046,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q33837",
+            "http://www.wikidata.org/entity/Q1402592"
+          ]
+        },
+        {
+          "qid": "Q918039",
+          "label": "Britannia",
+          "description": "academic journal",
+          "score": 0.29316150057285184,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21834496"
+          ]
+        },
+        {
+          "qid": "Q455",
+          "label": "Encyclopaedia Britannica",
+          "description": "general knowledge English-language encyclopaedia, first published in Scotland in 1768",
+          "score": 0.2894985371210883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q47461344"
+          ]
+        },
+        {
+          "qid": "Q22890",
+          "label": "Hibernia",
+          "description": "island in the North Atlantic Ocean",
+          "score": 0.2825179100315281,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23442",
+            "http://www.wikidata.org/entity/Q3502482"
+          ]
+        },
+        {
+          "qid": "Q25305",
+          "label": "Virgineae insulae Britannicae",
+          "description": "British overseas territory in the Caribbean",
+          "score": 0.2734241097677352,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q46395"
+          ]
+        },
+        {
+          "qid": "Q12130",
+          "label": "Britannia Minor",
+          "description": "regio Franciae",
+          "score": 0.2534642260205623,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q36784"
+          ]
+        },
+        {
+          "qid": "Q1795492",
+          "label": "Britannia Royal Naval College",
+          "description": "initial officer training establishment of the British Royal Navy",
+          "score": 0.2388093230927076,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1898357"
+          ]
+        },
+        {
+          "qid": "Q34619890",
+          "label": "Britannicus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2378624218937055,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q4969322",
+          "label": "Britannica.com Inc.",
+          "description": "business",
+          "score": 0.20816295083900868,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4830453"
+          ]
+        },
+        {
+          "qid": "Q5375741",
+          "label": "Encyclopædia Britannica Online",
+          "description": "online edition of the Encyclopædia Britannica",
+          "score": 0.19851231969655775,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q615699"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Septimio",
+      "lemma": "Septimius",
+      "ner_label": "PERSON",
+      "start": 723,
+      "end": 731,
+      "qid": "Q107401878",
+      "same_as": [],
+      "wikidata_label": "Septimia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "cousin of emperor Septimius Severus",
+      "score": 0.5668271332979202,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q107401878",
+      "candidates": [
+        {
+          "qid": "Q107401878",
+          "label": "Septimia",
+          "description": "cousin of emperor Septimius Severus",
+          "score": 0.5668271332979202,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q107401784",
+          "label": "Septimia Polla",
+          "description": "aunt of emperor Septimius Severus",
+          "score": 0.5029699252410369,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1442",
+          "label": "Septimius Seuerus",
+          "description": "Roman emperor from 193 to 211",
+          "score": 0.4046196001080366,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q887042",
+          "label": "Septimius",
+          "description": "usurper of the Roman Empire during 271 or 272",
+          "score": 0.37610310422049625,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q32979408",
+          "label": "Septimius",
+          "description": "Romanum nomen",
+          "score": 0.34005153285132517,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q96478754",
+          "label": "Septimiu",
+          "description": "praenomen masculinum",
+          "score": 0.33723410924665287,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q3479020",
+          "label": "Septimii",
+          "description": "gens Romana",
+          "score": 0.3310796459184753,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q12740653",
+          "label": "Septimiu Sever",
+          "description": "Romanian actor",
+          "score": 0.3249026520787805,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q53720",
+          "label": "Septimianum",
+          "description": "Italiae municipium",
+          "score": 0.3171917279064655,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q111724889",
+          "label": "Septimia",
+          "description": "genus of plants, synonym of Crassula",
+          "score": 0.3103362709283829,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11893055",
+          "label": "Septimi",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.30387956602705846,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        },
+        {
+          "qid": "Q348583",
+          "label": "Septimius Odaenathus",
+          "description": "King of Palmyra from 260 to 267",
+          "score": 0.29216657157487796,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q889264",
+          "label": "Septimius Antiochus",
+          "description": "late 3rd century Palmyrene rebel leader",
+          "score": 0.2862942835546675,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q781686",
+          "label": "Septimius Acindynus",
+          "description": "Roman politician, consul 340 AD",
+          "score": 0.27000768981282675,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q736267",
+          "label": "Septimius Herodes",
+          "description": "co-king of Palmyra from 263 to 267",
+          "score": 0.25442499932060886,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1446",
+          "label": "Caracalla",
+          "description": "Roman emperor from 198 to 217",
+          "score": 0.1953200331495868,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Acme",
+      "lemma": "Acme",
+      "ner_label": "PERSON",
+      "start": 300,
+      "end": 304,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q1510236",
+          "label": "Acme",
+          "description": "census-designated place (CDP) in Whatcom County, Washington, United States",
+          "score": 0.3793568366882848,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q498162"
+          ]
+        },
+        {
+          "qid": "Q341968",
+          "label": "Acme",
+          "description": "village in Alberta, Canada",
+          "score": 0.3641932480767661,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q341970",
+          "label": "acme",
+          "description": "text editor",
+          "score": 0.34849278633208836,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q341",
+            "http://www.wikidata.org/entity/Q131212"
+          ]
+        },
+        {
+          "qid": "Q2597964",
+          "label": "Acmella",
+          "description": "genus of flowering plants",
+          "score": 0.32267034609607836,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q41150130",
+          "label": "Acme",
+          "description": "genus of molluscs",
+          "score": 0.31267834007740025,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15766484",
+          "label": "Acme",
+          "description": "academic journal",
+          "score": 0.2752892851829529,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q737498",
+            "http://www.wikidata.org/entity/Q773668",
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q2655304",
+          "label": "Acmena",
+          "description": "former genus of plants, synonym of Syzygium Gaertn.",
+          "score": 0.2734174653537133,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q21769877",
+          "label": "Acmella",
+          "description": "genus of molluscs",
+          "score": 0.26524657369616195,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2097498",
+          "label": "Acmella oleracea",
+          "description": "species of plant",
+          "score": 0.2632155767083168,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15753194",
+          "label": "ACME",
+          "description": "journal",
+          "score": 0.26038544327020646,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q737498",
+            "http://www.wikidata.org/entity/Q773668",
+            "http://www.wikidata.org/entity/Q5633421",
+            "http://www.wikidata.org/entity/Q124435065"
+          ]
+        },
+        {
+          "qid": "Q7866966",
+          "label": "Acme",
+          "description": "1916 Design 1013 ship",
+          "score": 0.2516304719974013,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14970"
+          ]
+        },
+        {
+          "qid": "Q10939690",
+          "label": "Acmella ciliata",
+          "description": "species of plant",
+          "score": 0.2279405765350758,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q288523",
+          "label": "Acme Corporation",
+          "description": "fictional company",
+          "score": 0.22671710009960566,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5446565"
+          ]
+        },
+        {
+          "qid": "Q20311482",
+          "label": "Automated Certificate Management Environment",
+          "description": "protocol for automating interactions between certificate authorities and web servers",
+          "score": 0.19534289021702372,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Uenerem",
+      "lemma": "Uenus",
+      "ner_label": "PERSON",
+      "start": 846,
+      "end": 853,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q835545",
+          "label": "Union for Europe of the Nations",
+          "description": "former Eurosceptic political group of the European Parliament (1999-2009)",
+          "score": 0.3200126697619756,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q779079"
+          ]
+        },
+        {
+          "qid": "Q20727194",
+          "label": "Ueno",
+          "description": "nomen gentilicium",
+          "score": 0.26323675869992286,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1953309",
+          "label": "Uenoidae",
+          "description": "family of insects",
+          "score": 0.26057968094944955,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14850062",
+          "label": "Uenobrium",
+          "description": "genus of insects",
+          "score": 0.2591228101741184,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q26446483",
+          "label": "Ueno",
+          "description": "nomen gentilicium (植野, うえの)",
+          "score": 0.2574550161759059,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q7877466",
+          "label": "Uenotrechus",
+          "description": "genus of insects",
+          "score": 0.24767207137563013,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q86677723",
+          "label": "Uen",
+          "description": "river in Novosibirsk Oblast, Russia, upper tributary of Ob",
+          "score": 0.2414399110909664,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q60322632",
+          "label": "Uenoites",
+          "description": "genus of insects",
+          "score": 0.2406838854084482,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q36217644",
+          "label": "Uen",
+          "description": "river in Novosibirsk Oblast, Russia, lower tributary of Ob",
+          "score": 0.23751343872511024,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q10708481",
+          "label": "Uenoa",
+          "description": "genus of insects",
+          "score": 0.22852252370931886,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4130148",
+          "label": "Weng",
+          "description": "Seres cognomen (翁)",
+          "score": 0.22500550229892588,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352",
+            "http://www.wikidata.org/entity/Q1093580"
+          ]
+        },
+        {
+          "qid": "Q18922917",
+          "label": "Shun´ichi Ueno",
+          "description": "entomologus",
+          "score": 0.18503285496001032,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106871296",
+          "label": "Rong",
+          "description": "Seres praenomen (榮 / 荣)",
+          "score": 0.1255247124781211,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444",
+            "http://www.wikidata.org/entity/Q22809413"
+          ]
+        }
+      ]
+    }
+  ]
+}

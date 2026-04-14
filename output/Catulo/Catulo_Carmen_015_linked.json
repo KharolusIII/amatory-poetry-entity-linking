@@ -1,0 +1,280 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_015.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Aureli",
+      "lemma": "Aurelius",
+      "ner_label": "PERSON",
+      "start": 33,
+      "end": 39,
+      "qid": "Q113578770",
+      "same_as": [],
+      "wikidata_label": "Aurelien Demilly",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "French particle physicist",
+      "score": 0.45977453196590595,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q113578770",
+      "candidates": [
+        {
+          "qid": "Q113578770",
+          "label": "Aurelien Demilly",
+          "description": "French particle physicist",
+          "score": 0.45977453196590595,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q116035874",
+          "label": "Aurelio F. Grillo",
+          "description": "Italian physicist",
+          "score": 0.43139213475844135,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q6548",
+          "label": "Aurelianum",
+          "description": "large city and commune in Loiret, Centre-Val de Loire, France",
+          "score": 0.42087292804982934,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170",
+            "http://www.wikidata.org/entity/Q1549591"
+          ]
+        },
+        {
+          "qid": "Q37559011",
+          "label": "Aureli",
+          "description": "nomen gentilicium",
+          "score": 0.40819165692064496,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q174234",
+          "label": "Aureliacum",
+          "description": "commune in Cantal, France",
+          "score": 0.3953686738146676,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q46780",
+          "label": "Aurelianus",
+          "description": "imperator Romanus",
+          "score": 0.3795249772734112,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11686996",
+          "label": "Aureli",
+          "description": "praenomen masculinum",
+          "score": 0.37916679268413117,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q8018",
+          "label": "Augustinus",
+          "description": "Christian theologian, philosopher, and saint (354–430)",
+          "score": 0.3722643305857976,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q32978882",
+          "label": "Aurelius",
+          "description": "Romanum nomen",
+          "score": 0.36972478074497644,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q2484382",
+          "label": "Aurelio",
+          "description": "praenomen masculinum",
+          "score": 0.3619854375862668,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q236058",
+          "label": "Aureliacum",
+          "description": "commune Francicum praefecturae Valle Matronae",
+          "score": 0.3407884396579531,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q21034949",
+          "label": "Aurelia",
+          "description": "praenomen femininum",
+          "score": 0.3397355052640295,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q775244",
+          "label": "Aurélie",
+          "description": "praenomen femininum",
+          "score": 0.32281809979320586,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q15635195",
+          "label": "Aurélien",
+          "description": "praenomen masculinum",
+          "score": 0.30686093326598884,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444",
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q26864",
+          "label": "Aurelia aurita",
+          "description": "species of cnidarian",
+          "score": 0.30249211982524754,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ueniam",
+      "lemma": "uenia",
+      "ner_label": "PERSON",
+      "start": 43,
+      "end": 49,
+      "qid": "Q2680826",
+      "same_as": [],
+      "wikidata_label": "Uênia Fernandes de Souza",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "professional racing cyclist from Brazil",
+      "score": 0.45840501130141054,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2680826",
+      "candidates": [
+        {
+          "qid": "Q2680826",
+          "label": "Uênia Fernandes de Souza",
+          "description": "professional racing cyclist from Brazil",
+          "score": 0.45840501130141054,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q64782592",
+          "label": "Teppei Uenishi",
+          "description": "Japanese voice actor",
+          "score": 0.40868587106242216,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q57016291",
+          "label": "Uenis Tannuri",
+          "description": "researcher",
+          "score": 0.3822365182141463,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q126945968",
+          "label": "Momo Uenishi",
+          "description": "Japanese tarento",
+          "score": 0.38213932807205103,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q87132186",
+          "label": "Uenifer Couto",
+          "description": "researcher",
+          "score": 0.3668561382840077,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q4108317",
+          "label": "Verkhnevilyuysk Airport",
+          "description": "airport in Russia",
+          "score": 0.31183534406480334,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1248784",
+            "http://www.wikidata.org/entity/Q94993988"
+          ]
+        },
+        {
+          "qid": "Q126163118",
+          "label": "UENI",
+          "description": "American online marketing company",
+          "score": 0.28925339182217913,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q783794"
+          ]
+        },
+        {
+          "qid": "Q24025424",
+          "label": "Ueni",
+          "description": "mountain in Ethiopia",
+          "score": 0.2850986407271453,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8502"
+          ]
+        },
+        {
+          "qid": "Q107253052",
+          "label": "Uenia",
+          "description": "genus of crustaceans",
+          "score": 0.2782890543341636,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q26447974",
+          "label": "Uenishi",
+          "description": "nomen gentilicium (上西)",
+          "score": 0.26935936386386555,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q18912752",
+          "label": "disputatum",
+          "description": "should be used with qualifier P1480 to indicate the source explicitly stated that value is disputed among experts. For example, \"the author of this work is disputed, some say it is Plato\"",
+          "score": 0.22316604256629943,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q27949697",
+            "http://www.wikidata.org/entity/Q104637420"
+          ]
+        }
+      ]
+    }
+  ]
+}

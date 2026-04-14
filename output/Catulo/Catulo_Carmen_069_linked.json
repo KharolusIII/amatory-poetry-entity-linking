@@ -1,0 +1,160 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_069.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Rufe",
+      "lemma": "Rufus",
+      "ner_label": "PERSON",
+      "start": 40,
+      "end": 44,
+      "qid": "Q715111",
+      "same_as": [],
+      "wikidata_label": "Rufus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "French actor and comedian",
+      "score": 0.5426542247066627,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q715111",
+      "candidates": [
+        {
+          "qid": "Q715111",
+          "label": "Rufus",
+          "description": "French actor and comedian",
+          "score": 0.5426542247066627,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q299217",
+          "label": "Rufus Sewell",
+          "description": "British actor (born 1967)",
+          "score": 0.5336670597094231,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q192402",
+          "label": "Rufus Wainwright",
+          "description": "American-Canadian singer-songwriter and composer",
+          "score": 0.4648281490566878,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q730659",
+          "label": "Ruffec",
+          "description": "commune in Charente, France",
+          "score": 0.3524264901983845,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q602740",
+          "label": "Rubus",
+          "description": "taxon (Rosales: Rosaceae)",
+          "score": 0.3494274911284447,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q605821",
+          "label": "Rufus",
+          "description": "praenomen masculinum",
+          "score": 0.3277559293282999,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q65244563",
+          "label": "Ruf",
+          "description": "nomen gentilicium",
+          "score": 0.32746154649645814,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352",
+            "http://www.wikidata.org/entity/Q98775491"
+          ]
+        },
+        {
+          "qid": "Q82817",
+          "label": "Rufina",
+          "description": "Italiae municipium",
+          "score": 0.3197082510751647,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q16281046",
+          "label": "Rufus",
+          "description": "Romanum cognomen",
+          "score": 0.3167434523435863,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q25659812",
+          "label": "Ruf",
+          "description": "village in Tambrauw Regency, West Papua, Indonesia",
+          "score": 0.3154088911556063,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12488913"
+          ]
+        },
+        {
+          "qid": "Q98812167",
+          "label": "Ruf",
+          "description": "praenomen masculinum",
+          "score": 0.28885480490833176,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q51848",
+          "label": "Rubi",
+          "description": "Italiae municipium",
+          "score": 0.26837596561054927,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q33695986",
+          "label": "Rufino",
+          "description": "praenomen masculinum",
+          "score": 0.26564120385292417,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q690790",
+          "label": "Rufino Tamayo",
+          "description": "Mexican painter, printmaker, and sculptor (1899-1991)",
+          "score": 0.24775870306882264,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1141973",
+          "label": "Revolutionary United Front",
+          "description": "rebel army and political party in Sierra Leone",
+          "score": 0.15610840066629755,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7278"
+          ]
+        }
+      ]
+    }
+  ]
+}

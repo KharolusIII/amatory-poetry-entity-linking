@@ -1,0 +1,31 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_110.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Aufilena",
+      "lemma": "Aufilena",
+      "ner_label": "PERSON",
+      "start": 238,
+      "end": 246,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q34252134",
+          "label": "Aufilenus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.342933010151892,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    }
+  ]
+}

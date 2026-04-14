@@ -1,0 +1,783 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_014.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Calue",
+      "lemma": "Caluus",
+      "ner_label": "PERSON",
+      "start": 45,
+      "end": 50,
+      "qid": "Q111586930",
+      "same_as": [],
+      "wikidata_label": "Calum MacNeil",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "",
+      "score": 0.4676707257827123,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q111586930",
+      "candidates": [
+        {
+          "qid": "Q111586930",
+          "label": "Calum MacNeil",
+          "description": "",
+          "score": 0.4676707257827123,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q113091813",
+          "label": "Calum Michael Macdonald",
+          "description": "particle physicist in the UK",
+          "score": 0.39570789308775034,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2837",
+          "label": "Caluga",
+          "description": "urbs in Russia",
+          "score": 0.3291455072911035,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q192287",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q7930989"
+          ]
+        },
+        {
+          "qid": "Q726",
+          "label": "Equus ferus caballus",
+          "description": "domesticated four-footed mammal from the equine family",
+          "score": 0.3114749748546344,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2645447",
+          "label": "Calumet",
+          "description": "village in Houghton County, Michigan, United States",
+          "score": 0.3112088146995991,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q751708"
+          ]
+        },
+        {
+          "qid": "Q9131",
+          "label": "Calusium",
+          "description": "Italiae municipium",
+          "score": 0.29125023411611417,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q100128",
+          "label": "Caluscum",
+          "description": "Italiae municipium",
+          "score": 0.2889352039061298,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q5024022",
+          "label": "Calum",
+          "description": "praenomen masculinum",
+          "score": 0.28760150517554994,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q622720",
+          "label": "Caluca",
+          "description": "commune in Haute-Vienne, France",
+          "score": 0.28060957828379307,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q494926",
+          "label": "Calumet Comitatus",
+          "description": "county in Wisconsin, United States",
+          "score": 0.27542124058301165,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12178928"
+          ]
+        },
+        {
+          "qid": "Q17855597",
+          "label": "CALU",
+          "description": "protein-coding gene in the species Homo sapiens",
+          "score": 0.2741674083027434,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q54564",
+          "label": "Calumpit",
+          "description": "municipality of the Philippines in the province of Bulacan",
+          "score": 0.2699165331198749,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q24764"
+          ]
+        },
+        {
+          "qid": "Q135860",
+          "label": "Calumma",
+          "description": "genus of reptiles",
+          "score": 0.2665195376737744,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q244717",
+          "label": "Caluire-et-Cuire",
+          "description": "commune in the metropolis of Lyon, France",
+          "score": 0.2606589199312733,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q2934408",
+          "label": "Calu",
+          "description": "Etruscan underworld deity",
+          "score": 0.25549705459716476,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2803758",
+            "http://www.wikidata.org/entity/Q16685255",
+            "http://www.wikidata.org/entity/Q42593818",
+            "http://www.wikidata.org/entity/Q108553252"
+          ]
+        },
+        {
+          "qid": "Q29761956",
+          "label": "calua",
+          "description": "protein-coding gene in the species Danio rerio",
+          "score": 0.2497504792610804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q194440",
+          "label": "Caluromys philander",
+          "description": "species of mammal",
+          "score": 0.21187897703960434,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q107198575",
+          "label": "Q107198575",
+          "description": "nomen gentilicium",
+          "score": 0.16336546490589776,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Uatiniano",
+      "lemma": "uatinianus",
+      "ner_label": "PERSON",
+      "start": 81,
+      "end": 90,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Sulla",
+      "lemma": "Sulla",
+      "ner_label": "PERSON",
+      "start": 284,
+      "end": 289,
+      "qid": "Q483783",
+      "same_as": [],
+      "wikidata_label": "Lucius Cornelius Sulla Felix",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "dictator rei publicae Romanae",
+      "score": 0.5262830300857116,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q483783",
+      "candidates": [
+        {
+          "qid": "Q483783",
+          "label": "Lucius Cornelius Sulla Felix",
+          "description": "dictator rei publicae Romanae",
+          "score": 0.5262830300857116,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q193768",
+          "label": "Sulley Muntari",
+          "description": "Ghanaian footballer",
+          "score": 0.47454576102405416,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q42247",
+          "label": "Renatus Franciscus Armandus Prudhomme",
+          "description": "French poet, Nobel prize for literature winner 1901 (1839–1907)",
+          "score": 0.33267857858112876,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q496501",
+          "label": "Sulli",
+          "description": "South Korean singer and actress (1994-2019)",
+          "score": 0.3236743207796802,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1013724",
+          "label": "Sully",
+          "description": "commune in Calvados, France",
+          "score": 0.3120494340663034,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1424681",
+          "label": "Sully",
+          "description": "commune in Saône-et-Loire, France",
+          "score": 0.3067422071656561,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q510413",
+          "label": "Sullana",
+          "description": "city in Piura, Peru",
+          "score": 0.3004118567680925,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515",
+            "http://www.wikidata.org/entity/Q1549591"
+          ]
+        },
+        {
+          "qid": "Q151048",
+          "label": "Sulloniacae",
+          "description": "borough in the London Region in England",
+          "score": 0.29828835392628256,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q211690",
+            "http://www.wikidata.org/entity/Q7897276"
+          ]
+        },
+        {
+          "qid": "Q2364643",
+          "label": "Sullivan",
+          "description": "nomen gentilicium",
+          "score": 0.27339784566212844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q13656",
+          "label": "Sullurium",
+          "description": "Italiae municipium",
+          "score": 0.26787279589527846,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q7451543",
+          "label": "Seol",
+          "description": "nomen gentilicium (설)",
+          "score": 0.24787848874078533,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q70979",
+          "label": "Sullivan Comitatus",
+          "description": "county in New York, United States",
+          "score": 0.2460960205490301,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13414757"
+          ]
+        },
+        {
+          "qid": "Q1381961",
+          "label": "Sully-la-Chapelle",
+          "description": "commune in Loiret, France",
+          "score": 0.23954055671857538,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q501918",
+          "label": "Sullivan Comitatus",
+          "description": "county in Tennessee, United States",
+          "score": 0.22916175660052754,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13415366"
+          ]
+        },
+        {
+          "qid": "Q504924",
+          "label": "Soliacum",
+          "description": "commune in Loiret, France",
+          "score": 0.22120942929369386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q501306",
+          "label": "Sullivan Comitatus",
+          "description": "county in Pennsylvania, United States",
+          "score": 0.22073277435807026,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13414763"
+          ]
+        },
+        {
+          "qid": "Q37096783",
+          "label": "Q37096783",
+          "description": "nomen gentilicium",
+          "score": 0.13890620348899346,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catullum",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 437,
+      "end": 445,
+      "qid": "Q163079",
+      "same_as": [],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8603264050906705,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8603264050906705,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q971215",
+          "label": "Catulle Mendès",
+          "description": "French poet and man of letters (1841–1909)",
+          "score": 0.36173483952535507,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37131171",
+          "label": "Catullo",
+          "description": "nomen gentilicium",
+          "score": 0.33669287687472704,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352",
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.3363564263966124,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q5054183",
+          "label": "Ad Fabullum",
+          "description": "poem written by Catullus",
+          "score": 0.31896839470309296,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2779133",
+          "label": "Catull",
+          "description": "old style serif typeface",
+          "score": 0.3181892738864728,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25416675"
+          ]
+        },
+        {
+          "qid": "Q10444099",
+          "label": "Catullia",
+          "description": "genus of insects",
+          "score": 0.3168876170101812,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3779919",
+          "label": "Liber Catullianus",
+          "description": "poetry collection by Gaius Valerius Catullus",
+          "score": 0.3136368460816853,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q104412852",
+          "label": "Catullo",
+          "description": "praenomen masculinum",
+          "score": 0.3003898918426643,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q10444106",
+          "label": "Catulliaria",
+          "description": "genus of insects",
+          "score": 0.2950285918392527,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.2905921040687818,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660201",
+          "label": "Carmina III",
+          "description": "poem by Catullus",
+          "score": 0.2830499224371404,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q19764130",
+          "label": "Carmina VI",
+          "description": "poem by Catullus",
+          "score": 0.27974703291715197,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2667148",
+          "label": "Catulli carmen 85",
+          "description": "Catullus's expression of the unexplained agony of both loving & loathing another",
+          "score": 0.27387692323983726,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q5054184",
+          "label": "Carmina IV",
+          "description": "poem by Catullus",
+          "score": 0.27380306970770074,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660199",
+          "label": "Carmina I",
+          "description": "poem by Catullus",
+          "score": 0.2643564501541443,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.2623177621457111,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q10444111",
+          "label": "Catullioides rubrolineata",
+          "description": "species of insect",
+          "score": 0.21665959754508154,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3660202",
+          "label": "Carmina XLIX",
+          "description": "poem",
+          "score": 0.2063305990473699,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Caesios",
+      "lemma": "caesius",
+      "ner_label": "PERSON",
+      "start": 593,
+      "end": 600,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q1108",
+          "label": "caesium",
+          "description": "chemical element with symbol Cs and atomic number 55",
+          "score": 0.38338128051587517,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11344",
+            "http://www.wikidata.org/entity/Q1130479",
+            "http://www.wikidata.org/entity/Q11777618"
+          ]
+        },
+        {
+          "qid": "Q2932886",
+          "label": "Caesio",
+          "description": "genus of fishes",
+          "score": 0.3323407083495051,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q32978997",
+          "label": "Caesius",
+          "description": "Romanum nomen",
+          "score": 0.32671050081650416,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q945290",
+          "label": "Caesionidae",
+          "description": "family of fishes",
+          "score": 0.3019393215382022,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q856970",
+          "label": "Caesius Bassus",
+          "description": "1st century Roman lyric poet",
+          "score": 0.29628581467017634,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2612847",
+          "label": "Caesio cuning",
+          "description": "species of fish",
+          "score": 0.28519797025942334,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q107270340",
+          "label": "Caesiomorus",
+          "description": "genus of fishes",
+          "score": 0.28328252981106444,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2192025",
+          "label": "Caesio teres",
+          "description": "species of fish",
+          "score": 0.280575121188742,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5017039",
+          "label": "Caesia",
+          "description": "genus of plants",
+          "score": 0.27229703356193025,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1823614",
+          "label": "Caesioperca",
+          "description": "genus of fishes",
+          "score": 0.25827215219440025,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1021931",
+          "label": "Caesio xanthonota",
+          "description": "species of fish",
+          "score": 0.2582619078019086,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q373160",
+          "label": "caeruleus",
+          "description": "color",
+          "score": 0.2459115371789808,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1075"
+          ]
+        },
+        {
+          "qid": "Q1835588",
+          "label": "Caesio caerulaurea",
+          "description": "species of fish",
+          "score": 0.23715086653575398,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5017041",
+          "label": "Caesia parviflora",
+          "description": "species of plant",
+          "score": 0.20496694998316517,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Aquinos",
+      "lemma": "Aquinos",
+      "ner_label": "NORP",
+      "start": 602,
+      "end": 609,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q116296549",
+          "label": "Aquinostraße",
+          "description": "street in district Neustadt/Nord, Cologne, NRW, Germany",
+          "score": 0.3367070371121691,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q79007"
+          ]
+        },
+        {
+          "qid": "Q132001307",
+          "label": "Aquinos Bedding France",
+          "description": "",
+          "score": 0.2434426276848234,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q43229"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Suffenum",
+      "lemma": "Suffenus",
+      "ner_label": "PERSON",
+      "start": 611,
+      "end": 619,
+      "qid": "Q93265598",
+      "same_as": [],
+      "wikidata_label": "Suffenus",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of Hemiptera",
+      "score": 0.42187493741512294,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q93265598",
+      "candidates": [
+        {
+          "qid": "Q93265598",
+          "label": "Suffenus",
+          "description": "genus of Hemiptera",
+          "score": 0.42187493741512294,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q113105408",
+          "label": "Suffenus fusconervosus",
+          "description": "taxon, (Motschulsky, 1863) species of rhyparochromidae",
+          "score": 0.3395289573073388,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

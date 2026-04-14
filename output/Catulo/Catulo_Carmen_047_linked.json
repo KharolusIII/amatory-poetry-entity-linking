@@ -1,0 +1,627 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_047.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Porci",
+      "lemma": "Porcius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 5,
+      "qid": "Q255448",
+      "same_as": [],
+      "wikidata_label": "Porcia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "daughter of Cato the Younger, wife of Brutus",
+      "score": 0.8390039143983021,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q255448",
+      "candidates": [
+        {
+          "qid": "Q255448",
+          "label": "Porcia",
+          "description": "daughter of Cato the Younger, wife of Brutus",
+          "score": 0.8390039143983021,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q464307",
+          "label": "Porcius Festus",
+          "description": "Roman procurator of Judea from about AD 59 to 62",
+          "score": 0.5120023818833105,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q108367324",
+          "label": "Porcia Serana",
+          "description": "mother of Verecundus",
+          "score": 0.46011743336915967,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18115272",
+          "label": "Porcinolus",
+          "description": "genus of insects",
+          "score": 0.2879960646332098,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q92095689",
+          "label": "Porcia",
+          "description": "nomen gentilicium",
+          "score": 0.2825221383857268,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q191768",
+          "label": "Suilla",
+          "description": "meat from a pig",
+          "score": 0.27718439095399594,
+          "instance_of": []
+        },
+        {
+          "qid": "Q1235154",
+          "label": "Porcifera",
+          "description": "river in Italy",
+          "score": 0.27637767664940677,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q2065080",
+          "label": "Porcii",
+          "description": "gens Romana",
+          "score": 0.2559642785347701,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q749058",
+          "label": "Porcine parvovirus",
+          "description": "virus causing reproductive failure of swine",
+          "score": 0.23364766710085236,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q602635",
+          "label": "Porcieu-Amblagnieu",
+          "description": "commune in Isère, France",
+          "score": 0.22601095013074882,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q19740",
+          "label": "Boletus edulis",
+          "description": "taxon",
+          "score": 0.20342726954744822,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1146046",
+          "label": "Porcina Dongpo",
+          "description": "ferculum",
+          "score": 0.19677590523741254,
+          "instance_of": []
+        },
+        {
+          "qid": "Q16023751",
+          "label": "Porcine epidemic diarrhea virus",
+          "description": "species of virus",
+          "score": 0.1951935066459871,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1760147",
+          "label": "Porcine reproductive and respiratory syndrome virus",
+          "description": "species of virus",
+          "score": 0.19344653132978173,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q128578",
+          "label": "Porcine circovirus-1",
+          "description": "species of virus",
+          "score": 0.17031773760914803,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3371467",
+          "label": "Porcina in braza rubra",
+          "description": "ferculum",
+          "score": 0.1594468311531883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q19861951"
+          ]
+        },
+        {
+          "qid": "Q2275037",
+          "label": "porcine reproductive and respiratory syndrome",
+          "description": "swine disease",
+          "score": 0.15931919246023343,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q54947664"
+          ]
+        },
+        {
+          "qid": "Q112246255",
+          "label": "Porcine rotavirus serotype 5/strain OSU",
+          "description": "strain of rotavirus",
+          "score": 0.15751267791442247,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q855769"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Pisonis",
+      "lemma": "Piso",
+      "ner_label": "PERSON",
+      "start": 35,
+      "end": 42,
+      "qid": "Q103050986",
+      "same_as": [],
+      "wikidata_label": "Piso",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "epigrammaticus Graecus",
+      "score": 0.451502101123333,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q103050986",
+      "candidates": [
+        {
+          "qid": "Q103050986",
+          "label": "Piso",
+          "description": "epigrammaticus Graecus",
+          "score": 0.451502101123333,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q4046999",
+          "label": "Pison",
+          "description": "genus of insects",
+          "score": 0.30813667714952175,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q23865935",
+          "label": "Piso",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.3038758349068942,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q89979140",
+          "label": "Piso",
+          "description": "nomen gentilicium",
+          "score": 0.29982626926382205,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q103817344",
+          "label": "Pisolithus tinctorius",
+          "description": "species of fungi in the genus Pisolithus",
+          "score": 0.2806727389494578,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q135334",
+          "label": "Pisonia",
+          "description": "genus of plants",
+          "score": 0.27991722533091534,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1780",
+          "label": "Bratislavia",
+          "description": "urbs Slovaciae",
+          "score": 0.2704156945149104,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q6784672"
+          ]
+        },
+        {
+          "qid": "Q235598",
+          "label": "Piso",
+          "description": "Romanum cognomen",
+          "score": 0.26677994230269314,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q311807",
+          "label": "Lucius Calpurnius Piso Frugi",
+          "description": "3rd century Roman imperial usurper",
+          "score": 0.24491750519295524,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q17193",
+          "label": "Philippine peso",
+          "description": "official currency of the Philippines",
+          "score": 0.23491680356971936,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8142",
+            "http://www.wikidata.org/entity/Q244696"
+          ]
+        },
+        {
+          "qid": "Q1315936",
+          "label": "Pisolithus arhizus",
+          "description": "species of fungus",
+          "score": 0.23279404565250927,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15238862",
+          "label": "Pisonia aculeata",
+          "description": "species of plant",
+          "score": 0.1969440162338739,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3725162",
+          "label": "Pisonia umbellifera",
+          "description": "species of plant",
+          "score": 0.18288393978539644,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1484997",
+          "label": "11240 Piso",
+          "description": "asteroides",
+          "score": 0.16671982956889117,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q1385325",
+          "label": "Gulielmus Piso",
+          "description": "medicus",
+          "score": 0.15316037296391294,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ueraniolo",
+      "lemma": "Ueraniolus",
+      "ner_label": "PERSON",
+      "start": 75,
+      "end": 84,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Fabullo",
+      "lemma": "Fabullus",
+      "ner_label": "PERSON",
+      "start": 89,
+      "end": 96,
+      "qid": "Q1395422",
+      "same_as": [],
+      "wikidata_label": "Famulus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman painter under Nero",
+      "score": 0.6082973521947861,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1395422",
+      "candidates": [
+        {
+          "qid": "Q1395422",
+          "label": "Famulus",
+          "description": "Roman painter under Nero",
+          "score": 0.6082973521947861,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q112126633",
+          "label": "Fabulla",
+          "description": "medical writer of the Roman Empire",
+          "score": 0.5249139474970954,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109040645",
+          "label": "Fabullinus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.3067449979337991,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040629",
+          "label": "Fabullus 2 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.3057751379761041,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q109040617",
+          "label": "Fabullus 4 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2941851518902124,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q116812827",
+          "label": "Fabullus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.29019197298615584,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812828",
+          "label": "Fabullus 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.277936115101272,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812829",
+          "label": "Fabulla 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27636727343002954,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040661",
+          "label": "Fabulla 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26348478446404144,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040676",
+          "label": "Fabulla 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2628318677345912,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812830",
+          "label": "Fabulla 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2505581061045329,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Priapus",
+      "lemma": "Priapus",
+      "ner_label": "PERSON",
+      "start": 115,
+      "end": 122,
+      "qid": "Q206878",
+      "same_as": [
+        "Q9642688"
+      ],
+      "wikidata_label": "Priapus",
+      "wikidata_type": [
+        "Q1470705",
+        "Q22988604"
+      ],
+      "description": "deus religionis Graecae antiquae",
+      "score": 0.6112594353774237,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q206878",
+      "candidates": [
+        {
+          "qid": "Q206878",
+          "label": "Priapus",
+          "description": "deus religionis Graecae antiquae",
+          "score": 0.6112594353774237,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1470705",
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q1803",
+          "label": "Gordianus II",
+          "description": "Roman Emperor in 238 AD",
+          "score": 0.34661447967876474,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5184",
+          "label": "Priapulida",
+          "description": "phylum of animals",
+          "score": 0.3386185655003391,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2391885",
+          "label": "Priapulus",
+          "description": "genus of priapulid worms",
+          "score": 0.33132745699277005,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q106398256",
+          "label": "Priapus",
+          "description": "genus of cnidarians",
+          "score": 0.31811051070690155,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2662599",
+          "label": "Priapulidae",
+          "description": "family of priapulid worms",
+          "score": 0.30085103000913355,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2210374",
+          "label": "Priapulopsis",
+          "description": "genus of priapulid worms",
+          "score": 0.29456139255809904,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2660830",
+          "label": "Priapulus caudatus",
+          "description": "species of priapulid worms",
+          "score": 0.2747956698111126,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1234955",
+          "label": "Priapea",
+          "description": "literary work",
+          "score": 0.2736359027051737,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2733531",
+          "label": "Priapichthys",
+          "description": "genus of fishes",
+          "score": 0.2681344119484911,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q134489",
+          "label": "Priapella",
+          "description": "taxon",
+          "score": 0.24665213537121577,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2160533",
+          "label": "Priapulomorpha",
+          "description": "order of marine worms",
+          "score": 0.236091014175188,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q861586",
+          "label": "Priapella intermedia",
+          "description": "taxon",
+          "score": 0.21230261743305223,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1544164",
+          "label": "Priapella bonita",
+          "description": "taxon",
+          "score": 0.19758139822434115,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q963432",
+          "label": "Priapella olmecae",
+          "description": "taxon",
+          "score": 0.14966334637313608,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

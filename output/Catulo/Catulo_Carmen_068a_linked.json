@@ -1,0 +1,1014 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_068a.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Uenus",
+      "lemma": "Uenus",
+      "ner_label": "PERSON",
+      "start": 194,
+      "end": 199,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q20727194",
+          "label": "Ueno",
+          "description": "nomen gentilicium",
+          "score": 0.2862027643530658,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q26446483",
+          "label": "Ueno",
+          "description": "nomen gentilicium (植野, うえの)",
+          "score": 0.2822430128852526,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q7877466",
+          "label": "Uenotrechus",
+          "description": "genus of insects",
+          "score": 0.2634217747233131,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q36217644",
+          "label": "Uen",
+          "description": "river in Novosibirsk Oblast, Russia, lower tributary of Ob",
+          "score": 0.2545156800385678,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q60322632",
+          "label": "Uenoites",
+          "description": "genus of insects",
+          "score": 0.2519919042716493,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1953309",
+          "label": "Uenoidae",
+          "description": "family of insects",
+          "score": 0.2509277444619399,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q86677723",
+          "label": "Uen",
+          "description": "river in Novosibirsk Oblast, Russia, upper tributary of Ob",
+          "score": 0.2507848412927353,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q14850062",
+          "label": "Uenobrium",
+          "description": "genus of insects",
+          "score": 0.24439558118775295,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q10708481",
+          "label": "Uenoa",
+          "description": "genus of insects",
+          "score": 0.24403764776208187,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4130148",
+          "label": "Weng",
+          "description": "Seres cognomen (翁)",
+          "score": 0.23385987658843851,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352",
+            "http://www.wikidata.org/entity/Q1093580"
+          ]
+        },
+        {
+          "qid": "Q835545",
+          "label": "Union for Europe of the Nations",
+          "description": "former Eurosceptic political group of the European Parliament (1999-2009)",
+          "score": 0.23256474335988364,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q779079"
+          ]
+        },
+        {
+          "qid": "Q18922917",
+          "label": "Shun´ichi Ueno",
+          "description": "entomologus",
+          "score": 0.19310197232727794,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106871296",
+          "label": "Rong",
+          "description": "Seres praenomen (榮 / 荣)",
+          "score": 0.13357352887590726,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444",
+            "http://www.wikidata.org/entity/Q22809413"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ueneris",
+      "lemma": "Uenus",
+      "ner_label": "PERSON",
+      "start": 431,
+      "end": 438,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q20727194",
+          "label": "Ueno",
+          "description": "nomen gentilicium",
+          "score": 0.26429379715612444,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q26446483",
+          "label": "Ueno",
+          "description": "nomen gentilicium (植野, うえの)",
+          "score": 0.2622437650958697,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q835545",
+          "label": "Union for Europe of the Nations",
+          "description": "former Eurosceptic political group of the European Parliament (1999-2009)",
+          "score": 0.2521615558156842,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q779079"
+          ]
+        },
+        {
+          "qid": "Q4130148",
+          "label": "Weng",
+          "description": "Seres cognomen (翁)",
+          "score": 0.24952638451800205,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352",
+            "http://www.wikidata.org/entity/Q1093580"
+          ]
+        },
+        {
+          "qid": "Q7877466",
+          "label": "Uenotrechus",
+          "description": "genus of insects",
+          "score": 0.24944644651629708,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1953309",
+          "label": "Uenoidae",
+          "description": "family of insects",
+          "score": 0.24602174341678618,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14850062",
+          "label": "Uenobrium",
+          "description": "genus of insects",
+          "score": 0.24399979155172002,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q60322632",
+          "label": "Uenoites",
+          "description": "genus of insects",
+          "score": 0.23661374097520657,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q10708481",
+          "label": "Uenoa",
+          "description": "genus of insects",
+          "score": 0.2171891143850305,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q36217644",
+          "label": "Uen",
+          "description": "river in Novosibirsk Oblast, Russia, lower tributary of Ob",
+          "score": 0.21155838605129357,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q86677723",
+          "label": "Uen",
+          "description": "river in Novosibirsk Oblast, Russia, upper tributary of Ob",
+          "score": 0.2113363360252344,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q18922917",
+          "label": "Shun´ichi Ueno",
+          "description": "entomologus",
+          "score": 0.14740453361038952,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106871296",
+          "label": "Rong",
+          "description": "Seres praenomen (榮 / 荣)",
+          "score": 0.13691662748654684,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444",
+            "http://www.wikidata.org/entity/Q22809413"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Manli",
+      "lemma": "Manlius",
+      "ner_label": "PERSON",
+      "start": 473,
+      "end": 478,
+      "qid": "Q1890535",
+      "same_as": [],
+      "wikidata_label": "Manlius Sodi",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Italian priest and liturgist",
+      "score": 0.5119708264379734,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1890535",
+      "candidates": [
+        {
+          "qid": "Q1890535",
+          "label": "Manlius Sodi",
+          "description": "Italian priest and liturgist",
+          "score": 0.5119708264379734,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11934888",
+          "label": "Manlius Torquatus",
+          "description": "pirate hunter under Pompey",
+          "score": 0.4410502838665869,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q42322785",
+          "label": "Manlio Ferrarini",
+          "description": "researcher",
+          "score": 0.40153236814907617,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q114447193",
+          "label": "Manlio Barbarisi",
+          "description": "researcher",
+          "score": 0.3949567181723458,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1076509",
+          "label": "masculinity",
+          "description": "attributes associated with boys and men",
+          "score": 0.3642100274562836,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15404978"
+          ]
+        },
+        {
+          "qid": "Q99910130",
+          "label": "Manlio",
+          "description": "nomen gentilicium",
+          "score": 0.3619603066733389,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q29946972",
+          "label": "Manlius",
+          "description": "Romanum nomen",
+          "score": 0.3364867053963059,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q409825",
+          "label": "Manlii",
+          "description": "gens Romana",
+          "score": 0.32619052872445886,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q3844712",
+          "label": "Manlio",
+          "description": "praenomen masculinum",
+          "score": 0.3228494775000065,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q956836",
+          "label": "Manlio Brosio",
+          "description": "Italian politician, lawyer, and diplomat; NATO Secretary General (1897-1980)",
+          "score": 0.29787570992809026,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q643011",
+          "label": "Manlius Cancogni",
+          "description": "Italian writer and journalist (1916-2015)",
+          "score": 0.29165168746599973,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q224202",
+          "label": "Manlianum Sabinum",
+          "description": "Italiae municipium",
+          "score": 0.2820891315145279,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q3286019",
+          "label": "Manlio Morgagni",
+          "description": "Italian Fascist, journalist (1879–1943)",
+          "score": 0.2493834088542568,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3844715",
+          "label": "Manlio Busoni",
+          "description": "Italian actor (1906-1999)",
+          "score": 0.2479807399398652,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2479052",
+          "label": "Manlia Scantilla",
+          "description": "wife of Roman Emperor Didius Julianus",
+          "score": 0.24730754256596588,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3844744",
+          "label": "Manlio Rossi-Doria",
+          "description": "Italian economist, politician and writer (1905–1988)",
+          "score": 0.2303309881500344,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2755363",
+          "label": "Manlius Sgalambro",
+          "description": "Italian philosopher (1924-2014)",
+          "score": 0.2278963544030687,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q102216971",
+          "label": "Manlii Vulsones",
+          "description": "familia Romana",
+          "score": 0.22689663036303087,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104258569"
+          ]
+        },
+        {
+          "qid": "Q11934887",
+          "label": "Manlii Torquati",
+          "description": "familia Romana",
+          "score": 0.2214416874514506,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104258569"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ueronae",
+      "lemma": "Uerona",
+      "ner_label": "PERSON",
+      "start": 1145,
+      "end": 1152,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Catullo",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 1134,
+      "end": 1141,
+      "qid": "Q163079",
+      "same_as": [],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8582279252236888,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8582279252236888,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37131171",
+          "label": "Catullo",
+          "description": "nomen gentilicium",
+          "score": 0.3733485639684618,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352",
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q971215",
+          "label": "Catulle Mendès",
+          "description": "French poet and man of letters (1841–1909)",
+          "score": 0.34757395609868874,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q104412852",
+          "label": "Catullo",
+          "description": "praenomen masculinum",
+          "score": 0.3362238573825966,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q10444099",
+          "label": "Catullia",
+          "description": "genus of insects",
+          "score": 0.3325139458957365,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3779919",
+          "label": "Liber Catullianus",
+          "description": "poetry collection by Gaius Valerius Catullus",
+          "score": 0.32014198078341405,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2667148",
+          "label": "Catulli carmen 85",
+          "description": "Catullus's expression of the unexplained agony of both loving & loathing another",
+          "score": 0.3131838274961811,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.31245923153424665,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q10444106",
+          "label": "Catulliaria",
+          "description": "genus of insects",
+          "score": 0.30277754058272155,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2779133",
+          "label": "Catull",
+          "description": "old style serif typeface",
+          "score": 0.29829500834742917,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25416675"
+          ]
+        },
+        {
+          "qid": "Q5054183",
+          "label": "Ad Fabullum",
+          "description": "poem written by Catullus",
+          "score": 0.2817249637592275,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.26934272467584935,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660199",
+          "label": "Carmina I",
+          "description": "poem by Catullus",
+          "score": 0.26189978046942564,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q19764130",
+          "label": "Carmina VI",
+          "description": "poem by Catullus",
+          "score": 0.26017815809871475,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q5054184",
+          "label": "Carmina IV",
+          "description": "poem by Catullus",
+          "score": 0.2576041088845295,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3660201",
+          "label": "Carmina III",
+          "description": "poem by Catullus",
+          "score": 0.24997616644296272,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.2486257826035979,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q10444111",
+          "label": "Catullioides rubrolineata",
+          "description": "species of insect",
+          "score": 0.22005691667229443,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3660202",
+          "label": "Carmina XLIX",
+          "description": "poem",
+          "score": 0.20788745741284284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Manli",
+      "lemma": "Manlius",
+      "ner_label": "PERSON",
+      "start": 1227,
+      "end": 1232,
+      "qid": "Q1890535",
+      "same_as": [],
+      "wikidata_label": "Manlius Sodi",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Italian priest and liturgist",
+      "score": 0.4801408441870445,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1890535",
+      "candidates": [
+        {
+          "qid": "Q1890535",
+          "label": "Manlius Sodi",
+          "description": "Italian priest and liturgist",
+          "score": 0.4801408441870445,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11934888",
+          "label": "Manlius Torquatus",
+          "description": "pirate hunter under Pompey",
+          "score": 0.44585403304046656,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q42322785",
+          "label": "Manlio Ferrarini",
+          "description": "researcher",
+          "score": 0.4353056443589074,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q114447193",
+          "label": "Manlio Barbarisi",
+          "description": "researcher",
+          "score": 0.41460256480744906,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1076509",
+          "label": "masculinity",
+          "description": "attributes associated with boys and men",
+          "score": 0.3303095072507859,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15404978"
+          ]
+        },
+        {
+          "qid": "Q99910130",
+          "label": "Manlio",
+          "description": "nomen gentilicium",
+          "score": 0.32097068121938993,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q224202",
+          "label": "Manlianum Sabinum",
+          "description": "Italiae municipium",
+          "score": 0.3139173636240746,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q3844712",
+          "label": "Manlio",
+          "description": "praenomen masculinum",
+          "score": 0.3130166467729061,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q643011",
+          "label": "Manlius Cancogni",
+          "description": "Italian writer and journalist (1916-2015)",
+          "score": 0.3110803891647798,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q409825",
+          "label": "Manlii",
+          "description": "gens Romana",
+          "score": 0.3082018312850267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q29946972",
+          "label": "Manlius",
+          "description": "Romanum nomen",
+          "score": 0.3026194579936379,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q956836",
+          "label": "Manlio Brosio",
+          "description": "Italian politician, lawyer, and diplomat; NATO Secretary General (1897-1980)",
+          "score": 0.29702484617334096,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3844715",
+          "label": "Manlio Busoni",
+          "description": "Italian actor (1906-1999)",
+          "score": 0.25959722625082404,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2755363",
+          "label": "Manlius Sgalambro",
+          "description": "Italian philosopher (1924-2014)",
+          "score": 0.25750529995160315,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3286019",
+          "label": "Manlio Morgagni",
+          "description": "Italian Fascist, journalist (1879–1943)",
+          "score": 0.2527618925073254,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2479052",
+          "label": "Manlia Scantilla",
+          "description": "wife of Roman Emperor Didius Julianus",
+          "score": 0.24580140173783321,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3844744",
+          "label": "Manlio Rossi-Doria",
+          "description": "Italian economist, politician and writer (1905–1988)",
+          "score": 0.24577052084723516,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q102216971",
+          "label": "Manlii Vulsones",
+          "description": "familia Romana",
+          "score": 0.23099832473830745,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104258569"
+          ]
+        },
+        {
+          "qid": "Q11934887",
+          "label": "Manlii Torquati",
+          "description": "familia Romana",
+          "score": 0.22042101304396844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104258569"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Romae",
+      "lemma": "Roma",
+      "ner_label": "LOC",
+      "start": 1417,
+      "end": 1422,
+      "qid": "Q1747689",
+      "same_as": [],
+      "wikidata_label": "Roma antiqua",
+      "wikidata_type": [
+        "Q3024240"
+      ],
+      "description": "country that began growing on the Italian Peninsula from the 8th century BC",
+      "score": 0.5212444286933844,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1747689",
+      "candidates": [
+        {
+          "qid": "Q1747689",
+          "label": "Roma antiqua",
+          "description": "country that began growing on the Italian Peninsula from the 8th century BC",
+          "score": 0.5212444286933844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
+        },
+        {
+          "qid": "Q220",
+          "label": "Roma",
+          "description": "Italiae municipium",
+          "score": 0.46596166986486187,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q200250",
+            "http://www.wikidata.org/entity/Q747074",
+            "http://www.wikidata.org/entity/Q902814",
+            "http://www.wikidata.org/entity/Q1187811",
+            "http://www.wikidata.org/entity/Q1200957",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q3685476",
+            "http://www.wikidata.org/entity/Q51929311",
+            "http://www.wikidata.org/entity/Q108178728"
+          ]
+        },
+        {
+          "qid": "Q218",
+          "label": "Romania",
+          "description": "civitas Europae",
+          "score": 0.4006014135750857,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6256",
+            "http://www.wikidata.org/entity/Q3624078"
+          ]
+        },
+        {
+          "qid": "Q7913",
+          "label": "lingua Dacoromanica",
+          "description": "lingua romanica orientalis, officialis in Romania et Moldavia",
+          "score": 0.32811526205228725,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q33742",
+            "http://www.wikidata.org/entity/Q1288568"
+          ]
+        },
+        {
+          "qid": "Q37100921",
+          "label": "Rom",
+          "description": "nomen gentilicium",
+          "score": 0.32775068917259664,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q933726",
+          "label": "Roman",
+          "description": "praenomen masculinum",
+          "score": 0.32749150500781293,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q37068",
+          "label": "motus romanticus",
+          "description": "artistic, literary, musical, and intellectual movement",
+          "score": 0.2979940984128178,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q32880",
+            "http://www.wikidata.org/entity/Q968159",
+            "http://www.wikidata.org/entity/Q1792644",
+            "http://www.wikidata.org/entity/Q2198855",
+            "http://www.wikidata.org/entity/Q3326717"
+          ]
+        },
+        {
+          "qid": "Q8229",
+          "label": "abecedarium Latinum",
+          "description": "writing system used to write most Western, Northern and Central European languages",
+          "score": 0.27295589974393014,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8192"
+          ]
+        },
+        {
+          "qid": "Q953741",
+          "label": "Rauranum",
+          "description": "commune in Deux-Sèvres, France",
+          "score": 0.22763321615863535,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q649250",
+          "label": "Royal Ontario Museum",
+          "description": "museum of world culture and natural history in Toronto, Ontario, Canada",
+          "score": 0.21964650628359422,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q708676",
+            "http://www.wikidata.org/entity/Q1970365",
+            "http://www.wikidata.org/entity/Q28737012"
+          ]
+        },
+        {
+          "qid": "Q160710",
+          "label": "read-only memory",
+          "description": "computatri memoria fixa",
+          "score": 0.21535887654276864,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q63981612",
+            "http://www.wikidata.org/entity/Q125005976"
+          ]
+        },
+        {
+          "qid": "Q6655",
+          "label": "UTC+1",
+          "description": "identifier for a time offset from UTC of +1",
+          "score": 0.19268888990084332,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17272482"
+          ]
+        },
+        {
+          "qid": "Q13201",
+          "label": "lingua Zingarica",
+          "description": "lingua",
+          "score": 0.1848831593428833,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q33742",
+            "http://www.wikidata.org/entity/Q152559",
+            "http://www.wikidata.org/entity/Q1288568",
+            "http://www.wikidata.org/entity/Q11820611"
+          ]
+        }
+      ]
+    }
+  ]
+}

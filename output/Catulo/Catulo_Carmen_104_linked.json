@@ -1,0 +1,138 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_104.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Tappone",
+      "lemma": "Tappo",
+      "ner_label": "PERSON",
+      "start": 143,
+      "end": 150,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q844482",
+          "label": "killing",
+          "description": "act of killing a living being",
+          "score": 0.3511495856302125,
+          "instance_of": []
+        },
+        {
+          "qid": "Q3006919",
+          "label": "Tapponia",
+          "description": "genus of arachnids",
+          "score": 0.3441233492890994,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q56401402",
+          "label": "Tappo",
+          "description": "hamlet in Finland",
+          "score": 0.32798928012450534,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5084",
+            "http://www.wikidata.org/entity/Q47254761"
+          ]
+        },
+        {
+          "qid": "Q110950984",
+          "label": "Tappo",
+          "description": "nomen gentilicium",
+          "score": 0.2998584772149722,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q72762084",
+          "label": "Tapponnier",
+          "description": "nomen gentilicium",
+          "score": 0.2912471631286191,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q25727825",
+          "label": "Tapporang",
+          "description": "village in Pinrang Regency, South Sulawesi, Indonesia",
+          "score": 0.2875878541668256,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26211545"
+          ]
+        },
+        {
+          "qid": "Q4169274",
+          "label": "Tapponia micans",
+          "description": "species of arachnid",
+          "score": 0.28224785292690446,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q76426064",
+          "label": "Tappolet",
+          "description": "nomen gentilicium",
+          "score": 0.2762848086158434,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q23842165",
+          "label": "Tapponnierites",
+          "description": "genus of molluscs (fossil)",
+          "score": 0.25748767554759977,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q101109174",
+          "label": "Tappo",
+          "description": "Romanum cognomen",
+          "score": 0.251953262090683,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q109397468",
+          "label": "Takpo",
+          "description": "human settlement in Ghana",
+          "score": 0.24107036473850407,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q23854267",
+          "label": "Tapponnierites tenuicostatus",
+          "description": "species of mollusc (fossil)",
+          "score": 0.22130738258361815,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q5517892",
+          "label": "Tapponia insulana",
+          "description": "species of arachnid",
+          "score": 0.21331676622231802,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

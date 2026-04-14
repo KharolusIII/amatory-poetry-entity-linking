@@ -1,0 +1,141 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_086.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Ueneres",
+      "lemma": "Uenus",
+      "ner_label": "PERSON",
+      "start": 278,
+      "end": 285,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q7877466",
+          "label": "Uenotrechus",
+          "description": "genus of insects",
+          "score": 0.2956672751090743,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1953309",
+          "label": "Uenoidae",
+          "description": "family of insects",
+          "score": 0.2883858199417591,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14850062",
+          "label": "Uenobrium",
+          "description": "genus of insects",
+          "score": 0.2856770108659546,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q60322632",
+          "label": "Uenoites",
+          "description": "genus of insects",
+          "score": 0.2786951461976225,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q835545",
+          "label": "Union for Europe of the Nations",
+          "description": "former Eurosceptic political group of the European Parliament (1999-2009)",
+          "score": 0.2733007525404294,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q779079"
+          ]
+        },
+        {
+          "qid": "Q36217644",
+          "label": "Uen",
+          "description": "river in Novosibirsk Oblast, Russia, lower tributary of Ob",
+          "score": 0.2694406577583515,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q86677723",
+          "label": "Uen",
+          "description": "river in Novosibirsk Oblast, Russia, upper tributary of Ob",
+          "score": 0.26931753095352284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q20727194",
+          "label": "Ueno",
+          "description": "nomen gentilicium",
+          "score": 0.266268110862284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q10708481",
+          "label": "Uenoa",
+          "description": "genus of insects",
+          "score": 0.26340582541444085,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q26446483",
+          "label": "Ueno",
+          "description": "nomen gentilicium (植野, うえの)",
+          "score": 0.2608821752170722,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q4130148",
+          "label": "Weng",
+          "description": "Seres cognomen (翁)",
+          "score": 0.25105522353992316,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352",
+            "http://www.wikidata.org/entity/Q1093580"
+          ]
+        },
+        {
+          "qid": "Q18922917",
+          "label": "Shun´ichi Ueno",
+          "description": "entomologus",
+          "score": 0.17508510498766688,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106871296",
+          "label": "Rong",
+          "description": "Seres praenomen (榮 / 荣)",
+          "score": 0.16254056145747503,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444",
+            "http://www.wikidata.org/entity/Q22809413"
+          ]
+        }
+      ]
+    }
+  ]
+}

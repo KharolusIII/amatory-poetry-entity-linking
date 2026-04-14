@@ -1,0 +1,340 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_081.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Nemone",
+      "lemma": "Nemo",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 6,
+      "qid": "Q28113670",
+      "same_as": [],
+      "wikidata_label": "Nemo",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Swiss musician, singer and rapper",
+      "score": 0.5352826327412994,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q28113670",
+      "candidates": [
+        {
+          "qid": "Q28113670",
+          "label": "Nemo",
+          "description": "Swiss musician, singer and rapper",
+          "score": 0.5352826327412994,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1046049",
+          "label": "Captain Nemo",
+          "description": "fictional character created by Jules Verne",
+          "score": 0.479672803918084,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3658341",
+            "http://www.wikidata.org/entity/Q15632617",
+            "http://www.wikidata.org/entity/Q15773317",
+            "http://www.wikidata.org/entity/Q15773347",
+            "http://www.wikidata.org/entity/Q80447738"
+          ]
+        },
+        {
+          "qid": "Q18324365",
+          "label": "Nemo",
+          "description": "nomen gentilicium",
+          "score": 0.34970745252165597,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q4346140",
+          "label": "Nemo",
+          "description": "Blizzard/Winter Storm/Nor'easter that impacted the northeastern United States and southeastern Canada in February 2013",
+          "score": 0.3462317664653827,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q205418"
+          ]
+        },
+        {
+          "qid": "Q3874602",
+          "label": "Nemo",
+          "description": "praenomen masculinum",
+          "score": 0.33467712123970406,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q321067",
+          "label": "Nemours",
+          "description": "commune in Seine-et-Marne, France",
+          "score": 0.32178779339595825,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1977192",
+          "label": "Nemo",
+          "description": "French painter (1947–2021)",
+          "score": 0.31204728348242056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q132863",
+          "label": "Finding Nemo",
+          "description": "2003 American animated film",
+          "score": 0.3001753851771355,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202866"
+          ]
+        },
+        {
+          "qid": "Q6991197",
+          "label": "Nemo",
+          "description": "file manager for Cinnamon",
+          "score": 0.29418671575712635,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q732970"
+          ]
+        },
+        {
+          "qid": "Q14699024",
+          "label": "Nemo",
+          "description": "genus of insects",
+          "score": 0.28020226751546284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q24915",
+          "label": "Nemo",
+          "description": "Belgian musical group; rock band",
+          "score": 0.26714584393488183,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q12370955",
+          "label": "Nemo",
+          "description": "Estonian musical group",
+          "score": 0.2623218909560979,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2088357"
+          ]
+        },
+        {
+          "qid": "Q264193",
+          "label": "Émile Bernard",
+          "description": "French painter (1868-1941)",
+          "score": 0.2487913005782249,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q756932",
+          "label": "(1640) Nemo",
+          "description": "asteroides",
+          "score": 0.24822406425253377,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q90845",
+          "label": "Iohannes Ferrarius",
+          "description": "German theologian",
+          "score": 0.15472751150091923,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q14908209",
+          "label": "IKBKG",
+          "description": "protein-coding gene in the species Homo sapiens",
+          "score": 0.1400589196181996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Iuuenti",
+      "lemma": "Iuuenti",
+      "ner_label": "LOC",
+      "start": 37,
+      "end": 44,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Pisauri",
+      "lemma": "Pisaurum",
+      "ner_label": "LOC",
+      "start": 126,
+      "end": 133,
+      "qid": "Q13134",
+      "same_as": [],
+      "wikidata_label": "Pisaurum",
+      "wikidata_type": [
+        "Q747074"
+      ],
+      "description": "town and comune in the Italian region of the Marche",
+      "score": 0.46245593825976056,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q13134",
+      "candidates": [
+        {
+          "qid": "Q13134",
+          "label": "Pisaurum",
+          "description": "town and comune in the Italian region of the Marche",
+          "score": 0.46245593825976056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q664362",
+          "label": "Pisaurus",
+          "description": "river in Italy",
+          "score": 0.3513750091996244,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q11681",
+          "label": "Pisauridae",
+          "description": "family of spider",
+          "score": 0.3144739478270439,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q140633",
+          "label": "Pisaura",
+          "description": "genus of arachnids",
+          "score": 0.2894969922926752,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5407773",
+          "label": "Pisaurina",
+          "description": "genus of arachnids",
+          "score": 0.2862642589115328,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q87227155",
+          "label": "Pisaura",
+          "description": "genus of plants",
+          "score": 0.28586996815034327,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2680862",
+          "label": "Pisaurina dubia",
+          "description": "species of arachnid",
+          "score": 0.23590510678955537,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2453348",
+          "label": "Pisaurina brevipes",
+          "description": "species of arachnid",
+          "score": 0.23444098525278032,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1548200",
+          "label": "Pisaura mirabilis",
+          "description": "species of arachnid",
+          "score": 0.23162428478720368,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4157806",
+          "label": "Pisaurina mira",
+          "description": "species of arachnid",
+          "score": 0.228527887453956,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q971561",
+          "label": "Pisaura gitae",
+          "description": "species of arachnid",
+          "score": 0.22512828946914723,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2166228",
+          "label": "Pisaura ancora",
+          "description": "species of arachnid",
+          "score": 0.2154135896771368,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2186148",
+          "label": "Pisaura lama",
+          "description": "species of arachnid",
+          "score": 0.21475151884535576,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1939259",
+          "label": "Pisaura bicornis",
+          "description": "species of arachnid",
+          "score": 0.20979213765106117,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2304137",
+          "label": "Pisaura parangbusta",
+          "description": "species of arachnid",
+          "score": 0.1994807058370636,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}
