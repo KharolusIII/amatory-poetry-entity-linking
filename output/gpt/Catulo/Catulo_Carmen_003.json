@@ -1,0 +1,48 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_003.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Veneres",
+      "lemma": "Venus",
+      "ner_label": "PERSON",
+      "start": 10,
+      "end": 17,
+      "qid": "Q47652",
+      "wikidata_label": "Venus",
+      "wikidata_type": [
+        "Q47652"
+      ],
+      "description": "Roman goddess of love, sexuality, procreation and pleasure",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q47652"
+    },
+    {
+      "surface_form": "Cupidinesque",
+      "lemma": "Cupido",
+      "ner_label": "PERSON",
+      "start": 18,
+      "end": 31,
+      "qid": "Q5011",
+      "wikidata_label": "Cupid",
+      "wikidata_type": [
+        "Q5011"
+      ],
+      "description": "Roman deity, counterpart of Eros",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5011"
+    },
+    {
+      "surface_form": "Orci",
+      "lemma": "Orcus",
+      "ner_label": "PERSON",
+      "start": 224,
+      "end": 228,
+      "qid": "Q860314",
+      "wikidata_label": "Orcus",
+      "wikidata_type": [
+        "Q860314"
+      ],
+      "description": "Roman death deity",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q860314"
+    }
+  ]
+}
