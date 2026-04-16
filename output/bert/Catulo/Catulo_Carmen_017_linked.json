@@ -1,0 +1,481 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_017.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Colonia",
+      "lemma": "Colonia",
+      "ner_label": "LOC",
+      "start": 2,
+      "end": 9,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q756780",
+          "label": "Coloniae civium romanorum",
+          "description": "Roman outpost established in conquered territory to secure it",
+          "score": 0.3920490405956904,
+          "instance_of": []
+        },
+        {
+          "qid": "Q133156",
+          "label": "Colonia",
+          "description": "territory under the political control of an overseas state, generally with its own subordinate colonial government",
+          "score": 0.3829036965966225,
+          "instance_of": []
+        },
+        {
+          "qid": "Q244449",
+          "label": "Colonia",
+          "description": "Italiae municipium",
+          "score": 0.34622303843498226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q25126096",
+          "label": "Colonia",
+          "description": "family name",
+          "score": 0.3280512869358063,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1110752",
+          "label": "Colonia",
+          "description": "Croatian musical group",
+          "score": 0.31348640918731685,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q365",
+          "label": "Colonia Agrippina",
+          "description": "urbs Germaniae",
+          "score": 0.31239276895920437,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q85635630",
+            "http://www.wikidata.org/entity/Q42744322",
+            "http://www.wikidata.org/entity/Q2202509",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q707813",
+            "http://www.wikidata.org/entity/Q200250"
+          ]
+        },
+        {
+          "qid": "Q2409861",
+          "label": "Colonia",
+          "description": "genus of birds",
+          "score": 0.3050606921315193,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q5148198",
+          "label": "colonia of Mexico",
+          "description": "kind of neighborhood in Mexico",
+          "score": 0.30317307831663076,
+          "instance_of": []
+        },
+        {
+          "qid": "Q2989457",
+          "label": "Colonia urbana",
+          "description": "type of urban populated place",
+          "score": 0.29307722449302676,
+          "instance_of": []
+        },
+        {
+          "qid": "Q7167",
+          "label": "colonialismus",
+          "description": "domination, control, and exploitation of a territory and its people by a foreign power often accompanied by the settlement of other peoples and crimes against humanity",
+          "score": 0.27591838121414186,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1641112"
+          ]
+        },
+        {
+          "qid": "Q56064",
+          "label": "Colonia del Sacramento",
+          "description": "City in Uruguay, departmental capital of Colonia",
+          "score": 0.26415114193812184,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q184163",
+          "label": "Camulodunum",
+          "description": "city in Essex, England, UK",
+          "score": 0.2640558331211408,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q18511725",
+            "http://www.wikidata.org/entity/Q7897276",
+            "http://www.wikidata.org/entity/Q1115575",
+            "http://www.wikidata.org/entity/Q3957",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q16580",
+          "label": "Colonia Department",
+          "description": "department of Uruguay",
+          "score": 0.23649890393018724,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q56059"
+          ]
+        },
+        {
+          "qid": "Q15750978",
+          "label": "Colonial Latin American Review",
+          "description": "academic journal",
+          "score": 0.16078145198926733,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Salisubsili",
+      "lemma": "Salisubsilum",
+      "ner_label": "LOC",
+      "start": 228,
+      "end": 239,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Colonia",
+      "lemma": "colonia",
+      "ner_label": "LOC",
+      "start": 286,
+      "end": 293,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q133156",
+          "label": "Colonia",
+          "description": "territory under the political control of an overseas state, generally with its own subordinate colonial government",
+          "score": 0.3501736924052239,
+          "instance_of": []
+        },
+        {
+          "qid": "Q756780",
+          "label": "Coloniae civium romanorum",
+          "description": "Roman outpost established in conquered territory to secure it",
+          "score": 0.3247702396909396,
+          "instance_of": []
+        },
+        {
+          "qid": "Q244449",
+          "label": "Colonia",
+          "description": "Italiae municipium",
+          "score": 0.32023329138755796,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q25126096",
+          "label": "Colonia",
+          "description": "family name",
+          "score": 0.3184400737285614,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q5148198",
+          "label": "colonia of Mexico",
+          "description": "kind of neighborhood in Mexico",
+          "score": 0.3100106191815752,
+          "instance_of": []
+        },
+        {
+          "qid": "Q2409861",
+          "label": "Colonia",
+          "description": "genus of birds",
+          "score": 0.30775776058435445,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q1110752",
+          "label": "Colonia",
+          "description": "Croatian musical group",
+          "score": 0.28637685328721996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q2989457",
+          "label": "Colonia urbana",
+          "description": "type of urban populated place",
+          "score": 0.26871463954448704,
+          "instance_of": []
+        },
+        {
+          "qid": "Q365",
+          "label": "Colonia Agrippina",
+          "description": "urbs Germaniae",
+          "score": 0.2681571140388648,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q85635630",
+            "http://www.wikidata.org/entity/Q42744322",
+            "http://www.wikidata.org/entity/Q2202509",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q707813",
+            "http://www.wikidata.org/entity/Q200250"
+          ]
+        },
+        {
+          "qid": "Q184163",
+          "label": "Camulodunum",
+          "description": "city in Essex, England, UK",
+          "score": 0.26653844555219014,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q18511725",
+            "http://www.wikidata.org/entity/Q7897276",
+            "http://www.wikidata.org/entity/Q1115575",
+            "http://www.wikidata.org/entity/Q3957",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q7167",
+          "label": "colonialismus",
+          "description": "domination, control, and exploitation of a territory and its people by a foreign power often accompanied by the settlement of other peoples and crimes against humanity",
+          "score": 0.2642642232775688,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1641112"
+          ]
+        },
+        {
+          "qid": "Q56064",
+          "label": "Colonia del Sacramento",
+          "description": "City in Uruguay, departmental capital of Colonia",
+          "score": 0.25015466451302343,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q16580",
+          "label": "Colonia Department",
+          "description": "department of Uruguay",
+          "score": 0.23488175988197327,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q56059"
+          ]
+        },
+        {
+          "qid": "Q15750978",
+          "label": "Colonial Latin American Review",
+          "description": "academic journal",
+          "score": 0.1349140907864313,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Liguri",
+      "lemma": "ligur",
+      "ner_label": "LOC",
+      "start": 790,
+      "end": 796,
+      "qid": "Q659312",
+      "same_as": [
+        "Ligur",
+        "Repubblica Ligure",
+        "Republica de Ligur",
+        "República de Ligur",
+        "Republica ligur",
+        "Republica Liguriana",
+        "República Liguriana",
+        "République ligure",
+        "Republique ligurienne",
+        "Repubblica Democratica Ligure"
+      ],
+      "wikidata_label": "Respublica Ligurica",
+      "wikidata_type": [
+        "Q3024240",
+        "Q472538"
+      ],
+      "description": "former nation in Europe",
+      "score": 0.5190496764580409,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q659312",
+      "candidates": [
+        {
+          "qid": "Q659312",
+          "label": "Respublica Ligurica",
+          "description": "former nation in Europe",
+          "score": 0.5190496764580409,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240",
+            "http://www.wikidata.org/entity/Q472538"
+          ]
+        },
+        {
+          "qid": "Q6546893",
+          "label": "Liguria",
+          "description": "provincia post-Diocletiana",
+          "score": 0.5044610102703938,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q17102824",
+          "label": "lyngurium",
+          "description": "mythical gemstone believed to be formed of the solidified urine of the lynx",
+          "score": 0.34394606595689603,
+          "instance_of": []
+        },
+        {
+          "qid": "Q1256",
+          "label": "Liguria",
+          "description": "Italian region",
+          "score": 0.3337101840055906,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16110"
+          ]
+        },
+        {
+          "qid": "Q3467289",
+          "label": "Liguri",
+          "description": "village in Rõuge Rural Municipality, Võru County, Estonia",
+          "score": 0.3129073436061541,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q51049922"
+          ]
+        },
+        {
+          "qid": "Q36106",
+          "label": "lingua Ligustica",
+          "description": "lingua",
+          "score": 0.31128971397876737,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1288568",
+            "http://www.wikidata.org/entity/Q33742"
+          ]
+        },
+        {
+          "qid": "Q133942592",
+          "label": "Ligurinus",
+          "description": "work by Gunther von Pairis",
+          "score": 0.296694330573082,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q1134424",
+          "label": "Ligurian Alps",
+          "description": "mountain range in northwestern Italy",
+          "score": 0.2837588566437102,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3958626"
+          ]
+        },
+        {
+          "qid": "Q25907692",
+          "label": "Liguria",
+          "description": "macula planetae Mercurii",
+          "score": 0.28161318903932203,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1051581"
+          ]
+        },
+        {
+          "qid": "Q3203873",
+          "label": "Liguriella",
+          "description": "genus of molluscs",
+          "score": 0.26325095891952516,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q42820",
+          "label": "Ligusticum mare",
+          "description": "arm of the Mediterranean Sea",
+          "score": 0.2576913297176361,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q204894"
+          ]
+        },
+        {
+          "qid": "Q377264",
+          "label": "Ligurian Apennines",
+          "description": "mountain range in Italy",
+          "score": 0.24484966496626537,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q46831"
+          ]
+        },
+        {
+          "qid": "Q340265",
+          "label": "Achillea ligustica",
+          "description": "species of plant",
+          "score": 0.24433287471532822,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3568046",
+          "label": "Ligurian Wikipedia",
+          "description": "Ligurian-language edition of Wikipedia",
+          "score": 0.23262928277254108,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10876391"
+          ]
+        },
+        {
+          "qid": "Q3201481",
+          "label": "Liguriella pardus",
+          "description": "species of mollusc",
+          "score": 0.2123828970219778,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2244197",
+          "label": "Liguriella podophthalma",
+          "description": "species of mollusc",
+          "score": 0.1782881061064786,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

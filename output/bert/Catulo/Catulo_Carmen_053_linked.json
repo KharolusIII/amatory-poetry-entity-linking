@@ -1,0 +1,46 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_053.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Uatiniana",
+      "lemma": "uatinianus",
+      "ner_label": "LOC",
+      "start": 52,
+      "end": 61,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q108529822",
+          "label": "Vatinianus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.3029063656926155,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Caluus",
+      "lemma": "Caluus",
+      "ner_label": "PERSON",
+      "start": 75,
+      "end": 81,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    }
+  ]
+}

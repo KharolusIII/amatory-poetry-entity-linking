@@ -1,0 +1,3690 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_063.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Attis",
+      "lemma": "Attis",
+      "ner_label": "LOC",
+      "start": 18,
+      "end": 23,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q87907900",
+          "label": "Attis",
+          "description": "terracotta thymiaterion (incense burner), 2nd or 1st century BCE, made in Tarsus",
+          "score": 0.3563590223590533,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q662620"
+          ]
+        },
+        {
+          "qid": "Q21850350",
+          "label": "Attis",
+          "description": "impact crater on Ceres",
+          "score": 0.3231726169586182,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55818"
+          ]
+        },
+        {
+          "qid": "Q37002368",
+          "label": "Attisha",
+          "description": "nomen gentilicium",
+          "score": 0.30935717026392623,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q262016",
+          "label": "Attis",
+          "description": "Phrygian and Greek mythological figure",
+          "score": 0.3088117212057113,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q110453459",
+          "label": "Attisani",
+          "description": "nomen gentilicium",
+          "score": 0.2948946450383235,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22461450",
+          "label": "Attiswil",
+          "description": "settlement within the municipality of the same name in Switzerland",
+          "score": 0.26381022301621926,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q53996045",
+          "label": "Attis",
+          "description": "figurine#",
+          "score": 0.25496515482664106,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q50746628",
+          "label": "Attiscura",
+          "description": "Untergattung der Gattung Catopsimorphus",
+          "score": 0.25010758457439286,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q28039558",
+          "label": "Attis",
+          "description": "painting by Kermit Oliver",
+          "score": 0.2466530628502369,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q83624362",
+          "label": "Attis",
+          "description": "ship, 1944",
+          "score": 0.23183663412928582,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q191826"
+          ]
+        },
+        {
+          "qid": "Q51915193",
+          "label": "Attisvirus",
+          "description": "genus of double-stranded DNA viruses",
+          "score": 0.22623457610607148,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q34394396",
+          "label": "Attissus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2216796965092078,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19992363",
+          "label": "Attis 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21698332922089664,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19992362",
+          "label": "Attis 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21558044673431487,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q137188948",
+          "label": "Analysis of Transfers, Taxes, and Income Security",
+          "description": "Urban Institute microsimulation model",
+          "score": 0.21141889051534235,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11121294",
+            "http://www.wikidata.org/entity/Q1122506"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cybelles",
+      "lemma": "Cybelles",
+      "ner_label": "PERSON",
+      "start": 361,
+      "end": 369,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Gallae",
+      "lemma": "gallus",
+      "ner_label": "PERSON",
+      "start": 505,
+      "end": 511,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q1007723",
+          "label": "Gallaeci",
+          "description": "large Celtic tribal federation who inhabited Gallaecia, the north-western corner of Iberia",
+          "score": 0.32318598687648775,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4204501"
+          ]
+        },
+        {
+          "qid": "Q1016925",
+          "label": "Galashiels",
+          "description": "town in Scottish Borders, Scotland, UK",
+          "score": 0.31626654611031213,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7543008",
+            "http://www.wikidata.org/entity/Q3957"
+          ]
+        },
+        {
+          "qid": "Q101229535",
+          "label": "Gallaelva",
+          "description": "river in Saltdal, Nordland, Norway",
+          "score": 0.2840645424524943,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q3908",
+          "label": "Gallaecia",
+          "description": "Communitas autonoma Hispaniae",
+          "score": 0.2517527651786804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10742"
+          ]
+        },
+        {
+          "qid": "Q5518819",
+          "label": "Gallaecimonas",
+          "description": "genus of bacteria",
+          "score": 0.2516811021064457,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q369692",
+          "label": "Gallaecia",
+          "description": "Roman province",
+          "score": 0.22350634157657623,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q25859186",
+          "label": "Gallaecimonas xiamenensis",
+          "description": "species of bacterium",
+          "score": 0.21466959738923658,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q19996003",
+          "label": "Gallae (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20652012636973743,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q841208",
+          "label": "Gallaeciae Wikipedia",
+          "description": "Galician-language edition of Wikipedia",
+          "score": 0.2042633485198021,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10876391"
+          ]
+        },
+        {
+          "qid": "Q29565584",
+          "label": "Gallaecimonas sp.",
+          "description": "species of Gammaproteobacteria",
+          "score": 0.20153754580280053,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q20002420",
+          "label": "Gallaecia (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.19862252746217995,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q25859182",
+          "label": "Gallaecimonas pentaromativorans",
+          "description": "species of bacterium",
+          "score": 0.17197650143423598,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q216791",
+          "label": "Hispania Tarraconensis",
+          "description": "Roman province on the Iberian Peninsula (27 BC-460 AD)",
+          "score": 0.16661652341485023,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q12389921",
+          "label": "Gallaecian metal compilation",
+          "description": "2006 compilation album; various artists",
+          "score": 0.16057946774012902,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cybeles",
+      "lemma": "Cybele",
+      "ner_label": "PERSON",
+      "start": 513,
+      "end": 520,
+      "qid": "Q188236",
+      "same_as": [
+        "Kibele",
+        "Cibele",
+        "Cybele",
+        "Cybele",
+        "Kybele",
+        "Kybelekult",
+        "Cibeles",
+        "Cybebe",
+        "Kuvava",
+        "Kybebe",
+        "Matar Kubileya",
+        "Turrigera",
+        "Cíbele",
+        "Culte de Cybèle",
+        "Grande Mère",
+        "Idaea mater",
+        "Cibelis",
+        "Kubelis",
+        "Magna Mater",
+        "Cybebe",
+        "Cybeles",
+        "Κυβέλη",
+        "Κυβήβη"
+      ],
+      "wikidata_label": "Cybele",
+      "wikidata_type": [
+        "Q22989102",
+        "Q11688446",
+        "Q205985"
+      ],
+      "description": "Anatolian mother goddess",
+      "score": 0.5562279132008553,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q188236",
+      "candidates": [
+        {
+          "qid": "Q188236",
+          "label": "Cybele",
+          "description": "Anatolian mother goddess",
+          "score": 0.5562279132008553,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q205985"
+          ]
+        },
+        {
+          "qid": "Q1439610",
+          "label": "Cybèle Varela",
+          "description": "Brazilian artist",
+          "score": 0.41872734196876227,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q83651350",
+          "label": "Cybele",
+          "description": "ship built in 1954",
+          "score": 0.3439260984460513,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q5197659",
+          "label": "Cybele",
+          "description": "genus of trilobites",
+          "score": 0.3338268607854843,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q70392029",
+          "label": "Cybele",
+          "description": "praenomen femininum",
+          "score": 0.3302862510085106,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q16337304",
+          "label": "Cybele",
+          "description": "Brazilian singer",
+          "score": 0.30293590649962426,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q25339893",
+          "label": "Cybele",
+          "description": "Statue by Rodin",
+          "score": 0.29183624163269994,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q860861"
+          ]
+        },
+        {
+          "qid": "Q111845734",
+          "label": "Cybele",
+          "description": "genus of plants, synonym of Stenocarpus R.Br.",
+          "score": 0.2901681557297706,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q85871604",
+          "label": "Cybele",
+          "description": "1979-1981 dōjinshi series",
+          "score": 0.28359192907810216,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8274"
+          ]
+        },
+        {
+          "qid": "Q156149",
+          "label": "65 Cybele",
+          "description": "asteroides",
+          "score": 0.2822311040759087,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q5502162",
+          "label": "Cybèle",
+          "description": "1789 Nymphe-class frigate",
+          "score": 0.24878826737403872,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q161705"
+          ]
+        },
+        {
+          "qid": "Q52210518",
+          "label": "Cybele",
+          "description": "painting by Luca Giordano",
+          "score": 0.24776550568640232,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Dindymenae",
+      "lemma": "Dindymenae",
+      "ner_label": "PERSON",
+      "start": 546,
+      "end": 556,
+      "qid": "Q5278015",
+      "same_as": [
+        "Dindymene Mother"
+      ],
+      "wikidata_label": "Dindymene",
+      "wikidata_type": [
+        "Q16685255",
+        "Q178885"
+      ],
+      "description": "epithet of an Anatolian mother goddess",
+      "score": 0.5295463871799018,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5278015",
+      "candidates": [
+        {
+          "qid": "Q5278015",
+          "label": "Dindymene",
+          "description": "epithet of an Anatolian mother goddess",
+          "score": 0.5295463871799018,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16685255",
+            "http://www.wikidata.org/entity/Q178885"
+          ]
+        },
+        {
+          "qid": "Q5278016",
+          "label": "Dindymene",
+          "description": "genus of trilobites",
+          "score": 0.34393122164826645,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q20717772",
+          "label": "Dindymene fridericiaugusti",
+          "description": "species of trilobite (fossil)",
+          "score": 0.23146262243390087,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q95594607",
+          "label": "Dindymene (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22305525504407425,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q2181863",
+          "label": "Travisia concinna",
+          "description": "species of annelid",
+          "score": 0.17958371308114796,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ueneris",
+      "lemma": "Uenus",
+      "ner_label": "PERSON",
+      "start": 741,
+      "end": 748,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q37570150",
+          "label": "Veneris",
+          "description": "nomen gentilicium",
+          "score": 0.30655000404942606,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q125364072",
+          "label": "Veneris",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.27887420377561023,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q188315",
+          "label": "Veneris Portus",
+          "description": "Italiae municipium",
+          "score": 0.23243051275610924,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q3921168",
+          "label": "Veneriserva",
+          "description": "genus of annelids",
+          "score": 0.22678971290588382,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q694552",
+          "label": "lymphogranuloma venereum",
+          "description": "sexually transmitted disease caused by the invasive serovars L1, L2, L2a or L3 of Chlamydia trachomatis.",
+          "score": 0.21667458752791086,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112193867",
+            "http://www.wikidata.org/entity/Q18123741",
+            "http://www.wikidata.org/entity/Q12198"
+          ]
+        },
+        {
+          "qid": "Q12198",
+          "label": "Morbus venereus",
+          "description": "infection transmitted through human sexual behavior",
+          "score": 0.1933197324926203,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1662340"
+          ]
+        },
+        {
+          "qid": "Q108529663",
+          "label": "Veneris oppidum 3 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1922068659464518,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q108529669",
+          "label": "Veneris portus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.18855077753867117,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q138972703",
+          "label": "Veneris vincula",
+          "description": "Carmen Carminum Buranorum",
+          "score": 0.18716604763811284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q47461344"
+          ]
+        },
+        {
+          "qid": "Q28940755",
+          "label": "Veneris Shopping Center",
+          "description": "shopping mall in Istanbul",
+          "score": 0.17122925269107023,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11315"
+          ]
+        },
+        {
+          "qid": "Q3698593",
+          "label": "Veneriserva pygoclava",
+          "description": "species of annelid",
+          "score": 0.16531325887356485,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3701212",
+          "label": "Veneriserva pygloclava",
+          "description": "species of annelid",
+          "score": 0.15956134521241847,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q61830832",
+          "label": "Veneriserva pygoclava meridionalis",
+          "description": "Unterart der Art Veneriserva pygoclava",
+          "score": 0.14306858420008567,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Phrygiam",
+      "lemma": "phrygia",
+      "ner_label": "LOC",
+      "start": 830,
+      "end": 838,
+      "qid": "Q21556455",
+      "same_as": [
+        "Phrygia Pakatiane",
+        "Phrygia Secunda"
+      ],
+      "wikidata_label": "Phrygia Pakatiane",
+      "wikidata_type": [
+        "Q182547",
+        "Q34876"
+      ],
+      "description": "Late Roman administrative entity in western Turkey",
+      "score": 0.468142971116485,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q21556455",
+      "candidates": [
+        {
+          "qid": "Q21556455",
+          "label": "Phrygia Pakatiane",
+          "description": "Late Roman administrative entity in western Turkey",
+          "score": 0.468142971116485,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547",
+            "http://www.wikidata.org/entity/Q34876"
+          ]
+        },
+        {
+          "qid": "Q11923208",
+          "label": "Phrygia prima",
+          "description": "provincia romana",
+          "score": 0.4540674310922623,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q21556456",
+          "label": "Phrygia salutaris",
+          "description": "provincia romana",
+          "score": 0.4343034880540588,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q16142051",
+          "label": "Frigia",
+          "description": "provincia romana",
+          "score": 0.4203528533761318,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q7188168",
+          "label": "Phrygia",
+          "description": "name from Greek mythology",
+          "score": 0.3505262941122055,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15623926"
+          ]
+        },
+        {
+          "qid": "Q18103811",
+          "label": "Phrygia",
+          "description": "genus (Insecta)",
+          "score": 0.3288326144218445,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q32579",
+          "label": "Phrygia",
+          "description": "ancient kingdom in Asia Minor",
+          "score": 0.3280987254778544,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1620908",
+            "http://www.wikidata.org/entity/Q1414991",
+            "http://www.wikidata.org/entity/Q417175"
+          ]
+        },
+        {
+          "qid": "Q117073842",
+          "label": "Phrygia",
+          "description": "general cargo vessel built in 1991",
+          "score": 0.3210739324490229,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105999"
+          ]
+        },
+        {
+          "qid": "Q130343575",
+          "label": "Phrygia",
+          "description": "Roman personification of the region and province of Phrygia",
+          "score": 0.31018167287111287,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q207174"
+          ]
+        },
+        {
+          "qid": "Q131688182",
+          "label": "Phrygia",
+          "description": "ancient region of Asia Minor",
+          "score": 0.2954652100801468,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1620908"
+          ]
+        },
+        {
+          "qid": "Q36751",
+          "label": "Phrygian",
+          "description": "dialect of Indo-European language spoken by the Phrygians",
+          "score": 0.27843864053487777,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q436240",
+            "http://www.wikidata.org/entity/Q45762"
+          ]
+        },
+        {
+          "qid": "Q213240",
+          "label": "phrygian cap",
+          "description": "soft conical cap with the top pulled forward",
+          "score": 0.2703375636747009,
+          "instance_of": []
+        },
+        {
+          "qid": "Q64924",
+          "label": "Phrygian dominant scale",
+          "description": "musical scale occuring in Indian, Middle Eastern, Balkan, Eastern European, Central Asian, flamenco,Arabic and Egyptian music",
+          "score": 0.2681066064933936,
+          "instance_of": []
+        },
+        {
+          "qid": "Q10628815",
+          "label": "Phrygia fuscata",
+          "description": "species of insect",
+          "score": 0.26160932345823806,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q138681",
+          "label": "Montanism",
+          "description": "2nd century Christian movement",
+          "score": 0.23746044367551805,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1826286"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cybelles",
+      "lemma": "Cybelles",
+      "ner_label": "LOC",
+      "start": 848,
+      "end": 856,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Phrygia",
+      "lemma": "phrygia",
+      "ner_label": "LOC",
+      "start": 830,
+      "end": 837,
+      "qid": "Q21556455",
+      "same_as": [
+        "Phrygia Pakatiane",
+        "Phrygia Secunda"
+      ],
+      "wikidata_label": "Phrygia Pakatiane",
+      "wikidata_type": [
+        "Q182547",
+        "Q34876"
+      ],
+      "description": "Late Roman administrative entity in western Turkey",
+      "score": 0.4770792064251322,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q21556455",
+      "candidates": [
+        {
+          "qid": "Q21556455",
+          "label": "Phrygia Pakatiane",
+          "description": "Late Roman administrative entity in western Turkey",
+          "score": 0.4770792064251322,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547",
+            "http://www.wikidata.org/entity/Q34876"
+          ]
+        },
+        {
+          "qid": "Q11923208",
+          "label": "Phrygia prima",
+          "description": "provincia romana",
+          "score": 0.45458121234178545,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q21556456",
+          "label": "Phrygia salutaris",
+          "description": "provincia romana",
+          "score": 0.4442448208413341,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q16142051",
+          "label": "Frigia",
+          "description": "provincia romana",
+          "score": 0.4289295586829002,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q7188168",
+          "label": "Phrygia",
+          "description": "name from Greek mythology",
+          "score": 0.3642469465732574,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15623926"
+          ]
+        },
+        {
+          "qid": "Q32579",
+          "label": "Phrygia",
+          "description": "ancient kingdom in Asia Minor",
+          "score": 0.34290003995100654,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1620908",
+            "http://www.wikidata.org/entity/Q1414991",
+            "http://www.wikidata.org/entity/Q417175"
+          ]
+        },
+        {
+          "qid": "Q18103811",
+          "label": "Phrygia",
+          "description": "genus (Insecta)",
+          "score": 0.34130009859800337,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q117073842",
+          "label": "Phrygia",
+          "description": "general cargo vessel built in 1991",
+          "score": 0.3319828520218531,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105999"
+          ]
+        },
+        {
+          "qid": "Q130343575",
+          "label": "Phrygia",
+          "description": "Roman personification of the region and province of Phrygia",
+          "score": 0.32155537903308873,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q207174"
+          ]
+        },
+        {
+          "qid": "Q131688182",
+          "label": "Phrygia",
+          "description": "ancient region of Asia Minor",
+          "score": 0.3100701600313187,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1620908"
+          ]
+        },
+        {
+          "qid": "Q36751",
+          "label": "Phrygian",
+          "description": "dialect of Indo-European language spoken by the Phrygians",
+          "score": 0.2874550202488899,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q436240",
+            "http://www.wikidata.org/entity/Q45762"
+          ]
+        },
+        {
+          "qid": "Q213240",
+          "label": "phrygian cap",
+          "description": "soft conical cap with the top pulled forward",
+          "score": 0.2776177092602379,
+          "instance_of": []
+        },
+        {
+          "qid": "Q10628815",
+          "label": "Phrygia fuscata",
+          "description": "species of insect",
+          "score": 0.2744708375497298,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q64924",
+          "label": "Phrygian dominant scale",
+          "description": "musical scale occuring in Indian, Middle Eastern, Balkan, Eastern European, Central Asian, flamenco,Arabic and Egyptian music",
+          "score": 0.2733772209684054,
+          "instance_of": []
+        },
+        {
+          "qid": "Q138681",
+          "label": "Montanism",
+          "description": "2nd century Christian movement",
+          "score": 0.24214029155671596,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1826286"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Phryx",
+      "lemma": "phryx",
+      "ner_label": "PERSON",
+      "start": 945,
+      "end": 950,
+      "qid": "Q743482",
+      "same_as": [
+        "Phryxus",
+        "Phrixus",
+        "Frisseo"
+      ],
+      "wikidata_label": "Phrixus",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "son of Athamas in Greek mythology",
+      "score": 0.5269279430309933,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q743482",
+      "candidates": [
+        {
+          "qid": "Q743482",
+          "label": "Phrixus",
+          "description": "son of Athamas in Greek mythology",
+          "score": 0.5269279430309933,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q4120202",
+          "label": "Phryxe",
+          "description": "genus of flies",
+          "score": 0.34465662877668035,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4397835",
+          "label": "Phryxus",
+          "description": "genus of moths",
+          "score": 0.33903489112854013,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1595427",
+          "label": "Phryxus caicus",
+          "description": "species of insect",
+          "score": 0.2797101260800111,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14372169",
+          "label": "Phryxe hirta",
+          "description": "species of insect",
+          "score": 0.27337134112330047,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14372166",
+          "label": "Phryxe nemea",
+          "description": "species of fly",
+          "score": 0.2702763669631061,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14372170",
+          "label": "Phryxe heraclei",
+          "description": "species of insect",
+          "score": 0.2667219161987305,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14371545",
+          "label": "Phryxe pecosensis",
+          "description": "species of insect",
+          "score": 0.2578631231730635,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14371542",
+          "label": "Phryxe vulgaris",
+          "description": "species of fly",
+          "score": 0.25582672953605656,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14372162",
+          "label": "Phryxe setifacies",
+          "description": "species of insect",
+          "score": 0.25177516585046594,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14372160",
+          "label": "Phryxe unicolor",
+          "description": "species of insect",
+          "score": 0.24421776682138446,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11846808",
+          "label": "Phryxus abdominalis",
+          "description": "species of crustacean",
+          "score": 0.2414012521505356,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q20002997",
+          "label": "Phryx 3 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23440358610380263,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q14372171",
+          "label": "Phryxe erythrostoma",
+          "description": "species of insect",
+          "score": 0.20996367037296296,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Attis",
+      "lemma": "Attis",
+      "ner_label": "PERSON",
+      "start": 1167,
+      "end": 1172,
+      "qid": "Q262016",
+      "same_as": [
+        "Atys",
+        "Attide",
+        "Attes"
+      ],
+      "wikidata_label": "Attis",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "Phrygian and Greek mythological figure",
+      "score": 0.47570387423038485,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q262016",
+      "candidates": [
+        {
+          "qid": "Q262016",
+          "label": "Attis",
+          "description": "Phrygian and Greek mythological figure",
+          "score": 0.47570387423038485,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q87907900",
+          "label": "Attis",
+          "description": "terracotta thymiaterion (incense burner), 2nd or 1st century BCE, made in Tarsus",
+          "score": 0.3356911535064379,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q662620"
+          ]
+        },
+        {
+          "qid": "Q37002368",
+          "label": "Attisha",
+          "description": "nomen gentilicium",
+          "score": 0.3231683338681857,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22461450",
+          "label": "Attiswil",
+          "description": "settlement within the municipality of the same name in Switzerland",
+          "score": 0.31182061773844255,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q21850350",
+          "label": "Attis",
+          "description": "impact crater on Ceres",
+          "score": 0.3003774344921112,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55818"
+          ]
+        },
+        {
+          "qid": "Q110453459",
+          "label": "Attisani",
+          "description": "nomen gentilicium",
+          "score": 0.29714314085550797,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q83624362",
+          "label": "Attis",
+          "description": "ship, 1944",
+          "score": 0.2662262484431267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q191826"
+          ]
+        },
+        {
+          "qid": "Q50746628",
+          "label": "Attiscura",
+          "description": "Untergattung der Gattung Catopsimorphus",
+          "score": 0.2617389102067266,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q53996045",
+          "label": "Attis",
+          "description": "figurine#",
+          "score": 0.23584520891308786,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q51915193",
+          "label": "Attisvirus",
+          "description": "genus of double-stranded DNA viruses",
+          "score": 0.23534704595804215,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q28039558",
+          "label": "Attis",
+          "description": "painting by Kermit Oliver",
+          "score": 0.23056506253778936,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q34394396",
+          "label": "Attissus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22350271351035983,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19992363",
+          "label": "Attis 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22291855485666362,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19992362",
+          "label": "Attis 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21779698403108688,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q137188948",
+          "label": "Analysis of Transfers, Taxes, and Income Security",
+          "description": "Urban Institute microsimulation model",
+          "score": 0.21029596149921417,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11121294",
+            "http://www.wikidata.org/entity/Q1122506"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Idam",
+      "lemma": "Ida",
+      "ner_label": "LOC",
+      "start": 1307,
+      "end": 1311,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q17055706",
+          "label": "Idam",
+          "description": "sanskrit/Tamil/Pali word which denotes location, position, or place",
+          "score": 0.34238419532775877,
+          "instance_of": []
+        },
+        {
+          "qid": "Q977772",
+          "label": "identity management",
+          "description": "framework of policies and technologies for ensuring that the proper people in an enterprise have the appropriate access to technology resources",
+          "score": 0.3045524723331134,
+          "instance_of": []
+        },
+        {
+          "qid": "Q133810355",
+          "label": "I-dam",
+          "description": "praenomen masculinum",
+          "score": 0.29277892455458643,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q60443681",
+          "label": "Idam",
+          "description": "human settlement in Gazole community development block, Malda Sadar subdivision, Malda district, India",
+          "score": 0.2891243303815524,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q56436498"
+          ]
+        },
+        {
+          "qid": "Q12486244",
+          "label": "Idaman",
+          "description": "village in Pandeglang Regency, Banten, Indonesia",
+          "score": 0.2865591980020205,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26211545"
+          ]
+        },
+        {
+          "qid": "Q24038564",
+          "label": "Idaman",
+          "description": "village in Indragiri Hilir Regency, Riau, Indonesia",
+          "score": 0.25497811804215115,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26211545"
+          ]
+        },
+        {
+          "qid": "Q111760763",
+          "label": "Idamowski",
+          "description": "nomen gentilicium",
+          "score": 0.23991712385263197,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1063862",
+          "label": "idarubicin",
+          "description": "compositum chemicum",
+          "score": 0.2304543344332622,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q113145171"
+          ]
+        },
+        {
+          "qid": "Q24341687",
+          "label": "Idam Dehe",
+          "description": "village in West Halmahera Regency, North Maluku, Indonesia",
+          "score": 0.22416465782966372,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26211545"
+          ]
+        },
+        {
+          "qid": "Q24347402",
+          "label": "Idam Gamlamo",
+          "description": "village in West Halmahera Regency, North Maluku, Indonesia",
+          "score": 0.20906776289145151,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26211545"
+          ]
+        },
+        {
+          "qid": "Q173817",
+          "label": "radius",
+          "description": "segment in a circle or sphere from its center to its perimeter or surface and its length",
+          "score": 0.19806526115039985,
+          "instance_of": []
+        },
+        {
+          "qid": "Q8454",
+          "label": "poena capitalis",
+          "description": "interficere hominem pro poena legalis",
+          "score": 0.18808611294627192,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2438541"
+          ]
+        },
+        {
+          "qid": "Q24341688",
+          "label": "Idamdehe Gamsungi",
+          "description": "village in West Halmahera Regency, North Maluku, Indonesia",
+          "score": 0.18685767643508455,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26211545"
+          ]
+        },
+        {
+          "qid": "Q12323",
+          "label": "moles",
+          "description": "barrier that impounds water or underground streams",
+          "score": 0.17150924384593963,
+          "instance_of": []
+        },
+        {
+          "qid": "Q7873",
+          "label": "Sanguis",
+          "description": "organic fluid which transports nutrients throughout the organism",
+          "score": 0.16223938637971877,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905",
+            "http://www.wikidata.org/entity/Q103907369",
+            "http://www.wikidata.org/entity/Q289472"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Attis",
+      "lemma": "Attis",
+      "ner_label": "PERSON",
+      "start": 1402,
+      "end": 1407,
+      "qid": "Q262016",
+      "same_as": [
+        "Atys",
+        "Attide",
+        "Attes"
+      ],
+      "wikidata_label": "Attis",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "Phrygian and Greek mythological figure",
+      "score": 0.44983826316893105,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q262016",
+      "candidates": [
+        {
+          "qid": "Q262016",
+          "label": "Attis",
+          "description": "Phrygian and Greek mythological figure",
+          "score": 0.44983826316893105,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q87907900",
+          "label": "Attis",
+          "description": "terracotta thymiaterion (incense burner), 2nd or 1st century BCE, made in Tarsus",
+          "score": 0.3420591066281001,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q662620"
+          ]
+        },
+        {
+          "qid": "Q22461450",
+          "label": "Attiswil",
+          "description": "settlement within the municipality of the same name in Switzerland",
+          "score": 0.32581533831663617,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q37002368",
+          "label": "Attisha",
+          "description": "nomen gentilicium",
+          "score": 0.3142327020565669,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q110453459",
+          "label": "Attisani",
+          "description": "nomen gentilicium",
+          "score": 0.3022238884598781,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q21850350",
+          "label": "Attis",
+          "description": "impact crater on Ceres",
+          "score": 0.29227568134665494,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55818"
+          ]
+        },
+        {
+          "qid": "Q28039558",
+          "label": "Attis",
+          "description": "painting by Kermit Oliver",
+          "score": 0.27681243792176247,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q50746628",
+          "label": "Attiscura",
+          "description": "Untergattung der Gattung Catopsimorphus",
+          "score": 0.27095810515539986,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q83624362",
+          "label": "Attis",
+          "description": "ship, 1944",
+          "score": 0.2667094685137272,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q191826"
+          ]
+        },
+        {
+          "qid": "Q53996045",
+          "label": "Attis",
+          "description": "figurine#",
+          "score": 0.2632801100611687,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q51915193",
+          "label": "Attisvirus",
+          "description": "genus of double-stranded DNA viruses",
+          "score": 0.22170253470540047,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q137188948",
+          "label": "Analysis of Transfers, Taxes, and Income Security",
+          "description": "Urban Institute microsimulation model",
+          "score": 0.20620726997032762,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11121294",
+            "http://www.wikidata.org/entity/Q1122506"
+          ]
+        },
+        {
+          "qid": "Q34394396",
+          "label": "Attissus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1970929459422484,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19992362",
+          "label": "Attis 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.19594029308784572,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19992363",
+          "label": "Attis 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.18845168621767133,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Gallae",
+      "lemma": "gallus",
+      "ner_label": "LOC",
+      "start": 1495,
+      "end": 1501,
+      "qid": "Q369692",
+      "same_as": [
+        "Hispania Gallaecia",
+        "Callaecia"
+      ],
+      "wikidata_label": "Gallaecia",
+      "wikidata_type": [
+        "Q182547"
+      ],
+      "description": "Roman province",
+      "score": 0.42630011707544324,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q369692",
+      "candidates": [
+        {
+          "qid": "Q369692",
+          "label": "Gallaecia",
+          "description": "Roman province",
+          "score": 0.42630011707544324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q216791",
+          "label": "Hispania Tarraconensis",
+          "description": "Roman province on the Iberian Peninsula (27 BC-460 AD)",
+          "score": 0.3452042208611965,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q1007723",
+          "label": "Gallaeci",
+          "description": "large Celtic tribal federation who inhabited Gallaecia, the north-western corner of Iberia",
+          "score": 0.2986833369731903,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4204501"
+          ]
+        },
+        {
+          "qid": "Q1016925",
+          "label": "Galashiels",
+          "description": "town in Scottish Borders, Scotland, UK",
+          "score": 0.2890338231722514,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7543008",
+            "http://www.wikidata.org/entity/Q3957"
+          ]
+        },
+        {
+          "qid": "Q101229535",
+          "label": "Gallaelva",
+          "description": "river in Saltdal, Nordland, Norway",
+          "score": 0.26522663752237957,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q3908",
+          "label": "Gallaecia",
+          "description": "Communitas autonoma Hispaniae",
+          "score": 0.2607600790262222,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10742"
+          ]
+        },
+        {
+          "qid": "Q5518819",
+          "label": "Gallaecimonas",
+          "description": "genus of bacteria",
+          "score": 0.257024652550095,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q29565584",
+          "label": "Gallaecimonas sp.",
+          "description": "species of Gammaproteobacteria",
+          "score": 0.2087500796045946,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q19996003",
+          "label": "Gallae (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2075777280898321,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q841208",
+          "label": "Gallaeciae Wikipedia",
+          "description": "Galician-language edition of Wikipedia",
+          "score": 0.20568132513761522,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10876391"
+          ]
+        },
+        {
+          "qid": "Q25859186",
+          "label": "Gallaecimonas xiamenensis",
+          "description": "species of bacterium",
+          "score": 0.20506856987072575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q20002420",
+          "label": "Gallaecia (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1860030827342823,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q12389921",
+          "label": "Gallaecian metal compilation",
+          "description": "2006 compilation album; various artists",
+          "score": 0.18006198796279288,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
+          ]
+        },
+        {
+          "qid": "Q25859182",
+          "label": "Gallaecimonas pentaromativorans",
+          "description": "species of bacterium",
+          "score": 0.1643853335968546,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cybelles",
+      "lemma": "cybelles",
+      "ner_label": "LOC",
+      "start": 1533,
+      "end": 1541,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Cerere",
+      "lemma": "Ceres",
+      "ner_label": "PERSON",
+      "start": 1596,
+      "end": 1602,
+      "qid": "Q32102",
+      "same_as": [
+        "Ceres",
+        "Kerres"
+      ],
+      "wikidata_label": "Ceres",
+      "wikidata_type": [
+        "Q24284226",
+        "Q11688446",
+        "Q205985"
+      ],
+      "description": "Roman goddess of agriculture",
+      "score": 0.46612760394811625,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32102",
+      "candidates": [
+        {
+          "qid": "Q32102",
+          "label": "Ceres",
+          "description": "Roman goddess of agriculture",
+          "score": 0.46612760394811625,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q24284226",
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q205985"
+          ]
+        },
+        {
+          "qid": "Q95203711",
+          "label": "Cerere Bagnolati",
+          "description": "partigiana",
+          "score": 0.40169267708604983,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18439181",
+          "label": "Cerere",
+          "description": "human settlement in Italy",
+          "score": 0.34789387683073675,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1134686"
+          ]
+        },
+        {
+          "qid": "Q126004006",
+          "label": "Ceres",
+          "description": "statue in Florence Cathedral, Florence, Italy, by Baccio Bandinelli",
+          "score": 0.31356392870346705,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q179700"
+          ]
+        },
+        {
+          "qid": "Q596",
+          "label": "Ceres",
+          "description": "asteroides",
+          "score": 0.2557821293175221,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863",
+            "http://www.wikidata.org/entity/Q2199"
+          ]
+        },
+        {
+          "qid": "Q1665268",
+          "label": "command",
+          "description": "instruction that carries a legal duty to obey",
+          "score": 0.2531024552610788,
+          "instance_of": []
+        },
+        {
+          "qid": "Q37654",
+          "label": "Mercatus",
+          "description": "mechanisms whereby supply and demand confront each other and deals are made, involving places, processes and institutions in which exchanges occur (for physical venues, use Q132510 or Q330284)",
+          "score": 0.2500052408491954,
+          "instance_of": []
+        },
+        {
+          "qid": "Q22445448",
+          "label": "request",
+          "description": "act of asking politely or formally for something",
+          "score": 0.24763586819171907,
+          "instance_of": []
+        },
+        {
+          "qid": "Q796919",
+          "label": "resignation",
+          "description": "act of giving up or quitting an office or position",
+          "score": 0.23596185877919196,
+          "instance_of": []
+        },
+        {
+          "qid": "Q1057944",
+          "label": "marriage proposal",
+          "description": "proposal of marriage",
+          "score": 0.15544812814078549,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1193004",
+            "http://www.wikidata.org/entity/Q189819"
+          ]
+        },
+        {
+          "qid": "Q74074881",
+          "label": "Cerere by Democrito Gandolfi at Porta Venezia",
+          "description": "statue",
+          "score": 0.13656839864218936,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q179700"
+          ]
+        },
+        {
+          "qid": "Q166656",
+          "label": "Lex oblati et quaesiti",
+          "description": "economic model of price determination in microeconomics",
+          "score": 0.13386453203509252,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1401304"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Sol",
+      "lemma": "Sol",
+      "ner_label": "PERSON",
+      "start": 1712,
+      "end": 1715,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Attin",
+      "lemma": "Attis",
+      "ner_label": "PERSON",
+      "start": 1848,
+      "end": 1853,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q877989",
+          "label": "Attin",
+          "description": "commune in Pas-de-Calais, France",
+          "score": 0.34279085348049804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q108854316",
+          "label": "Attinella",
+          "description": "nomen gentilicium",
+          "score": 0.32571399055776146,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q101034911",
+          "label": "Attinelli",
+          "description": "nomen gentilicium",
+          "score": 0.3168154671078637,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1938502",
+          "label": "Attini",
+          "description": "tribe of ants",
+          "score": 0.3093868811022151,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q37051998",
+          "label": "Attinger",
+          "description": "nomen gentilicium",
+          "score": 0.30213230443306455,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q90130532",
+          "label": "Attinella",
+          "description": "genus of spiders",
+          "score": 0.29626690638916836,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1269932",
+          "label": "Attinianum",
+          "description": "municipality and settlement in Istria County, Croatia",
+          "score": 0.2861757616202037,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q57058"
+          ]
+        },
+        {
+          "qid": "Q553729",
+          "label": "Atting",
+          "description": "municipality of Landkreis Straubing-Bogen, Germany",
+          "score": 0.2546751883219589,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q116457956"
+          ]
+        },
+        {
+          "qid": "Q114603809",
+          "label": "ATtiny85",
+          "description": "microcontroller",
+          "score": 0.249724786900557,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10929058"
+          ]
+        },
+        {
+          "qid": "Q34607604",
+          "label": "Attinas 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24318039069573083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q20687235",
+          "label": "Attinas (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23954762042987915,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q37947222",
+          "label": "Attinopora",
+          "description": "genus of bryozoans",
+          "score": 0.23005324378609657,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q116263605",
+          "label": "Attinella dorsata",
+          "description": "species of spider",
+          "score": 0.22920402830297298,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4818517",
+          "label": "Attingham Park",
+          "description": "Grade I listed country house in Shropshire, England, United Kingdom",
+          "score": 0.2285605039774326,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2087181"
+          ]
+        },
+        {
+          "qid": "Q4187818",
+          "label": "Attinopora zealandica",
+          "description": "species of bryozoan",
+          "score": 0.17907182396604465,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Pasithea",
+      "lemma": "Pasithea",
+      "ner_label": "PERSON",
+      "start": 1902,
+      "end": 1910,
+      "qid": "Q1235379",
+      "same_as": [
+        "Pasitea",
+        "Pasithéa",
+        "Pasithee"
+      ],
+      "wikidata_label": "Pasithea",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "one of the Charities in Greek mythology",
+      "score": 0.5423251549402873,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1235379",
+      "candidates": [
+        {
+          "qid": "Q1235379",
+          "label": "Pasithea",
+          "description": "one of the Charities in Greek mythology",
+          "score": 0.5423251549402873,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q97649797",
+          "label": "Pasithea",
+          "description": "Nereid",
+          "score": 0.4854710109531879,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q63530275",
+          "label": "Pasithea",
+          "description": "operatic character in the opera Il pomo d'oro by Antonio Cesti",
+          "score": 0.3656588847438494,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q50386450",
+            "http://www.wikidata.org/entity/Q15632617"
+          ]
+        },
+        {
+          "qid": "Q23862595",
+          "label": "Pasithea",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.3575187693039576,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q106696152",
+          "label": "Pasithea",
+          "description": "characters in Greek mythology",
+          "score": 0.345351558427016,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26214208"
+          ]
+        },
+        {
+          "qid": "Q117045786",
+          "label": "Pasithea",
+          "description": "crude oil tanker built in 1971",
+          "score": 0.3432014862696329,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14928"
+          ]
+        },
+        {
+          "qid": "Q30608105",
+          "label": "Pasithea",
+          "description": "1971 Greek carrier ship, disappeared 1990",
+          "score": 0.34216905385255814,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q13058657",
+          "label": "Praxithea",
+          "description": "Naiad, spouse of Erichthonius of Athens",
+          "score": 0.3394220632314682,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182037"
+          ]
+        },
+        {
+          "qid": "Q12901384",
+          "label": "Pasithea (planta)",
+          "description": "genus of plants",
+          "score": 0.3035343422174454,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q15604612",
+          "label": "Pasithea caerulea",
+          "description": "species of plant",
+          "score": 0.2522618054449558,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q110295565",
+          "label": "Pasithea 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2360530786070169,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110295566",
+          "label": "Pasithea 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22788852824299943,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Attis",
+      "lemma": "Attis",
+      "ner_label": "PERSON",
+      "start": 1974,
+      "end": 1979,
+      "qid": "Q262016",
+      "same_as": [
+        "Atys",
+        "Attide",
+        "Attes"
+      ],
+      "wikidata_label": "Attis",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "Phrygian and Greek mythological figure",
+      "score": 0.49690701141953464,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q262016",
+      "candidates": [
+        {
+          "qid": "Q262016",
+          "label": "Attis",
+          "description": "Phrygian and Greek mythological figure",
+          "score": 0.49690701141953464,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q87907900",
+          "label": "Attis",
+          "description": "terracotta thymiaterion (incense burner), 2nd or 1st century BCE, made in Tarsus",
+          "score": 0.3513139883677165,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q662620"
+          ]
+        },
+        {
+          "qid": "Q110453459",
+          "label": "Attisani",
+          "description": "nomen gentilicium",
+          "score": 0.34674438727207674,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q37002368",
+          "label": "Attisha",
+          "description": "nomen gentilicium",
+          "score": 0.34117396275202433,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22461450",
+          "label": "Attiswil",
+          "description": "settlement within the municipality of the same name in Switzerland",
+          "score": 0.32688128841228975,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q21850350",
+          "label": "Attis",
+          "description": "impact crater on Ceres",
+          "score": 0.31744780391454697,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55818"
+          ]
+        },
+        {
+          "qid": "Q83624362",
+          "label": "Attis",
+          "description": "ship, 1944",
+          "score": 0.28446679860353474,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q191826"
+          ]
+        },
+        {
+          "qid": "Q50746628",
+          "label": "Attiscura",
+          "description": "Untergattung der Gattung Catopsimorphus",
+          "score": 0.28051685435431345,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q53996045",
+          "label": "Attis",
+          "description": "figurine#",
+          "score": 0.2689047962427139,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q28039558",
+          "label": "Attis",
+          "description": "painting by Kermit Oliver",
+          "score": 0.25688531473278997,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q51915193",
+          "label": "Attisvirus",
+          "description": "genus of double-stranded DNA viruses",
+          "score": 0.2525669351220131,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q34394396",
+          "label": "Attissus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23753836459812078,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q137188948",
+          "label": "Analysis of Transfers, Taxes, and Income Security",
+          "description": "Urban Institute microsimulation model",
+          "score": 0.23620794460177422,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11121294",
+            "http://www.wikidata.org/entity/Q1122506"
+          ]
+        },
+        {
+          "qid": "Q19992362",
+          "label": "Attis 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2291555223010835,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19992363",
+          "label": "Attis 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22838033707368938,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Idae",
+      "lemma": "Ida",
+      "ner_label": "LOC",
+      "start": 2298,
+      "end": 2302,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q5987235",
+          "label": "Idae (area)",
+          "description": "place in South Korea",
+          "score": 0.3326399333278338,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15642541"
+          ]
+        },
+        {
+          "qid": "Q2549575",
+          "label": "Idaerd",
+          "description": "village in Leeuwarden, Netherlands",
+          "score": 0.33222333709398905,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1852859",
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q142552",
+          "label": "Idaea",
+          "description": "genus of insects",
+          "score": 0.3071731766064962,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1656974",
+          "label": "Idães",
+          "description": "civil parish in Felgueiras",
+          "score": 0.29554953465859096,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1131296"
+          ]
+        },
+        {
+          "qid": "Q14909080",
+          "label": "Idaecamenta",
+          "description": "genus of beetles",
+          "score": 0.25743235379457474,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q143144",
+          "label": "Idaea rusticata",
+          "description": "species of insect",
+          "score": 0.25230723316732206,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q171366",
+          "label": "Idaea dimidiata",
+          "description": "species of insect",
+          "score": 0.24495173091951172,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1303053",
+          "label": "Idaea muricata",
+          "description": "species of moth",
+          "score": 0.2363037478923798,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q143148",
+          "label": "Idaea ochrata",
+          "description": "species of insect",
+          "score": 0.2343027196298627,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q881983",
+          "label": "Idaea pallidata",
+          "description": "species of insect",
+          "score": 0.23020034576717174,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q143082",
+          "label": "Idaea seriata",
+          "description": "species of moth",
+          "score": 0.2299719377826242,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q140681",
+          "label": "Idaea deversaria",
+          "description": "species of insect",
+          "score": 0.22813019812107088,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13358422",
+          "label": "Idaea obsoletaria",
+          "description": "species of insect",
+          "score": 0.22736009550946099,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q171359",
+          "label": "Idaea biselata",
+          "description": "species of insect",
+          "score": 0.2233705987036228,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q139960",
+          "label": "Idaea emarginata",
+          "description": "species of insect",
+          "score": 0.22305696070194245,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q137324",
+          "label": "Idaea aversata",
+          "description": "species of moth",
+          "score": 0.2209753927588463,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cybeles",
+      "lemma": "Cybele",
+      "ner_label": "PERSON",
+      "start": 3048,
+      "end": 3055,
+      "qid": "Q188236",
+      "same_as": [
+        "Kibele",
+        "Cibele",
+        "Cybele",
+        "Cybele",
+        "Kybele",
+        "Kybelekult",
+        "Cibeles",
+        "Cybebe",
+        "Kuvava",
+        "Kybebe",
+        "Matar Kubileya",
+        "Turrigera",
+        "Cíbele",
+        "Culte de Cybèle",
+        "Grande Mère",
+        "Idaea mater",
+        "Cibelis",
+        "Kubelis",
+        "Magna Mater",
+        "Cybebe",
+        "Cybeles",
+        "Κυβέλη",
+        "Κυβήβη"
+      ],
+      "wikidata_label": "Cybele",
+      "wikidata_type": [
+        "Q22989102",
+        "Q11688446",
+        "Q205985"
+      ],
+      "description": "Anatolian mother goddess",
+      "score": 0.5055303205549717,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q188236",
+      "candidates": [
+        {
+          "qid": "Q188236",
+          "label": "Cybele",
+          "description": "Anatolian mother goddess",
+          "score": 0.5055303205549717,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q205985"
+          ]
+        },
+        {
+          "qid": "Q1439610",
+          "label": "Cybèle Varela",
+          "description": "Brazilian artist",
+          "score": 0.4210577323326939,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q83651350",
+          "label": "Cybele",
+          "description": "ship built in 1954",
+          "score": 0.3399301568667094,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q5197659",
+          "label": "Cybele",
+          "description": "genus of trilobites",
+          "score": 0.3350029423832893,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q111845734",
+          "label": "Cybele",
+          "description": "genus of plants, synonym of Stenocarpus R.Br.",
+          "score": 0.32291225492954256,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q70392029",
+          "label": "Cybele",
+          "description": "praenomen femininum",
+          "score": 0.31111593991518016,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q16337304",
+          "label": "Cybele",
+          "description": "Brazilian singer",
+          "score": 0.2945730403065681,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q25339893",
+          "label": "Cybele",
+          "description": "Statue by Rodin",
+          "score": 0.2726045548915863,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q860861"
+          ]
+        },
+        {
+          "qid": "Q156149",
+          "label": "65 Cybele",
+          "description": "asteroides",
+          "score": 0.25640694320201873,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q85871604",
+          "label": "Cybele",
+          "description": "1979-1981 dōjinshi series",
+          "score": 0.25255354717373846,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8274"
+          ]
+        },
+        {
+          "qid": "Q5502162",
+          "label": "Cybèle",
+          "description": "1789 Nymphe-class frigate",
+          "score": 0.24681460410356526,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q161705"
+          ]
+        },
+        {
+          "qid": "Q52210518",
+          "label": "Cybele",
+          "description": "painting by Luca Giordano",
+          "score": 0.23576205037534237,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Idae",
+      "lemma": "Ida",
+      "ner_label": "LOC",
+      "start": 3137,
+      "end": 3141,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q1656974",
+          "label": "Idães",
+          "description": "civil parish in Felgueiras",
+          "score": 0.29734094853202503,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1131296"
+          ]
+        },
+        {
+          "qid": "Q5987235",
+          "label": "Idae (area)",
+          "description": "place in South Korea",
+          "score": 0.2832995786766211,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15642541"
+          ]
+        },
+        {
+          "qid": "Q142552",
+          "label": "Idaea",
+          "description": "genus of insects",
+          "score": 0.26264326324065523,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2549575",
+          "label": "Idaerd",
+          "description": "village in Leeuwarden, Netherlands",
+          "score": 0.244156920115153,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1852859",
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q14909080",
+          "label": "Idaecamenta",
+          "description": "genus of beetles",
+          "score": 0.21739648163318637,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q171359",
+          "label": "Idaea biselata",
+          "description": "species of insect",
+          "score": 0.20166301846504214,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q171366",
+          "label": "Idaea dimidiata",
+          "description": "species of insect",
+          "score": 0.19336954574051657,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q143082",
+          "label": "Idaea seriata",
+          "description": "species of moth",
+          "score": 0.1923822402428178,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1303053",
+          "label": "Idaea muricata",
+          "description": "species of moth",
+          "score": 0.18052615195512772,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q881983",
+          "label": "Idaea pallidata",
+          "description": "species of insect",
+          "score": 0.1779331177002505,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13358422",
+          "label": "Idaea obsoletaria",
+          "description": "species of insect",
+          "score": 0.17659977270024163,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q143148",
+          "label": "Idaea ochrata",
+          "description": "species of insect",
+          "score": 0.17424115309820454,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q140681",
+          "label": "Idaea deversaria",
+          "description": "species of insect",
+          "score": 0.1706828600168228,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q143144",
+          "label": "Idaea rusticata",
+          "description": "species of insect",
+          "score": 0.16744569051030433,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q139960",
+          "label": "Idaea emarginata",
+          "description": "species of insect",
+          "score": 0.16605669654905797,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q137324",
+          "label": "Idaea aversata",
+          "description": "species of moth",
+          "score": 0.16254032447934152,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Phrygiae",
+      "lemma": "Phrygia",
+      "ner_label": "LOC",
+      "start": 3191,
+      "end": 3199,
+      "qid": "Q21556455",
+      "same_as": [
+        "Phrygia Pakatiane",
+        "Phrygia Secunda"
+      ],
+      "wikidata_label": "Phrygia Pakatiane",
+      "wikidata_type": [
+        "Q182547",
+        "Q34876"
+      ],
+      "description": "Late Roman administrative entity in western Turkey",
+      "score": 0.46426789149210074,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q21556455",
+      "candidates": [
+        {
+          "qid": "Q21556455",
+          "label": "Phrygia Pakatiane",
+          "description": "Late Roman administrative entity in western Turkey",
+          "score": 0.46426789149210074,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547",
+            "http://www.wikidata.org/entity/Q34876"
+          ]
+        },
+        {
+          "qid": "Q21556456",
+          "label": "Phrygia salutaris",
+          "description": "provincia romana",
+          "score": 0.44809803028469497,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q11923208",
+          "label": "Phrygia prima",
+          "description": "provincia romana",
+          "score": 0.44730992475152015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q64734991",
+          "label": "Mountainous Phrygia",
+          "description": "Tentative World Heritage site in Turkey",
+          "score": 0.4355584396383701,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794"
+          ]
+        },
+        {
+          "qid": "Q615945",
+          "label": "Phrygia secunda",
+          "description": "provincia romana",
+          "score": 0.43260156913943915,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q16142051",
+          "label": "Frigia",
+          "description": "provincia romana",
+          "score": 0.41116702510760383,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q7188168",
+          "label": "Phrygia",
+          "description": "name from Greek mythology",
+          "score": 0.35212478339672093,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15623926"
+          ]
+        },
+        {
+          "qid": "Q18103811",
+          "label": "Phrygia",
+          "description": "genus (Insecta)",
+          "score": 0.34295860230922703,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q32579",
+          "label": "Phrygia",
+          "description": "ancient kingdom in Asia Minor",
+          "score": 0.3302410393456618,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1620908",
+            "http://www.wikidata.org/entity/Q1414991",
+            "http://www.wikidata.org/entity/Q417175"
+          ]
+        },
+        {
+          "qid": "Q131688182",
+          "label": "Phrygia",
+          "description": "ancient region of Asia Minor",
+          "score": 0.3133575826883316,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1620908"
+          ]
+        },
+        {
+          "qid": "Q117073842",
+          "label": "Phrygia",
+          "description": "general cargo vessel built in 1991",
+          "score": 0.3073791901270549,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105999"
+          ]
+        },
+        {
+          "qid": "Q130343575",
+          "label": "Phrygia",
+          "description": "Roman personification of the region and province of Phrygia",
+          "score": 0.3016330301761627,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q207174"
+          ]
+        },
+        {
+          "qid": "Q149386",
+          "label": "Phrygians",
+          "description": "ancient Indo-European speaking people",
+          "score": 0.29563062369823456,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3117863",
+            "http://www.wikidata.org/entity/Q465299"
+          ]
+        },
+        {
+          "qid": "Q36751",
+          "label": "Phrygian",
+          "description": "dialect of Indo-European language spoken by the Phrygians",
+          "score": 0.2802445584535599,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q436240",
+            "http://www.wikidata.org/entity/Q45762"
+          ]
+        },
+        {
+          "qid": "Q64924",
+          "label": "Phrygian dominant scale",
+          "description": "musical scale occuring in Indian, Middle Eastern, Balkan, Eastern European, Central Asian, flamenco,Arabic and Egyptian music",
+          "score": 0.279058340827624,
+          "instance_of": []
+        },
+        {
+          "qid": "Q213240",
+          "label": "phrygian cap",
+          "description": "soft conical cap with the top pulled forward",
+          "score": 0.27233820326234165,
+          "instance_of": []
+        },
+        {
+          "qid": "Q10628815",
+          "label": "Phrygia fuscata",
+          "description": "species of insect",
+          "score": 0.2677878321571784,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q138681",
+          "label": "Montanism",
+          "description": "2nd century Christian movement",
+          "score": 0.24372495740652084,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1826286"
+          ]
+        },
+        {
+          "qid": "Q3273852",
+          "label": "Hellespontine Phrygia",
+          "description": "Satrapy of the Achaemenid Empire (525-321 BC)",
+          "score": 0.21250725686550143,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cybele",
+      "lemma": "Cybele",
+      "ner_label": "PERSON",
+      "start": 513,
+      "end": 519,
+      "qid": "Q188236",
+      "same_as": [
+        "Kibele",
+        "Cibele",
+        "Cybele",
+        "Cybele",
+        "Kybele",
+        "Kybelekult",
+        "Cibeles",
+        "Cybebe",
+        "Kuvava",
+        "Kybebe",
+        "Matar Kubileya",
+        "Turrigera",
+        "Cíbele",
+        "Culte de Cybèle",
+        "Grande Mère",
+        "Idaea mater",
+        "Cibelis",
+        "Kubelis",
+        "Magna Mater",
+        "Cybebe",
+        "Cybeles",
+        "Κυβέλη",
+        "Κυβήβη"
+      ],
+      "wikidata_label": "Cybele",
+      "wikidata_type": [
+        "Q22989102",
+        "Q11688446",
+        "Q205985"
+      ],
+      "description": "Anatolian mother goddess",
+      "score": 0.5593464908003807,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q188236",
+      "candidates": [
+        {
+          "qid": "Q188236",
+          "label": "Cybele",
+          "description": "Anatolian mother goddess",
+          "score": 0.5593464908003807,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q205985"
+          ]
+        },
+        {
+          "qid": "Q1439610",
+          "label": "Cybèle Varela",
+          "description": "Brazilian artist",
+          "score": 0.4187245189437741,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q83651350",
+          "label": "Cybele",
+          "description": "ship built in 1954",
+          "score": 0.34634541074434916,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q5197659",
+          "label": "Cybele",
+          "description": "genus of trilobites",
+          "score": 0.333464789390564,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q70392029",
+          "label": "Cybele",
+          "description": "praenomen femininum",
+          "score": 0.32953409254550936,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q16337304",
+          "label": "Cybele",
+          "description": "Brazilian singer",
+          "score": 0.3023297473788262,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q25339893",
+          "label": "Cybele",
+          "description": "Statue by Rodin",
+          "score": 0.295902356505394,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q860861"
+          ]
+        },
+        {
+          "qid": "Q111845734",
+          "label": "Cybele",
+          "description": "genus of plants, synonym of Stenocarpus R.Br.",
+          "score": 0.28817670941352846,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q85871604",
+          "label": "Cybele",
+          "description": "1979-1981 dōjinshi series",
+          "score": 0.2835409335792065,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8274"
+          ]
+        },
+        {
+          "qid": "Q156149",
+          "label": "65 Cybele",
+          "description": "asteroides",
+          "score": 0.2820426118373871,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q52210518",
+          "label": "Cybele",
+          "description": "painting by Luca Giordano",
+          "score": 0.252931497246027,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q5502162",
+          "label": "Cybèle",
+          "description": "1789 Nymphe-class frigate",
+          "score": 0.24806932136416437,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q161705"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Agedum",
+      "lemma": "agedum",
+      "ner_label": "PERSON",
+      "start": 3487,
+      "end": 3493,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q27243138",
+          "label": "Ageduma",
+          "description": "nomen gentilicium (上妻)",
+          "score": 0.29697427035142215,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cybelle",
+      "lemma": "Cybellus",
+      "ner_label": "PERSON",
+      "start": 361,
+      "end": 368,
+      "qid": "Q109780741",
+      "same_as": [],
+      "wikidata_label": "Cybelle Vicente",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "person identified in the Museu da Pessoa collection",
+      "score": 0.5161750268303987,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q109780741",
+      "candidates": [
+        {
+          "qid": "Q109780741",
+          "label": "Cybelle Vicente",
+          "description": "person identified in the Museu da Pessoa collection",
+          "score": 0.5161750268303987,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q117209528",
+          "label": "Cybelle Alves Tavares",
+          "description": "",
+          "score": 0.4567196905612946,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109776621",
+          "label": "Cybelle Moreira de Ipanema",
+          "description": "person identified in the Museu da Pessoa collection",
+          "score": 0.44677519409945515,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q86706610",
+          "label": "Cybelle Morales Futalan",
+          "description": "researcher",
+          "score": 0.4377118699973629,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q76364385",
+          "label": "Cybelle Gillian Vervuurt",
+          "description": "Peerage person ID=713119",
+          "score": 0.4150401403827052,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q104746950",
+          "label": "Cybelle Frazão Costa Braga",
+          "description": "researcher",
+          "score": 0.41317951042543755,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q101094275",
+          "label": "Cybelle",
+          "description": "praenomen femininum",
+          "score": 0.401612076163292,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q5197663",
+          "label": "Cybellela",
+          "description": "genus of trilobites",
+          "score": 0.3606622233986855,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q135427655",
+          "label": "Cybelle",
+          "description": "fictional character in Marvel Comics",
+          "score": 0.36030818621317545,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1094617"
+          ]
+        },
+        {
+          "qid": "Q115747411",
+          "label": "Cybelle",
+          "description": "1962 painting by Marcelin Cardinal",
+          "score": 0.3356313973665237,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Attin",
+      "lemma": "Attis",
+      "ner_label": "PERSON",
+      "start": 3961,
+      "end": 3966,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q877989",
+          "label": "Attin",
+          "description": "commune in Pas-de-Calais, France",
+          "score": 0.3580328012506167,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q108854316",
+          "label": "Attinella",
+          "description": "nomen gentilicium",
+          "score": 0.3258217617159798,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1938502",
+          "label": "Attini",
+          "description": "tribe of ants",
+          "score": 0.3169347647916187,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q101034911",
+          "label": "Attinelli",
+          "description": "nomen gentilicium",
+          "score": 0.3101646348124459,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q90130532",
+          "label": "Attinella",
+          "description": "genus of spiders",
+          "score": 0.30822866005556926,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q37051998",
+          "label": "Attinger",
+          "description": "nomen gentilicium",
+          "score": 0.3020639215142299,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q553729",
+          "label": "Atting",
+          "description": "municipality of Landkreis Straubing-Bogen, Germany",
+          "score": 0.27255168225277554,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q116457956"
+          ]
+        },
+        {
+          "qid": "Q1269932",
+          "label": "Attinianum",
+          "description": "municipality and settlement in Istria County, Croatia",
+          "score": 0.26753664190570514,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q57058"
+          ]
+        },
+        {
+          "qid": "Q114603809",
+          "label": "ATtiny85",
+          "description": "microcontroller",
+          "score": 0.2562418708434472,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10929058"
+          ]
+        },
+        {
+          "qid": "Q4818517",
+          "label": "Attingham Park",
+          "description": "Grade I listed country house in Shropshire, England, United Kingdom",
+          "score": 0.23569828461398162,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2087181"
+          ]
+        },
+        {
+          "qid": "Q116263605",
+          "label": "Attinella dorsata",
+          "description": "species of spider",
+          "score": 0.23564179932529278,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q37947222",
+          "label": "Attinopora",
+          "description": "genus of bryozoans",
+          "score": 0.2266696505248547,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q20687235",
+          "label": "Attinas (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22647248180139629,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34607604",
+          "label": "Attinas 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2121433029572169,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q4187818",
+          "label": "Attinopora zealandica",
+          "description": "species of bryozoan",
+          "score": 0.18260636524512217,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cybelle",
+      "lemma": "Cybellus",
+      "ner_label": "PERSON",
+      "start": 848,
+      "end": 855,
+      "qid": "Q109780741",
+      "same_as": [],
+      "wikidata_label": "Cybelle Vicente",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "person identified in the Museu da Pessoa collection",
+      "score": 0.4782078754269716,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q109780741",
+      "candidates": [
+        {
+          "qid": "Q109780741",
+          "label": "Cybelle Vicente",
+          "description": "person identified in the Museu da Pessoa collection",
+          "score": 0.4782078754269716,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q76364385",
+          "label": "Cybelle Gillian Vervuurt",
+          "description": "Peerage person ID=713119",
+          "score": 0.4336122920436244,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q86706610",
+          "label": "Cybelle Morales Futalan",
+          "description": "researcher",
+          "score": 0.4121311933523224,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109776621",
+          "label": "Cybelle Moreira de Ipanema",
+          "description": "person identified in the Museu da Pessoa collection",
+          "score": 0.40916213451912903,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q104746950",
+          "label": "Cybelle Frazão Costa Braga",
+          "description": "researcher",
+          "score": 0.39445786584507336,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q117209528",
+          "label": "Cybelle Alves Tavares",
+          "description": "",
+          "score": 0.3925433807075024,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q101094275",
+          "label": "Cybelle",
+          "description": "praenomen femininum",
+          "score": 0.35262579321861265,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q135427655",
+          "label": "Cybelle",
+          "description": "fictional character in Marvel Comics",
+          "score": 0.34259900848070785,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1094617"
+          ]
+        },
+        {
+          "qid": "Q5197663",
+          "label": "Cybellela",
+          "description": "genus of trilobites",
+          "score": 0.33391138613224036,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q115747411",
+          "label": "Cybelle",
+          "description": "1962 painting by Marcelin Cardinal",
+          "score": 0.2920756086707115,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Dindymi",
+      "lemma": "Dindymus",
+      "ner_label": "PERSON",
+      "start": 4116,
+      "end": 4123,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q20720035",
+          "label": "Dindymus",
+          "description": "genus of insects",
+          "score": 0.37662602514028554,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5278019",
+          "label": "Dindymon",
+          "description": "sacred mountain of ancient Phrygia",
+          "score": 0.3681625631451607,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1595289",
+            "http://www.wikidata.org/entity/Q8502"
+          ]
+        },
+        {
+          "qid": "Q111234140",
+          "label": "Dindymus pectoralis",
+          "description": "taxon, (Schmidt, 1932) species of pyrrhocoridae",
+          "score": 0.32433974378638797,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q111234139",
+          "label": "Dindymus minutus",
+          "description": "taxon, (Bl?te, 1933) species of pyrrhocoridae",
+          "score": 0.3214214533567429,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q21268442",
+          "label": "Dindymus fecialis",
+          "description": "species of insect",
+          "score": 0.3018943867683411,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q111234138",
+          "label": "Dindymus circumcinctus",
+          "description": "taxon, (St?l, 1863) species of pyrrhocoridae",
+          "score": 0.29302565634250644,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q18231846",
+          "label": "Dindymus brevis",
+          "description": "species of hemipterans",
+          "score": 0.28939456894345905,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q49414602",
+          "label": "Dindymus rutilans",
+          "description": "species of hemipterans",
+          "score": 0.28815047955513007,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q42307248",
+          "label": "Dindymus pulcher",
+          "description": "species of hemipterans",
+          "score": 0.28361314237117774,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5278017",
+          "label": "Dindymus versicolor",
+          "description": "species of insect",
+          "score": 0.2795357623034054,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11143917",
+          "label": "Dindymus rubiginosus",
+          "description": "species of hemipterans",
+          "score": 0.27707950834717066,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

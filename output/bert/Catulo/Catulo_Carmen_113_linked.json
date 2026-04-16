@@ -1,0 +1,370 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_113.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Pompeio",
+      "lemma": "Pompeius",
+      "ner_label": "PERSON",
+      "start": 8,
+      "end": 15,
+      "qid": "Q125414",
+      "same_as": [
+        "Pompeo",
+        "Pompeius",
+        "Pompeius",
+        "Gnaeus Pompeius",
+        "Cneo Pompeyo",
+        "Gnaeus Pompeius",
+        "Cnaeus Pompeius Magnus",
+        "Magnus Pompeius",
+        "Pompejus",
+        "Pompejus der Große",
+        "Cn. Pompeius Magnus",
+        "Gnaeus Pompeius Magnus",
+        "Pompey Magnus",
+        "Pompey the Great",
+        "Cneo Pompeyo Magno",
+        "Gneo Pompeyo",
+        "Gneo Pompeyo Magno",
+        "Pompeyo el Grande",
+        "Cnaeus Pompeius Magnus",
+        "Gnaeus Pompeius Magnus",
+        "Pompee",
+        "Pompée le Grand",
+        "Pompeiani",
+        "Pompeo il Grande",
+        "Pompeo Magno",
+        "Cn. Pompeius Cn.f.Sex.n. Clu. Magnus",
+        "Cn. Pompeius Magnus",
+        "Pompeius Magnus"
+      ],
+      "wikidata_label": "Gnaeus Pompeius Magnus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "vir publicus Romanus",
+      "score": 0.8478345301747321,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q125414",
+      "candidates": [
+        {
+          "qid": "Q125414",
+          "label": "Gnaeus Pompeius Magnus",
+          "description": "vir publicus Romanus",
+          "score": 0.8478345301747321,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109463221",
+          "label": "Pompeius",
+          "description": "1st century metalworker",
+          "score": 0.5767586469650269,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3396074",
+          "label": "Pompeius Grammaticus",
+          "description": "Latin grammarian",
+          "score": 0.563920086324215,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q55832253",
+          "label": "Pompeia",
+          "description": "Julius Caesar's grandchild from his daughter's marriage with Pompey the Great",
+          "score": 0.38403531283140185,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q32979356",
+          "label": "Pompeius",
+          "description": "Romanum nomen",
+          "score": 0.37708085099856065,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q960953",
+          "label": "Flavius Pompeius",
+          "description": "5th century Roman consul",
+          "score": 0.3406348822208551,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1767378",
+          "label": "Pompeius",
+          "description": "genus of insects",
+          "score": 0.3354427710175514,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q87210373",
+          "label": "Vita Pompeii",
+          "description": "biography by Plutarch",
+          "score": 0.3107079093158245,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q316119",
+          "label": "Gnaeus Pompeius Trogus",
+          "description": "Gallo-Roman historian who flourished during the reign of the emperor Augustus",
+          "score": 0.3005682479298633,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q531893",
+          "label": "Pompeius Aldrovandus",
+          "description": "Italian cardinal (1668–1752)",
+          "score": 0.29552810404981883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q34399582",
+          "label": "Pompeius 37 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.289745981111413,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q59337395",
+          "label": "Pompeius 70 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2745058840655145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q59337389",
+          "label": "Pompeius 69 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2701340979479608,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109578897",
+          "label": "Pompeius 140 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26390804251035055,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cinna",
+      "lemma": "Cinna",
+      "ner_label": "PERSON",
+      "start": 28,
+      "end": 33,
+      "qid": "Q11913876",
+      "same_as": [
+        "Cina"
+      ],
+      "wikidata_label": "Cinna",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "late Roman Republican jurist and disciple of Servius Sulpicius",
+      "score": 0.5222476840019226,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11913876",
+      "candidates": [
+        {
+          "qid": "Q11913876",
+          "label": "Cinna",
+          "description": "late Roman Republican jurist and disciple of Servius Sulpicius",
+          "score": 0.5222476840019226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q124547216",
+          "label": "Cinna",
+          "description": "Twitch streamer",
+          "score": 0.45534175708889957,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2972822",
+          "label": "Cinna",
+          "description": "tragedy by Pierre Corneille written for the Théâtre du Marais in 1639",
+          "score": 0.3521919692556063,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q97739293",
+          "label": "Cinna",
+          "description": "Romanum cognomen",
+          "score": 0.29886812195181844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q56244994",
+          "label": "Cinna",
+          "description": "opera by Bonifacio Asioli",
+          "score": 0.2958334639668465,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q58483083"
+          ]
+        },
+        {
+          "qid": "Q28165",
+          "label": "Cinnamum",
+          "description": "spice obtained from the inner bark of several tree species from the genus Cinnamomum",
+          "score": 0.29522930773404926,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q95997873",
+            "http://www.wikidata.org/entity/Q25403900",
+            "http://www.wikidata.org/entity/Q735160"
+          ]
+        },
+        {
+          "qid": "Q2115594",
+          "label": "Cinna",
+          "description": "genus of woodreed grasses",
+          "score": 0.2769203096628189,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q27282",
+          "label": "Cinnamomum",
+          "description": "genus of plants",
+          "score": 0.2592079915106297,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q28917",
+          "label": "styrene",
+          "description": "compositum chemicum",
+          "score": 0.24826287604295294,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q113145171"
+          ]
+        },
+        {
+          "qid": "Q370239",
+          "label": "Cinnamomum verum",
+          "description": "species of flowering plant",
+          "score": 0.24425688236951826,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13127112",
+          "label": "Cinnamon Press",
+          "description": "UK publisher",
+          "score": 0.23397041574904798,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q204148",
+          "label": "Cinnamomum cassia",
+          "description": "species of plant",
+          "score": 0.21476058065891265,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q21156956",
+          "label": "Cinnamomum aromaticum",
+          "description": "species of plant",
+          "score": 0.20922962126406758,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q158722",
+          "label": "Cinnamomum camphora",
+          "description": "species",
+          "score": 0.20071751773357394,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Maeciliam",
+      "lemma": "Maecilia",
+      "ner_label": "PERSON",
+      "start": 44,
+      "end": 53,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q32979286",
+          "label": "Maecilia",
+          "description": "Romanum nomen",
+          "score": 0.3526274929443995,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q11924003",
+          "label": "Maecilii",
+          "description": "gens Romana",
+          "score": 0.3127391743659973,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q224211",
+          "label": "Mecilianum",
+          "description": "Italiae municipium",
+          "score": 0.31116140688720506,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        }
+      ]
+    }
+  ]
+}

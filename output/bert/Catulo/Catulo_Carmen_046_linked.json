@@ -1,0 +1,542 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_046.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Zephyri",
+      "lemma": "Zephyrus",
+      "ner_label": "PERSON",
+      "start": 73,
+      "end": 80,
+      "qid": "Q8069334",
+      "same_as": [],
+      "wikidata_label": "Zephyrus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "soldier who brought Alexander the Great a helmet full of water when his army was in the Gedrosian desert",
+      "score": 0.579378906885783,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8069334",
+      "candidates": [
+        {
+          "qid": "Q8069334",
+          "label": "Zephyrus",
+          "description": "soldier who brought Alexander the Great a helmet full of water when his army was in the Gedrosian desert",
+          "score": 0.579378906885783,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q115794345",
+          "label": "Zephyrus",
+          "description": "one of the dogs of Actaeon",
+          "score": 0.3777815073728561,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30307328"
+          ]
+        },
+        {
+          "qid": "Q467515",
+          "label": "Zephyrus",
+          "description": "Greek god of the wind from the west, spring, fertility, procreation, luck, rebirth, vegetation, flowers, bees and honey",
+          "score": 0.37412359833717346,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q476682"
+          ]
+        },
+        {
+          "qid": "Q27634979",
+          "label": "Zephyrus",
+          "description": "genus of butterflies",
+          "score": 0.354852294921875,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q55003544",
+          "label": "Zephyrus",
+          "description": "operatic character in the opera Apollo et Hyacinthus by Wolfgang Amadeus Mozart; Hyacinthus's confidant",
+          "score": 0.3500084867080052,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q50386450",
+            "http://www.wikidata.org/entity/Q15632617"
+          ]
+        },
+        {
+          "qid": "Q104379859",
+          "label": "Zephyrus",
+          "description": "ship built in 2019",
+          "score": 0.3394611592094104,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q109318197",
+          "label": "Zephyrus",
+          "description": "scientific journal",
+          "score": 0.32469573616981506,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q15765193",
+          "label": "Zephyrus",
+          "description": "academic journal",
+          "score": 0.31806062161922455,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421",
+            "http://www.wikidata.org/entity/Q773668",
+            "http://www.wikidata.org/entity/Q737498"
+          ]
+        },
+        {
+          "qid": "Q127603198",
+          "label": "Zephyrus",
+          "description": "painting by Antonio Balestra",
+          "score": 0.3081644907593727,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q27500922",
+          "label": "Zephyrus ataxus",
+          "description": "species of butterfly",
+          "score": 0.306218041026074,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q115713748",
+          "label": "Zephyrus",
+          "description": "shipwreck, 1.60 km from Rhosneigr",
+          "score": 0.28926186412572863,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q852190"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catulle",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 117,
+      "end": 124,
+      "qid": "Q163079",
+      "same_as": [
+        "Catullo",
+        "Catullus",
+        "Gaius Valerius Catullus",
+        "Katull",
+        "Caius Valerius Catullus",
+        "Gaius Valerius Catullus",
+        "Cayo Valerio Catulo",
+        "Caius Valerius Catullus",
+        "Catullus",
+        "Caio Valerio Catullo",
+        "Valerio Catullo",
+        "Caius Valerius Catullus",
+        "Catullus"
+      ],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.821497664451599,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.821497664451599,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q67135663",
+          "label": "Catullus",
+          "description": "Ancient Roman poet and mimograph",
+          "score": 0.5324990332126618,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q45179156",
+          "label": "Catullus",
+          "description": "dictionary entry",
+          "score": 0.32657164633274083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1580166"
+          ]
+        },
+        {
+          "qid": "Q62030469",
+          "label": "Catullus",
+          "description": "Catullus-inspired fiction based Hungarian drama of Milán Füst",
+          "score": 0.30356808304786687,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2004789",
+          "label": "Catullus",
+          "description": "Dutch publishing house",
+          "score": 0.2993238560855389,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q25908307",
+          "label": "Catullus",
+          "description": "crater on Mercury",
+          "score": 0.2975348092615604,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3240715"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.28799915388226505,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q35338901",
+          "label": "Catullus 5 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26438362969487317,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q35338923",
+          "label": "Catullus 8 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26341547293990264,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.24775952587525052,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q583961",
+          "label": "11965 Catullus",
+          "description": "asteroides",
+          "score": 0.24410744577646257,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q136065646",
+          "label": "Catullus",
+          "description": "",
+          "score": 0.24215312413871287,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q130323021",
+          "label": "Liber Catulli (ed. Merrill)",
+          "description": "edition of Catullus' poetry",
+          "score": 0.22828728179721272,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Nicaeae",
+      "lemma": "Nicaea",
+      "ner_label": "LOC",
+      "start": 132,
+      "end": 139,
+      "qid": "Q739037",
+      "same_as": [
+        "Nikaia",
+        "Nicaea",
+        "Nicaea",
+        "Nikaia",
+        "Nikäa",
+        "Nizäa",
+        "Iznik",
+        "Nicæa",
+        "Iznik",
+        "Ancore",
+        "Helicore",
+        "Nicee"
+      ],
+      "wikidata_label": "Nicaea",
+      "wikidata_type": [
+        "Q15661340"
+      ],
+      "description": "ancient city of Bithynia in modern-day Turkey",
+      "score": 0.599775785903136,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q739037",
+      "candidates": [
+        {
+          "qid": "Q739037",
+          "label": "Nicaea",
+          "description": "ancient city of Bithynia in modern-day Turkey",
+          "score": 0.599775785903136,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15661340"
+          ]
+        },
+        {
+          "qid": "Q7024349",
+          "label": "Nicaea, Locris",
+          "description": "ancient city of Locris, Greece",
+          "score": 0.5545121711492539,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15661340",
+            "http://www.wikidata.org/entity/Q148837"
+          ]
+        },
+        {
+          "qid": "Q10265962",
+          "label": "Nicaea",
+          "description": "human settlement in Pakistan",
+          "score": 0.5359415779511134,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15661340"
+          ]
+        },
+        {
+          "qid": "Q33959",
+          "label": "Nicaea",
+          "description": "urbs et commune Franciae",
+          "score": 0.40735050161679587,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q844313",
+          "label": "Nicaea",
+          "description": "daughter of Sangarius in Greek mythology",
+          "score": 0.3780508182446162,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q985462",
+          "label": "Nicaea",
+          "description": "suburb of Athens, Greece",
+          "score": 0.3775169879198075,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q188509",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q217125",
+          "label": "Nicaea",
+          "description": "urbs",
+          "score": 0.3670129979650179,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3957",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q494802",
+          "label": "Nicaea",
+          "description": "Italiae municipium",
+          "score": 0.3576374471187591,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q1984687",
+          "label": "Nicaea",
+          "description": "titular see",
+          "score": 0.3333582118153572,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15217609"
+          ]
+        },
+        {
+          "qid": "Q21849722",
+          "label": "Nicaea",
+          "description": "impact crater on Lutetia",
+          "score": 0.331081110239029,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55818"
+          ]
+        },
+        {
+          "qid": "Q63226198",
+          "label": "Nicaea",
+          "description": "hymn tune composed by John Bacchus Dykes",
+          "score": 0.3238246083259583,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105543609"
+          ]
+        },
+        {
+          "qid": "Q115687000",
+          "label": "Nicaea",
+          "description": "",
+          "score": 0.32148877978324886,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q839954"
+          ]
+        },
+        {
+          "qid": "Q14926008",
+          "label": "Nicaeana",
+          "description": "genus of insects",
+          "score": 0.3161252456051963,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q19588005",
+          "label": "Nicaeas (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25959143686568603,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Asiae",
+      "lemma": "Asia",
+      "ner_label": "LOC",
+      "start": 174,
+      "end": 179,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q4806523",
+          "label": "Asiaephorus",
+          "description": "genus of insects",
+          "score": 0.2603249728679657,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q49445789",
+          "label": "Asiaephorus ratri",
+          "description": "species of moth",
+          "score": 0.2162198836153204,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q49445785",
+          "label": "Asiaephorus meyricki",
+          "description": "species of moth",
+          "score": 0.21482048019766808,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4806529",
+          "label": "Asiaephorus sythoffi",
+          "description": "species of insect",
+          "score": 0.2087093150615692,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4806524",
+          "label": "Asiaephorus narada",
+          "description": "species of insect",
+          "score": 0.197743839673374,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4806525",
+          "label": "Asiaephorus extremus",
+          "description": "species of insect",
+          "score": 0.1964588350057602,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q10735616",
+          "label": "Asiaephorus longicucullus",
+          "description": "species of insect",
+          "score": 0.19301581680774688,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q49445794",
+          "label": "Asiaephorus papuana",
+          "description": "species of moth",
+          "score": 0.1907599925994873,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q49445781",
+          "label": "Asiaephorus ganesha",
+          "description": "species of moth",
+          "score": 0.18330758213996887,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q49445777",
+          "label": "Asiaephorus bharata",
+          "description": "species of moth",
+          "score": 0.17126200944185258,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_057.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Mamurrae",
+      "lemma": "Mamurra",
+      "ner_label": "PERSON",
+      "start": 36,
+      "end": 44,
+      "qid": "Q730426",
+      "same_as": [
+        "Marcus Vitruvius Mamurra"
+      ],
+      "wikidata_label": "Mamurra",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "friend and possible lover of Julius Caesar",
+      "score": 0.8540083780884742,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q730426",
+      "candidates": [
+        {
+          "qid": "Q730426",
+          "label": "Mamurra",
+          "description": "friend and possible lover of Julius Caesar",
+          "score": 0.8540083780884742,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q121483997",
+          "label": "Mamurra",
+          "description": "ancient Roman cognomen",
+          "score": 0.34108793586492536,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q18453804",
+          "label": "Mamurrano",
+          "description": "human settlement in Italy",
+          "score": 0.31835233072439834,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q45190649",
+          "label": "Mamurra",
+          "description": "dictionary entry",
+          "score": 0.2941497407853604,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1580166"
+          ]
+        },
+        {
+          "qid": "Q22009769",
+          "label": "Bashkia e Mamurrasit",
+          "description": "Municipal unit in Lezhë County, Albania",
+          "score": 0.29386833048860234,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5154045",
+            "http://www.wikidata.org/entity/Q1781058"
+          ]
+        },
+        {
+          "qid": "Q991268",
+          "label": "Mamurras",
+          "description": "city in Lezhë County, Albania",
+          "score": 0.2822222080330054,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q136770399",
+          "label": "Mamurra 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2458370173970858,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q136765032",
+          "label": "Mamurra 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2296354959408442,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q16632777",
+          "label": "Mamurras Stadium",
+          "description": "Stadion in Albanien",
+          "score": 0.22152498479986538,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q483110"
+          ]
+        },
+        {
+          "qid": "Q134245907",
+          "label": "Mamurras railway stop",
+          "description": "Railway stop in Albania",
+          "score": 0.2182545299331347,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55678"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Caesari",
+      "lemma": "Caesar",
+      "ner_label": "PERSON",
+      "start": 56,
+      "end": 63,
+      "qid": "Q55365",
+      "same_as": [
+        "Cezary Andrzej Pazura",
+        "Caesarius Andreas Pazura"
+      ],
+      "wikidata_label": "Caesarius Pazura",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Polish actor",
+      "score": 0.4794406065474386,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q55365",
+      "candidates": [
+        {
+          "qid": "Q55365",
+          "label": "Caesarius Pazura",
+          "description": "Polish actor",
+          "score": 0.4794406065474386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q56430",
+          "label": "lingua Caesariaca",
+          "description": "variety of Norman spoken in Jersey, in the Channel Islands",
+          "score": 0.33972701855734283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1288568",
+            "http://www.wikidata.org/entity/Q33742",
+            "http://www.wikidata.org/entity/Q33384"
+          ]
+        },
+        {
+          "qid": "Q1025452",
+          "label": "Caesarius",
+          "description": "praenomen masculinum",
+          "score": 0.32547444403171544,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q228036",
+          "label": "Partum caesareum",
+          "description": "quoddam puerperium chirurgicum, quo uerperae abdomen et uterus inciduntur infantuli extrahendi causa",
+          "score": 0.32258368478218713,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q796194"
+          ]
+        },
+        {
+          "qid": "Q129603",
+          "label": "Caesarius Diaconus",
+          "description": "diaconus et sanctus romanus",
+          "score": 0.3065239048401515,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q83485",
+          "label": "Caesaris Mons",
+          "description": "former commune in Haut-Rhin, France",
+          "score": 0.27778704593578973,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21869758",
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q256212",
+          "label": "Caesarius Nazianzenus",
+          "description": "physician and saint",
+          "score": 0.2754755502939224,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q21071612",
+          "label": "Caesarius 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2693820463676079,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q18113479",
+          "label": "Caesariatoplia",
+          "description": "genus of insects",
+          "score": 0.26083283945918084,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q103759",
+          "label": "Caesaria Évora",
+          "description": "Cape Verdean singer-songwriter (1941–2011)",
+          "score": 0.2601254738867283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q20797211",
+          "label": "Caesarius 9 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25787056853958207,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q21071614",
+          "label": "Caesarius 4 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25625626763292386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q21071613",
+          "label": "Caesarius 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25430548360534744,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q21071616",
+          "label": "Caesarius 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25419918766208727,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q20000452",
+          "label": "Caesarion (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2529474327961604,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q1025449",
+          "label": "Caesarine Kupfer-Gomansky",
+          "description": "stage actor (1818-1886)",
+          "score": 0.24964241480697758,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q649722",
+          "label": "Caesarius Heisterbachensis",
+          "description": "German Cistercian, author",
+          "score": 0.2408270263671875,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q304832",
+          "label": "Caesarius Arelatensis",
+          "description": "sanctus Francogallicus",
+          "score": 0.22301043502662493,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1247098",
+          "label": "Iulium sidus",
+          "description": "non-periodic comet",
+          "score": 0.21472719780423427,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1060455"
+          ]
+        }
+      ]
+    }
+  ]
+}

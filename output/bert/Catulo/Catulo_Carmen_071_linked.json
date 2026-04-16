@@ -1,0 +1,31 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_071.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Aemulus",
+      "lemma": "aemulus",
+      "ner_label": "PERSON",
+      "start": 87,
+      "end": 94,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q131816367",
+          "label": "Aemulus Pro",
+          "description": "",
+          "score": 0.24841149732470516,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q43229"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_104.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Tappone",
+      "lemma": "Tappo",
+      "ner_label": "PERSON",
+      "start": 137,
+      "end": 144,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q18428571",
+          "label": "Tappone",
+          "description": "human settlement in Italy",
+          "score": 0.34143366913000744,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q56401402",
+          "label": "Tappo",
+          "description": "hamlet in Finland",
+          "score": 0.321322579930226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q47254761",
+            "http://www.wikidata.org/entity/Q5084"
+          ]
+        },
+        {
+          "qid": "Q110950984",
+          "label": "Tappo",
+          "description": "nomen gentilicium",
+          "score": 0.299858450392882,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q72762084",
+          "label": "Tapponnier",
+          "description": "nomen gentilicium",
+          "score": 0.2912471765396642,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q3006919",
+          "label": "Tapponia",
+          "description": "genus of arachnids",
+          "score": 0.28345668932795526,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q25727825",
+          "label": "Tapporang",
+          "description": "village in Pinrang Regency, South Sulawesi, Indonesia",
+          "score": 0.2809211740891139,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26211545"
+          ]
+        },
+        {
+          "qid": "Q109397468",
+          "label": "Takpo",
+          "description": "human settlement in Ghana",
+          "score": 0.2785703680912654,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q844482",
+          "label": "killing",
+          "description": "act of killing a living being",
+          "score": 0.27697102761268616,
+          "instance_of": []
+        },
+        {
+          "qid": "Q76426064",
+          "label": "Tappolet",
+          "description": "nomen gentilicium",
+          "score": 0.2762848086158434,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q23842165",
+          "label": "Tapponnierites",
+          "description": "genus of molluscs (fossil)",
+          "score": 0.25748764872550967,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q101109174",
+          "label": "Tappo",
+          "description": "Romanum cognomen",
+          "score": 0.2519532386213541,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q4169274",
+          "label": "Tapponia micans",
+          "description": "species of arachnid",
+          "score": 0.22224785963242705,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q23854267",
+          "label": "Tapponnierites tenuicostatus",
+          "description": "species of mollusc (fossil)",
+          "score": 0.22130737587809562,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q5517892",
+          "label": "Tapponia insulana",
+          "description": "species of arachnid",
+          "score": 0.19998339265584947,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

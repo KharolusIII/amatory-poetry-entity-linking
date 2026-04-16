@@ -1,0 +1,418 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_050.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Hesterno",
+      "lemma": "Hesternus",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 8,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Licini",
+      "lemma": "Licinus",
+      "ner_label": "PERSON",
+      "start": 10,
+      "end": 16,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q4042858",
+          "label": "Licinus",
+          "description": "genus of insects",
+          "score": 0.3389468759298324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q21445314",
+          "label": "Licinus",
+          "description": "subgenus of insects",
+          "score": 0.3254995539784431,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11931915",
+          "label": "Licinus",
+          "description": "Romanum cognomen",
+          "score": 0.2921153321862221,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q1241530",
+          "label": "Licinus Menenius Lanatus",
+          "description": "4th-century four time consular tribune",
+          "score": 0.28354254484176633,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q61940035",
+          "label": "Licinus",
+          "description": "Romanus praenomen",
+          "score": 0.2677153438329697,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1240901"
+          ]
+        },
+        {
+          "qid": "Q13751108",
+          "label": "Licinus punctatulus",
+          "description": "species of insect",
+          "score": 0.26239541952426615,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13751082",
+          "label": "Licinus oertzeni",
+          "description": "species of insect",
+          "score": 0.26227619887694065,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13751129",
+          "label": "Licinus silphoides",
+          "description": "species of insect",
+          "score": 0.24947223627567294,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13750947",
+          "label": "Licinus aequatus",
+          "description": "species of insect",
+          "score": 0.24686756522759148,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13751093",
+          "label": "Licinus planicollis",
+          "description": "species of insect",
+          "score": 0.2463824171286363,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13751000",
+          "label": "Licinus depressus",
+          "description": "species of insect",
+          "score": 0.2382940150797367,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Licini",
+      "lemma": "Licinus",
+      "ner_label": "PERSON",
+      "start": 240,
+      "end": 246,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q4042858",
+          "label": "Licinus",
+          "description": "genus of insects",
+          "score": 0.34987644851207733,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q21445314",
+          "label": "Licinus",
+          "description": "subgenus of insects",
+          "score": 0.33752309232950206,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11931915",
+          "label": "Licinus",
+          "description": "Romanum cognomen",
+          "score": 0.30091018155217175,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q61940035",
+          "label": "Licinus",
+          "description": "Romanus praenomen",
+          "score": 0.28591443374753,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1240901"
+          ]
+        },
+        {
+          "qid": "Q13751082",
+          "label": "Licinus oertzeni",
+          "description": "species of insect",
+          "score": 0.27214395196541497,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13751108",
+          "label": "Licinus punctatulus",
+          "description": "species of insect",
+          "score": 0.2663742888432283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13750947",
+          "label": "Licinus aequatus",
+          "description": "species of insect",
+          "score": 0.2657495790849561,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13751129",
+          "label": "Licinus silphoides",
+          "description": "species of insect",
+          "score": 0.2570633705854416,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13751093",
+          "label": "Licinus planicollis",
+          "description": "species of insect",
+          "score": 0.25009856407458964,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13751000",
+          "label": "Licinus depressus",
+          "description": "species of insect",
+          "score": 0.24684855192899702,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1241530",
+          "label": "Licinus Menenius Lanatus",
+          "description": "4th-century four time consular tribune",
+          "score": 0.22070149227976799,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Nemesis",
+      "lemma": "Nemesis",
+      "ner_label": "PERSON",
+      "start": 636,
+      "end": 643,
+      "qid": "Q185747",
+      "same_as": [
+        "Rachegöttin",
+        "Adrastea",
+        "Nemeseis",
+        "Rhamnusia",
+        "Ramnusia",
+        "Rhamnousia",
+        "Rhamnusia"
+      ],
+      "wikidata_label": "Nemesis",
+      "wikidata_type": [
+        "Q22989102",
+        "Q182406"
+      ],
+      "description": "goddess of Greek mythology",
+      "score": 0.5707758724689483,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q185747",
+      "candidates": [
+        {
+          "qid": "Q185747",
+          "label": "Nemesis",
+          "description": "goddess of Greek mythology",
+          "score": 0.5707758724689483,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q182406"
+          ]
+        },
+        {
+          "qid": "Q308803",
+          "label": "Nemesis",
+          "description": "hypothetical star orbiting the Sun, responsible of extinction events",
+          "score": 0.35713869750499727,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5961276"
+          ]
+        },
+        {
+          "qid": "Q1170245",
+          "label": "Nemesis (Agathae Christie mythistoria)",
+          "description": "1971 novel by Agatha Christie",
+          "score": 0.3541091424226761,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q111731073",
+          "label": "Nemesis",
+          "description": "1998 comic book issue",
+          "score": 0.3465244919061661,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3496994",
+            "http://www.wikidata.org/entity/Q1760610"
+          ]
+        },
+        {
+          "qid": "Q2071504",
+          "label": "Nemesis",
+          "description": "1989 novel by Isaac Asimov",
+          "score": 0.3465184372663498,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q10595940",
+          "label": "Nemesis",
+          "description": "animal genus",
+          "score": 0.345823523402214,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q137541",
+          "label": "128 Nemesis",
+          "description": "asteroides",
+          "score": 0.32977885127067563,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q2817232",
+          "label": "Nemesis",
+          "description": "South Korean rock band",
+          "score": 0.3283175230026245,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q12040642",
+          "label": "Nemesis",
+          "description": "2002 novel by Jeanne Kalogridis",
+          "score": 0.32750734835863116,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q72996181",
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3874570",
+          "label": "Nemesis",
+          "description": "2012 studio album by Azaghal",
+          "score": 0.3173615574836731,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
+          ]
+        },
+        {
+          "qid": "Q3874565",
+          "label": "Nemesis",
+          "description": "copper engraving by Albrecht Dürer",
+          "score": 0.30996344208717347,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q18887969",
+            "http://www.wikidata.org/entity/Q11060274"
+          ]
+        },
+        {
+          "qid": "Q6991110",
+          "label": "Nemesis",
+          "description": "1839 paddle frigate",
+          "score": 0.2978819742798805,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2506352"
+          ]
+        },
+        {
+          "qid": "Q137658189",
+          "label": "Nemesis",
+          "description": "2023 studio album by Cairo",
+          "score": 0.29264743551611905,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
+          ]
+        },
+        {
+          "qid": "Q388319",
+          "label": "Star Trek: Nemesis",
+          "description": "2002 film directed by Stuart Baird",
+          "score": 0.2889697317779064,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q61283808",
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q1324646",
+          "label": "Gradius",
+          "description": "1985 arcade game",
+          "score": 0.25675279058516026,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        }
+      ]
+    }
+  ]
+}

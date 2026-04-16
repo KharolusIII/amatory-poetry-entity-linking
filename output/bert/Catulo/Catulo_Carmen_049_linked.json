@@ -1,0 +1,626 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_049.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Romuli",
+      "lemma": "Romulus",
+      "ner_label": "PERSON",
+      "start": 13,
+      "end": 19,
+      "qid": "Q3441294",
+      "same_as": [
+        "Romulo"
+      ],
+      "wikidata_label": "Romulus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "5th century fabulist",
+      "score": 0.5473471790552139,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3441294",
+      "candidates": [
+        {
+          "qid": "Q3441294",
+          "label": "Romulus",
+          "description": "5th century fabulist",
+          "score": 0.5473471790552139,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q130601",
+          "label": "Flavius Romulus",
+          "description": "last emperor of the Western Roman Empire (475–476)",
+          "score": 0.47437625400044703,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q115707561",
+          "label": "Romulus Godang",
+          "description": "researcher",
+          "score": 0.4101362392306328,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37504179",
+          "label": "Romulus",
+          "description": "nomen gentilicium",
+          "score": 0.34805196623007456,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q3708593",
+          "label": "Romulus",
+          "description": "town in Seneca County, New York, United States",
+          "score": 0.3449034015337626,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q106071004",
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q28941141",
+          "label": "Romulus",
+          "description": "compilation of fables in Latin",
+          "score": 0.3329988191525141,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q1544846",
+          "label": "Romulus",
+          "description": "city in Wayne County, Michigan, United States",
+          "score": 0.3315969089667002,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829"
+          ]
+        },
+        {
+          "qid": "Q2786172",
+          "label": "Romulus",
+          "description": "fictional planet in Star Trek",
+          "score": 0.32588721017042793,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q57083319",
+            "http://www.wikidata.org/entity/Q26728105",
+            "http://www.wikidata.org/entity/Q2775969"
+          ]
+        },
+        {
+          "qid": "Q2197",
+          "label": "Romulus",
+          "description": "twin brothers and central characters of Rome's foundation myth",
+          "score": 0.3227797403931618,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20830276",
+            "http://www.wikidata.org/entity/Q4088159"
+          ]
+        },
+        {
+          "qid": "Q19842123",
+          "label": "Romulus",
+          "description": "praenomen masculinum",
+          "score": 0.31303113102912905,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q7363374",
+          "label": "Romulus",
+          "description": "genus of insects",
+          "score": 0.30389086678624155,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q87210391",
+          "label": "Vita Romuli",
+          "description": "biography by Plutarch",
+          "score": 0.30029946982860567,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q1114706",
+          "label": "Romulus",
+          "description": "episcopus Ianuensis",
+          "score": 0.2778813317418098,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2186",
+          "label": "Romulus",
+          "description": "primus rex Regni Romani",
+          "score": 0.15459203044573466,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q124710051"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Marce",
+      "lemma": "Marcus",
+      "ner_label": "PERSON",
+      "start": 54,
+      "end": 59,
+      "qid": "Q1541",
+      "same_as": [
+        "Tully",
+        "Tullio",
+        "Cicero",
+        "Cicero",
+        "M. Tullii Ciceronis",
+        "M. Tullius Cicero",
+        "Marcus Tullius Cicero",
+        "Ciceron",
+        "Marco Tulio Ciceron",
+        "Marco Tulio Cicerón",
+        "Marcus Tullius Cicero",
+        "Cicerone",
+        "M. Tullio Cicerone",
+        "M.Tullius M.f.M.n. Cor. Cicero"
+      ],
+      "wikidata_label": "Marcus Tullius Cicero",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "orator, philosophus, poeta, scriptor, rhetor, vir rei publicae peritissimus",
+      "score": 0.8464280349016189,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1541",
+      "candidates": [
+        {
+          "qid": "Q1541",
+          "label": "Marcus Tullius Cicero",
+          "description": "orator, philosophus, poeta, scriptor, rhetor, vir rei publicae peritissimus",
+          "score": 0.8464280349016189,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3288155",
+          "label": "Marc Lacombe",
+          "description": "French journalist",
+          "score": 0.548125536441803,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5996179",
+          "label": "Marcus",
+          "description": "fictional character from Twilight",
+          "score": 0.5476939618587494,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15773347",
+            "http://www.wikidata.org/entity/Q15141715",
+            "http://www.wikidata.org/entity/Q3658341"
+          ]
+        },
+        {
+          "qid": "Q864925",
+          "label": "Marcus",
+          "description": "2nd century founder of the Marcosian Gnostic sect",
+          "score": 0.5445760816335679,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q113361184",
+          "label": "Marcus Matthias Morgenstern",
+          "description": "particle physicist in Israel",
+          "score": 0.41744425531589624,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q31966",
+          "label": "Marcus",
+          "description": "credited author of the Gospel of Mark and Christian saint; traditionally identified with John Mark (20-68)",
+          "score": 0.40883039057254794,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q255453",
+          "label": "Marcus",
+          "description": "Roman usurper who was proclaimed emperor in 406 in Roman Britain",
+          "score": 0.3763886998097103,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q4281830",
+          "label": "marca",
+          "description": "currency or unit of account in many nations",
+          "score": 0.3731655649344126,
+          "instance_of": []
+        },
+        {
+          "qid": "Q24428260",
+          "label": "Marcus",
+          "description": "nomen gentilicium",
+          "score": 0.3681111077467601,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q98775491",
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q132797",
+          "label": "Marcus",
+          "description": "4th-century pope",
+          "score": 0.367975505888462,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q4642",
+          "label": "Marcus",
+          "description": "praenomen masculinum",
+          "score": 0.3383867502212524,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q6757977",
+          "label": "Marcus",
+          "description": "Romanus praenomen",
+          "score": 0.3308847188949585,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1240901"
+          ]
+        },
+        {
+          "qid": "Q23860960",
+          "label": "Marcus",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.33067605296770736,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q118186",
+          "label": "Marcus",
+          "description": "Byzantine usurper (5th c.)",
+          "score": 0.3302142542600632,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1913857",
+          "label": "Marcus",
+          "description": "city in Iowa, United States",
+          "score": 0.3203265818456809,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Tulli",
+      "lemma": "Tullius",
+      "ner_label": "PERSON",
+      "start": 60,
+      "end": 65,
+      "qid": "Q96942862",
+      "same_as": [],
+      "wikidata_label": "Tullius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman poet",
+      "score": 0.5879580765962601,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q96942862",
+      "candidates": [
+        {
+          "qid": "Q96942862",
+          "label": "Tullius",
+          "description": "Roman poet",
+          "score": 0.5879580765962601,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q98365867",
+          "label": "Servius Tulius",
+          "description": "father of the Roman king Servius Tullius",
+          "score": 0.5609714245796205,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37124103",
+          "label": "Tullius",
+          "description": "nomen gentilicium",
+          "score": 0.3955744738380114,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q32979446",
+          "label": "Tullius",
+          "description": "Romanum nomen",
+          "score": 0.3656801680723826,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q2409346",
+          "label": "Tullus",
+          "description": "Romanus praenomen",
+          "score": 0.308498754799366,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q130443750",
+            "http://www.wikidata.org/entity/Q1240901"
+          ]
+        },
+        {
+          "qid": "Q34394457",
+          "label": "Tullius 31 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.307357377400904,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q130302139",
+          "label": "Tullius",
+          "description": "",
+          "score": 0.3050399735569954,
+          "instance_of": []
+        },
+        {
+          "qid": "Q21125445",
+          "label": "Tullius 29 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.3022004952936462,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34618982",
+          "label": "Tullius 47 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.29270759432604815,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q353438",
+          "label": "Tullius Levi Civita",
+          "description": "Italian mathematician and physicist (1873–1941)",
+          "score": 0.28967587237174697,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q34394612",
+          "label": "Tullius 57 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.28678212522557284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q2620989",
+          "label": "15869 Tullius",
+          "description": "asteroides",
+          "score": 0.2841531683504581,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q34394626",
+          "label": "Tullius 59 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2812743431239417,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q1394712",
+          "label": "Tullius Regge",
+          "description": "physicus",
+          "score": 0.25022979930043215,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q118394135",
+          "label": "Q118394135",
+          "description": "",
+          "score": 0.14580900892615317,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catullus",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 123,
+      "end": 131,
+      "qid": "Q163079",
+      "same_as": [
+        "Catullo",
+        "Catullus",
+        "Gaius Valerius Catullus",
+        "Katull",
+        "Caius Valerius Catullus",
+        "Gaius Valerius Catullus",
+        "Cayo Valerio Catulo",
+        "Caius Valerius Catullus",
+        "Catullus",
+        "Caio Valerio Catullo",
+        "Valerio Catullo",
+        "Caius Valerius Catullus",
+        "Catullus"
+      ],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.831220189332962,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.831220189332962,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q67135663",
+          "label": "Catullus",
+          "description": "Ancient Roman poet and mimograph",
+          "score": 0.5826206415891647,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2004789",
+          "label": "Catullus",
+          "description": "Dutch publishing house",
+          "score": 0.34768969714641573,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.3434070810675621,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q62030469",
+          "label": "Catullus",
+          "description": "Catullus-inspired fiction based Hungarian drama of Milán Füst",
+          "score": 0.33778026252985005,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q45179156",
+          "label": "Catullus",
+          "description": "dictionary entry",
+          "score": 0.3287498280405998,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1580166"
+          ]
+        },
+        {
+          "qid": "Q25908307",
+          "label": "Catullus",
+          "description": "crater on Mercury",
+          "score": 0.31984740197658534,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3240715"
+          ]
+        },
+        {
+          "qid": "Q130323021",
+          "label": "Liber Catulli (ed. Merrill)",
+          "description": "edition of Catullus' poetry",
+          "score": 0.31310300835541316,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q35338923",
+          "label": "Catullus 8 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.29696529431670315,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q35338901",
+          "label": "Catullus 5 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2892099015268625,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.28331889271736144,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q583961",
+          "label": "11965 Catullus",
+          "description": "asteroides",
+          "score": 0.28243885457515716,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q136065646",
+          "label": "Catullus",
+          "description": "",
+          "score": 0.275372514128685,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        }
+      ]
+    }
+  ]
+}

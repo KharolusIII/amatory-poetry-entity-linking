@@ -1,0 +1,483 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_058b.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Cretum",
+      "lemma": "Cretum",
+      "ner_label": "PERSON",
+      "start": 26,
+      "end": 32,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Pegaseo",
+      "lemma": "pegaseus",
+      "ner_label": "PERSON",
+      "start": 41,
+      "end": 48,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Ladas",
+      "lemma": "Ladas",
+      "ner_label": "PERSON",
+      "start": 67,
+      "end": 72,
+      "qid": "Q11931075",
+      "same_as": [],
+      "wikidata_label": "Ladas of Argos",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Olympic running victor",
+      "score": 0.4079564751763093,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11931075",
+      "candidates": [
+        {
+          "qid": "Q11931075",
+          "label": "Ladas of Argos",
+          "description": "ancient Olympic running victor",
+          "score": 0.4079564751763093,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q6469265",
+          "label": "Ladas",
+          "description": "English car built in 1906",
+          "score": 0.34732048908869423,
+          "instance_of": []
+        },
+        {
+          "qid": "Q28071025",
+          "label": "Ladas",
+          "description": "praenomen masculinum (Λάδας)",
+          "score": 0.3331155389547348,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q104626057",
+          "label": "Ladas",
+          "description": "praenomen masculinum (Λάδας)",
+          "score": 0.3331155389547348,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q6469263",
+          "label": "Ladas",
+          "description": "village in Messenia, Greece",
+          "score": 0.3263918610910575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q37546881",
+          "label": "Ladas",
+          "description": "nomen gentilicium",
+          "score": 0.3085053826371829,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q91058938",
+          "label": "Ladas",
+          "description": "nomen gentilicium",
+          "score": 0.3085053826371829,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q6469266",
+          "label": "Ladas",
+          "description": "British Thoroughbred racehorse and sire",
+          "score": 0.30314446836709974,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q726"
+          ]
+        },
+        {
+          "qid": "Q107282429",
+          "label": "Ladas",
+          "description": "genus of molluscs",
+          "score": 0.29372680336236956,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1799865",
+          "label": "Ladas",
+          "description": "praenomen masculinum",
+          "score": 0.29131854847073557,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q16561418",
+          "label": "Ladasna",
+          "description": "village in Belarus",
+          "score": 0.27521514395872754,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q65661087"
+          ]
+        },
+        {
+          "qid": "Q9644",
+          "label": "Juncturae",
+          "description": "anatomical site where two or more bones or exoskeleton segments are abutted",
+          "score": 0.16277372654365457,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q103914748"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Perseus",
+      "lemma": "Perseus",
+      "ner_label": "PERSON",
+      "start": 88,
+      "end": 95,
+      "qid": "Q1505361",
+      "same_as": [],
+      "wikidata_label": "Perseus",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "supposed founder of the Persian realm in Greek legend",
+      "score": 0.5647063786784808,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1505361",
+      "candidates": [
+        {
+          "qid": "Q1505361",
+          "label": "Perseus",
+          "description": "supposed founder of the Persian realm in Greek legend",
+          "score": 0.5647063786784808,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q1760397",
+          "label": "Perseus",
+          "description": "mythical son of Nestor",
+          "score": 0.5528474912047386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q7170139",
+          "label": "Perseus",
+          "description": "Alleged Soviet spy",
+          "score": 0.5248038828372955,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21070568",
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q130832",
+          "label": "Perseus",
+          "description": "legendary Greek hero and founder of Mycenae, demigod son of Zeus and Danae; famous for beheading the Gorgon Medusa",
+          "score": 0.3525458768010139,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23015925",
+            "http://www.wikidata.org/entity/Q12502038"
+          ]
+        },
+        {
+          "qid": "Q10511",
+          "label": "Perseus",
+          "description": "constellation in the northern celestial hemisphere",
+          "score": 0.3504278204838435,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8928"
+          ]
+        },
+        {
+          "qid": "Q3900144",
+          "label": "Perseus",
+          "description": "ancient Greek geometer",
+          "score": 0.3460542201995849,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q23864458",
+          "label": "Perseus",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.3432358856002489,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q115641168",
+          "label": "Perseus",
+          "description": "praenomen masculinum",
+          "score": 0.3361834764480591,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q105199906",
+          "label": "Perseus",
+          "description": "chapter of 1907 book",
+          "score": 0.32471223175525665,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1980247"
+          ]
+        },
+        {
+          "qid": "Q207363",
+          "label": "Perses",
+          "description": "King of Macedonia from 179 to 168 BC",
+          "score": 0.32151050498852357,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q639661",
+          "label": "Perseus",
+          "description": "digital library",
+          "score": 0.3147247989475727,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q212805"
+          ]
+        },
+        {
+          "qid": "Q599034",
+          "label": "Perseus with the Head of Medusa",
+          "description": "sculpture by Benvenuto Cellini",
+          "score": 0.303497004956007,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q179700"
+          ]
+        },
+        {
+          "qid": "Q88300044",
+          "label": "Perseus",
+          "description": "triptych by Max Beckmann in the Museum Folkwang, Essen",
+          "score": 0.3014665621022384,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q79218"
+          ]
+        },
+        {
+          "qid": "Q135029706",
+          "label": "Perseus",
+          "description": "video game developed by Oddly Interactive",
+          "score": 0.2922271534800529,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q83638852",
+          "label": "Q83638852",
+          "description": "feeder ship built in 2010",
+          "score": 0.14765394950906435,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q353699"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Rhesi",
+      "lemma": "Rhesus",
+      "ner_label": "PERSON",
+      "start": 101,
+      "end": 106,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Cameri",
+      "lemma": "cameri",
+      "ner_label": "PERSON",
+      "start": 212,
+      "end": 218,
+      "qid": "Q106405574",
+      "same_as": [],
+      "wikidata_label": "Camerinus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "martyr chrétien",
+      "score": 0.5155334022641183,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q106405574",
+      "candidates": [
+        {
+          "qid": "Q106405574",
+          "label": "Camerinus",
+          "description": "martyr chrétien",
+          "score": 0.5155334022641183,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106405545",
+          "label": "Camerinus",
+          "description": "Roman poet mentioned by Ovid to have written a sequel to the Iliad",
+          "score": 0.4936520618200302,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1028637",
+          "label": "Camerinus Antistius Vetus",
+          "description": "1st century AD Roman senator and consul",
+          "score": 0.4338624658603822,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11144344",
+          "label": "Cameria Happy Pramita",
+          "description": "Indonesian musisian",
+          "score": 0.3779006334642569,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37544230",
+          "label": "Camerino",
+          "description": "nomen gentilicium",
+          "score": 0.3165529069446382,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q42968319",
+          "label": "Camerini",
+          "description": "nomen gentilicium",
+          "score": 0.3153487426184473,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q11911000",
+          "label": "Camerinus",
+          "description": "Romanum cognomen",
+          "score": 0.3137388980388642,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q30023442",
+          "label": "Cameri",
+          "description": "chief town of the homonym municipality",
+          "score": 0.3135494813323021,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15303838"
+          ]
+        },
+        {
+          "qid": "Q110618545",
+          "label": "CAMERI",
+          "description": "Israeli research institute",
+          "score": 0.281207700073719,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q31855"
+          ]
+        },
+        {
+          "qid": "Q73489",
+          "label": "Camerinum",
+          "description": "Italiae municipium",
+          "score": 0.2732143533229828,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q22129",
+          "label": "Camerium",
+          "description": "Italiae municipium",
+          "score": 0.25877788013645586,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q34622899",
+          "label": "Camerinus 2 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2403747552272045,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q34490665",
+          "label": "Camerinus 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23126775708162423,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34490654",
+          "label": "Camerinum (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22900350664251595,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34490674",
+          "label": "Camerinus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21975387197100754,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    }
+  ]
+}

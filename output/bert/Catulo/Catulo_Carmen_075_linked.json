@@ -1,0 +1,170 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_075.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Lesbia",
+      "lemma": "Lesbia",
+      "ner_label": "PERSON",
+      "start": 30,
+      "end": 36,
+      "qid": "Q1102155",
+      "same_as": [
+        "Lesbia",
+        "Lesbia",
+        "Lesbia",
+        "Lesbia",
+        "Lesbia",
+        "Claudia Pulchra",
+        "Claudia Metelli",
+        "Claudia Quadrantaria",
+        "Claudia Quarta",
+        "Clodia Metelli",
+        "Clodia Pulchra",
+        "Clodia Quadrantaria",
+        "Clodia Quarta",
+        "Quadrantaria",
+        "Clodia Pulcra"
+      ],
+      "wikidata_label": "Clodia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Metelli uxor",
+      "score": 0.8469029955069225,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1102155",
+      "candidates": [
+        {
+          "qid": "Q1102155",
+          "label": "Clodia",
+          "description": "Metelli uxor",
+          "score": 0.8469029955069225,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1235482",
+          "label": "Lesbia",
+          "description": "nomen puellae in carminibus Catulli",
+          "score": 0.5994753410418828,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3658341",
+            "http://www.wikidata.org/entity/Q61002"
+          ]
+        },
+        {
+          "qid": "Q29472581",
+          "label": "Lesbia",
+          "description": "praenomen femininum (Λεσβία)",
+          "score": 0.4277695685625076,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q122554778",
+          "label": "Lesbia",
+          "description": "hamlet in Quay County, New Mexico, United States",
+          "score": 0.38831465939680737,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972",
+            "http://www.wikidata.org/entity/Q5084"
+          ]
+        },
+        {
+          "qid": "Q1039385",
+          "label": "Lesbia",
+          "description": "genus of birds",
+          "score": 0.37279847264289856,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q60776258",
+          "label": "Lesbia",
+          "description": "1888 play",
+          "score": 0.3614914059638977,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q20487222",
+          "label": "Lesbia",
+          "description": "painting by James Sant",
+          "score": 0.3518035754561424,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q1270091",
+          "label": "Lesbia nuna",
+          "description": "species of bird",
+          "score": 0.3139519042477888,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q6649",
+          "label": "lesbiana",
+          "description": "mulier homophylophila",
+          "score": 0.31254510006734304,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q115870510",
+            "http://www.wikidata.org/entity/Q17888"
+          ]
+        },
+        {
+          "qid": "Q17422",
+          "label": "matrimonium hominum eiusdem sexus",
+          "description": "matrimonium binorum virorum vel binarum mulierum",
+          "score": 0.28506328758868305,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1367590"
+          ]
+        },
+        {
+          "qid": "Q20442589",
+          "label": "LGBTQ-related film",
+          "description": "film genre dealing with homosexuality, bisexuality, trans, or related topics",
+          "score": 0.28445650756359103,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q59825918",
+            "http://www.wikidata.org/entity/Q201658"
+          ]
+        },
+        {
+          "qid": "Q107539673",
+          "label": "The Escaped Bird",
+          "description": "painting by Willem van Mieris",
+          "score": 0.2718304094672203,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q3294465",
+          "label": "lesbian literature",
+          "description": "subgenre of literature addressing lesbian themes",
+          "score": 0.2626806488633156,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q85133165",
+          "label": "LGBT-related television series",
+          "description": "TV series featuring LGBTI+ characters and topics",
+          "score": 0.2054545272886753,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12343431"
+          ]
+        }
+      ]
+    }
+  ]
+}

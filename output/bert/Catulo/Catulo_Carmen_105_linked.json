@@ -1,0 +1,167 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_105.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Musae",
+      "lemma": "Musa",
+      "ner_label": "LOC",
+      "start": 41,
+      "end": 46,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q1180120",
+          "label": "Musaeus Ephesius",
+          "description": "Ephesian epic poet attached to the court of the kings of Pergamon",
+          "score": 0.3482331166267395,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q66016",
+          "label": "Musae",
+          "description": "goddess of the inspiration of literature, science and the arts",
+          "score": 0.3247439828515053,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28061975"
+          ]
+        },
+        {
+          "qid": "Q83373632",
+          "label": "Musaeus",
+          "description": "nomen gentilicium",
+          "score": 0.3130634064475695,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q728059",
+          "label": "Musaeus",
+          "description": "legendary ancient poet and musician",
+          "score": 0.3052892923355103,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q64520857"
+          ]
+        },
+        {
+          "qid": "Q18094255",
+          "label": "Musaeus",
+          "description": "genus of arachnids",
+          "score": 0.29696688354015355,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q104558842",
+          "label": "Musae",
+          "description": "women's vocall ensemble",
+          "score": 0.2749572813510895,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2088357",
+            "http://www.wikidata.org/entity/Q1451652"
+          ]
+        },
+        {
+          "qid": "Q48078412",
+          "label": "Musæus",
+          "description": "nomen gentilicium",
+          "score": 0.26590521449844046,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q2470849",
+          "label": "Musaeus politus",
+          "description": "species of arachnid",
+          "score": 0.2584974318742752,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q108669651",
+          "label": "Musaeus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24357640565860839,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q10590549",
+          "label": "Musaespora",
+          "description": "genus of fungi",
+          "score": 0.24349358528852463,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q12901137",
+          "label": "Musae (Alexius Comnenus)",
+          "description": "song",
+          "score": 0.22270750906960718,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105543609"
+          ]
+        },
+        {
+          "qid": "Q21313298",
+          "label": "Musaespora coccinea",
+          "description": "species of fungus",
+          "score": 0.22204686105251314,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q17387549",
+          "label": "Musaespora corticola",
+          "description": "species of fungus",
+          "score": 0.21134386122226717,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q10590551",
+          "label": "Musaespora kalbii",
+          "description": "species of fungus",
+          "score": 0.2024492213671858,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q102352323",
+          "label": "Musaed Alayyan Judd Al-Subhi",
+          "description": "Ph. D. Lancaster University 1994",
+          "score": 0.13882487951354547,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1954009",
+          "label": "Musaeus Grammaticus",
+          "description": "late-antique Greek poet (5th-6th century AD)",
+          "score": 0.08506384214758872,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

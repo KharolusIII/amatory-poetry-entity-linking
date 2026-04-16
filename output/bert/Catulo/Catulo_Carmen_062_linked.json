@@ -1,0 +1,5298 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_062.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Uesper",
+      "lemma": "uesper",
+      "ner_label": "LOC",
+      "start": 0,
+      "end": 6,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q7725",
+          "label": "vesper",
+          "description": "period of the day between afternoon and nighttime",
+          "score": 0.34469977021217346,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1260524"
+          ]
+        },
+        {
+          "qid": "Q106010",
+          "label": "Vesper Sanctus",
+          "description": "evening or entire day before Christmas Day",
+          "score": 0.3107802981138229,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q60075825",
+            "http://www.wikidata.org/entity/Q1197685",
+            "http://www.wikidata.org/entity/Q717040",
+            "http://www.wikidata.org/entity/Q568285"
+          ]
+        },
+        {
+          "qid": "Q28745161",
+          "label": "Vesper",
+          "description": "nomen gentilicium",
+          "score": 0.2913738975922267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q642437",
+          "label": "Vespertilioninae",
+          "description": "subfamily of vesper bats (Vespertilionidae)",
+          "score": 0.26243687272071836,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2060340",
+          "label": "Vesper",
+          "description": "village in Wood County, Wisconsin",
+          "score": 0.26193591604630156,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15221242"
+          ]
+        },
+        {
+          "qid": "Q210358",
+          "label": "Vespertilionidae",
+          "description": "family of vesper bats",
+          "score": 0.2614353448152542,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14799662",
+          "label": "Vesperus",
+          "description": "genus of insects",
+          "score": 0.25813640845673425,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q106349476",
+          "label": "Vesper",
+          "description": "genus of plants",
+          "score": 0.2543759658932686,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q535824",
+          "label": "Vesperidae",
+          "description": "family of beetles",
+          "score": 0.2486682265996933,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q590793",
+          "label": "Vesper",
+          "description": "potio",
+          "score": 0.23279648125171665,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2536409"
+          ]
+        },
+        {
+          "qid": "Q112705638",
+          "label": "Vesper",
+          "description": "2022 film by Kristina Buožytė and Bruno Samper",
+          "score": 0.22611843496561054,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q1762568",
+          "label": "Vespertilio",
+          "description": "genus of mammals",
+          "score": 0.21765907735509032,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3075689",
+          "label": "Vespericola",
+          "description": "genus of molluscs",
+          "score": 0.21257701520534122,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q232644",
+          "label": "Vespertilio murinus",
+          "description": "species of mammal",
+          "score": 0.19711748239994048,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1833588",
+          "label": "Vespertilio sinensis",
+          "description": "species of mammal",
+          "score": 0.18461308020811815,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q20572396",
+          "label": "Asselborn-Kehmen",
+          "description": "",
+          "score": 0.10924547136845913,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q181307"
+          ]
+        },
+        {
+          "qid": "Q132532338",
+          "label": "Q132532338",
+          "description": "2011 hardcover edition (en)",
+          "score": 0.06741232592612506,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Olympo",
+      "lemma": "Olympus",
+      "ner_label": "LOC",
+      "start": 43,
+      "end": 49,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q11939325",
+          "label": "Olympus",
+          "description": "ancient Greek sculptor from Sicyon",
+          "score": 0.36719254851341243,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q290144",
+          "label": "Olympus",
+          "description": "ancient Greek musician",
+          "score": 0.36410224139690395,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q70054479",
+          "label": "Olympus",
+          "description": "mountain home of the gods in Greek mythology",
+          "score": 0.35926754275957745,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23955658"
+          ]
+        },
+        {
+          "qid": "Q819979",
+          "label": "Mount Olympus",
+          "description": "highest point in Cyprus",
+          "score": 0.3589048347870509,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8502"
+          ]
+        },
+        {
+          "qid": "Q79329858",
+          "label": "Olympus",
+          "description": "the physician in ordinary to Cleopatra, whom assisted in the suicide; he later published an account",
+          "score": 0.3574048558870951,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q108281114",
+          "label": "Olympus",
+          "description": "son of Heracles by Euboea",
+          "score": 0.3443345755338669,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q80344",
+          "label": "Olympus",
+          "description": "mountain in Elassona municipality, Greece",
+          "score": 0.3436622164646785,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15069452",
+            "http://www.wikidata.org/entity/Q158454",
+            "http://www.wikidata.org/entity/Q46169",
+            "http://www.wikidata.org/entity/Q8502"
+          ]
+        },
+        {
+          "qid": "Q1229916",
+          "label": "Olympus",
+          "description": "village on the Greek island Karpathos",
+          "score": 0.34142668545246124,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q19393277",
+          "label": "Olympus",
+          "description": "street in Amersfoort, the Netherlands",
+          "score": 0.3368267739812533,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q79007"
+          ]
+        },
+        {
+          "qid": "Q116493954",
+          "label": "Olympus",
+          "description": "sculptor",
+          "score": 0.3340293273329735,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q126186296",
+          "label": "Olympus",
+          "description": "1990 video game",
+          "score": 0.3318479672074318,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q520",
+          "label": "Olympus mons",
+          "description": "mons ignifer in planeta Marte",
+          "score": 0.32312771024411185,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q429088"
+          ]
+        },
+        {
+          "qid": "Q64128009",
+          "label": "Olympus",
+          "description": "photography brand",
+          "score": 0.31822801828384395,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q431289"
+          ]
+        },
+        {
+          "qid": "Q107307270",
+          "label": "Olympus",
+          "description": "genus",
+          "score": 0.31684906780719757,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q688619",
+          "label": "Olympus",
+          "description": "Japanese company",
+          "score": 0.3132355019450188,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11294827",
+            "http://www.wikidata.org/entity/Q6881511",
+            "http://www.wikidata.org/entity/Q4830453"
+          ]
+        },
+        {
+          "qid": "Q48891484",
+          "label": "Pollux Ⅳ",
+          "description": "fictional planet",
+          "score": 0.27197227150201797,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q57083319",
+            "http://www.wikidata.org/entity/Q2775969"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 181,
+      "end": 186,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.571184929907322,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.571184929907322,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.38643782387177145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.3681292635202408,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.2947388373753604,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.2863069616258145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.278518807888031,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.27804539904874914,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.275755187869072,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.2722046916683515,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.26654114425182346,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.2556890821456909,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.22928603175613615,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.19188510897484692,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 189,
+      "end": 197,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5649480295181274,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5649480295181274,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5412119394540787,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q63532530",
+          "label": "Hymen",
+          "description": "Roman deity presiding over matrimony",
+          "score": 0.5267138419243006,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q8005883",
+          "label": "William Breeze",
+          "description": "American musician; Frater Superior of Ordo Templi Orientis",
+          "score": 0.4367296529140161,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3796611",
+          "label": "hymenaeus",
+          "description": "marriage song in Greek antiquity",
+          "score": 0.42681464503208794,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q16199754",
+          "label": "Hymenaeus",
+          "description": "Biblical figure",
+          "score": 0.3826372981071472,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.37532622039318086,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12119802",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q106382520",
+          "label": "Hymenaeus",
+          "description": "Priscianian fragment of Ticidas' Hymenaeus containing a reference to the opening of a wedding song",
+          "score": 0.3733671545982361,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q5956423",
+          "label": "Hymenaeus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.3728390678763389,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q106225935",
+          "label": "Hymenaeus",
+          "description": "",
+          "score": 0.3496506333351135,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q19822326",
+          "label": "Hymenaeus",
+          "description": "painting by Edward Burne-Jones",
+          "score": 0.324963527917862,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q108480634",
+          "label": "Hymenaeus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2803314281152744,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 189,
+      "end": 194,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5630059492588043,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5630059492588043,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.3761218468348185,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.3648985293507576,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.28739053685875504,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.2817373156547547,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.2701467762975132,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.2698714673519135,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.26828036010265355,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.26529549558957416,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.2528651438653469,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.24542759418487547,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.2195390451285574,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.1878558945926753,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 212,
+      "end": 220,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5394131985306739,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5394131985306739,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5176391577720643,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q63532530",
+          "label": "Hymen",
+          "description": "Roman deity presiding over matrimony",
+          "score": 0.5078437102528719,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q8005883",
+          "label": "William Breeze",
+          "description": "American musician; Frater Superior of Ordo Templi Orientis",
+          "score": 0.4326227684642958,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3796611",
+          "label": "hymenaeus",
+          "description": "marriage song in Greek antiquity",
+          "score": 0.39915614823500317,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q16199754",
+          "label": "Hymenaeus",
+          "description": "Biblical figure",
+          "score": 0.3691918939352036,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        },
+        {
+          "qid": "Q5956423",
+          "label": "Hymenaeus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.3677593931555748,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q106382520",
+          "label": "Hymenaeus",
+          "description": "Priscianian fragment of Ticidas' Hymenaeus containing a reference to the opening of a wedding song",
+          "score": 0.3649259611964226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3477287974953651,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12119802",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q106225935",
+          "label": "Hymenaeus",
+          "description": "",
+          "score": 0.3426181226968765,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q19822326",
+          "label": "Hymenaeus",
+          "description": "painting by Edward Burne-Jones",
+          "score": 0.31522733718156815,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q108480634",
+          "label": "Hymenaeus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2628338230299015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 199,
+      "end": 204,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5468520101904869,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5468520101904869,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.38036695222059885,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.3629931819438934,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.2883616172215518,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.2816680073738098,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.271388022163335,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.2675712049007416,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.2565678556760152,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.2560671627521515,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.24839675128459932,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.24702494353055954,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.20784111354086135,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.1825021316382018,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 417,
+      "end": 425,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5381451171636581,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5381451171636581,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5161133027076722,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q63532530",
+          "label": "Hymen",
+          "description": "Roman deity presiding over matrimony",
+          "score": 0.49402213967763464,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q8005883",
+          "label": "William Breeze",
+          "description": "American musician; Frater Superior of Ordo Templi Orientis",
+          "score": 0.44145946699640026,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3796611",
+          "label": "hymenaeus",
+          "description": "marriage song in Greek antiquity",
+          "score": 0.36950384477774306,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q5956423",
+          "label": "Hymenaeus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.3557967811822891,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q16199754",
+          "label": "Hymenaeus",
+          "description": "Biblical figure",
+          "score": 0.3552596554160118,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        },
+        {
+          "qid": "Q106382520",
+          "label": "Hymenaeus",
+          "description": "Priscianian fragment of Ticidas' Hymenaeus containing a reference to the opening of a wedding song",
+          "score": 0.3439271613955498,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3398027089238167,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12119802",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q106225935",
+          "label": "Hymenaeus",
+          "description": "",
+          "score": 0.3324001401662826,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q19822326",
+          "label": "Hymenaeus",
+          "description": "painting by Edward Burne-Jones",
+          "score": 0.3066232398152351,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q108480634",
+          "label": "Hymenaeus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2557262507723827,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 212,
+      "end": 217,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5422573190927505,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5422573190927505,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.36657304863135015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.3626176592707634,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.2875181161305484,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.28143451437354083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.2678364753723145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.2659614707617199,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.2543582518895467,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.25239547342061996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.24497761875391005,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.2406743308901787,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.2090309816930029,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.18317298564043913,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 440,
+      "end": 448,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5315365296602249,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5315365296602249,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5125838375091554,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q63532530",
+          "label": "Hymen",
+          "description": "Roman deity presiding over matrimony",
+          "score": 0.48846179969035664,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q8005883",
+          "label": "William Breeze",
+          "description": "American musician; Frater Superior of Ordo Templi Orientis",
+          "score": 0.44343217808267343,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3796611",
+          "label": "hymenaeus",
+          "description": "marriage song in Greek antiquity",
+          "score": 0.36476824382940926,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q16199754",
+          "label": "Hymenaeus",
+          "description": "Biblical figure",
+          "score": 0.3565355151891708,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        },
+        {
+          "qid": "Q5956423",
+          "label": "Hymenaeus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.35053790807723995,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q106382520",
+          "label": "Hymenaeus",
+          "description": "Priscianian fragment of Ticidas' Hymenaeus containing a reference to the opening of a wedding song",
+          "score": 0.3481777921319008,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.34723021507263185,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12119802",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q106225935",
+          "label": "Hymenaeus",
+          "description": "",
+          "score": 0.32673488557338715,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q19822326",
+          "label": "Hymenaeus",
+          "description": "painting by Edward Burne-Jones",
+          "score": 0.3052144899964333,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q108480634",
+          "label": "Hymenaeus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25173530480733103,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 409,
+      "end": 414,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5293025311827659,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5293025311827659,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.3375603179136912,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.33615656763315205,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.27871352732181554,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.27400933135958283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.2610986322164536,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.24965436414760703,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.24316161175568896,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.23169440776109695,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.2281823679804802,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.22264959797263145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.19957252699467873,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.16767610731449994,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 825,
+      "end": 833,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5576506239175797,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5576506239175797,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5294230675697327,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q63532530",
+          "label": "Hymen",
+          "description": "Roman deity presiding over matrimony",
+          "score": 0.513693862924209,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q8005883",
+          "label": "William Breeze",
+          "description": "American musician; Frater Superior of Ordo Templi Orientis",
+          "score": 0.4741505791570829,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3796611",
+          "label": "hymenaeus",
+          "description": "marriage song in Greek antiquity",
+          "score": 0.3952554116646449,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q106382520",
+          "label": "Hymenaeus",
+          "description": "Priscianian fragment of Ticidas' Hymenaeus containing a reference to the opening of a wedding song",
+          "score": 0.37897769212722776,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.36214380681514746,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12119802",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q16199754",
+          "label": "Hymenaeus",
+          "description": "Biblical figure",
+          "score": 0.3482583791017533,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        },
+        {
+          "qid": "Q106225935",
+          "label": "Hymenaeus",
+          "description": "",
+          "score": 0.3456822246313095,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q5956423",
+          "label": "Hymenaeus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.34071817994117737,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q19822326",
+          "label": "Hymenaeus",
+          "description": "painting by Edward Burne-Jones",
+          "score": 0.30675022229552273,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q108480634",
+          "label": "Hymenaeus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25784803903570364,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 417,
+      "end": 422,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5378146824240685,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5378146824240685,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.3457503760854403,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.3379812073707581,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.277346807718277,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.2740498729488429,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.2605072855949402,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.253899315306369,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.24746543069680532,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.2353177234530449,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.2282928481698036,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.22774860471487046,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.20035097781154845,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.17223856496539983,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 848,
+      "end": 856,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5463402312994003,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5463402312994003,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5232458597421646,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q63532530",
+          "label": "Hymen",
+          "description": "Roman deity presiding over matrimony",
+          "score": 0.5100279805751947,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q8005883",
+          "label": "William Breeze",
+          "description": "American musician; Frater Superior of Ordo Templi Orientis",
+          "score": 0.46193325791022055,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3796611",
+          "label": "hymenaeus",
+          "description": "marriage song in Greek antiquity",
+          "score": 0.38106387058893837,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q106382520",
+          "label": "Hymenaeus",
+          "description": "Priscianian fragment of Ticidas' Hymenaeus containing a reference to the opening of a wedding song",
+          "score": 0.37231987267732625,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.35200443983078,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12119802",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q5956423",
+          "label": "Hymenaeus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.3410975784063339,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q106225935",
+          "label": "Hymenaeus",
+          "description": "",
+          "score": 0.33961139321327205,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q16199754",
+          "label": "Hymenaeus",
+          "description": "Biblical figure",
+          "score": 0.3391125693917274,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        },
+        {
+          "qid": "Q19822326",
+          "label": "Hymenaeus",
+          "description": "painting by Edward Burne-Jones",
+          "score": 0.30482793003320696,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q108480634",
+          "label": "Hymenaeus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2464650792526264,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hespere",
+      "lemma": "Hesperus",
+      "ner_label": "PERSON",
+      "start": 859,
+      "end": 866,
+      "qid": "Q59697",
+      "same_as": [
+        "Espero",
+        "Hesperus",
+        "Phosphoros",
+        "Hesperus",
+        "Hesperus",
+        "Heosphoros",
+        "Hespero",
+        "Hesperos",
+        "Hésperos",
+        "Hésperus",
+        "Eosphoros",
+        "Hesperos fils de Japet",
+        "Hespéros fils de Japet",
+        "Hespéros, fils de Japet",
+        "Hespérus"
+      ],
+      "wikidata_label": "Hesperus",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "personification of the planet Venus or its manifestation in the evening",
+      "score": 0.5641859970490138,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q59697",
+      "candidates": [
+        {
+          "qid": "Q59697",
+          "label": "Hesperus",
+          "description": "personification of the planet Venus or its manifestation in the evening",
+          "score": 0.5641859970490138,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q50747581",
+          "label": "Hesperus",
+          "description": "subgenus within the genus also called Hesperus",
+          "score": 0.3526436030864716,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q92201511",
+          "label": "Hesperus",
+          "description": "fictional robot in House of Suns",
+          "score": 0.32159583667914077,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q18327510"
+          ]
+        },
+        {
+          "qid": "Q5746067",
+          "label": "Hesperus",
+          "description": "American musical group;early music and traditional music ensemble",
+          "score": 0.3183597683906555,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q4040613",
+          "label": "Hesperus",
+          "description": "genus of insects",
+          "score": 0.311389847099781,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q131607779",
+          "label": "IMO 5149801",
+          "description": "general cargo ship built in 1921",
+          "score": 0.3107469386855761,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1752434"
+          ]
+        },
+        {
+          "qid": "Q131608159",
+          "label": "IMO 5414555",
+          "description": "cargo ship built in 1964",
+          "score": 0.3006196483472983,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1752434"
+          ]
+        },
+        {
+          "qid": "Q30602693",
+          "label": "Hesperus",
+          "description": "clipper ship built by Robert Steele & Company of Glasgow in Greenock, Scotland in 1873.",
+          "score": 0.2942232767740885,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q5746072",
+          "label": "Hesperus",
+          "description": "unincorporated community in La Plata County, Colorado, United States",
+          "score": 0.26690086411933106,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17343829"
+          ]
+        },
+        {
+          "qid": "Q4723476",
+          "label": "Alfred Stephens",
+          "description": "Australian writer",
+          "score": 0.2583570868521929,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q22106856",
+          "label": "Hesperus amabilis",
+          "description": "species of insect",
+          "score": 0.2451068318486214,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q111549643",
+          "label": "Hesperus picticornis",
+          "description": "taxon, (Lea, 1925) species of staphylinidae",
+          "score": 0.23296947468604357,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 427,
+      "end": 432,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5236837324500084,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5236837324500084,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.33750828305880226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.3288552325963974,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.2728396639227867,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.26772146899910537,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.25561830252408985,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.2488512571243679,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.24494398658474287,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.22365341782569886,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.22346316426992419,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.22293648034334185,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.2008716146979067,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.17838614108887585,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 1078,
+      "end": 1086,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5732930657267571,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5732930657267571,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q63532530",
+          "label": "Hymen",
+          "description": "Roman deity presiding over matrimony",
+          "score": 0.5381357339712289,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5250668650865555,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q8005883",
+          "label": "William Breeze",
+          "description": "American musician; Frater Superior of Ordo Templi Orientis",
+          "score": 0.42870668295284975,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3796611",
+          "label": "hymenaeus",
+          "description": "marriage song in Greek antiquity",
+          "score": 0.3884415815273921,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q106382520",
+          "label": "Hymenaeus",
+          "description": "Priscianian fragment of Ticidas' Hymenaeus containing a reference to the opening of a wedding song",
+          "score": 0.3693701803684235,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.36535068273544313,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12119802",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q106225935",
+          "label": "Hymenaeus",
+          "description": "",
+          "score": 0.3391424626111984,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q16199754",
+          "label": "Hymenaeus",
+          "description": "Biblical figure",
+          "score": 0.3340442135930062,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        },
+        {
+          "qid": "Q5956423",
+          "label": "Hymenaeus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.3335700124502182,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q19822326",
+          "label": "Hymenaeus",
+          "description": "painting by Edward Burne-Jones",
+          "score": 0.2952453896403313,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q108480634",
+          "label": "Hymenaeus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23978386423459241,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 440,
+      "end": 445,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5302002531290054,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5302002531290054,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.34851175049940747,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.33619732379913336,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.27354614436626434,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.26569196213694185,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.258570060133934,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.2525072287110721,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.2486033444603284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.2277459694445133,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.22552445307374003,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.2251737631857395,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.1928045693371031,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.17416813942519102,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 1101,
+      "end": 1109,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5758481514453888,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5758481514453888,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q63532530",
+          "label": "Hymen",
+          "description": "Roman deity presiding over matrimony",
+          "score": 0.5374744219275621,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5250593012571335,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q8005883",
+          "label": "William Breeze",
+          "description": "American musician; Frater Superior of Ordo Templi Orientis",
+          "score": 0.4305861604537653,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3796611",
+          "label": "hymenaeus",
+          "description": "marriage song in Greek antiquity",
+          "score": 0.39570203969875967,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q106382520",
+          "label": "Hymenaeus",
+          "description": "Priscianian fragment of Ticidas' Hymenaeus containing a reference to the opening of a wedding song",
+          "score": 0.36790330708026886,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.36226574003696443,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12119802",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q106225935",
+          "label": "Hymenaeus",
+          "description": "",
+          "score": 0.3532270774245262,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q5956423",
+          "label": "Hymenaeus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.340662470459938,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q16199754",
+          "label": "Hymenaeus",
+          "description": "Biblical figure",
+          "score": 0.33720282316207884,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        },
+        {
+          "qid": "Q19822326",
+          "label": "Hymenaeus",
+          "description": "painting by Edward Burne-Jones",
+          "score": 0.3086506679654122,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q108480634",
+          "label": "Hymenaeus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2417472077058811,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hespere",
+      "lemma": "Hesperus",
+      "ner_label": "PERSON",
+      "start": 1112,
+      "end": 1119,
+      "qid": "Q59697",
+      "same_as": [
+        "Espero",
+        "Hesperus",
+        "Phosphoros",
+        "Hesperus",
+        "Hesperus",
+        "Heosphoros",
+        "Hespero",
+        "Hesperos",
+        "Hésperos",
+        "Hésperus",
+        "Eosphoros",
+        "Hesperos fils de Japet",
+        "Hespéros fils de Japet",
+        "Hespéros, fils de Japet",
+        "Hespérus"
+      ],
+      "wikidata_label": "Hesperus",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "personification of the planet Venus or its manifestation in the evening",
+      "score": 0.5431604556242625,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q59697",
+      "candidates": [
+        {
+          "qid": "Q59697",
+          "label": "Hesperus",
+          "description": "personification of the planet Venus or its manifestation in the evening",
+          "score": 0.5431604556242625,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q30602693",
+          "label": "Hesperus",
+          "description": "clipper ship built by Robert Steele & Company of Glasgow in Greenock, Scotland in 1873.",
+          "score": 0.32342432538668314,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q50747581",
+          "label": "Hesperus",
+          "description": "subgenus within the genus also called Hesperus",
+          "score": 0.3167809933423996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q131607779",
+          "label": "IMO 5149801",
+          "description": "general cargo ship built in 1921",
+          "score": 0.3128351188699405,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1752434"
+          ]
+        },
+        {
+          "qid": "Q92201511",
+          "label": "Hesperus",
+          "description": "fictional robot in House of Suns",
+          "score": 0.30614071364204093,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q18327510"
+          ]
+        },
+        {
+          "qid": "Q131608159",
+          "label": "IMO 5414555",
+          "description": "cargo ship built in 1964",
+          "score": 0.29725376437107726,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1752434"
+          ]
+        },
+        {
+          "qid": "Q4040613",
+          "label": "Hesperus",
+          "description": "genus of insects",
+          "score": 0.29393369555473325,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5746067",
+          "label": "Hesperus",
+          "description": "American musical group;early music and traditional music ensemble",
+          "score": 0.290905749797821,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q5746072",
+          "label": "Hesperus",
+          "description": "unincorporated community in La Plata County, Colorado, United States",
+          "score": 0.2866444336871306,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17343829"
+          ]
+        },
+        {
+          "qid": "Q4723476",
+          "label": "Alfred Stephens",
+          "description": "Australian writer",
+          "score": 0.2732095074653625,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q111549643",
+          "label": "Hesperus picticornis",
+          "description": "taxon, (Lea, 1925) species of staphylinidae",
+          "score": 0.23328425203050884,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22106856",
+          "label": "Hesperus amabilis",
+          "description": "species of insect",
+          "score": 0.22705430454015732,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 817,
+      "end": 822,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5520932611823082,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5520932611823082,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.37796889642874404,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.3551617217063904,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.30678075924515724,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.26667778123827546,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.25317431390285494,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.24551342234892004,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.24446712732315062,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.23656418224175768,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.23370850667357446,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.23292247503995894,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.18416632745001052,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.16817899468270214,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 1336,
+      "end": 1344,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5717155915498734,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5717155915498734,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5128295949101449,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q63532530",
+          "label": "Hymen",
+          "description": "Roman deity presiding over matrimony",
+          "score": 0.5127970529290347,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q8005883",
+          "label": "William Breeze",
+          "description": "American musician; Frater Superior of Ordo Templi Orientis",
+          "score": 0.4698531572844671,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3796611",
+          "label": "hymenaeus",
+          "description": "marriage song in Greek antiquity",
+          "score": 0.41100444446007406,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q106382520",
+          "label": "Hymenaeus",
+          "description": "Priscianian fragment of Ticidas' Hymenaeus containing a reference to the opening of a wedding song",
+          "score": 0.38870153129100804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3786333572864533,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12119802",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q5956423",
+          "label": "Hymenaeus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.36438108384609225,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q106225935",
+          "label": "Hymenaeus",
+          "description": "",
+          "score": 0.3629530489444732,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q16199754",
+          "label": "Hymenaeus",
+          "description": "Biblical figure",
+          "score": 0.34462157189846043,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        },
+        {
+          "qid": "Q19822326",
+          "label": "Hymenaeus",
+          "description": "painting by Edward Burne-Jones",
+          "score": 0.3155599042773247,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q108480634",
+          "label": "Hymenaeus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27060956037512013,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 825,
+      "end": 830,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.553545945584774,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.553545945584774,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.3786599407593409,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.35633897006511694,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.3098600089550019,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.26565030743094054,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.25216422080993656,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.24686597988885994,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.24367413222789763,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.23788870399196943,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.23599323242902753,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.2336022138595581,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.18097157511446213,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.16533321115103636,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 1359,
+      "end": 1367,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.575356878042221,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.575356878042221,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5179894274473191,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q63532530",
+          "label": "Hymen",
+          "description": "Roman deity presiding over matrimony",
+          "score": 0.5099383813830523,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q8005883",
+          "label": "William Breeze",
+          "description": "American musician; Frater Superior of Ordo Templi Orientis",
+          "score": 0.4702438210274862,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3796611",
+          "label": "hymenaeus",
+          "description": "marriage song in Greek antiquity",
+          "score": 0.4165784100691477,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q106382520",
+          "label": "Hymenaeus",
+          "description": "Priscianian fragment of Ticidas' Hymenaeus containing a reference to the opening of a wedding song",
+          "score": 0.3850005120038986,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.37256709903478624,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12119802",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q106225935",
+          "label": "Hymenaeus",
+          "description": "",
+          "score": 0.3677478596568108,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q5956423",
+          "label": "Hymenaeus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.35747680962085726,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q16199754",
+          "label": "Hymenaeus",
+          "description": "Biblical figure",
+          "score": 0.3494018852710724,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        },
+        {
+          "qid": "Q19822326",
+          "label": "Hymenaeus",
+          "description": "painting by Edward Burne-Jones",
+          "score": 0.3190683811903,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q108480634",
+          "label": "Hymenaeus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2759188858317394,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hespere",
+      "lemma": "Hesperus",
+      "ner_label": "PERSON",
+      "start": 1508,
+      "end": 1515,
+      "qid": "Q59697",
+      "same_as": [
+        "Espero",
+        "Hesperus",
+        "Phosphoros",
+        "Hesperus",
+        "Hesperus",
+        "Heosphoros",
+        "Hespero",
+        "Hesperos",
+        "Hésperos",
+        "Hésperus",
+        "Eosphoros",
+        "Hesperos fils de Japet",
+        "Hespéros fils de Japet",
+        "Hespéros, fils de Japet",
+        "Hespérus"
+      ],
+      "wikidata_label": "Hesperus",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "personification of the planet Venus or its manifestation in the evening",
+      "score": 0.6167724482218425,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q59697",
+      "candidates": [
+        {
+          "qid": "Q59697",
+          "label": "Hesperus",
+          "description": "personification of the planet Venus or its manifestation in the evening",
+          "score": 0.6167724482218425,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102"
+          ]
+        },
+        {
+          "qid": "Q50747581",
+          "label": "Hesperus",
+          "description": "subgenus within the genus also called Hesperus",
+          "score": 0.4124463096261024,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4040613",
+          "label": "Hesperus",
+          "description": "genus of insects",
+          "score": 0.3845517784357071,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q92201511",
+          "label": "Hesperus",
+          "description": "fictional robot in House of Suns",
+          "score": 0.3721340189377467,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q18327510"
+          ]
+        },
+        {
+          "qid": "Q5746067",
+          "label": "Hesperus",
+          "description": "American musical group;early music and traditional music ensemble",
+          "score": 0.3530289024114609,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q30602693",
+          "label": "Hesperus",
+          "description": "clipper ship built by Robert Steele & Company of Glasgow in Greenock, Scotland in 1873.",
+          "score": 0.35109718541304274,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q131607779",
+          "label": "IMO 5149801",
+          "description": "general cargo ship built in 1921",
+          "score": 0.3299354217449824,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1752434"
+          ]
+        },
+        {
+          "qid": "Q22106856",
+          "label": "Hesperus amabilis",
+          "description": "species of insect",
+          "score": 0.30625860905647284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5746072",
+          "label": "Hesperus",
+          "description": "unincorporated community in La Plata County, Colorado, United States",
+          "score": 0.3028732667366663,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17343829"
+          ]
+        },
+        {
+          "qid": "Q131608159",
+          "label": "IMO 5414555",
+          "description": "cargo ship built in 1964",
+          "score": 0.2992520637313525,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1752434"
+          ]
+        },
+        {
+          "qid": "Q111549643",
+          "label": "Hesperus picticornis",
+          "description": "taxon, (Lea, 1925) species of staphylinidae",
+          "score": 0.2983104131051472,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4723476",
+          "label": "Alfred Stephens",
+          "description": "Australian writer",
+          "score": 0.285711759775877,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 835,
+      "end": 840,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5460720506310462,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5460720506310462,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.3664152006308237,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.35885659873485565,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.30279936194419865,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.26185708720894424,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.24576819837093355,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.23794499293846244,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.2347720146179199,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.23220827480157213,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.2285815544426441,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.22701178178191184,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.18004111010167334,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.17000535773960027,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 1651,
+      "end": 1659,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5366736304759979,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5366736304759979,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.523782261312008,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q63532530",
+          "label": "Hymen",
+          "description": "Roman deity presiding over matrimony",
+          "score": 0.48101840145312824,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q8005883",
+          "label": "William Breeze",
+          "description": "American musician; Frater Superior of Ordo Templi Orientis",
+          "score": 0.4240276162650274,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3796611",
+          "label": "hymenaeus",
+          "description": "marriage song in Greek antiquity",
+          "score": 0.37615033189455666,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q106382520",
+          "label": "Hymenaeus",
+          "description": "Priscianian fragment of Ticidas' Hymenaeus containing a reference to the opening of a wedding song",
+          "score": 0.3598441675305366,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q16199754",
+          "label": "Hymenaeus",
+          "description": "Biblical figure",
+          "score": 0.35548323094844814,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        },
+        {
+          "qid": "Q5956423",
+          "label": "Hymenaeus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.35458974689245226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3508613628149033,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12119802",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q106225935",
+          "label": "Hymenaeus",
+          "description": "",
+          "score": 0.34683240950107574,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q19822326",
+          "label": "Hymenaeus",
+          "description": "painting by Edward Burne-Jones",
+          "score": 0.31689463853836064,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q108480634",
+          "label": "Hymenaeus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25528268045654484,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 848,
+      "end": 853,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5494885277748108,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5494885277748108,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.37208382139603297,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.3634438467025757,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.3024946227669716,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.261789508952814,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.24730566740036014,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.23880352781099434,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.23557440017660458,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.2312203273177147,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.2307851701974869,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.2285794457793236,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.18043060708377098,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.17159429836002263,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 1674,
+      "end": 1682,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5380851429700851,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5380851429700851,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5197961097955704,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q63532530",
+          "label": "Hymen",
+          "description": "Roman deity presiding over matrimony",
+          "score": 0.4836314966472296,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q8005883",
+          "label": "William Breeze",
+          "description": "American musician; Frater Superior of Ordo Templi Orientis",
+          "score": 0.42392451550325627,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3796611",
+          "label": "hymenaeus",
+          "description": "marriage song in Greek antiquity",
+          "score": 0.382864464322726,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q106382520",
+          "label": "Hymenaeus",
+          "description": "Priscianian fragment of Ticidas' Hymenaeus containing a reference to the opening of a wedding song",
+          "score": 0.3642550200223923,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q5956423",
+          "label": "Hymenaeus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.36354686319828033,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q16199754",
+          "label": "Hymenaeus",
+          "description": "Biblical figure",
+          "score": 0.36182469725608823,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3488860365748405,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12119802",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q106225935",
+          "label": "Hymenaeus",
+          "description": "",
+          "score": 0.3476289182901382,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q19822326",
+          "label": "Hymenaeus",
+          "description": "painting by Edward Burne-Jones",
+          "score": 0.3048962995409965,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q108480634",
+          "label": "Hymenaeus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24935744604935833,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 1070,
+      "end": 1075,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5630959239602089,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5630959239602089,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.3629645521442096,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.35832422047853474,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.28267862349748607,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.2654794507166919,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.24941974431276326,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.23075972944498063,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.2286480005173122,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.22181842972834903,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.2181584656238556,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.21212506577372553,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.18485262515870007,
+          "instance_of": []
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.18340930077764725,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 2086,
+      "end": 2094,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5610783529281617,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5610783529281617,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5417286133766175,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q63532530",
+          "label": "Hymen",
+          "description": "Roman deity presiding over matrimony",
+          "score": 0.5080473033281473,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q8005883",
+          "label": "William Breeze",
+          "description": "American musician; Frater Superior of Ordo Templi Orientis",
+          "score": 0.4614655410077261,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3796611",
+          "label": "hymenaeus",
+          "description": "marriage song in Greek antiquity",
+          "score": 0.4139034161965052,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q16199754",
+          "label": "Hymenaeus",
+          "description": "Biblical figure",
+          "score": 0.39202843606472015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        },
+        {
+          "qid": "Q5956423",
+          "label": "Hymenaeus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.3782874122262001,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q106382520",
+          "label": "Hymenaeus",
+          "description": "Priscianian fragment of Ticidas' Hymenaeus containing a reference to the opening of a wedding song",
+          "score": 0.36676792800426483,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q106225935",
+          "label": "Hymenaeus",
+          "description": "",
+          "score": 0.3627529159188271,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.35858747929334644,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12119802",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q19822326",
+          "label": "Hymenaeus",
+          "description": "painting by Edward Burne-Jones",
+          "score": 0.3122517012059689,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q108480634",
+          "label": "Hymenaeus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2758212802456875,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 1078,
+      "end": 1083,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.563101891875267,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.563101891875267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.3636399564146996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.3614598999420802,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.28058818355202675,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.26181413163157075,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.24417859390378,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.22856021076440813,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.22481332675499077,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.21744780366619426,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.21743092983961104,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.209261686950922,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.18387695821848782,
+          "instance_of": []
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.17961453828546736,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 2109,
+      "end": 2117,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5544618529081344,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5544618529081344,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5265727779269219,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q63532530",
+          "label": "Hymen",
+          "description": "Roman deity presiding over matrimony",
+          "score": 0.5008437750431207,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q8005883",
+          "label": "William Breeze",
+          "description": "American musician; Frater Superior of Ordo Templi Orientis",
+          "score": 0.45121060434242954,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3796611",
+          "label": "hymenaeus",
+          "description": "marriage song in Greek antiquity",
+          "score": 0.4054210642973582,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q16199754",
+          "label": "Hymenaeus",
+          "description": "Biblical figure",
+          "score": 0.39078010916709904,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        },
+        {
+          "qid": "Q5956423",
+          "label": "Hymenaeus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.37650008201599117,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q106382520",
+          "label": "Hymenaeus",
+          "description": "Priscianian fragment of Ticidas' Hymenaeus containing a reference to the opening of a wedding song",
+          "score": 0.3647812157869339,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q106225935",
+          "label": "Hymenaeus",
+          "description": "",
+          "score": 0.35625842958688736,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3446599346399307,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12119802",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q19822326",
+          "label": "Hymenaeus",
+          "description": "painting by Edward Burne-Jones",
+          "score": 0.31315789222717283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q108480634",
+          "label": "Hymenaeus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2632462797211666,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 1088,
+      "end": 1093,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5722586315870285,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5722586315870285,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.37027943233648936,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.36611825048923496,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.28033334016799927,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.2713668458602008,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.25413215756416324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.2382663071155548,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.2347749236313736,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.22522802700599032,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.2205973580479622,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.2193725487589836,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.18755215453830631,
+          "instance_of": []
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.18158324617478583,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 2911,
+      "end": 2919,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5656508755683899,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5656508755683899,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5211906439065934,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q63532530",
+          "label": "Hymen",
+          "description": "Roman deity presiding over matrimony",
+          "score": 0.51989322579824,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q8005883",
+          "label": "William Breeze",
+          "description": "American musician; Frater Superior of Ordo Templi Orientis",
+          "score": 0.4703087304856466,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106382520",
+          "label": "Hymenaeus",
+          "description": "Priscianian fragment of Ticidas' Hymenaeus containing a reference to the opening of a wedding song",
+          "score": 0.4043276116251946,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q3796611",
+          "label": "hymenaeus",
+          "description": "marriage song in Greek antiquity",
+          "score": 0.3962513426939646,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3689241898059845,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12119802",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q16199754",
+          "label": "Hymenaeus",
+          "description": "Biblical figure",
+          "score": 0.3447400853037834,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        },
+        {
+          "qid": "Q5956423",
+          "label": "Hymenaeus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.34224140644073486,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q106225935",
+          "label": "Hymenaeus",
+          "description": "",
+          "score": 0.3346424669027328,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q19822326",
+          "label": "Hymenaeus",
+          "description": "painting by Edward Burne-Jones",
+          "score": 0.3014629915356636,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q108480634",
+          "label": "Hymenaeus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.28949437714090537,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 1101,
+      "end": 1106,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5750584018230438,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5750584018230438,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q21448690",
+          "label": "Hymen",
+          "description": "nomen gentilicium",
+          "score": 0.3768611172835032,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1640627",
+          "label": "hymen",
+          "description": "membrane that surrounds or partially covers the external vaginal opening",
+          "score": 0.37179705023765564,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112826905"
+          ]
+        },
+        {
+          "qid": "Q46927373",
+          "label": "Hymen",
+          "description": "painting by Thomas Wilmer Dewing & Marie Oakey Dewing",
+          "score": 0.28573797792196276,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q4138447",
+          "label": "Hymenochaete",
+          "description": "genus of fungi",
+          "score": 0.2723791383645114,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1963520",
+          "label": "Hymenoscyphus",
+          "description": "genus of fungi",
+          "score": 0.2569224998354912,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1368946",
+          "label": "Hymenocallis",
+          "description": "genus of plants",
+          "score": 0.23682963655275457,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3143978",
+          "label": "Hymenolepididae",
+          "description": "family of worms",
+          "score": 0.23607626333832743,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q587453",
+          "label": "Hymenophyllum",
+          "description": "genus of plants",
+          "score": 0.229561618467172,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22651",
+          "label": "Hymenoptera",
+          "description": "taxon",
+          "score": 0.2193217933177948,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1066700",
+          "label": "Hymenophyllaceae",
+          "description": "family of plants",
+          "score": 0.21918725505471232,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62311145",
+          "label": "Hymenolepis microstoma reference genome",
+          "description": "",
+          "score": 0.18938957500186834,
+          "instance_of": []
+        },
+        {
+          "qid": "Q5956543",
+          "label": "Hymenolepis microstoma",
+          "description": "species of worm",
+          "score": 0.18469234887096617,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 2934,
+      "end": 2942,
+      "qid": "Q506770",
+      "same_as": [
+        "Himen",
+        "Hymen",
+        "Hymenaeus",
+        "Hymenäos",
+        "Hyménaeos",
+        "Hyménaios",
+        "Hymenoes"
+      ],
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102",
+        "Q13405593"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "score": 0.5635776084661483,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770",
+      "candidates": [
+        {
+          "qid": "Q506770",
+          "label": "Hymen",
+          "description": "Greek god of marriage ceremonies",
+          "score": 0.5635776084661483,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q13405593"
+          ]
+        },
+        {
+          "qid": "Q1640630",
+          "label": "Hymenaeus Hierosolymitanus",
+          "description": "bishop of Jerusalem (Aelia Capitolina)",
+          "score": 0.5271156972646713,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q63532530",
+          "label": "Hymen",
+          "description": "Roman deity presiding over matrimony",
+          "score": 0.517829225728145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q8005883",
+          "label": "William Breeze",
+          "description": "American musician; Frater Superior of Ordo Templi Orientis",
+          "score": 0.452748220893352,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106382520",
+          "label": "Hymenaeus",
+          "description": "Priscianian fragment of Ticidas' Hymenaeus containing a reference to the opening of a wedding song",
+          "score": 0.40687438249588015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q3796611",
+          "label": "hymenaeus",
+          "description": "marriage song in Greek antiquity",
+          "score": 0.39480659763018294,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q686027",
+          "label": "Epithalamion",
+          "description": "carmen quo nuptiae celebrantur",
+          "score": 0.3666160818934441,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12119802",
+            "http://www.wikidata.org/entity/Q862597",
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q5956423",
+          "label": "Hymenaeus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.34571745544672017,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q16199754",
+          "label": "Hymenaeus",
+          "description": "Biblical figure",
+          "score": 0.33723877817392345,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        },
+        {
+          "qid": "Q106225935",
+          "label": "Hymenaeus",
+          "description": "",
+          "score": 0.3327921718358994,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q3749265"
+          ]
+        },
+        {
+          "qid": "Q19822326",
+          "label": "Hymenaeus",
+          "description": "painting by Edward Burne-Jones",
+          "score": 0.2985728979110718,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q108480634",
+          "label": "Hymenaeus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2849135932969112,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    }
+  ]
+}

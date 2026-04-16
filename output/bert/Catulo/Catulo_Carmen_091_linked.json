@@ -1,0 +1,148 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_091.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gelli",
+      "lemma": "Gellius",
+      "ner_label": "PERSON",
+      "start": 10,
+      "end": 15,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q294800",
+          "label": "Aulus Gellius",
+          "description": "2nd century Roman author and grammarian",
+          "score": 0.34962416708469385,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q41153778",
+          "label": "Gellius",
+          "description": "genus of sponges",
+          "score": 0.3422804728150368,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q61480358",
+          "label": "Gellius",
+          "description": "subgenus of sponges",
+          "score": 0.3341358244419098,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q32979209",
+          "label": "Gellius",
+          "description": "Romanum nomen",
+          "score": 0.33338877211014434,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q674741",
+          "label": "Gnaeus Gellius",
+          "description": "2nd century BC Roman historian",
+          "score": 0.31880835175514216,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q92987735",
+          "label": "Gellius",
+          "description": "praenomen masculinum",
+          "score": 0.3061713144183159,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q108275749",
+          "label": "Gellius 10 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.28411938904812845,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109146375",
+          "label": "Gellius (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2836086444060008,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108275750",
+          "label": "Gellius 9 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2780390421549479,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q488449",
+          "label": "Gellius Egnatius",
+          "description": "Samnite leader of the Varriani (died 295 BC)",
+          "score": 0.2731364497671957,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q259083",
+          "label": "Gellius Maximus",
+          "description": "Roman usurper of the imperial throne (died 219)",
+          "score": 0.2675625131888823,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106981931",
+          "label": "Gellius toxius",
+          "description": "species of sponges",
+          "score": 0.2636874407529831,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q116767024",
+          "label": "Gellius Flieringa",
+          "description": "Dutch management consultant",
+          "score": 0.2536346077919006,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q113379034",
+          "label": "Q113379034",
+          "description": "nomen gentilicium",
+          "score": 0.15083517010013264,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        }
+      ]
+    }
+  ]
+}

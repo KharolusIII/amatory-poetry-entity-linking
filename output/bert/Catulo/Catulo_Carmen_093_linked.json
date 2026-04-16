@@ -1,0 +1,173 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_093.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Caesar",
+      "lemma": "Caesar",
+      "ner_label": "PERSON",
+      "start": 19,
+      "end": 25,
+      "qid": "Q1048",
+      "same_as": [
+        "Cesare",
+        "Cäsar",
+        "Giulio Cesare",
+        "Gaius Julius Cäsar",
+        "Julius Cäsar",
+        "Divine Julius",
+        "Cayo Julio César",
+        "Gayo Julio Cesar",
+        "Gayo Julio César",
+        "Julio Cesar",
+        "Caius Julius Caesar",
+        "César",
+        "Jules Caesar",
+        "Caio Giulio Cesare",
+        "C.Iulius C.f.C.n. Caesar",
+        "CAIVS•IVLIVS•CAESAR",
+        "IMPERATOR•CAIVS•IVLIVS•CAESAR•DIVVS"
+      ],
+      "wikidata_label": "Gaius Iulius Caesar",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "vir publicus Romanus",
+      "score": 0.8411401137709618,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1048",
+      "candidates": [
+        {
+          "qid": "Q1048",
+          "label": "Gaius Iulius Caesar",
+          "description": "vir publicus Romanus",
+          "score": 0.8411401137709618,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q14873084",
+          "label": "Caesar",
+          "description": "nomen gentilicium",
+          "score": 0.39171591500441233,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q123651",
+          "label": "Caesar",
+          "description": "praenomen masculinum",
+          "score": 0.3863276824355125,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q44356",
+          "label": "tzar",
+          "description": "Slavic title given to a male or female monarch",
+          "score": 0.38519428193569183,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q107120393",
+            "http://www.wikidata.org/entity/Q4164871"
+          ]
+        },
+        {
+          "qid": "Q3010400",
+          "label": "Caesar",
+          "description": "fictional character from the Planet of the Apes film series",
+          "score": 0.3614892539381981,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28647546",
+            "http://www.wikidata.org/entity/Q15773347"
+          ]
+        },
+        {
+          "qid": "Q188751",
+          "label": "Caesar",
+          "description": "imperial title of the Roman Empire",
+          "score": 0.34174842357635504,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4164871",
+            "http://www.wikidata.org/entity/Q355567"
+          ]
+        },
+        {
+          "qid": "Q1025414",
+          "label": "Caesar",
+          "description": "Romanum cognomen",
+          "score": 0.32650578469038005,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q228036",
+          "label": "Partum caesareum",
+          "description": "quoddam puerperium chirurgicum, quo uerperae abdomen et uterus inciduntur infantuli extrahendi causa",
+          "score": 0.31119886862161833,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q796194"
+          ]
+        },
+        {
+          "qid": "Q10995150",
+          "label": "Cæsar",
+          "description": "Danish singer and actor (1938-2000)",
+          "score": 0.3105591413649646,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q30135424",
+          "label": "Cæsar",
+          "description": "praenomen masculinum",
+          "score": 0.3022203412922946,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q785",
+          "label": "Caesarea Insula",
+          "description": "British Crown dependency in the Channel Islands",
+          "score": 0.2667974577773185,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q185086"
+          ]
+        },
+        {
+          "qid": "Q10305",
+          "label": "Caesaraugusta",
+          "description": "municipality in the autonomous community of Aragon, Spain",
+          "score": 0.26566962330487737,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2074737"
+          ]
+        },
+        {
+          "qid": "Q262670",
+          "label": "CAESAR (semovente)",
+          "description": "self-propelled artillery",
+          "score": 0.2395572274923325,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q124056273"
+          ]
+        },
+        {
+          "qid": "Q3758",
+          "label": "Caesarea Lutra",
+          "description": "city in Rhineland-Palatinate, Germany",
+          "score": 0.21803339610497158,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q85632032",
+            "http://www.wikidata.org/entity/Q42744322",
+            "http://www.wikidata.org/entity/Q134626"
+          ]
+        }
+      ]
+    }
+  ]
+}

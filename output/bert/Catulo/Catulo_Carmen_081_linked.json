@@ -1,0 +1,264 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_081.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Nemone",
+      "lemma": "Nemo",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 6,
+      "qid": "Q6991225",
+      "same_as": [
+        "Nemone Metaxas"
+      ],
+      "wikidata_label": "Nemone",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "British DJ",
+      "score": 0.4438941091299057,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6991225",
+      "candidates": [
+        {
+          "qid": "Q6991225",
+          "label": "Nemone",
+          "description": "British DJ",
+          "score": 0.4438941091299057,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q100979650",
+          "label": "Nemone Lethbridge",
+          "description": "British barrister and playwright",
+          "score": 0.4217647612418817,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q80572832",
+          "label": "Nemone Mercer",
+          "description": "cinematographer",
+          "score": 0.41704326946484416,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q87273631",
+          "label": "Nemone",
+          "description": "fictional character from Granblue Fantasy",
+          "score": 0.28867071866989136,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q110267822",
+            "http://www.wikidata.org/entity/Q87576284",
+            "http://www.wikidata.org/entity/Q1569167"
+          ]
+        },
+        {
+          "qid": "Q14683963",
+          "label": "Nemoneura",
+          "description": "genus of insects",
+          "score": 0.23228256970643996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q134029185",
+          "label": "NEMONEMO",
+          "description": "single by YENA",
+          "score": 0.2230731183929103,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q134556"
+          ]
+        },
+        {
+          "qid": "Q14683960",
+          "label": "Nemoneura punctata",
+          "description": "species of insect",
+          "score": 0.18026421442627905,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14683962",
+          "label": "Nemoneura dealbata",
+          "description": "species of insect",
+          "score": 0.16445646807551384,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14683957",
+          "label": "Nemoneura liparotes",
+          "description": "species of insect",
+          "score": 0.16294734713435172,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14683959",
+          "label": "Nemoneura confraga",
+          "description": "species of insect",
+          "score": 0.16023638769984244,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Iuuenti",
+      "lemma": "Iuuenti",
+      "ner_label": "LOC",
+      "start": 37,
+      "end": 44,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Pisauri",
+      "lemma": "Pisaurum",
+      "ner_label": "LOC",
+      "start": 124,
+      "end": 131,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q13134",
+          "label": "Pisaurum",
+          "description": "town and comune in the Italian region of the Marche",
+          "score": 0.3699559248487155,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q110678402",
+          "label": "Pisauri",
+          "description": "nomen gentilicium",
+          "score": 0.34834306637446083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q23865879",
+          "label": "Pisaurum",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.30172900954882304,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q11681",
+          "label": "Pisauridae",
+          "description": "family of spider",
+          "score": 0.2943484406173229,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q139217356",
+          "label": "Q139217356",
+          "description": "",
+          "score": 0.2928449295461178,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15661340"
+          ]
+        },
+        {
+          "qid": "Q5407773",
+          "label": "Pisaurina",
+          "description": "genus of arachnids",
+          "score": 0.27658683285117147,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q125507218",
+          "label": "Pisaurum (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2612520972887675,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q2680862",
+          "label": "Pisaurina dubia",
+          "description": "species of arachnid",
+          "score": 0.2262276606126265,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2453348",
+          "label": "Pisaurina brevipes",
+          "description": "species of arachnid",
+          "score": 0.2247635994255543,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q12901519",
+          "label": "Pisaurum (discretiva)",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.2214530903203734,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q4157806",
+          "label": "Pisaurina mira",
+          "description": "species of arachnid",
+          "score": 0.21885042786598208,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2016055",
+          "label": "Pisaurina undulata",
+          "description": "species of arachnid",
+          "score": 0.21470357218384745,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q44976369",
+          "label": "Q44976369",
+          "description": "",
+          "score": 0.1273500882089138,
+          "instance_of": []
+        }
+      ]
+    }
+  ]
+}

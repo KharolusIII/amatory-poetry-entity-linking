@@ -1,0 +1,655 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_031.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Sirmio",
+      "lemma": "Sirmium",
+      "ner_label": "LOC",
+      "start": 17,
+      "end": 23,
+      "qid": "Q833060",
+      "same_as": [
+        "Sirmium",
+        "Sirmium",
+        "Sremska Mitrovica"
+      ],
+      "wikidata_label": "Sirmium",
+      "wikidata_type": [
+        "Q15661340",
+        "Q839954"
+      ],
+      "description": "urbs antiqua",
+      "score": 0.5235394797722499,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q833060",
+      "candidates": [
+        {
+          "qid": "Q833060",
+          "label": "Sirmium",
+          "description": "urbs antiqua",
+          "score": 0.5235394797722499,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15661340",
+            "http://www.wikidata.org/entity/Q839954"
+          ]
+        },
+        {
+          "qid": "Q127431298",
+          "label": "Sirmium",
+          "description": "The mint at the ancient site of Sirmium in Pannonia",
+          "score": 0.3574443380037943,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q464780"
+          ]
+        },
+        {
+          "qid": "Q242733",
+          "label": "Sirmium",
+          "description": "city in Vojvodina, Serbia",
+          "score": 0.31863082225124045,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28822032",
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q103967294",
+          "label": "Sirmium",
+          "description": "encyclopedia article",
+          "score": 0.27563029453158383,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q397664",
+          "label": "Sirmium",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.270037479698658,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q1278936",
+          "label": "Sirmium",
+          "description": "Byzantine administrative unit (theme)",
+          "score": 0.2550250317901373,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q379817"
+          ]
+        },
+        {
+          "qid": "Q12760418",
+          "label": "Sirmijumart Cultural Institution, Sremska Mitrovica",
+          "description": "cultural center in Serbia",
+          "score": 0.2549230260475009,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1329623"
+          ]
+        },
+        {
+          "qid": "Q120200274",
+          "label": "Sirmium, Stonemasons of",
+          "description": "article in the Dictionary of Christian Biography and Literature to the End of the Sixth Century",
+          "score": 0.24665200183788938,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q7510408",
+          "label": "Siege of Sirmium",
+          "description": "580 siege",
+          "score": 0.21202341706856437,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q188055"
+          ]
+        },
+        {
+          "qid": "Q172368",
+          "label": "Battle of Sirmium",
+          "description": "1167 battle",
+          "score": 0.20589201152324677,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q178561"
+          ]
+        },
+        {
+          "qid": "Q7530512",
+          "label": "Sirmium Legionaries",
+          "description": "American football team",
+          "score": 0.18362765458340827,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9275911"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Neptunus",
+      "lemma": "Neptunus",
+      "ner_label": "PERSON",
+      "start": 107,
+      "end": 115,
+      "qid": "Q3954",
+      "same_as": [
+        "Neptunus",
+        "Poseidon",
+        "Neptuno",
+        "NEPTVNI",
+        "Neptuni",
+        "Neptunum",
+        "NEPTUNUS",
+        "Neptūnus",
+        "NEPTVNO",
+        "NEPTVNVM",
+        "NEPTVNVS"
+      ],
+      "wikidata_label": "Neptunus",
+      "wikidata_type": [
+        "Q11688446",
+        "Q1916821"
+      ],
+      "description": "deus Romanus, Graece Poseidon, ad maria fontes lacus et terrae tremores pertinens",
+      "score": 0.6259690187374751,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3954",
+      "candidates": [
+        {
+          "qid": "Q3954",
+          "label": "Neptunus",
+          "description": "deus Romanus, Graece Poseidon, ad maria fontes lacus et terrae tremores pertinens",
+          "score": 0.6259690187374751,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q1916821"
+          ]
+        },
+        {
+          "qid": "Q83582346",
+          "label": "Neptunus",
+          "description": "ship built in 2007",
+          "score": 0.389622504512469,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14970"
+          ]
+        },
+        {
+          "qid": "Q19353661",
+          "label": "Neptunus",
+          "description": "street in Schijndel, the Netherlands",
+          "score": 0.3863253052035967,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q79007"
+          ]
+        },
+        {
+          "qid": "Q13173174",
+          "label": "Neptunus",
+          "description": "genus of crustaceans",
+          "score": 0.37521026134490965,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q102080625",
+          "label": "Neptunus",
+          "description": "public artwork by Adriaan van der Plas in Rotterdam, the Netherlands",
+          "score": 0.3701795736948649,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q860861"
+          ]
+        },
+        {
+          "qid": "Q332",
+          "label": "Neptunus",
+          "description": "planeta",
+          "score": 0.3656582042574883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1319599",
+            "http://www.wikidata.org/entity/Q844911",
+            "http://www.wikidata.org/entity/Q30014"
+          ]
+        },
+        {
+          "qid": "Q107096166",
+          "label": "Neptunus",
+          "description": "historic building in Amsterdam, The Netherlands",
+          "score": 0.36338315109411873,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41176"
+          ]
+        },
+        {
+          "qid": "Q243116",
+          "label": "Neptunus",
+          "description": "Italiae municipium",
+          "score": 0.3595659554004669,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q23861116",
+          "label": "Neptunus",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.3565050686399142,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q22041646",
+          "label": "Neptunus",
+          "description": "Zeichnung von James Ensor",
+          "score": 0.34594929218292236,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q93184"
+          ]
+        },
+        {
+          "qid": "Q1136156",
+          "label": "Neptunus",
+          "description": "baseball team",
+          "score": 0.3320769876241684,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13027888",
+            "http://www.wikidata.org/entity/Q847017"
+          ]
+        },
+        {
+          "qid": "Q24850077",
+          "label": "Karang Pasir",
+          "description": "reef in Indonesia",
+          "score": 0.2972528367737929,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q184358"
+          ]
+        },
+        {
+          "qid": "Q16422969",
+          "label": "Neptúnus",
+          "description": "praenomen masculinum",
+          "score": 0.2878921627998352,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Thyniam",
+      "lemma": "Thynias",
+      "ner_label": "LOC",
+      "start": 177,
+      "end": 184,
+      "qid": "Q65089329",
+      "same_as": [],
+      "wikidata_label": "Thynias",
+      "wikidata_type": [
+        "Q15661340"
+      ],
+      "description": "ancient city of Thrace, in modern-day Turkey",
+      "score": 0.5372776399056117,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q65089329",
+      "candidates": [
+        {
+          "qid": "Q65089329",
+          "label": "Thynias",
+          "description": "ancient city of Thrace, in modern-day Turkey",
+          "score": 0.5372776399056117,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15661340"
+          ]
+        },
+        {
+          "qid": "Q21556463",
+          "label": "Thynias",
+          "description": "",
+          "score": 0.30933823883533473,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q27780831"
+          ]
+        },
+        {
+          "qid": "Q2430369",
+          "label": "Thynias",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.2960569724440575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q344561",
+          "label": "İğneada",
+          "description": "human settlement in Turkey",
+          "score": 0.2819224118689696,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Bithynos",
+      "lemma": "bithynus",
+      "ner_label": "NORP",
+      "start": 191,
+      "end": 199,
+      "qid": "Q29165739",
+      "same_as": [],
+      "wikidata_label": "Bithynus",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "personnage de la mythologie grecque, fils de Zeus et de Thrace",
+      "score": 0.41634553720553713,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q29165739",
+      "candidates": [
+        {
+          "qid": "Q29165739",
+          "label": "Bithynus",
+          "description": "personnage de la mythologie grecque, fils de Zeus et de Thrace",
+          "score": 0.41634553720553713,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q34392454",
+          "label": "Bithynos 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23390221519797455,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34392442",
+          "label": "Bithynos 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22913705630629666,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Sirmio",
+      "lemma": "Sirmium",
+      "ner_label": "PERSON",
+      "start": 441,
+      "end": 447,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q833060",
+          "label": "Sirmium",
+          "description": "urbs antiqua",
+          "score": 0.3430808476607005,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15661340",
+            "http://www.wikidata.org/entity/Q839954"
+          ]
+        },
+        {
+          "qid": "Q242733",
+          "label": "Sirmium",
+          "description": "city in Vojvodina, Serbia",
+          "score": 0.332694603006045,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28822032",
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q127431298",
+          "label": "Sirmium",
+          "description": "The mint at the ancient site of Sirmium in Pannonia",
+          "score": 0.3306094805399577,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q464780"
+          ]
+        },
+        {
+          "qid": "Q103967294",
+          "label": "Sirmium",
+          "description": "encyclopedia article",
+          "score": 0.3172504067420959,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q397664",
+          "label": "Sirmium",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.3061344742774963,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q12760418",
+          "label": "Sirmijumart Cultural Institution, Sremska Mitrovica",
+          "description": "cultural center in Serbia",
+          "score": 0.27597028665975026,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1329623"
+          ]
+        },
+        {
+          "qid": "Q1278936",
+          "label": "Sirmium",
+          "description": "Byzantine administrative unit (theme)",
+          "score": 0.27204650789499285,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q379817"
+          ]
+        },
+        {
+          "qid": "Q120200274",
+          "label": "Sirmium, Stonemasons of",
+          "description": "article in the Dictionary of Christian Biography and Literature to the End of the Sixth Century",
+          "score": 0.26187462429205577,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q7530512",
+          "label": "Sirmium Legionaries",
+          "description": "American football team",
+          "score": 0.2227589685183305,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9275911"
+          ]
+        },
+        {
+          "qid": "Q7510408",
+          "label": "Siege of Sirmium",
+          "description": "580 siege",
+          "score": 0.20913245172604272,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q188055"
+          ]
+        },
+        {
+          "qid": "Q172368",
+          "label": "Battle of Sirmium",
+          "description": "1167 battle",
+          "score": 0.2027972988784313,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q178561"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Lydiae",
+      "lemma": "lydia",
+      "ner_label": "PERSON",
+      "start": 484,
+      "end": 490,
+      "qid": "Q105105452",
+      "same_as": [],
+      "wikidata_label": "Lydia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "1678",
+      "score": 0.4826132312417031,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q105105452",
+      "candidates": [
+        {
+          "qid": "Q105105452",
+          "label": "Lydia",
+          "description": "1678",
+          "score": 0.4826132312417031,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18016466",
+          "label": "Q18016466",
+          "description": "German computer scientist; Portfolio Lead Product Manager for Wikidata",
+          "score": 0.38920796175301076,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37454338",
+          "label": "Lydia",
+          "description": "nomen gentilicium",
+          "score": 0.3798667470614115,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q5155180",
+          "label": "Lidia",
+          "description": "medieval Latin elegiac comedy from the late twelfth century",
+          "score": 0.37030100792646414,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q30059403",
+          "label": "Lydia",
+          "description": "praenomen femininum (Λυδία)",
+          "score": 0.3450652226805687,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q2244561",
+          "label": "Lydia",
+          "description": "human settlement in Iberia Parish, Louisiana, United States of America",
+          "score": 0.33175100187460577,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17343829",
+            "http://www.wikidata.org/entity/Q498162"
+          ]
+        },
+        {
+          "qid": "Q20108340",
+          "label": "Lydia",
+          "description": "provincia romana",
+          "score": 0.3251350685954094,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q904455",
+          "label": "Lydia",
+          "description": "praenomen femininum",
+          "score": 0.32413620054721837,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q11845157",
+          "label": "Lydia",
+          "description": "genus of crab",
+          "score": 0.3219526812434197,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q106271611",
+          "label": "Lydia",
+          "description": "part of Appendix Vergiliana",
+          "score": 0.31938063055276866,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q620765",
+          "label": "Lydia",
+          "description": "Iron Age kingdom and then province in Asia Minor (1200–546 BC)",
+          "score": 0.3187340001265208,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3502482",
+            "http://www.wikidata.org/entity/Q3024240",
+            "http://www.wikidata.org/entity/Q1620908",
+            "http://www.wikidata.org/entity/Q1250464"
+          ]
+        },
+        {
+          "qid": "Q123702716",
+          "label": "Lydia",
+          "description": "vocal track by Dean Friedman; 1978 studio recording",
+          "score": 0.3074352316558361,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q58834654",
+          "label": "Lydia",
+          "description": "2017 video game",
+          "score": 0.28582701385021214,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q135916",
+          "label": "110 Lydia",
+          "description": "asteroides",
+          "score": 0.2772616145014763,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q18117611",
+          "label": "Q18117611",
+          "description": "praenomen femininum",
+          "score": 0.11780334012582899,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        }
+      ]
+    }
+  ]
+}

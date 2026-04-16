@@ -1,0 +1,544 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_055.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Iouis",
+      "lemma": "Iuppiter",
+      "ner_label": "PERSON",
+      "start": 161,
+      "end": 166,
+      "qid": "Q4649",
+      "same_as": [
+        "Juppiter",
+        "Iovis",
+        "Diespiter",
+        "Giove adventus",
+        "Giove Feretrio",
+        "Giove Ottimo Massimo",
+        "Giove Tonante",
+        "Iovius",
+        "Iupiter",
+        "Iurarius",
+        "Juppiter",
+        "Iovis",
+        "Diespiter",
+        "Juppiter",
+        "Jove",
+        "Iuppiter",
+        "Iuppiter",
+        "Iupiter",
+        "Jupin",
+        "Jove",
+        "Iovialis",
+        "Iovis",
+        "Iupiter",
+        "Iupiter Optimus Maximus",
+        "Iuppiter Elicius",
+        "Iuppiter Feretrius",
+        "Iuppiter Fulgur",
+        "Iuppiter Optimus Maximus",
+        "Iuppiter Tonans",
+        "Jupiter Optimus Maximus",
+        "Juppiter",
+        "Diespiter",
+        "Dju Pater",
+        "Ioue",
+        "Jupiter (mythology)"
+      ],
+      "wikidata_label": "Iuppiter",
+      "wikidata_type": [
+        "Q11688446",
+        "Q6058157",
+        "Q1589492"
+      ],
+      "description": "Maximus deus Romanorum",
+      "score": 0.47606400817632677,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4649",
+      "candidates": [
+        {
+          "qid": "Q4649",
+          "label": "Iuppiter",
+          "description": "Maximus deus Romanorum",
+          "score": 0.47606400817632677,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q6058157",
+            "http://www.wikidata.org/entity/Q1589492"
+          ]
+        },
+        {
+          "qid": "Q3768510",
+          "label": "Iuppiter Latiaris",
+          "description": "aspect of the Roman god Jupiter",
+          "score": 0.4097377611875534,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16685255",
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q890208",
+          "label": "Jupiter Dolichenus",
+          "description": "roman deity",
+          "score": 0.3805523227651914,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16685255",
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q319",
+          "label": "Iuppiter",
+          "description": "fifth planet in the Solar System and largest among all; gaseous giant mainly composed of hydrogen and helium",
+          "score": 0.33412518600622815,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q844911",
+            "http://www.wikidata.org/entity/Q121750",
+            "http://www.wikidata.org/entity/Q30014"
+          ]
+        },
+        {
+          "qid": "Q986329",
+          "label": "Iupiter",
+          "description": "town located in Palm Beach County, Florida, United States",
+          "score": 0.2990540228287379,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q107372650",
+          "label": "Iuppiter Arborator",
+          "description": "a shrine of the god Iuppiter located in Regio XI of ancient Rome",
+          "score": 0.28264718109216447,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q27916659",
+            "http://www.wikidata.org/entity/Q697295"
+          ]
+        },
+        {
+          "qid": "Q15615462",
+          "label": "Iuppiter",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.26477104276418684,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q2579576",
+          "label": "Temple of Jupiter Stator",
+          "description": "an ancient Rome temple supposedly vowed by Romulus during the battle between the Romans and the Sabines",
+          "score": 0.2415926974415779,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q867143",
+            "http://www.wikidata.org/entity/Q44539"
+          ]
+        },
+        {
+          "qid": "Q104843770",
+          "label": "Iuppiter Victor, Templum",
+          "description": "temple on the Palatine Hill of ancient Rome",
+          "score": 0.23676275461912155,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q867143",
+            "http://www.wikidata.org/entity/Q44539"
+          ]
+        },
+        {
+          "qid": "Q98821818",
+          "label": "Iuppiter (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1946122086296479,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q11903183",
+          "label": "Iuppiter tragoedus",
+          "description": "opera di Luciano",
+          "score": 0.18841081513808325,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q11903181",
+          "label": "Iuppiter confutatus",
+          "description": "opera di Luciano",
+          "score": 0.18755141244166426,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q108189051",
+          "label": "Iuppitersäulen (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.18583593197297632,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q19946846",
+          "label": "Iuppiter iratus ergo nefas",
+          "description": "",
+          "score": 0.16525051381219835,
+          "instance_of": []
+        },
+        {
+          "qid": "Q11345762",
+          "label": "Iuppiter et Callisto (Boucher)",
+          "description": "painting by François Boucher",
+          "score": 0.16507108797760384,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q937369",
+          "label": "Iuppiter Hammon",
+          "description": "American writer and first known published African-American author",
+          "score": 0.1633437581481817,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Herculi",
+      "lemma": "Hercules",
+      "ner_label": "PERSON",
+      "start": 405,
+      "end": 412,
+      "qid": "Q240679",
+      "same_as": [],
+      "wikidata_label": "Hercules",
+      "wikidata_type": [
+        "Q11688446"
+      ],
+      "description": "Roman adaptation of the Greek divine hero Heracles",
+      "score": 0.5072674192488194,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q240679",
+      "candidates": [
+        {
+          "qid": "Q240679",
+          "label": "Hercules",
+          "description": "Roman adaptation of the Greek divine hero Heracles",
+          "score": 0.5072674192488194,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q948140",
+          "label": "Hercules",
+          "description": "city in western Contra Costa County, California, United States",
+          "score": 0.35357529173294705,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13218357"
+          ]
+        },
+        {
+          "qid": "Q37536565",
+          "label": "Hercules",
+          "description": "nomen gentilicium",
+          "score": 0.3427014420429865,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q10448",
+          "label": "Hercules",
+          "description": "constellation in the northern celestial hemisphere",
+          "score": 0.33731586853663126,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8928"
+          ]
+        },
+        {
+          "qid": "Q122248",
+          "label": "Hercules",
+          "description": "divine hero in Greek mythology, son of Zeus and Alcmene",
+          "score": 0.3340329452852408,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23015925"
+          ]
+        },
+        {
+          "qid": "Q3785162",
+          "label": "Hercules furens",
+          "description": "tragoedia a Seneca Minore",
+          "score": 0.32744068920612335,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q116476516"
+          ]
+        },
+        {
+          "qid": "Q18180935",
+          "label": "Hércules",
+          "description": "praenomen masculinum",
+          "score": 0.3151456107199192,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q18819898",
+          "label": "Hercules",
+          "description": "praenomen masculinum",
+          "score": 0.31410523504018784,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q380642",
+          "label": "Hercules",
+          "description": "oratorio in three acts by George Frideric Handel",
+          "score": 0.3030838876465956,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105543609"
+          ]
+        },
+        {
+          "qid": "Q1233835",
+          "label": "Hercules",
+          "description": "tragoedia quam Euripides docuit",
+          "score": 0.3018563982844353,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q116476516"
+          ]
+        },
+        {
+          "qid": "Q182027",
+          "label": "Lockheed C-130 Hercules",
+          "description": "1954 airlifter family by Lockheed",
+          "score": 0.2771030020713806,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15056993"
+          ]
+        },
+        {
+          "qid": "Q271189",
+          "label": "Hercules",
+          "description": "pellicula animata Americana anno 1997 confecta",
+          "score": 0.27603278055787084,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202866"
+          ]
+        },
+        {
+          "qid": "Q17512980",
+          "label": "Hercules",
+          "description": "Disney franchise",
+          "score": 0.27434416189789773,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q196600"
+          ]
+        },
+        {
+          "qid": "Q18161811",
+          "label": "HMS Merlin",
+          "description": "1801 sloop-of-war",
+          "score": 0.27283220782876016,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q928235"
+          ]
+        },
+        {
+          "qid": "Q5736415",
+          "label": "Hercules",
+          "description": "1984 platforming video game",
+          "score": 0.2673318684101105,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q14522493",
+          "label": "Hercules",
+          "description": "2014 film directed by Brett Ratner",
+          "score": 0.26526302739977836,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Uenus",
+      "lemma": "Uenus",
+      "ner_label": "PERSON",
+      "start": 655,
+      "end": 660,
+      "qid": "Q47652",
+      "same_as": [
+        "Venus",
+        "Biblia",
+        "Frau Venus",
+        "Venus (mythology)",
+        "Déesse Vénus",
+        "Vénus mythologique",
+        "Dea Venere",
+        "Venus (goddess)"
+      ],
+      "wikidata_label": "Venus",
+      "wikidata_type": [
+        "Q11688446",
+        "Q1470705",
+        "Q205985"
+      ],
+      "description": "Roman goddess of love, sexuality, procreation and pleasure",
+      "score": 0.49379819428920746,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q47652",
+      "candidates": [
+        {
+          "qid": "Q47652",
+          "label": "Venus",
+          "description": "Roman goddess of love, sexuality, procreation and pleasure",
+          "score": 0.49379819428920746,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q1470705",
+            "http://www.wikidata.org/entity/Q205985"
+          ]
+        },
+        {
+          "qid": "Q16872729",
+          "label": "Venus",
+          "description": "nomen gentilicium",
+          "score": 0.3115162007013957,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q16429830",
+          "label": "Venus",
+          "description": "praenomen femininum",
+          "score": 0.2996533972024918,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q982348",
+          "label": "Venus",
+          "description": "town in Ellis and Johnson Counties in Texas, United States",
+          "score": 0.2828290901581446,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829"
+          ]
+        },
+        {
+          "qid": "Q313",
+          "label": "Venus",
+          "description": "second planet from the Solar System, tellurian and very similar to Earth",
+          "score": 0.27472894310951235,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3901935",
+            "http://www.wikidata.org/entity/Q3504248"
+          ]
+        },
+        {
+          "qid": "Q1408724",
+          "label": "Venus",
+          "description": "genus of molluscs",
+          "score": 0.2742031094431877,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q7654972",
+          "label": "Venus",
+          "description": "Swedish frigate",
+          "score": 0.26847821593284604,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q161705"
+          ]
+        },
+        {
+          "qid": "Q93158709",
+          "label": "Venus",
+          "description": "vocal track by Frankie Avalon; 1959 studio recording",
+          "score": 0.2607872296869755,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q15068531",
+          "label": "Venus",
+          "description": "2013 song by Lady Gaga",
+          "score": 0.2570286367833614,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105543609",
+            "http://www.wikidata.org/entity/Q134556",
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q93134935",
+          "label": "Venus",
+          "description": "vocal track by Barry Manilow; 2005 studio recording; cover version",
+          "score": 0.2540563267469406,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q114380877",
+          "label": "Venus",
+          "description": "vocal track by Bananarama; 1986 studio recording; cover version",
+          "score": 0.24979578524827956,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q52691",
+          "label": "Venusia",
+          "description": "Italiae municipium",
+          "score": 0.24750967025756837,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q749752",
+          "label": "Venus",
+          "description": "song written and composed by Robbie van Leeuwen; first recorded by Shocking Blue",
+          "score": 0.24725723534822464,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105543609"
+          ]
+        },
+        {
+          "qid": "Q114381993",
+          "label": "Venus",
+          "description": "vocal track by Shocking Blue; 1969 studio recording",
+          "score": 0.23440803259611132,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q972300",
+          "label": "Venus",
+          "description": "2006 film by Roger Michell",
+          "score": 0.23046942323446273,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        }
+      ]
+    }
+  ]
+}

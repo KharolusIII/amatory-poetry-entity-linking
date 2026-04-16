@@ -1,0 +1,140 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_042.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gallicani",
+      "lemma": "gallicanus",
+      "ner_label": "NORP",
+      "start": 294,
+      "end": 303,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q11923742",
+          "label": "Gallicanus",
+          "description": "3rd-century Roman consul",
+          "score": 0.3587263971567154,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q16965184",
+          "label": "Saint Gallicanus",
+          "description": "Roman martyr in Egypt in 363 AD",
+          "score": 0.3544166407982508,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21070598",
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q121306269",
+          "label": "Gallicanus",
+          "description": "\"declamator\" mentioned by Fronto",
+          "score": 0.35217637568712234,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q217269",
+          "label": "Gallicanus",
+          "description": "Italiae municipium",
+          "score": 0.34093863070011143,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q63315998",
+          "label": "Gallicanus",
+          "description": "1923 English translation of Hrotsvitha's drama",
+          "score": 0.33622631132602687,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q63315683",
+          "label": "Gallicanus",
+          "description": "10th-century drama by Hrotsvitha",
+          "score": 0.32792693972587583,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q116476516"
+          ]
+        },
+        {
+          "qid": "Q1492425",
+          "label": "Gallicanus",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.3275959819555283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q519913",
+          "label": "Flavius Gallicanus",
+          "description": "Roman consul 330 AD",
+          "score": 0.2929242104291916,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109146837",
+          "label": "Gallicanus 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2821690511285213,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109146836",
+          "label": "Gallicanus 5 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27450054849971806,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q118114849",
+          "label": "Gallicanus 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27064137275804556,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109146839",
+          "label": "Gallicanus 1 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26207640882123984,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q722678",
+          "label": "Historia Augusta",
+          "description": "late Roman collection of biographies, written in Latin, of the Roman Emperors, their junior colleagues, designated heirs and usurpers of the period 117–284; much of its content is regarded as fictional",
+          "score": 0.22594703901211421,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        }
+      ]
+    }
+  ]
+}

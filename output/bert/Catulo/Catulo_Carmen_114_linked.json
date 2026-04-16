@@ -1,0 +1,113 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_114.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Mentula",
+      "lemma": "Mentula",
+      "ner_label": "PERSON",
+      "start": 25,
+      "end": 32,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q28317525",
+          "label": "Mentula",
+          "description": "nomen gentilicium",
+          "score": 0.33754725555578863,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q58",
+          "label": "Mentula",
+          "description": "primary sexual organ of male animals",
+          "score": 0.327959930896759,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q712378"
+          ]
+        },
+        {
+          "qid": "Q12498458",
+          "label": "Meutulang",
+          "description": "village in West Aceh Regency, Aceh, Indonesia",
+          "score": 0.3083688599864642,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4285979"
+          ]
+        },
+        {
+          "qid": "Q95622728",
+          "label": "Mentulasti",
+          "description": "river in the Basque Country",
+          "score": 0.2930099108932065,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q156590",
+          "label": "priapism",
+          "description": "peripheral vascular disease characterized by blood trapped in the penis that is unable to drain",
+          "score": 0.2884163399858802,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112193867"
+          ]
+        },
+        {
+          "qid": "Q30882190",
+          "label": "Mentula",
+          "description": "village in Lappeenranta, Finland",
+          "score": 0.28044541950027146,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q47254761"
+          ]
+        },
+        {
+          "qid": "Q115374300",
+          "label": "Mentulat Island",
+          "description": "island in Lingga Regency, Riau Islands Province, Indonesia",
+          "score": 0.28019490950938425,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q207524"
+          ]
+        },
+        {
+          "qid": "Q127996117",
+          "label": "Mentulang River",
+          "description": "river in Riau, Indonesia",
+          "score": 0.24780109339591228,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q115845309",
+          "label": "mentula loquens",
+          "description": "narrative motif documented in Thompson's Motif-Index of Folk-Literature",
+          "score": 0.23689102717872823,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2995443",
+            "http://www.wikidata.org/entity/Q1697305"
+          ]
+        },
+        {
+          "qid": "Q131896365",
+          "label": "Q131896365",
+          "description": "",
+          "score": 0.07059663776308299,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q43229"
+          ]
+        }
+      ]
+    }
+  ]
+}

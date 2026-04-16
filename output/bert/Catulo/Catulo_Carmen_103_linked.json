@@ -1,0 +1,265 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_103.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Silo",
+      "lemma": "Silus",
+      "ner_label": "PERSON",
+      "start": 38,
+      "end": 42,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q107263984",
+          "label": "Silus",
+          "description": "genus of crustaceans",
+          "score": 0.3110860332846641,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q14893636",
+          "label": "Silusa",
+          "description": "genus of insects",
+          "score": 0.3099263001572002,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11949754",
+          "label": "Silus",
+          "description": "Romanum cognomen",
+          "score": 0.2868147847056389,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q18115152",
+          "label": "Silusida",
+          "description": "genus of insects",
+          "score": 0.27652208002714007,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q21350088",
+          "label": "Silusina",
+          "description": "subtribe of insects",
+          "score": 0.27524475174454544,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14893626",
+          "label": "Silusa densa",
+          "description": "species of insect",
+          "score": 0.2554826029083308,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14893609",
+          "label": "Silusa rubra",
+          "description": "species of insect",
+          "score": 0.23269621808739271,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q45723396",
+          "label": "Silusa prettyae",
+          "description": "species of beetle",
+          "score": 0.2265270695090294,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14893603",
+          "label": "Silusa vesperis",
+          "description": "species of insect",
+          "score": 0.2191373355686665,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q108747508",
+          "label": "Silus 2 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2153721463822183,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q12000482",
+          "label": "Silusa rubiginosa",
+          "description": "species of insect",
+          "score": 0.20968899300152605,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14893601",
+          "label": "Silusida marginella",
+          "description": "species of insect",
+          "score": 0.18516905531287192,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Leno",
+      "lemma": "Lenus",
+      "ner_label": "PERSON",
+      "start": 127,
+      "end": 131,
+      "qid": "Q130215466",
+      "same_as": [],
+      "wikidata_label": "Lenus Carlson",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "American baritone",
+      "score": 0.4126191166539987,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q130215466",
+      "candidates": [
+        {
+          "qid": "Q130215466",
+          "label": "Lenus Carlson",
+          "description": "American baritone",
+          "score": 0.4126191166539987,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q122987513",
+          "label": "Elena Ciubotaru Turcu",
+          "description": "Spanish handball player",
+          "score": 0.3957313439249992,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37496587",
+          "label": "Lenus",
+          "description": "nomen gentilicium",
+          "score": 0.34359577099482214,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q23909",
+          "label": "Lenus",
+          "description": "Celtic healing god",
+          "score": 0.31270390152931216,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q465434"
+          ]
+        },
+        {
+          "qid": "Q17431998",
+          "label": "Lena Stefanova",
+          "description": "Socialist Republic of Macedonia artist (1913–1991)",
+          "score": 0.3085340524261648,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q116156362",
+          "label": "Lenusvirus SAC12",
+          "description": "Art der Gattung Lenusvirus",
+          "score": 0.25196366437843865,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q92036424",
+          "label": "Lenusvirus",
+          "description": "genus of viruses",
+          "score": 0.2507113292813301,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q116156359",
+          "label": "Lenusvirus lenus",
+          "description": "Art der Gattung Lenusvirus",
+          "score": 0.2367432815687997,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q125404673",
+          "label": "Lenus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2335015929853305,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116156361",
+          "label": "Lenusvirus nyseid",
+          "description": "Art der Gattung Lenusvirus",
+          "score": 0.20309777950698682,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q49515921",
+          "label": "Lenus Turley Park",
+          "description": "park in the United States of America",
+          "score": 0.20201376796220288,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22698"
+          ]
+        },
+        {
+          "qid": "Q17064372",
+          "label": "Lenus the Irish Health Repository",
+          "description": "Irish health research repository",
+          "score": 0.17988280959819494,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q327333"
+          ]
+        },
+        {
+          "qid": "Q1306253",
+          "label": "Q1306253",
+          "description": "Austrian painter (1918-1977)",
+          "score": 0.08061035834252833,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

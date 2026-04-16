@@ -1,0 +1,170 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_097.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Aemilio",
+      "lemma": "Aemilius",
+      "ner_label": "PERSON",
+      "start": 76,
+      "end": 83,
+      "qid": "Q4531640",
+      "same_as": [
+        "Sura Historicus"
+      ],
+      "wikidata_label": "Aemilius Sura",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Roman writer",
+      "score": 0.4527800374797412,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4531640",
+      "candidates": [
+        {
+          "qid": "Q4531640",
+          "label": "Aemilius Sura",
+          "description": "ancient Roman writer",
+          "score": 0.4527800374797412,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q83338597",
+          "label": "Aemilius",
+          "description": "nomen gentilicium",
+          "score": 0.39652286271254217,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q32979107",
+          "label": "Aemilius",
+          "description": "Romanum nomen",
+          "score": 0.3736352245012919,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q18113250",
+          "label": "Aemilius",
+          "description": "genus of insects",
+          "score": 0.365047062933445,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q23773657",
+          "label": "Aemilius",
+          "description": "praenomen masculinum",
+          "score": 0.3533252596855163,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q152788",
+          "label": "Aemilius Nolde",
+          "description": "German artist (1867–1956)",
+          "score": 0.29057711335745723,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q68483",
+          "label": "Aemilius Hübler",
+          "description": "German classical philologist and epigrapher (1834-1901)",
+          "score": 0.282378433191258,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q504",
+          "label": "Aemilius Zola",
+          "description": "scriptor Francicus (1840–1902)",
+          "score": 0.28232530738626205,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q19981489",
+          "label": "Aemilius 38 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.281816928698903,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19981441",
+          "label": "Aemilius (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27701715628306073,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19981503",
+          "label": "Aemilius 49 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27684008987176983,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q193680",
+          "label": "Aemilius Verhaeren",
+          "description": "Belgian poet (1855-1916)",
+          "score": 0.2694690759365375,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q19981496",
+          "label": "Aemilius 43 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26298398585546584,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q315765",
+          "label": "Aemilius Papinianus",
+          "description": "Roman jurist (142–212)",
+          "score": 0.2562633853157361,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q299165",
+          "label": "Aemilius Garrastazu Médici",
+          "description": "Brazilian politician (1905–1985), president of Brazil (1969–1974)",
+          "score": 0.2482238737099311,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q57999",
+          "label": "Aemilius Iohannes Gulielmus Henning",
+          "description": "German biologist (1913–1976)",
+          "score": 0.23244375348091123,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

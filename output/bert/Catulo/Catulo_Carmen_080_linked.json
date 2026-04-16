@@ -1,0 +1,357 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_080.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gelli",
+      "lemma": "Gellius",
+      "ner_label": "PERSON",
+      "start": 12,
+      "end": 17,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q32979209",
+          "label": "Gellius",
+          "description": "Romanum nomen",
+          "score": 0.35334236870209373,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q294800",
+          "label": "Aulus Gellius",
+          "description": "2nd century Roman author and grammarian",
+          "score": 0.3526238423585892,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q41153778",
+          "label": "Gellius",
+          "description": "genus of sponges",
+          "score": 0.338549654185772,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q61480358",
+          "label": "Gellius",
+          "description": "subgenus of sponges",
+          "score": 0.32596839070320127,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q92987735",
+          "label": "Gellius",
+          "description": "praenomen masculinum",
+          "score": 0.3178827777504921,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q674741",
+          "label": "Gnaeus Gellius",
+          "description": "2nd century BC Roman historian",
+          "score": 0.312420751452446,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q488449",
+          "label": "Gellius Egnatius",
+          "description": "Samnite leader of the Varriani (died 295 BC)",
+          "score": 0.28383199961289113,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106981931",
+          "label": "Gellius toxius",
+          "description": "species of sponges",
+          "score": 0.28339140415191655,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q259083",
+          "label": "Gellius Maximus",
+          "description": "Roman usurper of the imperial throne (died 219)",
+          "score": 0.2578495503826575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q108275749",
+          "label": "Gellius 10 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24972696512034445,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109146375",
+          "label": "Gellius (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24818064639965692,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108275750",
+          "label": "Gellius 9 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24668690214554467,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116767024",
+          "label": "Gellius Flieringa",
+          "description": "Dutch management consultant",
+          "score": 0.23247005417942995,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q113379034",
+          "label": "Q113379034",
+          "description": "nomen gentilicium",
+          "score": 0.14898450622955958,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Uictoris",
+      "lemma": "Uictor",
+      "ner_label": "PERSON",
+      "start": 262,
+      "end": 270,
+      "qid": "Q563649",
+      "same_as": [
+        "Bagy",
+        "Victor Leandro Bagy",
+        "Victor Bagy"
+      ],
+      "wikidata_label": "Victor",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Brazilian association football player, born 1983",
+      "score": 0.5158940255641937,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q563649",
+      "candidates": [
+        {
+          "qid": "Q563649",
+          "label": "Victor",
+          "description": "Brazilian association football player, born 1983",
+          "score": 0.5158940255641937,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q22102711",
+          "label": "Benjamin C. Victor",
+          "description": "ichthyologus",
+          "score": 0.5138281986117363,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q127989",
+          "label": "Victor I",
+          "description": "Pope and Bishop of Rome from 189 to 199",
+          "score": 0.47356181740760805,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18087186",
+          "label": "Victor",
+          "description": "nomen gentilicium",
+          "score": 0.3531300301353137,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q30106749",
+          "label": "Viktor",
+          "description": "praenomen masculinum (Виктор)",
+          "score": 0.34964954257011416,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q539581",
+          "label": "Victor",
+          "description": "praenomen masculinum",
+          "score": 0.33777280449867253,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q135651134",
+          "label": "Victoris",
+          "description": "commemoration of Victor, Bishop of Piacenza",
+          "score": 0.3322521716356278,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q60075825",
+            "http://www.wikidata.org/entity/Q1445650",
+            "http://www.wikidata.org/entity/Q375011"
+          ]
+        },
+        {
+          "qid": "Q57389728",
+          "label": "Victor",
+          "description": "US record label; primary imprint of Victor Talking Machine Company",
+          "score": 0.3319799840450287,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q18127"
+          ]
+        },
+        {
+          "qid": "Q130237391",
+          "label": "Victoris Mauri",
+          "description": "feast of Saint Victor Maurus, Martyr",
+          "score": 0.32438642504540355,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q60075825",
+            "http://www.wikidata.org/entity/Q1445650",
+            "http://www.wikidata.org/entity/Q375011"
+          ]
+        },
+        {
+          "qid": "Q18224405",
+          "label": "Víctor",
+          "description": "praenomen masculinum",
+          "score": 0.3235174924135208,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q99329989",
+          "label": "Victor",
+          "description": "Romanum cognomen",
+          "score": 0.31968456357717523,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q457948",
+          "label": "Victor",
+          "description": "pair of Christian martyrs",
+          "score": 0.30281340181827554,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21070568",
+            "http://www.wikidata.org/entity/Q10648343"
+          ]
+        },
+        {
+          "qid": "Q134112595",
+          "label": "Victoris et soc.",
+          "description": "celebration of Victor of Marseilles et al., Martyrs",
+          "score": 0.29654907206694286,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q60075825",
+            "http://www.wikidata.org/entity/Q1445650",
+            "http://www.wikidata.org/entity/Q375011"
+          ]
+        },
+        {
+          "qid": "Q9439",
+          "label": "Victoria",
+          "description": "Queen of the United Kingdom from 1837 to 1901, Empress of India from 1876 to 1901 (1819–1901)",
+          "score": 0.29233761668205266,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q535",
+          "label": "Victor Hugo",
+          "description": "French novelist, poet, dramatist and politician (1802–1885)",
+          "score": 0.2844748157788725,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q130237360",
+          "label": "Victoris Bracharensis",
+          "description": "feast of Saint Victor, Martyr at Braga",
+          "score": 0.27470248629306926,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q60075825",
+            "http://www.wikidata.org/entity/Q1445650",
+            "http://www.wikidata.org/entity/Q375011"
+          ]
+        },
+        {
+          "qid": "Q590893",
+          "label": "Victoria",
+          "description": "praenomen femininum",
+          "score": 0.27249421998858453,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q9963",
+          "label": "V",
+          "description": "littera abecedarii Latini canonici",
+          "score": 0.27238663583993916,
+          "instance_of": []
+        },
+        {
+          "qid": "Q601846",
+          "label": "Victor Tunnunensis",
+          "description": "priest and chronicler",
+          "score": 0.27034339092347937,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q36687",
+          "label": "Victoria",
+          "description": "state of Australia",
+          "score": 0.25071824342012405,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5852411"
+          ]
+        }
+      ]
+    }
+  ]
+}

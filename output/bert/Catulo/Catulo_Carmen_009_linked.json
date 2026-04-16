@@ -1,0 +1,176 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_009.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Uerani",
+      "lemma": "Uerani",
+      "ner_label": "NORP",
+      "start": 0,
+      "end": 6,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q104867931",
+          "label": "Veranius",
+          "description": "author of legal opinions on sacral matters; generally thought to have lived in late Republican times",
+          "score": 0.305765624273391,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q45417918",
+          "label": "Verani",
+          "description": "nomen gentilicium",
+          "score": 0.3038675467173259,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q110647352",
+          "label": "Veranius",
+          "description": "Romanum nomen",
+          "score": 0.29003100918653685,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q117286206",
+          "label": "Verani",
+          "description": "",
+          "score": 0.2841946668922901,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q61728244",
+          "label": "Veranii",
+          "description": "gens Romana",
+          "score": 0.2837491450401453,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q115708339",
+          "label": "Verani",
+          "description": "shipwreck, 1.10 km from Rhossili",
+          "score": 0.2666548036038876,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q852190"
+          ]
+        },
+        {
+          "qid": "Q112865335",
+          "label": "Verania Octavilla",
+          "description": "sister of Verania Gemina",
+          "score": 0.2580917990725974,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q12275099",
+          "label": "Verania",
+          "description": "daughter-in-law of emperor Galba",
+          "score": 0.2532904086204676,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18115203",
+          "label": "Verania",
+          "description": "genus of insects",
+          "score": 0.2524391824236283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q110306643",
+          "label": "Veranius 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24680660019318262,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110306644",
+          "label": "Veranius 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24349478284517925,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q113471283",
+          "label": "Veranius a (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22834063718716305,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19501457",
+          "label": "Veranika",
+          "description": "praenomen femininum",
+          "score": 0.22647765172379358,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q19689753",
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q168473",
+          "label": "Paridae",
+          "description": "familia ordinis Passeriformium",
+          "score": 0.20647216238758784,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14930900",
+          "label": "Verania crocea",
+          "description": "species of insect",
+          "score": 0.20091101452708243,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q104177480",
+          "label": "Veranika Rygoraŭna Vitkoŭskaja",
+          "description": "Belarusian artist",
+          "score": 0.18427366006832857,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q102314351",
+          "label": "Veranika Genadzeuna Navakhrost",
+          "description": "Ph.D. Belarusian State University 2006",
+          "score": 0.16343919187784195,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

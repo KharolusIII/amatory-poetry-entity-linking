@@ -1,0 +1,312 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_112.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Naso",
+      "lemma": "Naso",
+      "ner_label": "PERSON",
+      "start": 17,
+      "end": 21,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q445825",
+          "label": "Pieter Nason",
+          "description": "painter from the Northern Netherlands (1612-1688)",
+          "score": 0.3793200430274009,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q52819109",
+          "label": "Naso",
+          "description": "primary school in Naso, Messina, Sicily, Italy",
+          "score": 0.3715978989998499,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q57775518"
+          ]
+        },
+        {
+          "qid": "Q1515467",
+          "label": "Naso",
+          "description": "taxon (Teleostei: Acanthuriformes: Acanthuridae)",
+          "score": 0.34635007500648496,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q25114889",
+          "label": "Naso",
+          "description": "nomen gentilicium",
+          "score": 0.3448940272132555,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q37270007",
+          "label": "Nason",
+          "description": "nomen gentilicium",
+          "score": 0.3375304281711578,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q30028150",
+          "label": "Naso",
+          "description": "chief town of the homonym municipality",
+          "score": 0.32618505954742427,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15303838"
+          ]
+        },
+        {
+          "qid": "Q23666674",
+          "label": "Naso",
+          "description": "watercourse in Cameroon",
+          "score": 0.31977633337179817,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q355304"
+          ]
+        },
+        {
+          "qid": "Q1165597",
+          "label": "Naso",
+          "description": "torah reading",
+          "score": 0.30820899531245227,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1643870"
+          ]
+        },
+        {
+          "qid": "Q25510268",
+          "label": "Naso",
+          "description": "Romanum cognomen",
+          "score": 0.27705770581960676,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q686490",
+          "label": "Nasoona",
+          "description": "genus of arachnids",
+          "score": 0.2585438867184249,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q83595055",
+          "label": "Q83595055",
+          "description": "scrapped bulk carrier",
+          "score": 0.24495894320309164,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15276"
+          ]
+        },
+        {
+          "qid": "Q10594651",
+          "label": "Nasonovia",
+          "description": "genus of insects",
+          "score": 0.24173279507802084,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q497041",
+          "label": "Nasus",
+          "description": "Italiae municipium",
+          "score": 0.2407445886731148,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q13875897",
+          "label": "Nasonia vitripennis",
+          "description": "species of insect",
+          "score": 0.194903611910084,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q12125",
+          "label": "Gravedo",
+          "description": "common viral infection of upper respiratory tract",
+          "score": 0.15969161003828047,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112965645",
+            "http://www.wikidata.org/entity/Q112193867",
+            "http://www.wikidata.org/entity/Q18123741"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Naso",
+      "lemma": "Naso",
+      "ner_label": "PERSON",
+      "start": 66,
+      "end": 70,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q445825",
+          "label": "Pieter Nason",
+          "description": "painter from the Northern Netherlands (1612-1688)",
+          "score": 0.3793200430274009,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q52819109",
+          "label": "Naso",
+          "description": "primary school in Naso, Messina, Sicily, Italy",
+          "score": 0.3715978989998499,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q57775518"
+          ]
+        },
+        {
+          "qid": "Q1515467",
+          "label": "Naso",
+          "description": "taxon (Teleostei: Acanthuriformes: Acanthuridae)",
+          "score": 0.34635007500648496,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q25114889",
+          "label": "Naso",
+          "description": "nomen gentilicium",
+          "score": 0.3448940272132555,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q37270007",
+          "label": "Nason",
+          "description": "nomen gentilicium",
+          "score": 0.3375304281711578,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q30028150",
+          "label": "Naso",
+          "description": "chief town of the homonym municipality",
+          "score": 0.32618505954742427,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15303838"
+          ]
+        },
+        {
+          "qid": "Q23666674",
+          "label": "Naso",
+          "description": "watercourse in Cameroon",
+          "score": 0.31977633337179817,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q355304"
+          ]
+        },
+        {
+          "qid": "Q1165597",
+          "label": "Naso",
+          "description": "torah reading",
+          "score": 0.30820899531245227,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1643870"
+          ]
+        },
+        {
+          "qid": "Q25510268",
+          "label": "Naso",
+          "description": "Romanum cognomen",
+          "score": 0.27705770581960676,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q686490",
+          "label": "Nasoona",
+          "description": "genus of arachnids",
+          "score": 0.2585438867184249,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q83595055",
+          "label": "Q83595055",
+          "description": "scrapped bulk carrier",
+          "score": 0.24495894320309164,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15276"
+          ]
+        },
+        {
+          "qid": "Q10594651",
+          "label": "Nasonovia",
+          "description": "genus of insects",
+          "score": 0.24173279507802084,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q497041",
+          "label": "Nasus",
+          "description": "Italiae municipium",
+          "score": 0.2407445886731148,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q13875897",
+          "label": "Nasonia vitripennis",
+          "description": "species of insect",
+          "score": 0.194903611910084,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q12125",
+          "label": "Gravedo",
+          "description": "common viral infection of upper respiratory tract",
+          "score": 0.15969161003828047,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112965645",
+            "http://www.wikidata.org/entity/Q112193867",
+            "http://www.wikidata.org/entity/Q18123741"
+          ]
+        }
+      ]
+    }
+  ]
+}

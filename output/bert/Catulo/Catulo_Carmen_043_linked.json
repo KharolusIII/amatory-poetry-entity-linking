@@ -1,0 +1,31 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_043.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Formiani",
+      "lemma": "formianus",
+      "ner_label": "PERSON",
+      "start": 146,
+      "end": 154,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q2689660",
+          "label": "formanilide",
+          "description": "compositum chemicum",
+          "score": 0.26943322188760105,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q113145171"
+          ]
+        }
+      ]
+    }
+  ]
+}

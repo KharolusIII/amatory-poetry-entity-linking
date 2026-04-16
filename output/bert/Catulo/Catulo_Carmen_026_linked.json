@@ -1,0 +1,357 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_026.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Austri",
+      "lemma": "Auster",
+      "ner_label": "PERSON",
+      "start": 28,
+      "end": 34,
+      "qid": "Q611138",
+      "same_as": [],
+      "wikidata_label": "Auster",
+      "wikidata_type": [
+        "Q11688446",
+        "Q207174"
+      ],
+      "description": "Roman the embodiment of the sirocco south wind",
+      "score": 0.49470727145671844,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q611138",
+      "candidates": [
+        {
+          "qid": "Q611138",
+          "label": "Auster",
+          "description": "Roman the embodiment of the sirocco south wind",
+          "score": 0.49470727145671844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q207174"
+          ]
+        },
+        {
+          "qid": "Q122711238",
+          "label": "Auster",
+          "description": "ship built in 1974",
+          "score": 0.34760520408550893,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q25927304",
+          "label": "Auster",
+          "description": "Wind",
+          "score": 0.34015407264232633,
+          "instance_of": []
+        },
+        {
+          "qid": "Q120378595",
+          "label": "Auster",
+          "description": "Academic journal",
+          "score": 0.31753352880477903,
+          "instance_of": []
+        },
+        {
+          "qid": "Q16479919",
+          "label": "Auster",
+          "description": "nomen gentilicium",
+          "score": 0.3160111824671427,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q780756",
+          "label": "Auster Aircraft Limited",
+          "description": "1938-1961 aircraft manufacturer",
+          "score": 0.3136722666025162,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6881511",
+            "http://www.wikidata.org/entity/Q4830453"
+          ]
+        },
+        {
+          "qid": "Q1681626",
+          "label": "Auster",
+          "description": "1942 liaison aircraft family by Taylorcraft",
+          "score": 0.31178718283772466,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15056995"
+          ]
+        },
+        {
+          "qid": "Q18107596",
+          "label": "Auster",
+          "description": "genus of insects",
+          "score": 0.29924853295087817,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2472470",
+          "label": "19861 Auster",
+          "description": "asteroides",
+          "score": 0.2933506642282009,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q96706053",
+          "label": "Auster",
+          "description": "",
+          "score": 0.2929838046431541,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q2380583",
+          "label": "Austerlitz",
+          "description": "village in Zeist, the Netherlands",
+          "score": 0.28197663674751916,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13539802",
+            "http://www.wikidata.org/entity/Q1852859",
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q36911012",
+          "label": "Austerlitz",
+          "description": "nomen gentilicium",
+          "score": 0.2711953769127528,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q193724",
+          "label": "Slaukovia",
+          "description": "town in the Czech Republic",
+          "score": 0.25807514900962514,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15978299",
+            "http://www.wikidata.org/entity/Q7841907",
+            "http://www.wikidata.org/entity/Q7819319",
+            "http://www.wikidata.org/entity/Q5153359"
+          ]
+        },
+        {
+          "qid": "Q14505153",
+          "label": "Austerocardiochiles",
+          "description": "taxon (Insecta)",
+          "score": 0.21209926319122313,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Fauoni",
+      "lemma": "Fauonius",
+      "ner_label": "PERSON",
+      "start": 65,
+      "end": 71,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Boreae",
+      "lemma": "Boreas",
+      "ner_label": "PERSON",
+      "start": 81,
+      "end": 87,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q109220",
+          "label": "Boreas",
+          "description": "Greek mythological personification and god of the North wind, storms, and winter",
+          "score": 0.35158297717571263,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q476682",
+            "http://www.wikidata.org/entity/Q207174"
+          ]
+        },
+        {
+          "qid": "Q56102705",
+          "label": "Boreas",
+          "description": "one of the dogs of Actaeon",
+          "score": 0.34816538691520693,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30307328"
+          ]
+        },
+        {
+          "qid": "Q136459783",
+          "label": "Boreas",
+          "description": "niederländisches Errichterschiff",
+          "score": 0.3365378111600876,
+          "instance_of": []
+        },
+        {
+          "qid": "Q4944791",
+          "label": "Boreas Nunatak",
+          "description": "glacial island in the Antarctic",
+          "score": 0.3313575021425883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q194408",
+            "http://www.wikidata.org/entity/Q54050"
+          ]
+        },
+        {
+          "qid": "Q20119036",
+          "label": "Boreas",
+          "description": "genus of crustaceans",
+          "score": 0.30147869586944576,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4944794",
+          "label": "Boreas",
+          "description": "painting by John William Waterhouse",
+          "score": 0.2789421990513802,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q145859",
+          "label": "1916 Boreas",
+          "description": "asteroides",
+          "score": 0.2786324714124203,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q265392",
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q2571450",
+          "label": "Boreas",
+          "description": "academic journal",
+          "score": 0.2668768048286438,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q73364223",
+            "http://www.wikidata.org/entity/Q5633421",
+            "http://www.wikidata.org/entity/Q737498"
+          ]
+        },
+        {
+          "qid": "Q74798899",
+          "label": "Boreas",
+          "description": "",
+          "score": 0.2653437614440918,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q121117"
+          ]
+        },
+        {
+          "qid": "Q135032963",
+          "label": "Boreas",
+          "description": "video game developed by LOW PONY",
+          "score": 0.2581081002950668,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q83645178",
+          "label": "Q83645178",
+          "description": "scrapped bulk carrier",
+          "score": 0.05341666908934713,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15276"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Apeliotae",
+      "lemma": "Apeliotes",
+      "ner_label": "PERSON",
+      "start": 92,
+      "end": 101,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q2245728",
+          "label": "Apeliotes",
+          "description": "wind from the east in classical antiquity",
+          "score": 0.35986984620491663,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q476682"
+          ]
+        },
+        {
+          "qid": "Q836518",
+          "label": "Eurus",
+          "description": "the Greek deity representing the unlucky east wind , autumn, fall of leaves, agriculture, harvest, change , balance , comfort ,adulthood and maturity",
+          "score": 0.3303450119495392,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q476682"
+          ]
+        },
+        {
+          "qid": "Q55714052",
+          "label": "Q55714052",
+          "description": "sculpture in Caracas, Venezuela",
+          "score": 0.293944045851628,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q860861"
+          ]
+        },
+        {
+          "qid": "Q1976309",
+          "label": "Apeliotes",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.2827034674584865,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q19989810",
+          "label": "Apeliotes 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24197337130705515,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19989809",
+          "label": "Apeliotes 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23860249842206638,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    }
+  ]
+}

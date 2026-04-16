@@ -1,0 +1,857 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_029.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Mamurram",
+      "lemma": "Mamurra",
+      "ner_label": "PERSON",
+      "start": 75,
+      "end": 83,
+      "qid": "Q730426",
+      "same_as": [
+        "Marcus Vitruvius Mamurra"
+      ],
+      "wikidata_label": "Mamurra",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "friend and possible lover of Julius Caesar",
+      "score": 0.866091850399971,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q730426",
+      "candidates": [
+        {
+          "qid": "Q730426",
+          "label": "Mamurra",
+          "description": "friend and possible lover of Julius Caesar",
+          "score": 0.866091850399971,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q121483997",
+          "label": "Mamurra",
+          "description": "ancient Roman cognomen",
+          "score": 0.3423990130424499,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q18453804",
+          "label": "Mamurrano",
+          "description": "human settlement in Italy",
+          "score": 0.32597490052382155,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q45190649",
+          "label": "Mamurra",
+          "description": "dictionary entry",
+          "score": 0.296220426261425,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1580166"
+          ]
+        },
+        {
+          "qid": "Q991268",
+          "label": "Mamurras",
+          "description": "city in Lezhë County, Albania",
+          "score": 0.29553847054640453,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q22009769",
+          "label": "Bashkia e Mamurrasit",
+          "description": "Municipal unit in Lezhë County, Albania",
+          "score": 0.2937346022526423,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5154045",
+            "http://www.wikidata.org/entity/Q1781058"
+          ]
+        },
+        {
+          "qid": "Q16632777",
+          "label": "Mamurras Stadium",
+          "description": "Stadion in Albanien",
+          "score": 0.2662968511382739,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q483110"
+          ]
+        },
+        {
+          "qid": "Q134245907",
+          "label": "Mamurras railway stop",
+          "description": "Railway stop in Albania",
+          "score": 0.23350554356972375,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55678"
+          ]
+        },
+        {
+          "qid": "Q136765032",
+          "label": "Mamurra 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23122729981939,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q136770399",
+          "label": "Mamurra 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22954873989025754,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Britannia",
+      "lemma": "Britannia",
+      "ner_label": "LOC",
+      "start": 133,
+      "end": 142,
+      "qid": "Q185103",
+      "same_as": [
+        "Bretagne",
+        "Britannia",
+        "Britannia",
+        "Britannien in römischer Zeit",
+        "Provincia Britannia",
+        "Provincia Britannia",
+        "Britannia Romana"
+      ],
+      "wikidata_label": "Britannia",
+      "wikidata_type": [
+        "Q182547"
+      ],
+      "description": "Britain under Roman rule (43 AD - c.410 AD)",
+      "score": 0.6047489804029464,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q185103",
+      "candidates": [
+        {
+          "qid": "Q185103",
+          "label": "Britannia",
+          "description": "Britain under Roman rule (43 AD - c.410 AD)",
+          "score": 0.6047489804029464,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q161885",
+          "label": "Britannia",
+          "description": "regnum 1707-1801",
+          "score": 0.5734990924596787,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
+        },
+        {
+          "qid": "Q3240725",
+          "label": "Britannia",
+          "description": "Latin name for Britain",
+          "score": 0.5618756127357483,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7884789",
+            "http://www.wikidata.org/entity/Q82794"
+          ]
+        },
+        {
+          "qid": "Q174193",
+          "label": "Britanniarum Regnum",
+          "description": "historical sovereign state (1801–1922)",
+          "score": 0.5237047103898866,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
+        },
+        {
+          "qid": "Q12899072",
+          "label": "Britannia (dioecesis Imperii Romani)",
+          "description": "Britain as division of the later Roman empire",
+          "score": 0.37755081772804266,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1235532"
+          ]
+        },
+        {
+          "qid": "Q106606574",
+          "label": "Britannia",
+          "description": "set of 20 sheets making up a wall map of England and Wales by Christopher Saxton, 1583, in the British Library",
+          "score": 0.37185579339663183,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q124609313",
+            "http://www.wikidata.org/entity/Q63872468"
+          ]
+        },
+        {
+          "qid": "Q23666",
+          "label": "Britannia Maior",
+          "description": "island in the North Atlantic Ocean off the northwest coast of continental Europe",
+          "score": 0.36137069682280226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q138396",
+          "label": "Britannia",
+          "description": "national personification of the United Kingdom",
+          "score": 0.3610661891102791,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q131639541",
+            "http://www.wikidata.org/entity/Q1142281"
+          ]
+        },
+        {
+          "qid": "Q145",
+          "label": "Britanniarum Regnum",
+          "description": "civitas Europae",
+          "score": 0.3154608647978824,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20181813",
+            "http://www.wikidata.org/entity/Q3624078",
+            "http://www.wikidata.org/entity/Q112099",
+            "http://www.wikidata.org/entity/Q6256"
+          ]
+        },
+        {
+          "qid": "Q918039",
+          "label": "Britannia",
+          "description": "academic journal",
+          "score": 0.31445199817419056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21834496"
+          ]
+        },
+        {
+          "qid": "Q12130",
+          "label": "Britannia Minor",
+          "description": "regio Franciae",
+          "score": 0.2854234129190445,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q36784"
+          ]
+        },
+        {
+          "qid": "Q134968511",
+          "label": "Britannia",
+          "description": "2024 video game developed by Avalon Digital",
+          "score": 0.28124590814113615,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q22890",
+          "label": "Hibernia",
+          "description": "island in the North Atlantic Ocean",
+          "score": 0.27543720195690796,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3502482",
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cinaede",
+      "lemma": "cinaedus",
+      "ner_label": "PERSON",
+      "start": 144,
+      "end": 151,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q1742320",
+          "label": "Cinaedus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.2604323014616966,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q3704698",
+          "label": "defecography",
+          "description": "medical radiological imaging in which the mechanics of a patient's defecation are visualized in real time, using a fluoroscope",
+          "score": 0.2551930184878301,
+          "instance_of": []
+        },
+        {
+          "qid": "Q110449239",
+          "label": "Cinedelic Records",
+          "description": "",
+          "score": 0.20681328400969506,
+          "instance_of": []
+        },
+        {
+          "qid": "Q73183094",
+          "label": "Q73183094",
+          "description": "",
+          "score": 0.175590643286705,
+          "instance_of": []
+        },
+        {
+          "qid": "Q71197373",
+          "label": "Q71197373",
+          "description": "",
+          "score": 0.16466254591941834,
+          "instance_of": []
+        },
+        {
+          "qid": "Q73412721",
+          "label": "Q73412721",
+          "description": "",
+          "score": 0.15759377852082251,
+          "instance_of": []
+        },
+        {
+          "qid": "Q41429471",
+          "label": "Q41429471",
+          "description": "",
+          "score": 0.15559449344873427,
+          "instance_of": []
+        },
+        {
+          "qid": "Q75670937",
+          "label": "Q75670937",
+          "description": "",
+          "score": 0.14262038022279738,
+          "instance_of": []
+        },
+        {
+          "qid": "Q43339166",
+          "label": "Q43339166",
+          "description": "",
+          "score": 0.14150425270199776,
+          "instance_of": []
+        },
+        {
+          "qid": "Q43342871",
+          "label": "Q43342871",
+          "description": "",
+          "score": 0.13349031507968903,
+          "instance_of": []
+        },
+        {
+          "qid": "Q43328706",
+          "label": "Q43328706",
+          "description": "",
+          "score": 0.1325454130768776,
+          "instance_of": []
+        },
+        {
+          "qid": "Q125609902",
+          "label": "Cinedeporte Sports Film Festival",
+          "description": "",
+          "score": 0.12775193131886997,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q220505"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Adoneus",
+      "lemma": "Adoneus",
+      "ner_label": "PERSON",
+      "start": 272,
+      "end": 279,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q21547904",
+          "label": "Adoneus",
+          "description": "ADÓNÉVS , ëi, Gr . Ἀδωνεὺς, έως, ein Beynamen des Bacchus bey den Arabern, Auson. Epigramm. XXVIIII. v. 6. der einigen selbst von dem hebräischen Namen Gottes Adonai hergenommen zu seyn",
+          "score": 0.35230631530284884,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16685255"
+          ]
+        },
+        {
+          "qid": "Q366176",
+          "label": "Adonius",
+          "description": "unit of Aeolic verse",
+          "score": 0.32612792372703553,
+          "instance_of": []
+        },
+        {
+          "qid": "Q4684508",
+          "label": "Adoneus",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.2959002912044525,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Romule",
+      "lemma": "Romulus",
+      "ner_label": "PERSON",
+      "start": 152,
+      "end": 158,
+      "qid": "Q3441294",
+      "same_as": [
+        "Romulo"
+      ],
+      "wikidata_label": "Romulus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "5th century fabulist",
+      "score": 0.5606886878609657,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3441294",
+      "candidates": [
+        {
+          "qid": "Q3441294",
+          "label": "Romulus",
+          "description": "5th century fabulist",
+          "score": 0.5606886878609657,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q130601",
+          "label": "Flavius Romulus",
+          "description": "last emperor of the Western Roman Empire (475–476)",
+          "score": 0.4906453537128188,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q115707561",
+          "label": "Romulus Godang",
+          "description": "researcher",
+          "score": 0.4257504306733608,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3708593",
+          "label": "Romulus",
+          "description": "town in Seneca County, New York, United States",
+          "score": 0.3394653300444285,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q106071004",
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q37504179",
+          "label": "Romulus",
+          "description": "nomen gentilicium",
+          "score": 0.33667140702406567,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q28941141",
+          "label": "Romulus",
+          "description": "compilation of fables in Latin",
+          "score": 0.33659171859423315,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2197",
+          "label": "Romulus",
+          "description": "twin brothers and central characters of Rome's foundation myth",
+          "score": 0.3334055930376053,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20830276",
+            "http://www.wikidata.org/entity/Q4088159"
+          ]
+        },
+        {
+          "qid": "Q19842123",
+          "label": "Romulus",
+          "description": "praenomen masculinum",
+          "score": 0.3310611009597778,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q2786172",
+          "label": "Romulus",
+          "description": "fictional planet in Star Trek",
+          "score": 0.3295011917750041,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q57083319",
+            "http://www.wikidata.org/entity/Q26728105",
+            "http://www.wikidata.org/entity/Q2775969"
+          ]
+        },
+        {
+          "qid": "Q1544846",
+          "label": "Romulus",
+          "description": "city in Wayne County, Michigan, United States",
+          "score": 0.3097374821702639,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829"
+          ]
+        },
+        {
+          "qid": "Q7363374",
+          "label": "Romulus",
+          "description": "genus of insects",
+          "score": 0.30874741524457927,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q1114706",
+          "label": "Romulus",
+          "description": "episcopus Ianuensis",
+          "score": 0.2933667436242104,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q87210391",
+          "label": "Vita Romuli",
+          "description": "biography by Plutarch",
+          "score": 0.26952163100242615,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2186",
+          "label": "Romulus",
+          "description": "primus rex Regni Romani",
+          "score": 0.18279875735441842,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q124710051"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Galliae",
+      "lemma": "Gallia",
+      "ner_label": "LOC",
+      "start": 676,
+      "end": 683,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q1142688",
+          "label": "galliae",
+          "description": "eastern Catholic ecclesiastical jurisdiction in France",
+          "score": 0.3376544437805811,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7100806"
+          ]
+        },
+        {
+          "qid": "Q122169122",
+          "label": "Galliaetatus",
+          "description": "genus of mammals (fossil)",
+          "score": 0.2678888931086189,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q913666",
+          "label": "Necromanis",
+          "description": "genus of extinct pangolins",
+          "score": 0.23885185449531204,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q23889988",
+          "label": "Galliaecytheridea",
+          "description": "genus of crustaceans",
+          "score": 0.2290848314762115,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q122169029",
+          "label": "Necromanis franconica",
+          "description": "species of extinct pangolins",
+          "score": 0.19597261703014374,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q107105410",
+          "label": "Galliaecytheridea raripunctata",
+          "description": "species of crustacean",
+          "score": 0.18677568838403033,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q107105400",
+          "label": "Galliaecytheridea densipunctata",
+          "description": "species of crustacean",
+          "score": 0.17575954343927536,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q107105405",
+          "label": "Galliaecytheridea inaequalipunctata",
+          "description": "species of crustacean",
+          "score": 0.17320111840963365,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q107105403",
+          "label": "Galliaecytheridea gorodischensis",
+          "description": "species of crustacean",
+          "score": 0.17212144904411755,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q107105394",
+          "label": "Galliaecytheridea cuneiformis",
+          "description": "species of crustacean",
+          "score": 0.1709847738345464,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q63718671",
+          "label": "Galliaecytheridea kamen",
+          "description": "species of crustacean",
+          "score": 0.16961271956562995,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Britanniae",
+      "lemma": "Britannia",
+      "ner_label": "LOC",
+      "start": 695,
+      "end": 705,
+      "qid": "Q3240725",
+      "same_as": [
+        "Great Britain",
+        "Britain",
+        "Britannia",
+        "Britania",
+        "ancient name for Britain",
+        "Bretana"
+      ],
+      "wikidata_label": "Britannia",
+      "wikidata_type": [
+        "Q7884789",
+        "Q82794"
+      ],
+      "description": "Latin name for Britain",
+      "score": 0.5860001516342163,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3240725",
+      "candidates": [
+        {
+          "qid": "Q3240725",
+          "label": "Britannia",
+          "description": "Latin name for Britain",
+          "score": 0.5860001516342163,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7884789",
+            "http://www.wikidata.org/entity/Q82794"
+          ]
+        },
+        {
+          "qid": "Q185103",
+          "label": "Britannia",
+          "description": "Britain under Roman rule (43 AD - c.410 AD)",
+          "score": 0.5787958186864853,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q161885",
+          "label": "Britannia",
+          "description": "regnum 1707-1801",
+          "score": 0.5588399082422256,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
+        },
+        {
+          "qid": "Q174193",
+          "label": "Britanniarum Regnum",
+          "description": "historical sovereign state (1801–1922)",
+          "score": 0.5112446572760055,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
+        },
+        {
+          "qid": "Q12899072",
+          "label": "Britannia (dioecesis Imperii Romani)",
+          "description": "Britain as division of the later Roman empire",
+          "score": 0.37516241788864135,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1235532"
+          ]
+        },
+        {
+          "qid": "Q23666",
+          "label": "Britannia Maior",
+          "description": "island in the North Atlantic Ocean off the northwest coast of continental Europe",
+          "score": 0.37248157332340875,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q38272",
+          "label": "Insulae Britannicae",
+          "description": "group of islands in northwest Europe",
+          "score": 0.3638186014691989,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1402592",
+            "http://www.wikidata.org/entity/Q33837"
+          ]
+        },
+        {
+          "qid": "Q106606574",
+          "label": "Britannia",
+          "description": "set of 20 sheets making up a wall map of England and Wales by Christopher Saxton, 1583, in the British Library",
+          "score": 0.36281192104021703,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q124609313",
+            "http://www.wikidata.org/entity/Q63872468"
+          ]
+        },
+        {
+          "qid": "Q138396",
+          "label": "Britannia",
+          "description": "national personification of the United Kingdom",
+          "score": 0.35407652676105505,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q131639541",
+            "http://www.wikidata.org/entity/Q1142281"
+          ]
+        },
+        {
+          "qid": "Q145",
+          "label": "Britanniarum Regnum",
+          "description": "civitas Europae",
+          "score": 0.31417573332786564,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20181813",
+            "http://www.wikidata.org/entity/Q3624078",
+            "http://www.wikidata.org/entity/Q112099",
+            "http://www.wikidata.org/entity/Q6256"
+          ]
+        },
+        {
+          "qid": "Q12130",
+          "label": "Britannia Minor",
+          "description": "regio Franciae",
+          "score": 0.30636738836765287,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q36784"
+          ]
+        },
+        {
+          "qid": "Q918039",
+          "label": "Britannia",
+          "description": "academic journal",
+          "score": 0.30216503337025646,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21834496"
+          ]
+        },
+        {
+          "qid": "Q12899073",
+          "label": "Britanniae",
+          "description": "Pagina discretiva",
+          "score": 0.30201667994260784,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q22890",
+          "label": "Hibernia",
+          "description": "island in the North Atlantic Ocean",
+          "score": 0.2826773155728976,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3502482",
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q134968511",
+          "label": "Britannia",
+          "description": "2024 video game developed by Avalon Digital",
+          "score": 0.2526689894497395,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q105970369",
+          "label": "British Isles",
+          "description": "map by George Lily, 1546",
+          "score": 0.2317504443552183,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25106976",
+            "http://www.wikidata.org/entity/Q4006"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_023.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Furi",
+      "lemma": "Furius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 4,
+      "qid": "Q11923291",
+      "same_as": [],
+      "wikidata_label": "Furius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "juriste romain",
+      "score": 0.48018988221883774,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11923291",
+      "candidates": [
+        {
+          "qid": "Q11923291",
+          "label": "Furius",
+          "description": "juriste romain",
+          "score": 0.48018988221883774,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q20002010",
+          "label": "Furius Anthianus",
+          "description": "juristconsul before or during the reign of Alexander Severus",
+          "score": 0.4763392201850289,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1474972",
+          "label": "Furius Dionysius Filocalus",
+          "description": "4th century Roman scribe and stone engraver",
+          "score": 0.45740012192726137,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3754788",
+          "label": "Furius Crassipes",
+          "description": "son-in-law of Cicero",
+          "score": 0.4128857230598276,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3548127",
+          "label": "Furius Honsell",
+          "description": "Italian mathematician and politician",
+          "score": 0.4099311032891273,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q718196",
+          "label": "Aulus Furius Antias",
+          "description": "Roman poet",
+          "score": 0.3960566877612942,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q30113561",
+          "label": "Furius",
+          "description": "Romanum nomen",
+          "score": 0.29034119496742883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q250668",
+          "label": "Marcus Furius Bibaculus",
+          "description": "Roman poet, who versified the exploits of Julius Caesar in Gaul",
+          "score": 0.22416096575332412,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q729701",
+          "label": "Furius Colombo",
+          "description": "Italian journalist and politician (1931–2025)",
+          "score": 0.21715513035655015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109106266",
+          "label": "Furius 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.211422372708718,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19967120",
+          "label": "Furius 52 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20955479566448476,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109106268",
+          "label": "Furius 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20921580652395882,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109106267",
+          "label": "Furius 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2078205213944117,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109106248",
+          "label": "Furius 62 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2077005041062191,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q19967119",
+          "label": "Furius 53 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1968985107957676,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19967118",
+          "label": "Furius 54 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.19689306591146735,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109106238",
+          "label": "Furius 63 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.19486376021497992,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q12118994",
+          "label": "Lucius Arruntius Furius Scribonianus",
+          "description": "politician, exiled in 53 AD by emperor Claudius",
+          "score": 0.19157774730055938,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1230942",
+          "label": "Furio Camillo",
+          "description": "Rome Metro station",
+          "score": 0.1900284116715193,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808403",
+            "http://www.wikidata.org/entity/Q928830"
+          ]
+        }
+      ]
+    }
+  ]
+}

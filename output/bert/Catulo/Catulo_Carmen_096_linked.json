@@ -1,0 +1,145 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_096.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Calue",
+      "lemma": "Caluus",
+      "ner_label": "PERSON",
+      "start": 66,
+      "end": 71,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q9674739",
+          "label": "Calueque",
+          "description": "town in Kunene Province, Angola",
+          "score": 0.29437833321400175,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q1311888",
+          "label": "Caluera",
+          "description": "genus of plants",
+          "score": 0.29343457520008087,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q602958",
+          "label": "Luvale people",
+          "description": "ethnic group in Angola, Democratic Republic of the Congo and Zambia",
+          "score": 0.2664069744447867,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41710"
+          ]
+        },
+        {
+          "qid": "Q21624903",
+          "label": "Calue",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.26120649427175524,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q21431703",
+          "label": "Calueque River",
+          "description": "river in Angola",
+          "score": 0.2496865276574043,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q493780",
+          "label": "Calueque Dam",
+          "description": "dam in Angola",
+          "score": 0.2452916267455793,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12323"
+          ]
+        },
+        {
+          "qid": "Q63759599",
+          "label": "Calueba-Rizzolo",
+          "description": "nomen gentilicium",
+          "score": 0.24131266276041669,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q15496358",
+          "label": "Caluera tavaresii",
+          "description": "species of plant",
+          "score": 0.23011014556342907,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15496560",
+          "label": "Caluera vulpina",
+          "description": "species of plant",
+          "score": 0.2165164485573769,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q89095077",
+          "label": "Caluera napoensis",
+          "description": "Art der Gattung Caluera",
+          "score": 0.2154319310730154,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15496183",
+          "label": "Caluera surinamensis",
+          "description": "species of plant",
+          "score": 0.20552139620368298,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q108347476",
+          "label": "Caluera qorillaryana",
+          "description": "species of orchid",
+          "score": 0.1878159126639366,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Quintiliae",
+      "lemma": "Quintilia",
+      "ner_label": "PERSON",
+      "start": 203,
+      "end": 213,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    }
+  ]
+}

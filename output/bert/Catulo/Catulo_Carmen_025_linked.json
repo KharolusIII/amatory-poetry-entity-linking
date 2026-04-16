@@ -1,0 +1,371 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_025.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Cinaede",
+      "lemma": "Cinaedus",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 7,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q1742320",
+          "label": "Cinaedus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.28932875841856,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q3704698",
+          "label": "defecography",
+          "description": "medical radiological imaging in which the mechanics of a patient's defecation are visualized in real time, using a fluoroscope",
+          "score": 0.24336641462816708,
+          "instance_of": []
+        },
+        {
+          "qid": "Q110449239",
+          "label": "Cinedelic Records",
+          "description": "",
+          "score": 0.20366097763180735,
+          "instance_of": []
+        },
+        {
+          "qid": "Q125609902",
+          "label": "Cinedeporte Sports Film Festival",
+          "description": "",
+          "score": 0.12350750989638842,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q220505"
+          ]
+        },
+        {
+          "qid": "Q73412721",
+          "label": "Q73412721",
+          "description": "",
+          "score": 0.10889342576265335,
+          "instance_of": []
+        },
+        {
+          "qid": "Q71197373",
+          "label": "Q71197373",
+          "description": "",
+          "score": 0.10775712132453918,
+          "instance_of": []
+        },
+        {
+          "qid": "Q43342871",
+          "label": "Q43342871",
+          "description": "",
+          "score": 0.10583010166883469,
+          "instance_of": []
+        },
+        {
+          "qid": "Q73183094",
+          "label": "Q73183094",
+          "description": "",
+          "score": 0.10432779639959336,
+          "instance_of": []
+        },
+        {
+          "qid": "Q41429471",
+          "label": "Q41429471",
+          "description": "",
+          "score": 0.09429627098143101,
+          "instance_of": []
+        },
+        {
+          "qid": "Q43328706",
+          "label": "Q43328706",
+          "description": "",
+          "score": 0.07994090309366583,
+          "instance_of": []
+        },
+        {
+          "qid": "Q43339166",
+          "label": "Q43339166",
+          "description": "",
+          "score": 0.07259337957948446,
+          "instance_of": []
+        },
+        {
+          "qid": "Q75670937",
+          "label": "Q75670937",
+          "description": "",
+          "score": 0.0676299836486578,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Thalle",
+      "lemma": "Thallus",
+      "ner_label": "PERSON",
+      "start": 8,
+      "end": 14,
+      "qid": "Q109268735",
+      "same_as": [
+        "Thallusa"
+      ],
+      "wikidata_label": "Thallousa",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "courtesan in ancient Athens",
+      "score": 0.5810627412001292,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q109268735",
+      "candidates": [
+        {
+          "qid": "Q109268735",
+          "label": "Thallousa",
+          "description": "courtesan in ancient Athens",
+          "score": 0.5810627412001292,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q207495",
+          "label": "Thallus",
+          "description": "in botany, a whole plant in the gametophytic phase that has a flat growth form and no distinct organs",
+          "score": 0.40986507038275405,
+          "instance_of": []
+        },
+        {
+          "qid": "Q1177360",
+          "label": "Thallus Milesius",
+          "description": "ancient Greek epigrammatist",
+          "score": 0.37150926262140277,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3502838",
+          "label": "Thallus",
+          "description": "Greek historian",
+          "score": 0.3442400947213173,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q7709731",
+          "label": "Thallus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.3281849682331085,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q104937682",
+          "label": "Thallusin",
+          "description": "compositum chemicum",
+          "score": 0.31397657841444016,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q113145171"
+          ]
+        },
+        {
+          "qid": "Q3985481",
+          "label": "Thallusa",
+          "description": "Latin poem by Giovanni Pascoli (1912)",
+          "score": 0.30662601530551914,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q9262027",
+          "label": "thallus fragmentation",
+          "description": "",
+          "score": 0.2383492559194565,
+          "instance_of": []
+        },
+        {
+          "qid": "Q55968005",
+          "label": "Q55968005",
+          "description": "",
+          "score": 0.11876850798726082,
+          "instance_of": []
+        },
+        {
+          "qid": "Q112950954",
+          "label": "Q112950954",
+          "description": "",
+          "score": 0.1077592134475708,
+          "instance_of": []
+        },
+        {
+          "qid": "Q119267644",
+          "label": "Q119267644",
+          "description": "",
+          "score": 0.027601281553506853,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Thalle",
+      "lemma": "Thhallus",
+      "ner_label": "PERSON",
+      "start": 133,
+      "end": 139,
+      "qid": "Q109786508",
+      "same_as": [],
+      "wikidata_label": "Thalles",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "person identified in the Museu da Pessoa collection",
+      "score": 0.5489533889370087,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q109786508",
+      "candidates": [
+        {
+          "qid": "Q109786508",
+          "label": "Thalles",
+          "description": "person identified in the Museu da Pessoa collection",
+          "score": 0.5489533889370087,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q16086357",
+          "label": "Thallelaeus",
+          "description": "asceta in Syria",
+          "score": 0.5387670354048412,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q10381088",
+          "label": "Thalles Roberto",
+          "description": "Brazilian singer",
+          "score": 0.4418384737202099,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q87784922",
+          "label": "Thalles Barbosa Grangeiro",
+          "description": "researcher",
+          "score": 0.40071191811753853,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q36944113",
+          "label": "Thaller",
+          "description": "nomen gentilicium",
+          "score": 0.3956905591564301,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q34973033",
+          "label": "Thalle",
+          "description": "river in Pakistan",
+          "score": 0.3567426184813181,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q107309939",
+          "label": "Thallepus",
+          "description": "genus of molluscs",
+          "score": 0.3248357190805323,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q7709696",
+          "label": "Thalleulia",
+          "description": "genus of insects",
+          "score": 0.3133817672729492,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q119156954",
+          "label": "Thalleulia bisexta",
+          "description": "Art der Gattung Thalleulia",
+          "score": 0.2927296206355095,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15628628",
+          "label": "Thalles Lima de Conceição Penha",
+          "description": "Brazilian association football player",
+          "score": 0.29226739975122307,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q15638708",
+          "label": "Thalleulia gracilescens",
+          "description": "species of insect",
+          "score": 0.2571356365906781,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15638721",
+          "label": "Thalleulia pondoana",
+          "description": "species of insect",
+          "score": 0.25672439497709276,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15638712",
+          "label": "Thalleulia ochreorufa",
+          "description": "species of insect",
+          "score": 0.2350730250279109,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Thynos",
+      "lemma": "thynus",
+      "ner_label": "NORP",
+      "start": 288,
+      "end": 294,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_115.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Croesum",
+      "lemma": "Croesus",
+      "ner_label": "LOC",
+      "start": 97,
+      "end": 104,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q18101796",
+          "label": "Croesus",
+          "description": "genus of insects",
+          "score": 0.34761548042297363,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q124425292",
+          "label": "Croesus",
+          "description": "gare ferroviaire sud-africaine",
+          "score": 0.34471430927515034,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55488"
+          ]
+        },
+        {
+          "qid": "Q184462",
+          "label": "Croesus",
+          "description": "King of Lydia",
+          "score": 0.3341023308038712,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1140760",
+          "label": "Croesus",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.31527624726295467,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q4115387",
+          "label": "Karun Treasure",
+          "description": "Treasure amassed by Croesus looted, sold and litigated, aka “Lydian hoard”",
+          "score": 0.3022592286687148,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4775204",
+            "http://www.wikidata.org/entity/Q2668072"
+          ]
+        },
+        {
+          "qid": "Q3006311",
+          "label": "Crésus",
+          "description": "1960 film by Jean Giono",
+          "score": 0.2997543644905091,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q3003178",
+          "label": "Croesus",
+          "description": "opera by Reinhard Keiser",
+          "score": 0.28728594779968264,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q58483083"
+          ]
+        },
+        {
+          "qid": "Q7449746",
+          "label": "Semomesia croesus",
+          "description": "species of insect",
+          "score": 0.2752502652189948,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14452995",
+          "label": "Croesus latitarsus",
+          "description": "species of insect",
+          "score": 0.2703503634929657,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q27981899",
+          "label": "Croesus displays his treasures to Solon",
+          "description": "painting by Frans II. Francken",
+          "score": 0.19393564806036329,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q137948031",
+          "label": "Croesus Showing Solon His Riches",
+          "description": "painting by Casper Casteleyn",
+          "score": 0.18709126659310782,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q57407243",
+          "label": "Q57407243",
+          "description": "",
+          "score": 0.13891182392835616,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Oceanum",
+      "lemma": "Oceanus",
+      "ner_label": "LOC",
+      "start": 243,
+      "end": 250,
+      "qid": "Q1239",
+      "same_as": [
+        "Indik",
+        "Eastern Sea",
+        "Indonesischer Ozean",
+        "Oceanus indicus",
+        "Eastern Ocean",
+        "Indian Sea",
+        "Oriental Ocean",
+        "Oriental Sea",
+        "Indico",
+        "Índico",
+        "oceano Indico",
+        "Mare Indicum",
+        "Oceanus Orientalis"
+      ],
+      "wikidata_label": "Oceanus Indicus",
+      "wikidata_type": [
+        "Q82794",
+        "Q9430",
+        "Q165"
+      ],
+      "description": "ocean bounded by Africa, Asia, Australia, and Antarctica",
+      "score": 0.55571975431659,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1239",
+      "candidates": [
+        {
+          "qid": "Q1239",
+          "label": "Oceanus Indicus",
+          "description": "ocean bounded by Africa, Asia, Australia, and Antarctica",
+          "score": 0.55571975431659,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794",
+            "http://www.wikidata.org/entity/Q9430",
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        },
+        {
+          "qid": "Q9430",
+          "label": "Oceanus",
+          "description": "very large body of saline water",
+          "score": 0.4251660704612732,
+          "instance_of": []
+        },
+        {
+          "qid": "Q97",
+          "label": "Oceanus Atlanticus",
+          "description": "ocean between Europe, Africa and the Americas",
+          "score": 0.4172849816083908,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9430"
+          ]
+        },
+        {
+          "qid": "Q3880745",
+          "label": "oceanus",
+          "description": "very large dark area",
+          "score": 0.41354503780603413,
+          "instance_of": []
+        },
+        {
+          "qid": "Q42860875",
+          "label": "Oceanus",
+          "description": "praenomen masculinum",
+          "score": 0.3888616323471069,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q107549003",
+          "label": "Oceanus",
+          "description": "river encircling the earth in Greek mythology",
+          "score": 0.3785251061121622,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q24336031"
+          ]
+        },
+        {
+          "qid": "Q161419",
+          "label": "Oceanus",
+          "description": "ancient Greek god of the earth-encircling river, Oceanos",
+          "score": 0.3665691566467285,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3059255",
+            "http://www.wikidata.org/entity/Q207174",
+            "http://www.wikidata.org/entity/Q45713"
+          ]
+        },
+        {
+          "qid": "Q83568156",
+          "label": "Oceanus",
+          "description": "ship built in 1996",
+          "score": 0.36463265816370644,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q788",
+          "label": "Oceanus Arcticus",
+          "description": "smallest, shallowest, coldest, and northernmost of the world's major oceans",
+          "score": 0.36429430544376373,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9430"
+          ]
+        },
+        {
+          "qid": "Q120599190",
+          "label": "Oceanus",
+          "description": "presbyter",
+          "score": 0.35238644629716875,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q98",
+          "label": "Oceanus Pacificus",
+          "description": "ocean between Asia, Australia and the Americas",
+          "score": 0.34396147847175595,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9430"
+          ]
+        },
+        {
+          "qid": "Q125761910",
+          "label": "Oceanum Ltd (New Zealand)",
+          "description": "company in New Plymouth, New Zealand",
+          "score": 0.3407327748338382,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4830453"
+          ]
+        },
+        {
+          "qid": "Q7278053",
+          "label": "RV Oceanus",
+          "description": "American research vessel",
+          "score": 0.32277815163135526,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q391022"
+          ]
+        },
+        {
+          "qid": "Q6048400",
+          "label": "Oceanus",
+          "description": "hypothetical planet",
+          "score": 0.32065559178590775,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17444909"
+          ]
+        },
+        {
+          "qid": "Q7354",
+          "label": "Oceanus Australis",
+          "description": "ocean around Antarctica",
+          "score": 0.3182533949613571,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9430"
+          ]
+        },
+        {
+          "qid": "Q51513261",
+          "label": "Oceanus",
+          "description": "Woods Hole, Mass.,Woods Hole Oceanographic Institution | MBLWHOI Library",
+          "score": 0.3117352820932865,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1002697"
+          ]
+        },
+        {
+          "qid": "Q34640",
+          "label": "Oceanus Britannicus",
+          "description": "arm of the Atlantic Ocean that separates southern England from northern France",
+          "score": 0.29640100185687723,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q37901",
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        },
+        {
+          "qid": "Q48851572",
+          "label": "OCEANUS",
+          "description": "2016/17 proposed orbiter space mission to Uranus",
+          "score": 0.296118113398552,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q64728694",
+            "http://www.wikidata.org/entity/Q928667"
+          ]
+        },
+        {
+          "qid": "Q350134",
+          "label": "Oceanus Atlanticus Septentrionalis",
+          "description": "northern area of the Atlantic ocean",
+          "score": 0.2911569676522551,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        },
+        {
+          "qid": "Q998478",
+          "label": "Oceanum Verlag",
+          "description": "publisher",
+          "score": 0.2417111299932003,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q122308830",
+          "label": "Oceanum Mortis",
+          "description": "2019 video game",
+          "score": 0.22921874150633811,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q60178520",
+          "label": "Q60178520",
+          "description": "",
+          "score": 0.09076035022735596,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        }
+      ]
+    }
+  ]
+}

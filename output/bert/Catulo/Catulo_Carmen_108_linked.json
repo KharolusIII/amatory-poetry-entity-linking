@@ -1,0 +1,188 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_108.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Comini",
+      "lemma": "Comini",
+      "ner_label": "PERSON",
+      "start": 4,
+      "end": 10,
+      "qid": "Q868536",
+      "same_as": [
+        "Cominianus",
+        "Cominianus",
+        "Cominianus",
+        "Cominiano",
+        "Cominianus",
+        "Cominianus Grammaticus",
+        "Comminianus Grammaticus"
+      ],
+      "wikidata_label": "Comminianus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman grammarian",
+      "score": 0.48851668334007264,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q868536",
+      "candidates": [
+        {
+          "qid": "Q868536",
+          "label": "Comminianus",
+          "description": "Roman grammarian",
+          "score": 0.48851668334007264,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11914907",
+          "label": "Comini",
+          "description": "",
+          "score": 0.45775454491376877,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18444405",
+          "label": "Comini",
+          "description": "human settlement in Italy",
+          "score": 0.3441954592863719,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q21501484",
+          "label": "Comini",
+          "description": "nomen gentilicium",
+          "score": 0.3337645361820856,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q626537",
+          "label": "Comineum",
+          "description": "commune in Nord, France",
+          "score": 0.30219036201635996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q902814",
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q11914906",
+          "label": "Comini",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.29543201103806493,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        },
+        {
+          "qid": "Q5151988",
+          "label": "Cominii",
+          "description": "gens Romana",
+          "score": 0.2702236649623284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q2463781",
+          "label": "Comineum",
+          "description": "section of Comines-Warneton, Wallonia, Belgium",
+          "score": 0.2688004305958748,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2785216",
+            "http://www.wikidata.org/entity/Q902814",
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q72069",
+          "label": "Cominianum",
+          "description": "Italiae municipium",
+          "score": 0.2515185073018074,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q52396243",
+          "label": "Cominianus 1 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24772693631695764,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q52396190",
+          "label": "Cominius 19 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23975763257705804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q52396254",
+          "label": "Cominius 25 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23912304874622461,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q22189",
+          "label": "Cominiacum ad Ticinum",
+          "description": "Italiae municipium",
+          "score": 0.23816937968134883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q52396198",
+          "label": "Cominius 22 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23352983158194657,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q52396251",
+          "label": "Cominius 18 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2332338364061081,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q52396241",
+          "label": "Cominiana (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23099028591507226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q52396250",
+          "label": "Cominius 11 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23085015054905053,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    }
+  ]
+}

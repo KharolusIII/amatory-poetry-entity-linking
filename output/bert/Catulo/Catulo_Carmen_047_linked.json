@@ -1,0 +1,579 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_047.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Porci",
+      "lemma": "Porcius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 5,
+      "qid": "Q2629690",
+      "same_as": [
+        "Lucius Porcius Cato",
+        "Lucius Porcius Cato",
+        "Lucio Porcio Caton",
+        "Lucio Porcio Catón",
+        "Porcio Caton",
+        "Lucius Porcius Cato",
+        "Lucio Porcio Catone"
+      ],
+      "wikidata_label": "Porcius Cato",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "son of Cato the Younger and Marcia",
+      "score": 0.5087793304731971,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2629690",
+      "candidates": [
+        {
+          "qid": "Q2629690",
+          "label": "Porcius Cato",
+          "description": "son of Cato the Younger and Marcia",
+          "score": 0.5087793304731971,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q464307",
+          "label": "Porcius Festus",
+          "description": "Roman procurator of Judea from about AD 59 to 62",
+          "score": 0.4911596316099167,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3398151",
+          "label": "Porcius Licinus",
+          "description": "2nd-century BC Roman poet",
+          "score": 0.4679824145721353,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q683372",
+          "label": "Florian Porcius",
+          "description": "botanist (1816-1907)",
+          "score": 0.30734588772058485,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q32979368",
+          "label": "Porcius",
+          "description": "Romanum nomen",
+          "score": 0.30028042892615,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q16868188",
+          "label": "Porcius",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.289210419356823,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q109647963",
+          "label": "Porcius 42 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2559695786147407,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q2104389",
+          "label": "Porcius Vetustinus",
+          "description": "governor of Mauretania Caesariensis",
+          "score": 0.2559267979264259,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109647964",
+          "label": "Porcius 41 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24983040451100377,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q2626808",
+          "label": "Marcus Porcius Latro",
+          "description": "teacher of Ovid",
+          "score": 0.2364019305408001,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q114342190",
+          "label": "Porcius 12 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23313725425889997,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q114342189",
+          "label": "Porcius 13 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23181694357684166,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q114342187",
+          "label": "Porcius 15 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23031139954021482,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109522083",
+          "label": "Porcius 17 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22593524142196683,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q114342188",
+          "label": "Porcius 16 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22224689557245283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q114342186",
+          "label": "Porcius 14 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22110677569201498,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q11215238",
+          "label": "Porcius Laeca",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.21268424421548843,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Pisonis",
+      "lemma": "Piso",
+      "ner_label": "PERSON",
+      "start": 35,
+      "end": 42,
+      "qid": "Q103050986",
+      "same_as": [
+        "Piso, Epigrammaticus",
+        "Piso Epigrammaticus"
+      ],
+      "wikidata_label": "Piso",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "epigrammaticus Graecus",
+      "score": 0.45150214135646816,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q103050986",
+      "candidates": [
+        {
+          "qid": "Q103050986",
+          "label": "Piso",
+          "description": "epigrammaticus Graecus",
+          "score": 0.45150214135646816,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q311807",
+          "label": "Lucius Calpurnius Piso Frugi",
+          "description": "3rd century Roman imperial usurper",
+          "score": 0.33488548785448075,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q17193",
+          "label": "Philippine peso",
+          "description": "official currency of the Philippines",
+          "score": 0.31006863161921505,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q244696",
+            "http://www.wikidata.org/entity/Q8142"
+          ]
+        },
+        {
+          "qid": "Q4046999",
+          "label": "Pison",
+          "description": "genus of insects",
+          "score": 0.30499761005242665,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q23865935",
+          "label": "Piso",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.303427384297053,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q89979140",
+          "label": "Piso",
+          "description": "nomen gentilicium",
+          "score": 0.2993778387705485,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q103817344",
+          "label": "Pisolithus tinctorius",
+          "description": "species of fungi in the genus Pisolithus",
+          "score": 0.2806727389494578,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q135334",
+          "label": "Pisonia",
+          "description": "genus of plants",
+          "score": 0.2764803795516491,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1268528",
+          "label": "Coniuratio Pisonis",
+          "description": "Roman conspiracy against Emperor Nero (AD 65)",
+          "score": 0.2728366103172303,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q930164",
+            "http://www.wikidata.org/entity/Q81672"
+          ]
+        },
+        {
+          "qid": "Q235598",
+          "label": "Piso",
+          "description": "Romanum cognomen",
+          "score": 0.26408938616514205,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q1780",
+          "label": "Bratislavia",
+          "description": "urbs Slovaciae",
+          "score": 0.24641569116214912,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6784672",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q1385325",
+          "label": "Gulielmus Piso",
+          "description": "medicus",
+          "score": 0.2359219305962324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1484997",
+          "label": "11240 Piso",
+          "description": "asteroides",
+          "score": 0.23133066937327385,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q1315936",
+          "label": "Pisolithus arhizus",
+          "description": "species of fungus",
+          "score": 0.22652857480049132,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q27222542",
+          "label": "Pisonis and Heliotrope Cover",
+          "description": "",
+          "score": 0.21664057359099387,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4421"
+          ]
+        },
+        {
+          "qid": "Q1965169",
+          "label": "Itaballia pandosia",
+          "description": "species of insect",
+          "score": 0.21572445937991142,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15238862",
+          "label": "Pisonia aculeata",
+          "description": "species of plant",
+          "score": 0.19290816861650217,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3725162",
+          "label": "Pisonia umbellifera",
+          "description": "species of plant",
+          "score": 0.18019335682575519,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ueraniolo",
+      "lemma": "Ueraniolus",
+      "ner_label": "PERSON",
+      "start": 75,
+      "end": 84,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Fabullo",
+      "lemma": "Fabullus",
+      "ner_label": "PERSON",
+      "start": 89,
+      "end": 96,
+      "qid": "Q1395422",
+      "same_as": [
+        "Amulius",
+        "Fabullus",
+        "Fabullus",
+        "Fabulus",
+        "Fabullus",
+        "Famulo",
+        "Famulus"
+      ],
+      "wikidata_label": "Famulus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman painter under Nero",
+      "score": 0.5457973656058311,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1395422",
+      "candidates": [
+        {
+          "qid": "Q1395422",
+          "label": "Famulus",
+          "description": "Roman painter under Nero",
+          "score": 0.5457973656058311,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109040629",
+          "label": "Fabullus 2 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.29327516479819427,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q109040617",
+          "label": "Fabullus 4 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.28168517871230253,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q116812827",
+          "label": "Fabullus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2776919595751108,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812828",
+          "label": "Fabullus 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26543607486813675,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Priapus",
+      "lemma": "Priapus",
+      "ner_label": "PERSON",
+      "start": 115,
+      "end": 122,
+      "qid": "Q206878",
+      "same_as": [
+        "Priapus",
+        "Priap",
+        "Mutinus Mutunus"
+      ],
+      "wikidata_label": "Priapus",
+      "wikidata_type": [
+        "Q22988604",
+        "Q1470705"
+      ],
+      "description": "deus religionis Graecae antiquae",
+      "score": 0.5393943828344345,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q206878",
+      "candidates": [
+        {
+          "qid": "Q206878",
+          "label": "Priapus",
+          "description": "deus religionis Graecae antiquae",
+          "score": 0.5393943828344345,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604",
+            "http://www.wikidata.org/entity/Q1470705"
+          ]
+        },
+        {
+          "qid": "Q127431070",
+          "label": "Priapus",
+          "description": "The mint at the ancient site of Priapus in Mysia",
+          "score": 0.35712080995241796,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q464780"
+          ]
+        },
+        {
+          "qid": "Q125824193",
+          "label": "Priapus",
+          "description": "statue in Centrale Montemartini, Rome, Italy",
+          "score": 0.33223835925261175,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q179700"
+          ]
+        },
+        {
+          "qid": "Q106398256",
+          "label": "Priapus",
+          "description": "genus of cnidarians",
+          "score": 0.31811051070690155,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q7242519",
+          "label": "Priapus",
+          "description": "Marvel Comics character",
+          "score": 0.28747838288545613,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1114461"
+          ]
+        },
+        {
+          "qid": "Q106989807",
+          "label": "Priapus polypus",
+          "description": "Art der Gattung Priapus",
+          "score": 0.28329920782284307,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q106989809",
+          "label": "Priapus senilis",
+          "description": "Art der Gattung Priapus",
+          "score": 0.2775343896313147,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q106989801",
+          "label": "Priapus equinus",
+          "description": "Art der Gattung Priapus",
+          "score": 0.27113048149780794,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q106989798",
+          "label": "Priapus albus",
+          "description": "Art der Gattung Priapus",
+          "score": 0.2675253200531006,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q106989805",
+          "label": "Priapus judaicus",
+          "description": "Art der Gattung Priapus",
+          "score": 0.26326377482517904,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q20552008",
+          "label": "Priapus siligineus",
+          "description": "",
+          "score": 0.21231034516990188,
+          "instance_of": []
+        }
+      ]
+    }
+  ]
+}

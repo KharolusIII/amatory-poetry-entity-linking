@@ -1,0 +1,281 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_098.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Uicti",
+      "lemma": "Uictus",
+      "ner_label": "PERSON",
+      "start": 44,
+      "end": 49,
+      "qid": "Q130394794",
+      "same_as": [],
+      "wikidata_label": "Victus Capital",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Company Partner",
+      "score": 0.407034195959568,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q130394794",
+      "candidates": [
+        {
+          "qid": "Q130394794",
+          "label": "Victus Capital",
+          "description": "Company Partner",
+          "score": 0.407034195959568,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q540695",
+          "label": "Albert Sánchez Piñol",
+          "description": "Spanish anthropologist and novelist",
+          "score": 0.3729209473729133,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q108432738",
+          "label": "Victus",
+          "description": "article published in Word Ways magazine",
+          "score": 0.30513990620772047,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30070590"
+          ]
+        },
+        {
+          "qid": "Q26254005",
+          "label": "Victus",
+          "description": "",
+          "score": 0.3026394754648209,
+          "instance_of": []
+        },
+        {
+          "qid": "Q736427",
+          "label": "Victus",
+          "description": "food that is eaten routinely, and considered a dominant portion of a standard diet",
+          "score": 0.29452982842922215,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q19861951"
+          ]
+        },
+        {
+          "qid": "Q11954704",
+          "label": "Victus",
+          "description": "historical novel by the Catalan anthropologist Albert Sánchez Piñol",
+          "score": 0.2846562281250954,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q125610973",
+          "label": "VICTUS. Awards",
+          "description": "",
+          "score": 0.23830066621303558,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q220505"
+          ]
+        },
+        {
+          "qid": "Q122592624",
+          "label": "Victus Nox",
+          "description": "American technology demonstration satellite",
+          "score": 0.20793667659163476,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q95945728"
+          ]
+        },
+        {
+          "qid": "Q61969998",
+          "label": "Victus Versus Conventional",
+          "description": "clinical trial",
+          "score": 0.18338433653116226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30612"
+          ]
+        },
+        {
+          "qid": "Q132496518",
+          "label": "Q132496518",
+          "description": "2012 hardcover edition (es)",
+          "score": 0.12351676747202874,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Uicti",
+      "lemma": "uicti",
+      "ner_label": "PERSON",
+      "start": 209,
+      "end": 214,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q1851760",
+          "label": "victima",
+          "description": "person who suffers as a result of a crime or other event",
+          "score": 0.30059292197227483,
+          "instance_of": []
+        },
+        {
+          "qid": "Q151",
+          "label": "Victionarium",
+          "description": "cooperandi opus, liberum dictionarium, quod omnibus verbis ex omnibus linguis efficitur",
+          "score": 0.28080785844255896,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q122759350",
+            "http://www.wikidata.org/entity/Q15633582",
+            "http://www.wikidata.org/entity/Q14827288"
+          ]
+        },
+        {
+          "qid": "Q373752",
+          "label": "victimizatio",
+          "description": "process of being victimised or becoming a victim",
+          "score": 0.24830387208391635,
+          "instance_of": []
+        },
+        {
+          "qid": "Q5883980",
+          "label": "Holocaust victim",
+          "description": "person killed by Axis powers in a systematic campaign to exterminate European Jews",
+          "score": 0.22957310472633324,
+          "instance_of": []
+        },
+        {
+          "qid": "Q2026714",
+          "label": "victim of the Nazi regime",
+          "description": "person that suffered physically or mentally from German national socialism during Third Reich",
+          "score": 0.2284630259871483,
+          "instance_of": []
+        },
+        {
+          "qid": "Q30427338",
+          "label": "Victionarium:Nomina linguarum",
+          "description": "wiktionary page listing all supported languages, automatically generated",
+          "score": 0.21993850285516067,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q35243371",
+            "http://www.wikidata.org/entity/Q14204246"
+          ]
+        },
+        {
+          "qid": "Q14615815",
+          "label": "Victionarium:Lingua Francogallica",
+          "description": "wiktionary (non-lemma) page about French language (overview and language-specific recommendations)",
+          "score": 0.208914808693685,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4663903"
+          ]
+        },
+        {
+          "qid": "Q9095226",
+          "label": "victims of the Spanish Civil War",
+          "description": "Répression pendant la guerre d'Espagne",
+          "score": 0.18697351229990403,
+          "instance_of": []
+        },
+        {
+          "qid": "Q3393799",
+          "label": "victims of the Spanish Civil War in Navarre",
+          "description": "",
+          "score": 0.1852017585621324,
+          "instance_of": []
+        },
+        {
+          "qid": "Q207469",
+          "label": "mobbing",
+          "description": "bullying of an individual by a group of coworkers",
+          "score": 0.18490523388752572,
+          "instance_of": []
+        },
+        {
+          "qid": "Q98539351",
+          "label": "Victims",
+          "description": "vocal track by Culture Club; 1983 studio recording",
+          "score": 0.18408453315496445,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q30453429",
+          "label": "Victionarium:Dictiones in Project Gutenberg per frequentiam",
+          "description": "Wikimedia project page",
+          "score": 0.1562837615609169,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14204246"
+          ]
+        },
+        {
+          "qid": "Q73822303",
+          "label": "Victim of Love",
+          "description": "vocal track by Eagles; 1976 studio recording",
+          "score": 0.14820554209382908,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q15726229",
+          "label": "Victionarium:Nuntii technici",
+          "description": "spatium Vicimediae",
+          "score": 0.14573272405862808,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14204246",
+            "http://www.wikidata.org/entity/Q298971"
+          ]
+        },
+        {
+          "qid": "Q30461118",
+          "label": "Victionarium:Petitiones recitationum",
+          "description": "Wikimedia project page",
+          "score": 0.14265746586024763,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14204246"
+          ]
+        },
+        {
+          "qid": "Q4375196",
+          "label": "Victionarium:Ius auctorum",
+          "description": "Wikimedia project's policy on copyrights",
+          "score": 0.13158794976770877,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14204246",
+            "http://www.wikidata.org/entity/Q4656150"
+          ]
+        },
+        {
+          "qid": "Q4011242",
+          "label": "Victims of Circumstance",
+          "description": "1984 album by Barclay James Harvest",
+          "score": 0.1219967058194535,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
+          ]
+        },
+        {
+          "qid": "Q1558898",
+          "label": "Victimae paschali laudes",
+          "description": "liturgical sequence for Easter Sunday",
+          "score": 0.11981550362603419,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105543609"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_074.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gellius",
+      "lemma": "Gellius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 7,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q294800",
+          "label": "Aulus Gellius",
+          "description": "2nd century Roman author and grammarian",
+          "score": 0.3523567479848862,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q92987735",
+          "label": "Gellius",
+          "description": "praenomen masculinum",
+          "score": 0.3204681724309921,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q41153778",
+          "label": "Gellius",
+          "description": "genus of sponges",
+          "score": 0.30615233778953554,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q61480358",
+          "label": "Gellius",
+          "description": "subgenus of sponges",
+          "score": 0.3003506392240525,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q488449",
+          "label": "Gellius Egnatius",
+          "description": "Samnite leader of the Varriani (died 295 BC)",
+          "score": 0.29700778813465784,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q674741",
+          "label": "Gnaeus Gellius",
+          "description": "2nd century BC Roman historian",
+          "score": 0.2959252732992172,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q32979209",
+          "label": "Gellius",
+          "description": "Romanum nomen",
+          "score": 0.2929998944203059,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q259083",
+          "label": "Gellius Maximus",
+          "description": "Roman usurper of the imperial throne (died 219)",
+          "score": 0.28346200449900194,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106981931",
+          "label": "Gellius toxius",
+          "description": "species of sponges",
+          "score": 0.26340095400810243,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q108275749",
+          "label": "Gellius 10 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25191677420428304,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109146375",
+          "label": "Gellius (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25191640029350915,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108275750",
+          "label": "Gellius 9 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24078191171089808,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116767024",
+          "label": "Gellius Flieringa",
+          "description": "Dutch management consultant",
+          "score": 0.22428420037031171,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q113379034",
+          "label": "Q113379034",
+          "description": "nomen gentilicium",
+          "score": 0.11369696880380312,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Harpocratem",
+      "lemma": "Harpocrates",
+      "ner_label": "PERSON",
+      "start": 155,
+      "end": 166,
+      "qid": "Q787492",
+      "same_as": [
+        "Harpocrates",
+        "Harpocrate",
+        "Hor pa khred"
+      ],
+      "wikidata_label": "Harpocrates",
+      "wikidata_type": [
+        "Q22989102",
+        "Q146083"
+      ],
+      "description": "God-child in Egyptian mythology",
+      "score": 0.5047145835558574,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q787492",
+      "candidates": [
+        {
+          "qid": "Q787492",
+          "label": "Harpocrates",
+          "description": "God-child in Egyptian mythology",
+          "score": 0.5047145835558574,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q146083"
+          ]
+        },
+        {
+          "qid": "Q64570766",
+          "label": "Harpocrates",
+          "description": "drawing in the National Gallery of Art (NGA 53110)",
+          "score": 0.3214533778528373,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q93184"
+          ]
+        },
+        {
+          "qid": "Q74038703",
+          "label": "Harpocrates",
+          "description": "print in the National Gallery of Art (NGA 61237)",
+          "score": 0.3151593464116255,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11060274"
+          ]
+        },
+        {
+          "qid": "Q116444710",
+          "label": "Harpocrates",
+          "description": "amulet, child deity at the Metropolitan Museum of Art (MET, 08.202.40d)",
+          "score": 0.30659121423959734,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q131557"
+          ]
+        },
+        {
+          "qid": "Q116429378",
+          "label": "Harpocrates",
+          "description": "amulet, child deity at the Metropolitan Museum of Art (MET, 08.202.40a)",
+          "score": 0.3056276574730873,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q131557"
+          ]
+        },
+        {
+          "qid": "Q26720973",
+          "label": "Harpocrates Ra 40",
+          "description": "sculpture stored in the musée Saint-Raymond of Toulouse",
+          "score": 0.2791957160546666,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q860861",
+            "http://www.wikidata.org/entity/Q220659"
+          ]
+        },
+        {
+          "qid": "Q117395186",
+          "label": "Harpocrates statuette",
+          "description": "bronze figurine of the Egyptian Late Period, 722–332 BCE, in the collection of Museo Egizio, Turin, Italy (Cat.409)",
+          "score": 0.2781288380424181,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10855061",
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q63439462",
+          "label": "Harpocrates-MAHG A 2004-56",
+          "description": "statuette of Harpocrates",
+          "score": 0.22290614273499798,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1066288",
+            "http://www.wikidata.org/entity/Q220659"
+          ]
+        },
+        {
+          "qid": "Q63438503",
+          "label": "Harpocrates-MAHG A 1998-318dt",
+          "description": "statuette of Harpocrates",
+          "score": 0.21302684143185618,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1066288",
+            "http://www.wikidata.org/entity/Q220659"
+          ]
+        },
+        {
+          "qid": "Q84122",
+          "label": "Horus",
+          "description": "Egyptian sky deity",
+          "score": 0.20444567494094373,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41863069"
+          ]
+        }
+      ]
+    }
+  ]
+}

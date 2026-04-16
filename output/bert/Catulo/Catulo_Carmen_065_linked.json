@@ -1,0 +1,556 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_065.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Ortale",
+      "lemma": "Ortale",
+      "ner_label": "PERSON",
+      "start": 55,
+      "end": 61,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q18485715",
+          "label": "Ortale",
+          "description": "settlement in Badia Tedalda, Italy",
+          "score": 0.3421038592855135,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q579925",
+          "label": "Ortale",
+          "description": "commune in Haute-Corse, France",
+          "score": 0.32030619035164515,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1270466",
+          "label": "Ortalis motmot",
+          "description": "species of bird",
+          "score": 0.23973634898662566,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q37046758",
+          "label": "Q37046758",
+          "description": "nomen gentilicium",
+          "score": 0.1385335738460223,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Lethaeo",
+      "lemma": "lethaeus",
+      "ner_label": "PERSON",
+      "start": 178,
+      "end": 185,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q3271990",
+          "label": "Lethaeus",
+          "description": "ancient watercourse in Crete, Greece",
+          "score": 0.39010532895723976,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q355304"
+          ]
+        },
+        {
+          "qid": "Q50696274",
+          "label": "Lethaeus",
+          "description": "genus of insects",
+          "score": 0.3316704988479614,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q126454816",
+          "label": "Lethaeus",
+          "description": "music by Silentroom",
+          "score": 0.3249434113502503,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105543609"
+          ]
+        },
+        {
+          "qid": "Q136447885",
+          "label": "Lethaeus",
+          "description": "ancient river of Caria, the modern Gümüs Çayi",
+          "score": 0.30976335555315015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q355304"
+          ]
+        },
+        {
+          "qid": "Q118736648",
+          "label": "Lethaeus hortensis",
+          "description": "species of insect",
+          "score": 0.26732670171902734,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q118736656",
+          "label": "Lethaeus pelamys",
+          "description": "species of insect",
+          "score": 0.26336408704519276,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50723662",
+          "label": "Lethaeus lethierryi",
+          "description": "species of insect",
+          "score": 0.2550136932068401,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q118736647",
+          "label": "Lethaeus gigas",
+          "description": "species of insect",
+          "score": 0.24123243364420804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q118736664",
+          "label": "Lethaeus taprobanes",
+          "description": "species of insect",
+          "score": 0.2361479201250606,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50723645",
+          "label": "Lethaeus cribratissimus",
+          "description": "species of insect",
+          "score": 0.2248286434238957,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Troia",
+      "lemma": "Troia",
+      "ner_label": "LOC",
+      "start": 239,
+      "end": 244,
+      "qid": "Q22647",
+      "same_as": [
+        "Troer",
+        "Ilion",
+        "Ilion",
+        "Hisarlık",
+        "Ilium",
+        "Troia",
+        "Ilios",
+        "City of Troy",
+        "Ilión",
+        "Pérgamo",
+        "Hisarlik",
+        "Hisarlik",
+        "Hissarlik",
+        "Hissarlyk",
+        "Truva",
+        "Ancient Troy",
+        "Teukroi",
+        "Wilusa",
+        "Wilusha",
+        "Wilushiya",
+        "Hissarlık",
+        "site archéologique de Troie",
+        "Hissarlik"
+      ],
+      "wikidata_label": "Ilium",
+      "wikidata_type": [
+        "Q15661340",
+        "Q839954",
+        "Q148837",
+        "Q133442"
+      ],
+      "description": "ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war",
+      "score": 0.5661909885207812,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q22647",
+      "candidates": [
+        {
+          "qid": "Q22647",
+          "label": "Ilium",
+          "description": "ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war",
+          "score": 0.5661909885207812,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15661340",
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q148837",
+            "http://www.wikidata.org/entity/Q133442"
+          ]
+        },
+        {
+          "qid": "Q121887129",
+          "label": "Troia",
+          "description": "city in Egypt on the Nile",
+          "score": 0.3862974039713542,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q30938979",
+          "label": "Troia",
+          "description": "human settlement in the peninsula of Tróia, Portugal",
+          "score": 0.3854728589455287,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3257686"
+          ]
+        },
+        {
+          "qid": "Q37186596",
+          "label": "Troia",
+          "description": "nomen gentilicium",
+          "score": 0.3585513393084208,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q33721935",
+          "label": "Troia",
+          "description": "human settlement in the province of Foggia",
+          "score": 0.34262479792038597,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15303838"
+          ]
+        },
+        {
+          "qid": "Q37497058",
+          "label": "Troiano",
+          "description": "nomen gentilicium",
+          "score": 0.3426039020220439,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q21500597",
+          "label": "Troiani",
+          "description": "nomen gentilicium",
+          "score": 0.33578395644823716,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q12725218",
+          "label": "Troianul",
+          "description": "commune in Teleorman County, Romania",
+          "score": 0.3041631926328708,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q659103"
+          ]
+        },
+        {
+          "qid": "Q44569507",
+          "label": "Troia",
+          "description": "board game",
+          "score": 0.30193900987505917,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q131436"
+          ]
+        },
+        {
+          "qid": "Q3713898",
+          "label": "Donna Troy",
+          "description": "DC Comics superheroine",
+          "score": 0.271927062869072,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15773317",
+            "http://www.wikidata.org/entity/Q15711870",
+            "http://www.wikidata.org/entity/Q2805205",
+            "http://www.wikidata.org/entity/Q1114461"
+          ]
+        },
+        {
+          "qid": "Q3999610",
+          "label": "Troia",
+          "description": "1973 debut studio album by Squallor",
+          "score": 0.2691934287548065,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
+          ]
+        },
+        {
+          "qid": "Q4461",
+          "label": "Troian Bellisario",
+          "description": "American actress",
+          "score": 0.22513708397746085,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q51965",
+          "label": "Aecae",
+          "description": "Italiae municipium",
+          "score": 0.1409653502702713,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q2631290",
+          "label": "Troianus Santonensis",
+          "description": "episcopus",
+          "score": 0.08382787601514297,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110846062",
+          "label": "Troiano Troiani",
+          "description": "Italian Argentine sculptor (1885–1963)",
+          "score": 0.056643596291542087,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ereptum",
+      "lemma": "Ereptus",
+      "ner_label": "PERSON",
+      "start": 279,
+      "end": 286,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Daulias",
+      "lemma": "daulias",
+      "ner_label": "PERSON",
+      "start": 485,
+      "end": 492,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Ityli",
+      "lemma": "Itylus",
+      "ner_label": "PERSON",
+      "start": 514,
+      "end": 519,
+      "qid": "Q1675357",
+      "same_as": [],
+      "wikidata_label": "Itylus",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "son of Zethos in Greek mythology",
+      "score": 0.5430186132589977,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1675357",
+      "candidates": [
+        {
+          "qid": "Q1675357",
+          "label": "Itylus",
+          "description": "son of Zethos in Greek mythology",
+          "score": 0.5430186132589977,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q17378209",
+          "label": "Itylus",
+          "description": "genus of leaf beetles",
+          "score": 0.3330717384815216,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2122132",
+          "label": "Itylus bicolor",
+          "description": "species of insect",
+          "score": 0.27291194587945944,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2295794",
+          "label": "Itylus testaceus",
+          "description": "species of insect",
+          "score": 0.26403251195495775,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q42191640",
+          "label": "Itylus",
+          "description": "",
+          "score": 0.2628183878958225,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17537576"
+          ]
+        },
+        {
+          "qid": "Q3391644",
+          "label": "Itylus biru",
+          "description": "species of insect",
+          "score": 0.2616661283899756,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2670273",
+          "label": "Itylus terminata",
+          "description": "species of insect",
+          "score": 0.245993905311281,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46571533",
+          "label": "Itylus mohamedsaidi",
+          "description": "species of beetle",
+          "score": 0.22533782210946085,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ortale",
+      "lemma": "Ortale",
+      "ner_label": "PERSON",
+      "start": 554,
+      "end": 560,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q18485715",
+          "label": "Ortale",
+          "description": "settlement in Badia Tedalda, Italy",
+          "score": 0.3799866686264674,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q579925",
+          "label": "Ortale",
+          "description": "commune in Haute-Corse, France",
+          "score": 0.35201498369375867,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1270466",
+          "label": "Ortalis motmot",
+          "description": "species of bird",
+          "score": 0.28314200103282927,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q37046758",
+          "label": "Q37046758",
+          "description": "nomen gentilicium",
+          "score": 0.16880395884315175,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Battiadae",
+      "lemma": "Battiades",
+      "ner_label": "PERSON",
+      "start": 595,
+      "end": 604,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q731607",
+          "label": "Battiadae",
+          "description": "dynasty of ancient rulers of Cyrene",
+          "score": 0.3460054978728294,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q164950"
+          ]
+        },
+        {
+          "qid": "Q192417",
+          "label": "Callimachus",
+          "description": "3rd-century BC Greek poet, scholar and librarian",
+          "score": 0.2783456628024578,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_100.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Caelius Aufilenum",
+      "lemma": "Caelius Aufilenus",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 17,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Quintius Aufilenam",
+      "lemma": "Quintius Aufilena",
+      "ner_label": "PERSON",
+      "start": 21,
+      "end": 39,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Ueronensum",
+      "lemma": "ueronensum",
+      "ner_label": "PERSON",
+      "start": 45,
+      "end": 55,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Caeli",
+      "lemma": "Caelius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 5,
+      "qid": "Q100234015",
+      "same_as": [],
+      "wikidata_label": "Caelius Calvinus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "governor of Cappadocia during the reign of Commodus as well as possibly the father of Roman emperor Balbinus",
+      "score": 0.5117030078302259,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q100234015",
+      "candidates": [
+        {
+          "qid": "Q100234015",
+          "label": "Caelius Calvinus",
+          "description": "governor of Cappadocia during the reign of Commodus as well as possibly the father of Roman emperor Balbinus",
+          "score": 0.5117030078302259,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q216104",
+          "label": "Caelius",
+          "description": "one of the seven hills of Rome, Italy",
+          "score": 0.33833047121763227,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q54050"
+          ]
+        },
+        {
+          "qid": "Q32978983",
+          "label": "Caelius",
+          "description": "Romanum nomen",
+          "score": 0.32405288765827817,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q295509",
+          "label": "Laurentius",
+          "description": "archpriest, antipope elected in 498",
+          "score": 0.31190651128689456,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q14946687",
+          "label": "Caelius",
+          "description": "genus of insects",
+          "score": 0.3116047322750092,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1236729",
+          "label": "Ludovicus Caelius Rhodiginus",
+          "description": "15th/16th century Venetian writer and professor in Greek and Latin",
+          "score": 0.30494773904482525,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2514828",
+          "label": "Caelius Aurelianus",
+          "description": "5th-century Greco-Roman physician and writer",
+          "score": 0.30129588243636224,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q21441192",
+          "label": "Caelius",
+          "description": "subgenus of insects",
+          "score": 0.29898373857140537,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q538564",
+          "label": "Coelius Sedulius",
+          "description": "presbyter et poeta",
+          "score": 0.29470431486765547,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q84321651",
+          "label": "Caelius 38 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.29135547935059575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q34485038",
+          "label": "Caelius 35 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2794475844412139,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34621969",
+          "label": "Caelius 39 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2790606087355903,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q34484880",
+          "label": "Caelius 18 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2770624568968108,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q1107869",
+          "label": "Caelius Calcagninus",
+          "description": "Italian humanist",
+          "score": 0.2454909114424999,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q7661708",
+          "label": "Symphosius",
+          "description": "Roman writer and poet",
+          "score": 0.20701507506370542,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Caeli",
+      "lemma": "Caelius",
+      "ner_label": "PERSON",
+      "start": 181,
+      "end": 186,
+      "qid": "Q100234015",
+      "same_as": [],
+      "wikidata_label": "Caelius Calvinus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "governor of Cappadocia during the reign of Commodus as well as possibly the father of Roman emperor Balbinus",
+      "score": 0.4768325337897177,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q100234015",
+      "candidates": [
+        {
+          "qid": "Q100234015",
+          "label": "Caelius Calvinus",
+          "description": "governor of Cappadocia during the reign of Commodus as well as possibly the father of Roman emperor Balbinus",
+          "score": 0.4768325337897177,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q216104",
+          "label": "Caelius",
+          "description": "one of the seven hills of Rome, Italy",
+          "score": 0.3420116153359414,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q54050"
+          ]
+        },
+        {
+          "qid": "Q14946687",
+          "label": "Caelius",
+          "description": "genus of insects",
+          "score": 0.3333920747041702,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q21441192",
+          "label": "Caelius",
+          "description": "subgenus of insects",
+          "score": 0.31805520355701444,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q295509",
+          "label": "Laurentius",
+          "description": "archpriest, antipope elected in 498",
+          "score": 0.31535926530758546,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q32978983",
+          "label": "Caelius",
+          "description": "Romanum nomen",
+          "score": 0.3059508266548316,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q1236729",
+          "label": "Ludovicus Caelius Rhodiginus",
+          "description": "15th/16th century Venetian writer and professor in Greek and Latin",
+          "score": 0.27422126452128087,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q84321651",
+          "label": "Caelius 38 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2740117660074523,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q538564",
+          "label": "Coelius Sedulius",
+          "description": "presbyter et poeta",
+          "score": 0.2674693791071574,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q34621969",
+          "label": "Caelius 39 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2613520076780608,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q34484880",
+          "label": "Caelius 18 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2548169395237258,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34485038",
+          "label": "Caelius 35 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24559695332339315,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q2514828",
+          "label": "Caelius Aurelianus",
+          "description": "5th-century Greco-Roman physician and writer",
+          "score": 0.24558302161368456,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1107869",
+          "label": "Caelius Calcagninus",
+          "description": "Italian humanist",
+          "score": 0.22319483442948412,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q7661708",
+          "label": "Symphosius",
+          "description": "Roman writer and poet",
+          "score": 0.21402277526855468,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

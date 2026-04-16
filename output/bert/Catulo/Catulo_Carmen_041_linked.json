@@ -1,0 +1,58 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_041.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Ameana",
+      "lemma": "Ameana",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 6,
+      "qid": "Q30880180",
+      "same_as": [],
+      "wikidata_label": "Ameana",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "",
+      "score": 0.47259048670530324,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q30880180",
+      "candidates": [
+        {
+          "qid": "Q30880180",
+          "label": "Ameana",
+          "description": "",
+          "score": 0.47259048670530324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Formiani",
+      "lemma": "formianus",
+      "ner_label": "PERSON",
+      "start": 98,
+      "end": 106,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q2689660",
+          "label": "formanilide",
+          "description": "compositum chemicum",
+          "score": 0.3057365923335678,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q113145171"
+          ]
+        }
+      ]
+    }
+  ]
+}

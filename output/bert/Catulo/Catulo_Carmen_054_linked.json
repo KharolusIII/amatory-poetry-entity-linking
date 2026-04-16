@@ -1,0 +1,606 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_054.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Othonis",
+      "lemma": "Otho",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 7,
+      "qid": "Q12901319",
+      "same_as": [
+        "Othon"
+      ],
+      "wikidata_label": "Otho",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "episcopus Carcassonis",
+      "score": 0.5119781494140625,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q12901319",
+      "candidates": [
+        {
+          "qid": "Q12901319",
+          "label": "Otho",
+          "description": "episcopus Carcassonis",
+          "score": 0.5119781494140625,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q120599065",
+          "label": "Otho",
+          "description": "cardinal, -1251",
+          "score": 0.46804722696542744,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q111474475",
+          "label": "Otho",
+          "description": "nomen gentilicium",
+          "score": 0.35639947007099787,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q21296588",
+          "label": "Otho",
+          "description": "praenomen masculinum",
+          "score": 0.35135705471038814,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q41617319",
+          "label": "Otho",
+          "description": "jurist (12th-13th century)",
+          "score": 0.3362500488758087,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q77067",
+          "label": "Otho",
+          "description": "King of Greece (1832-1862)",
+          "score": 0.3245878845453262,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q20552324",
+          "label": "Vita Othonis",
+          "description": "biography by Plutarch",
+          "score": 0.30512234315276143,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q18113657",
+          "label": "Otho",
+          "description": "genus of insects",
+          "score": 0.30181223526597023,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q99160915",
+          "label": "Otho",
+          "description": "Romanum cognomen",
+          "score": 0.3002509415149689,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q5230439",
+          "label": "Othonna",
+          "description": "genus of plants",
+          "score": 0.2884781277179719,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q110768621",
+          "label": "Otho",
+          "description": "eight part of The Twelve Caesars by Suetonius",
+          "score": 0.2749607816338539,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q708482",
+          "label": "Othon Friesz",
+          "description": "French artist (1879-1949)",
+          "score": 0.2720649720806825,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q76325",
+          "label": "Philippus Melanchthon",
+          "description": "theologus, vir doctus, et Martini Lutheri socius",
+          "score": 0.24867580254580457,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1416",
+          "label": "Marcus Salvius Otho",
+          "description": "imperator Romanus",
+          "score": 0.23412058517336848,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1209129",
+          "label": "Diapontia Islands",
+          "description": "Greek island group in Ionian Sea",
+          "score": 0.2176321662465731,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1402592"
+          ]
+        },
+        {
+          "qid": "Q8442",
+          "label": "Otho de Bismarck",
+          "description": "German statesman and Chancellor (1815-1898)",
+          "score": 0.2136041721701622,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Merrill",
+      "lemma": "Merrill",
+      "ner_label": "PERSON",
+      "start": 53,
+      "end": 60,
+      "qid": "Q3448756",
+      "same_as": [
+        "Merrill, ME"
+      ],
+      "wikidata_label": "Merrill",
+      "wikidata_type": [
+        "Q15127012"
+      ],
+      "description": "town in Aroostook County, Maine",
+      "score": 0.41820278267065686,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3448756",
+      "candidates": [
+        {
+          "qid": "Q3448756",
+          "label": "Merrill",
+          "description": "town in Aroostook County, Maine",
+          "score": 0.41820278267065686,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q1816491",
+          "label": "Merrill",
+          "description": "village in Michigan, United States",
+          "score": 0.41481764713923136,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q751708"
+          ]
+        },
+        {
+          "qid": "Q16876847",
+          "label": "Merrill",
+          "description": "nomen gentilicium",
+          "score": 0.40890911618868514,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1569608",
+          "label": "Merrill",
+          "description": "city in and county seat of Lincoln County, Wisconsin, United States",
+          "score": 0.4071630517641703,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15221373",
+            "http://www.wikidata.org/entity/Q62049"
+          ]
+        },
+        {
+          "qid": "Q1928168",
+          "label": "Merrill",
+          "description": "city in Plymouth County, Iowa",
+          "score": 0.39559460381666817,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829"
+          ]
+        },
+        {
+          "qid": "Q2208399",
+          "label": "Merrill",
+          "description": "city in Oregon, USA",
+          "score": 0.39418956885735196,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q63440326"
+          ]
+        },
+        {
+          "qid": "Q55224597",
+          "label": "Merrill",
+          "description": "State suburb in New South Wales, Australia",
+          "score": 0.3885712797443072,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7632426"
+          ]
+        },
+        {
+          "qid": "Q73297886",
+          "label": "M. Eric Gershwin",
+          "description": "researcher",
+          "score": 0.37179944798350334,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q21286851",
+          "label": "Merrill",
+          "description": "unisex given name",
+          "score": 0.36037989854812624,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3409032"
+          ]
+        },
+        {
+          "qid": "Q949166",
+          "label": "(11768) Merrill",
+          "description": "asteroides",
+          "score": 0.3363653641939164,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q334122",
+          "label": "Merrill",
+          "description": "American investing and wealth management division of Bank of America",
+          "score": 0.32623831480741505,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6881511",
+            "http://www.wikidata.org/entity/Q4830453",
+            "http://www.wikidata.org/entity/Q730038"
+          ]
+        },
+        {
+          "qid": "Q28457490",
+          "label": "Merrill Lake",
+          "description": "lake in Cowlitz County, Washington state, United States of America",
+          "score": 0.3019676828593539,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23397"
+          ]
+        },
+        {
+          "qid": "Q1335033",
+          "label": "Merrillia caloxylon",
+          "description": "species of plant",
+          "score": 0.234646089718892,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Libonis",
+      "lemma": "Libo",
+      "ner_label": "PERSON",
+      "start": 135,
+      "end": 142,
+      "qid": "Q97727318",
+      "same_as": [],
+      "wikidata_label": "Libo",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Catholic bishop",
+      "score": 0.5082414969801903,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q97727318",
+      "candidates": [
+        {
+          "qid": "Q97727318",
+          "label": "Libo",
+          "description": "Catholic bishop",
+          "score": 0.5082414969801903,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q45586884",
+          "label": "Wang Zaiqian",
+          "description": "Ming dynasty person CBDB = 205627",
+          "score": 0.4740138751268387,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1825701",
+          "label": "Lincoln Boyhood National Memorial",
+          "description": "United States historic place in Spencer County, Indiana",
+          "score": 0.3233168430129687,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1967454"
+          ]
+        },
+        {
+          "qid": "Q26722340",
+          "label": "Libo",
+          "description": "barangay of the Philippines in the municipality of Enrique Villanueva, Siquijor",
+          "score": 0.32282915661732353,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q61878"
+          ]
+        },
+        {
+          "qid": "Q28946721",
+          "label": "Libo",
+          "description": "Libo barangay in Sibonga, Cebu",
+          "score": 0.32198002959291144,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q61878"
+          ]
+        },
+        {
+          "qid": "Q119238300",
+          "label": "Libo",
+          "description": "barangay of the Philippines in the municipality of Carigara, Leyte",
+          "score": 0.3172762463490168,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q61878"
+          ]
+        },
+        {
+          "qid": "Q29000530",
+          "label": "Libo",
+          "description": "Libo barangay in Tuburan, Cebu",
+          "score": 0.31489842782417937,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q61878"
+          ]
+        },
+        {
+          "qid": "Q6544",
+          "label": "Liburnia",
+          "description": "commune in Gironde, France",
+          "score": 0.3090297398789256,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1010617",
+          "label": "Libochovice",
+          "description": "town in the Czech Republic",
+          "score": 0.3054530719916026,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15978299",
+            "http://www.wikidata.org/entity/Q7841907",
+            "http://www.wikidata.org/entity/Q5153359"
+          ]
+        },
+        {
+          "qid": "Q265409",
+          "label": "Libor",
+          "description": "praenomen masculinum",
+          "score": 0.29983414312203727,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q113491944",
+          "label": "Libo",
+          "description": "historical administrative division of China",
+          "score": 0.28749934434890745,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28739697"
+          ]
+        },
+        {
+          "qid": "Q16853710",
+          "label": "Libo",
+          "description": "Romanum cognomen",
+          "score": 0.283050786703825,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q11755690",
+          "label": "Liborio",
+          "description": "praenomen masculinum",
+          "score": 0.279523569074544,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q2340419",
+          "label": "Libocedrus",
+          "description": "genus of plants",
+          "score": 0.2342451267382678,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4114665",
+          "label": "Libocedrus yateensis",
+          "description": "species of plant",
+          "score": 0.2075300173627006,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4069268",
+          "label": "Libocedrus plumosa",
+          "description": "species of plant",
+          "score": 0.20467350244522095,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q255029",
+          "label": "Libocedrus bidwillii",
+          "description": "species of plant",
+          "score": 0.2017470608982775,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3740633",
+          "label": "Libocedrus chevalieri",
+          "description": "species of plant",
+          "score": 0.19658044597932267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Fuficio",
+      "lemma": "Fuficius",
+      "ner_label": "PERSON",
+      "start": 189,
+      "end": 196,
+      "qid": "Q11923567",
+      "same_as": [
+        "Fango",
+        "Fuficius Fango",
+        "Fuficius Phango",
+        "Phango",
+        "Gayo Fuficio Fangón"
+      ],
+      "wikidata_label": "Gaius Fuficius Fango",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Rome politician",
+      "score": 0.7330066134171053,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11923567",
+      "candidates": [
+        {
+          "qid": "Q11923567",
+          "label": "Gaius Fuficius Fango",
+          "description": "ancient Rome politician",
+          "score": 0.7330066134171053,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11923218",
+          "label": "Fuficius",
+          "description": "ancient Roman architect",
+          "score": 0.5314481303095818,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q32979171",
+          "label": "Fuficius",
+          "description": "Romanum nomen",
+          "score": 0.3232973835865656,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q5507235",
+          "label": "Fuficii",
+          "description": "gens Romana",
+          "score": 0.28101605337858204,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q117600860",
+          "label": "Fuficius 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2626784555467905,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q117600858",
+          "label": "Fuficius 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2626644007715524,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109106459",
+          "label": "Fuficius 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2558992527279199,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q105221582",
+          "label": "Fuficius",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.2521532207727432,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q109106456",
+          "label": "Fuficius 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24823642297118315,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109106448",
+          "label": "Fuficius 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24684679059713494,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    }
+  ]
+}

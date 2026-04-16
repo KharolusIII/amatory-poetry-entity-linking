@@ -1,0 +1,290 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_037.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Celtiberiae",
+      "lemma": "Celtiberia",
+      "ner_label": "LOC",
+      "start": 634,
+      "end": 645,
+      "qid": "Q28662813",
+      "same_as": [
+        "Celtiberia",
+        "Celtiberia",
+        "Lappland des Mittelmeers",
+        "Spanisch Lappland",
+        "Südlappland",
+        "Lapland of the Mediterranean",
+        "South Lapland",
+        "Spanish Lapland",
+        "Laponia del Mediterráneo",
+        "Laponia del Sur",
+        "Laponia española",
+        "Laponie de la Méditerranée",
+        "Laponie du Sud",
+        "Laponie espagnole",
+        "Lapponia del Mediterraneo",
+        "Lapponia meridionale",
+        "Lapponia spagnola"
+      ],
+      "wikidata_label": "Celtiberian Range",
+      "wikidata_type": [
+        "Q618123",
+        "Q82794"
+      ],
+      "description": "geographical region of Spain traversed by the Iberian System with low population density and scarce infrastructure",
+      "score": 0.5300809216499328,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q28662813",
+      "candidates": [
+        {
+          "qid": "Q28662813",
+          "label": "Celtiberian Range",
+          "description": "geographical region of Spain traversed by the Iberian System with low population density and scarce infrastructure",
+          "score": 0.5300809216499328,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q618123",
+            "http://www.wikidata.org/entity/Q82794"
+          ]
+        },
+        {
+          "qid": "Q11913408",
+          "label": "Celtiberia",
+          "description": "in quibus habitabat in Italiam ad conventus Hiberico peninsula participes tribuum celtíberas",
+          "score": 0.37510769019524254,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4835091",
+            "http://www.wikidata.org/entity/Q1620908"
+          ]
+        },
+        {
+          "qid": "Q5011445",
+          "label": "Celtiberi",
+          "description": "ancient Celtic peoples of the Iberian Peninsula",
+          "score": 0.3726628142281583,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4204501"
+          ]
+        },
+        {
+          "qid": "Q116798230",
+          "label": "celtiberian oppidum",
+          "description": "celtiberian city in historical records",
+          "score": 0.351793272067339,
+          "instance_of": []
+        },
+        {
+          "qid": "Q779471",
+          "label": "Celtiberian",
+          "description": "ancient writing system from the Iberian peninsula",
+          "score": 0.3253378297601427,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q29517555",
+            "http://www.wikidata.org/entity/Q4004706",
+            "http://www.wikidata.org/entity/Q3781304",
+            "http://www.wikidata.org/entity/Q8192"
+          ]
+        },
+        {
+          "qid": "Q37012",
+          "label": "Celtiberian",
+          "description": "language",
+          "score": 0.32453418629510056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q436240",
+            "http://www.wikidata.org/entity/Q45762"
+          ]
+        },
+        {
+          "qid": "Q60717989",
+          "label": "celtiberian art",
+          "description": "",
+          "score": 0.29927835732698443,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1792644"
+          ]
+        },
+        {
+          "qid": "Q5794485",
+          "label": "Celtiberian culture",
+          "description": "",
+          "score": 0.2916053882241249,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q465299"
+          ]
+        },
+        {
+          "qid": "Q2446231",
+          "label": "Bella celtiberica",
+          "description": "second century BCE insurections against Roman rule by Iberian Celts",
+          "score": 0.28346726695696517,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104212151"
+          ]
+        },
+        {
+          "qid": "Q2880833",
+          "label": "Celtiberian necropolis of Navafría",
+          "description": "archäologische Stätte in Spanien",
+          "score": 0.2794183208743731,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q125856613"
+          ]
+        },
+        {
+          "qid": "Q6355705",
+          "label": "Celtiberian necropolises",
+          "description": "Wikimedia list article",
+          "score": 0.2539829667976924,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13406463"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Egnati",
+      "lemma": "Egnatius",
+      "ner_label": "PERSON",
+      "start": 652,
+      "end": 658,
+      "qid": "Q987887",
+      "same_as": [],
+      "wikidata_label": "Egnatius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Roman poet",
+      "score": 0.5109712481498718,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q987887",
+      "candidates": [
+        {
+          "qid": "Q987887",
+          "label": "Egnatius",
+          "description": "ancient Roman poet",
+          "score": 0.5109712481498718,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11918149",
+          "label": "Egnatius",
+          "description": "militaire romain",
+          "score": 0.5043248280882835,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1223531",
+          "label": "Egnatius Lucillus",
+          "description": "Roman senator and consul (died 268)",
+          "score": 0.4864651663780213,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q84702867",
+          "label": "Egnatius Verecundus",
+          "description": "prefect of Cavalry Regiment Augusta",
+          "score": 0.42481602289610443,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q651728",
+          "label": "Egnatius Victor Marinianus",
+          "description": "3rd century Roman military officer and senator",
+          "score": 0.4215722113321809,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q14627073",
+          "label": "Egnatius",
+          "description": "genus of insects",
+          "score": 0.3172646760940552,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q58178312",
+          "label": "Egnatius",
+          "description": "praenomen masculinum",
+          "score": 0.30412950962781904,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q32979099",
+          "label": "Egnatius",
+          "description": "Romanum nomen",
+          "score": 0.2728561895589034,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q108275824",
+          "label": "Egnatius 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2185581423196138,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q1216340",
+          "label": "Egnatius Dexter Maximus",
+          "description": "politician",
+          "score": 0.21848315380273325,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q108275807",
+          "label": "Egnatius 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21504290623992095,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q639822",
+          "label": "Egnatius Lucilianus",
+          "description": "Roman governor of Britain",
+          "score": 0.21394810088806676,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q108387520",
+          "label": "Egnatius 35 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21101831854808897,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34620445",
+          "label": "Egnatius 19 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.19424375654686063,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    }
+  ]
+}

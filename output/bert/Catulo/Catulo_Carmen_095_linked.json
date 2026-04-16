@@ -1,0 +1,588 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_095.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Zmyrna",
+      "lemma": "Zmyrna",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 6,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q3575662",
+          "label": "Zmyrna",
+          "description": "opera di Elvio Cinna",
+          "score": 0.32974228560924534,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q137787047",
+          "label": "Zmyrna",
+          "description": "amazon, founder of the ancient city of Smyrna",
+          "score": 0.3155062466859817,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q134154"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cinnae",
+      "lemma": "Cinna",
+      "ner_label": "PERSON",
+      "start": 11,
+      "end": 17,
+      "qid": "Q124547216",
+      "same_as": [
+        "brittxny",
+        "Cinnabrit",
+        "Sinna",
+        "SinnaMC"
+      ],
+      "wikidata_label": "Cinna",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Twitch streamer",
+      "score": 0.5091767229139805,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q124547216",
+      "candidates": [
+        {
+          "qid": "Q124547216",
+          "label": "Cinna",
+          "description": "Twitch streamer",
+          "score": 0.5091767229139805,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11913876",
+          "label": "Cinna",
+          "description": "late Roman Republican jurist and disciple of Servius Sulpicius",
+          "score": 0.5058969043195247,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q28165",
+          "label": "Cinnamum",
+          "description": "spice obtained from the inner bark of several tree species from the genus Cinnamomum",
+          "score": 0.36727609726098864,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q95997873",
+            "http://www.wikidata.org/entity/Q25403900",
+            "http://www.wikidata.org/entity/Q735160"
+          ]
+        },
+        {
+          "qid": "Q2115594",
+          "label": "Cinna",
+          "description": "genus of woodreed grasses",
+          "score": 0.33384442925453184,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2972822",
+          "label": "Cinna",
+          "description": "tragedy by Pierre Corneille written for the Théâtre du Marais in 1639",
+          "score": 0.33026364992062246,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q97739293",
+          "label": "Cinna",
+          "description": "Romanum cognomen",
+          "score": 0.304538157582283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q27282",
+          "label": "Cinnamomum",
+          "description": "genus of plants",
+          "score": 0.2977539703249931,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q56244994",
+          "label": "Cinna",
+          "description": "opera by Bonifacio Asioli",
+          "score": 0.27615993022918706,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q58483083"
+          ]
+        },
+        {
+          "qid": "Q370239",
+          "label": "Cinnamomum verum",
+          "description": "species of flowering plant",
+          "score": 0.2723078265786171,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q28917",
+          "label": "styrene",
+          "description": "compositum chemicum",
+          "score": 0.25913060253858566,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q113145171"
+          ]
+        },
+        {
+          "qid": "Q21156956",
+          "label": "Cinnamomum aromaticum",
+          "description": "species of plant",
+          "score": 0.2513477325168523,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q204148",
+          "label": "Cinnamomum cassia",
+          "description": "species of plant",
+          "score": 0.24168765246868132,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q158722",
+          "label": "Cinnamomum camphora",
+          "description": "species",
+          "score": 0.22518324702978132,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13127112",
+          "label": "Cinnamon Press",
+          "description": "UK publisher",
+          "score": 0.2205110365152359,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Satrachi",
+      "lemma": "Satrachus",
+      "ner_label": "PERSON",
+      "start": 145,
+      "end": 153,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Zmyrnam",
+      "lemma": "Smyrna",
+      "ner_label": "LOC",
+      "start": 181,
+      "end": 188,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q1379299",
+          "label": "Smyrna",
+          "description": "ancient Greek city, located in present day İzmir, Turkey",
+          "score": 0.3424401752154032,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q148837",
+            "http://www.wikidata.org/entity/Q133442"
+          ]
+        },
+        {
+          "qid": "Q771366",
+          "label": "Myrrha",
+          "description": "daughter of Cinyras in Greek mythology",
+          "score": 0.3269563592473666,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q996433",
+          "label": "Smyrna",
+          "description": "town in Rutherford County, Tennessee, United States",
+          "score": 0.3139675336579482,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q7546719",
+          "label": "Smyrna",
+          "description": "town in Chenango County, New York, US",
+          "score": 0.31285716618100806,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q106071004",
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q35997",
+          "label": "Smyrna",
+          "description": "city in İzmir Province, Turkey",
+          "score": 0.308300475726525,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2716259",
+            "http://www.wikidata.org/entity/Q2264924"
+          ]
+        },
+        {
+          "qid": "Q137787047",
+          "label": "Zmyrna",
+          "description": "amazon, founder of the ancient city of Smyrna",
+          "score": 0.29315337991485224,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q134154"
+          ]
+        },
+        {
+          "qid": "Q6130518",
+          "label": "Smyrna",
+          "description": "genus of insects",
+          "score": 0.28864528506994247,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q755736",
+          "label": "Smyrna",
+          "description": "town in Delaware, United States",
+          "score": 0.28844813207785286,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q958676",
+          "label": "Smyrna",
+          "description": "city in Cobb County, Georgia, United States",
+          "score": 0.2682956765095393,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q76514543",
+            "http://www.wikidata.org/entity/Q1093829"
+          ]
+        },
+        {
+          "qid": "Q3449430",
+          "label": "Smyrna",
+          "description": "human settlement in Aroostook County, Maine, United States of America",
+          "score": 0.2423053594926993,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q344490",
+          "label": "Smyrna (provincia)",
+          "description": "province in west Turkey",
+          "score": 0.2269366496304671,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q48336"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Uolusi",
+      "lemma": "Uolusius",
+      "ner_label": "PERSON",
+      "start": 223,
+      "end": 229,
+      "qid": "Q23857947",
+      "same_as": [],
+      "wikidata_label": "Volusius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Roman annalist, mentioned in Catullus",
+      "score": 0.5113043303291004,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q23857947",
+      "candidates": [
+        {
+          "qid": "Q23857947",
+          "label": "Volusius",
+          "description": "ancient Roman annalist, mentioned in Catullus",
+          "score": 0.5113043303291004,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q4016367",
+          "label": "Volusius Venustus",
+          "description": "4th century Roman aristocrat",
+          "score": 0.45447597569227216,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q4016366",
+          "label": "Volusius Proculus",
+          "description": "assassin of empress Agrippina",
+          "score": 0.37186069423705337,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q93493263",
+          "label": "Volusius",
+          "description": "Romanum nomen",
+          "score": 0.2771612713734309,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q51989529",
+          "label": "Volusius",
+          "description": "family name",
+          "score": 0.2714346647262573,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q4016364",
+          "label": "Volusius Saturninus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.21741487615638308,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        },
+        {
+          "qid": "Q2532955",
+          "label": "Volusius",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.21250967085361483,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q110230622",
+          "label": "Volusius 9 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20446786804526457,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q130221872",
+          "label": "Volusius 19 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2027355162941274,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q130221869",
+          "label": "Volusius 21 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1984884730123338,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q130221868",
+          "label": "Volusius 22 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.19783400060165496,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q130092774",
+          "label": "Volusius 12 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.19657047228444188,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q130092754",
+          "label": "Volusius 14 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1949127464138326,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q130092734",
+          "label": "Volusius 17 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.19153732718456357,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Antimacho",
+      "lemma": "Antimachus",
+      "ner_label": "PERSON",
+      "start": 373,
+      "end": 382,
+      "qid": "Q4067022",
+      "same_as": [],
+      "wikidata_label": "Antimachus",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "Greek mythical character, Greek warrior who sat in the Wooden Horse",
+      "score": 0.571473994354407,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4067022",
+      "candidates": [
+        {
+          "qid": "Q4067022",
+          "label": "Antimachus",
+          "description": "Greek mythical character, Greek warrior who sat in the Wooden Horse",
+          "score": 0.571473994354407,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q21548750",
+          "label": "Antimachus",
+          "description": "mythical centaur",
+          "score": 0.559018275141716,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604",
+            "http://www.wikidata.org/entity/Q83203"
+          ]
+        },
+        {
+          "qid": "Q21548747",
+          "label": "Antimachus",
+          "description": "son of Aegyptus in Greek mythology",
+          "score": 0.557223458091418,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q23640758",
+          "label": "Antimachus",
+          "description": "ancient Greek sculptor",
+          "score": 0.5538821533322335,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q21548753",
+          "label": "Antimachus",
+          "description": "son of Heracles in Greek myth",
+          "score": 0.5424496094385783,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q122827552",
+          "label": "Antimachus",
+          "description": "mythological Greek character, advisor to Priam",
+          "score": 0.5329132601618767,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q17516371",
+          "label": "Antimachus",
+          "description": "Greek mythical character, son of Thrasyanor",
+          "score": 0.518540871143341,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q2721173",
+          "label": "Antimachus",
+          "description": "set of Greek mythological characters",
+          "score": 0.3401167884469032,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26214208"
+          ]
+        },
+        {
+          "qid": "Q577769",
+          "label": "Antimachus Colophonius",
+          "description": "ancient Greek poet and grammarian",
+          "score": 0.33591378748416895,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q577733",
+          "label": "Antimachus",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.32885547399520876,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        },
+        {
+          "qid": "Q60435318",
+          "label": "Antimachus",
+          "description": "genus of insects",
+          "score": 0.3215496122837067,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

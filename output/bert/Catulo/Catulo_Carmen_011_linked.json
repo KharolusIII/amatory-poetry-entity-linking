@@ -1,0 +1,1508 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_011.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Furi",
+      "lemma": "Furius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 4,
+      "qid": "Q20002010",
+      "same_as": [
+        "Furius Anthus",
+        "Anthianus Iurisconsultus"
+      ],
+      "wikidata_label": "Furius Anthianus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "juristconsul before or during the reign of Alexander Severus",
+      "score": 0.5303517750689858,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q20002010",
+      "candidates": [
+        {
+          "qid": "Q20002010",
+          "label": "Furius Anthianus",
+          "description": "juristconsul before or during the reign of Alexander Severus",
+          "score": 0.5303517750689858,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11923291",
+          "label": "Furius",
+          "description": "juriste romain",
+          "score": 0.5099710188806057,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q718196",
+          "label": "Aulus Furius Antias",
+          "description": "Roman poet",
+          "score": 0.463731979508149,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1474972",
+          "label": "Furius Dionysius Filocalus",
+          "description": "4th century Roman scribe and stone engraver",
+          "score": 0.4508503686785698,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3548127",
+          "label": "Furius Honsell",
+          "description": "Italian mathematician and politician",
+          "score": 0.43430610015988347,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3754788",
+          "label": "Furius Crassipes",
+          "description": "son-in-law of Cicero",
+          "score": 0.42760776484554464,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q30113561",
+          "label": "Furius",
+          "description": "Romanum nomen",
+          "score": 0.3097939091424147,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q250668",
+          "label": "Marcus Furius Bibaculus",
+          "description": "Roman poet, who versified the exploits of Julius Caesar in Gaul",
+          "score": 0.29088649399352795,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q12118994",
+          "label": "Lucius Arruntius Furius Scribonianus",
+          "description": "politician, exiled in 53 AD by emperor Claudius",
+          "score": 0.25664575083583013,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109106248",
+          "label": "Furius 62 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2563449663340404,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q19967120",
+          "label": "Furius 52 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24862507258051186,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19967118",
+          "label": "Furius 54 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24855557654493599,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19967119",
+          "label": "Furius 53 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24798894647949482,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109106268",
+          "label": "Furius 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2427527398864428,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q729701",
+          "label": "Furius Colombo",
+          "description": "Italian journalist and politician (1931–2025)",
+          "score": 0.24044424831867212,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1230942",
+          "label": "Furio Camillo",
+          "description": "Rome Metro station",
+          "score": 0.23934647381305693,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808403",
+            "http://www.wikidata.org/entity/Q928830"
+          ]
+        },
+        {
+          "qid": "Q109106266",
+          "label": "Furius 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2391479247311751,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109106238",
+          "label": "Furius 63 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23795313958519249,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109106267",
+          "label": "Furius 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23630739162365594,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Aureli",
+      "lemma": "Aurelius",
+      "ner_label": "PERSON",
+      "start": 8,
+      "end": 14,
+      "qid": "Q121029094",
+      "same_as": [
+        "Aurelius"
+      ],
+      "wikidata_label": "Aurelius Esculapius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Liber de acutis passionibus (ca. 6./8. Jh.)",
+      "score": 0.5723338104287784,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q121029094",
+      "candidates": [
+        {
+          "qid": "Q121029094",
+          "label": "Aurelius Esculapius",
+          "description": "Liber de acutis passionibus (ca. 6./8. Jh.)",
+          "score": 0.5723338104287784,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q129213475",
+          "label": "Aurelius",
+          "description": "Roman moneyer circa 192 BC",
+          "score": 0.546616491675377,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q598727",
+          "label": "Aurelius Carthaginiensis",
+          "description": "Bishop of Carthage",
+          "score": 0.3684010517597199,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q36987686",
+          "label": "Aurelius",
+          "description": "nomen gentilicium",
+          "score": 0.36701145569483434,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q32978882",
+          "label": "Aurelius",
+          "description": "Romanum nomen",
+          "score": 0.35793115893999733,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q15635220",
+          "label": "Aurelius",
+          "description": "given name and family name",
+          "score": 0.3545858711004257,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82799"
+          ]
+        },
+        {
+          "qid": "Q21043156",
+          "label": "Aurelius",
+          "description": "praenomen masculinum",
+          "score": 0.34605096131563184,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q3708340",
+          "label": "Aurelius",
+          "description": "human settlement in Cayuga County, New York, United States of America",
+          "score": 0.34320309559504186,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q106071004",
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q20679502",
+          "label": "Aureliusz",
+          "description": "praenomen masculinum",
+          "score": 0.332337228427915,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q8018",
+          "label": "Augustinus",
+          "description": "Christian theologian, philosopher, and saint (354–430)",
+          "score": 0.30470836740273693,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q15635120",
+          "label": "Jan ter Gouw",
+          "description": "historian from Netherlands (1814–1894)",
+          "score": 0.290117100328207,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q347250",
+          "label": "Aurelius Prudentius Clemens",
+          "description": "Roman writer",
+          "score": 0.2453010227282842,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q313934",
+          "label": "Ambrosius Theodosius Macrobius",
+          "description": "ancient Roman author (5th century)",
+          "score": 0.2313193868188297,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catulli",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 24,
+      "end": 31,
+      "qid": "Q163079",
+      "same_as": [
+        "Catullo",
+        "Catullus",
+        "Gaius Valerius Catullus",
+        "Katull",
+        "Caius Valerius Catullus",
+        "Gaius Valerius Catullus",
+        "Cayo Valerio Catulo",
+        "Caius Valerius Catullus",
+        "Catullus",
+        "Caio Valerio Catullo",
+        "Valerio Catullo",
+        "Caius Valerius Catullus",
+        "Catullus"
+      ],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8274444571137427,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8274444571137427,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q67135663",
+          "label": "Catullus",
+          "description": "Ancient Roman poet and mimograph",
+          "score": 0.544841043651104,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q45179156",
+          "label": "Catullus",
+          "description": "dictionary entry",
+          "score": 0.3467291444540024,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1580166"
+          ]
+        },
+        {
+          "qid": "Q25908307",
+          "label": "Catullus",
+          "description": "crater on Mercury",
+          "score": 0.32422364056110387,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3240715"
+          ]
+        },
+        {
+          "qid": "Q2004789",
+          "label": "Catullus",
+          "description": "Dutch publishing house",
+          "score": 0.32362591028213505,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q62030469",
+          "label": "Catullus",
+          "description": "Catullus-inspired fiction based Hungarian drama of Milán Füst",
+          "score": 0.3197917461395263,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.31341903209686284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q35338923",
+          "label": "Catullus 8 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2975779108557046,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q35338901",
+          "label": "Catullus 5 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2852010451111139,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.28477088550726576,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q136065646",
+          "label": "Catullus",
+          "description": "",
+          "score": 0.25470399484038353,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q130323021",
+          "label": "Liber Catulli (ed. Merrill)",
+          "description": "edition of Catullus' poetry",
+          "score": 0.24686939786462225,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q583961",
+          "label": "11965 Catullus",
+          "description": "asteroides",
+          "score": 0.24372902631759644,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Indos",
+      "lemma": "Indi",
+      "ner_label": "NORP",
+      "start": 61,
+      "end": 66,
+      "qid": "Q668",
+      "same_as": [
+        "Bharat",
+        "in",
+        "Hindustan",
+        "Bharat",
+        "Bharata",
+        "La India",
+        "Tianzhu",
+        "Hindoostan",
+        "Al Hind",
+        "Hindustan",
+        "Bharatvarsh",
+        "Tenjiku",
+        "Bharat Ganarajya",
+        "Indostan",
+        "Republic of India",
+        "Republica de la India",
+        "República de la India",
+        "Bharatvarsh",
+        "Indostan",
+        "République d'Inde",
+        "République de l'Inde",
+        "Repubblica dell'India"
+      ],
+      "wikidata_label": "India",
+      "wikidata_type": [
+        "Q5255892",
+        "Q3624078",
+        "Q1520223",
+        "Q512187",
+        "Q7270",
+        "Q6256"
+      ],
+      "description": "country in South Asia",
+      "score": 0.5163731500506401,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q668",
+      "candidates": [
+        {
+          "qid": "Q668",
+          "label": "India",
+          "description": "country in South Asia",
+          "score": 0.5163731500506401,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5255892",
+            "http://www.wikidata.org/entity/Q3624078",
+            "http://www.wikidata.org/entity/Q1520223",
+            "http://www.wikidata.org/entity/Q512187",
+            "http://www.wikidata.org/entity/Q7270",
+            "http://www.wikidata.org/entity/Q6256"
+          ]
+        },
+        {
+          "qid": "Q18340494",
+          "label": "Indus",
+          "description": "Indian hero in Greek mythology",
+          "score": 0.35164972762266794,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q18340488",
+          "label": "Indus",
+          "description": "mythological king of Scythia",
+          "score": 0.3229870957136154,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q5972237",
+          "label": "INDOS",
+          "description": "Indian seafarers database",
+          "score": 0.3207900322973728,
+          "instance_of": []
+        },
+        {
+          "qid": "Q135327",
+          "label": "Indosuchus",
+          "description": "genus of reptiles (fossil)",
+          "score": 0.28047290719472445,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q43467",
+          "label": "Paeninsula Indosinensis",
+          "description": "region in Southeast Asia",
+          "score": 0.2774868339491196,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794",
+            "http://www.wikidata.org/entity/Q34763"
+          ]
+        },
+        {
+          "qid": "Q2451873",
+          "label": "Coenobita brevimanus",
+          "description": "species of land hermit crab",
+          "score": 0.2588813279569149,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2393592",
+          "label": "Indosat Ooredoo Hutchison",
+          "description": "Indonesian telecommunication company",
+          "score": 0.25585466803688756,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4830453",
+            "http://www.wikidata.org/entity/Q891723"
+          ]
+        },
+        {
+          "qid": "Q135312",
+          "label": "Indosaurus",
+          "description": "genus of reptiles (fossil)",
+          "score": 0.2539855691790581,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q11844348",
+          "label": "Indosialis",
+          "description": "genus of insects",
+          "score": 0.23440511450171472,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13168750",
+          "label": "Indostomidae",
+          "description": "family of fishes",
+          "score": 0.2295362405917224,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q1968210",
+          "label": "Indostomus",
+          "description": "genus of fishes",
+          "score": 0.227965244948864,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q185682",
+          "label": "Indosina Francica",
+          "description": "federal state in Southeast Asia",
+          "score": 0.21912742263613605,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240",
+            "http://www.wikidata.org/entity/Q133156",
+            "http://www.wikidata.org/entity/Q43702"
+          ]
+        },
+        {
+          "qid": "Q20722484",
+          "label": "Indosylvirana",
+          "description": "genus of amphibians",
+          "score": 0.2077028622229894,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2366132",
+          "label": "Indosasa",
+          "description": "genus of plants",
+          "score": 0.20437522734013885,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q10535242",
+          "label": "Indoscelimena",
+          "description": "genus of insects",
+          "score": 0.19753257607420285,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hyrcanos",
+      "lemma": "Hyrcani",
+      "ner_label": "NORP",
+      "start": 120,
+      "end": 128,
+      "qid": "Q359684",
+      "same_as": [
+        "Hyrcan II.",
+        "Hyrcanos II.",
+        "Hyrkanos II.",
+        "Hyrkanus II.",
+        "Johannes Hyrcanos II.",
+        "Johannes Hyrcanus",
+        "Johannes Hyrkanus II.",
+        "Juan Hircano II",
+        "Ircano II"
+      ],
+      "wikidata_label": "Hyrcanus II",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "High Priest and king of Judea",
+      "score": 0.6227417591038873,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q359684",
+      "candidates": [
+        {
+          "qid": "Q359684",
+          "label": "Hyrcanus II",
+          "description": "High Priest and king of Judea",
+          "score": 0.6227417591038873,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q28457753",
+          "label": "Hyrcani",
+          "description": "historic tribe of Western Asia",
+          "score": 0.5368027180433274,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4204501"
+          ]
+        },
+        {
+          "qid": "Q25209016",
+          "label": "Hyrcanis",
+          "description": "ancient city in Asia Minor",
+          "score": 0.3618084792296092,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15661340",
+            "http://www.wikidata.org/entity/Q665487"
+          ]
+        },
+        {
+          "qid": "Q127430410",
+          "label": "Hyrcanis",
+          "description": "The mint at the ancient site of Hyrcanis in Lydia",
+          "score": 0.33041118423144017,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q464780"
+          ]
+        },
+        {
+          "qid": "Q1510248",
+          "label": "Hyrcania",
+          "description": "fortress in Israel",
+          "score": 0.3238847527901331,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q839954"
+          ]
+        },
+        {
+          "qid": "Q48726",
+          "label": "Hyrcania",
+          "description": "satrapy of Persia",
+          "score": 0.29826583802700046,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15649572",
+            "http://www.wikidata.org/entity/Q15649510",
+            "http://www.wikidata.org/entity/Q3950801"
+          ]
+        },
+        {
+          "qid": "Q21216139",
+          "label": "Hyrcaninae",
+          "description": "subfamily of insects",
+          "score": 0.2839961900430567,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q188155",
+          "label": "Gorgan",
+          "description": "city in Golestan Province, Iran",
+          "score": 0.27825938070813816,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q56557504",
+            "http://www.wikidata.org/entity/Q1549591"
+          ]
+        },
+        {
+          "qid": "Q23842222",
+          "label": "Hyrcanites",
+          "description": "genus of molluscs (fossil)",
+          "score": 0.2732209249454386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q29724",
+          "label": "Caspian Hyrcanian mixed forests",
+          "description": "WWF ecoregion area of lush lowland and montane forests in Iran and Azerbaijan",
+          "score": 0.24966852934032246,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6617741"
+          ]
+        },
+        {
+          "qid": "Q66057913",
+          "label": "Hyrcanian Forests",
+          "description": "World Heritage site in Iran and Azerbaijan",
+          "score": 0.23998838985959686,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28777651"
+          ]
+        },
+        {
+          "qid": "Q82909680",
+          "label": "Hyrcanoside",
+          "description": "group of stereoisomers with the chemical formula C₃₄H₄₈O₁₄",
+          "score": 0.2285502442992047,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q59199015"
+          ]
+        },
+        {
+          "qid": "Q104880248",
+          "label": "Hyrcanian plain",
+          "description": "",
+          "score": 0.17937534651295706,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q160091"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Arabasue",
+      "lemma": "Arabasue",
+      "ner_label": "LOC",
+      "start": 133,
+      "end": 141,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Parthos",
+      "lemma": "parthos",
+      "ner_label": "NORP",
+      "start": 171,
+      "end": 178,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q7140274",
+          "label": "Parthus",
+          "description": "ancient city of the Illyrians, unlocated",
+          "score": 0.3403001648187638,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15661340"
+          ]
+        },
+        {
+          "qid": "Q108722018",
+          "label": "Parthos (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2488204605380694,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Alpes",
+      "lemma": "Alpes",
+      "ner_label": "LOC",
+      "start": 254,
+      "end": 259,
+      "qid": "Q360922",
+      "same_as": [
+        "Alpes grées",
+        "Alpes Atrectionae"
+      ],
+      "wikidata_label": "Alpes Graiae",
+      "wikidata_type": [
+        "Q182547"
+      ],
+      "description": "Roman provincial administrative division located in the western Alps, encompassing parts of modern-day Savoie (France) and the Aosta Valley (Italy)",
+      "score": 0.5249999801317851,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q360922",
+      "candidates": [
+        {
+          "qid": "Q360922",
+          "label": "Alpes Graiae",
+          "description": "Roman provincial administrative division located in the western Alps, encompassing parts of modern-day Savoie (France) and the Aosta Valley (Italy)",
+          "score": 0.5249999801317851,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q1286",
+          "label": "Alpes",
+          "description": "major mountain range system in central Europe",
+          "score": 0.37845939199129736,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q46831"
+          ]
+        },
+        {
+          "qid": "Q43311297",
+          "label": "Alpes",
+          "description": "former French region (1956-1960)",
+          "score": 0.36086563318967824,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q36784"
+          ]
+        },
+        {
+          "qid": "Q136747996",
+          "label": "Alpes",
+          "description": "painting by Carmen Herrera, Kunstsammlung Nordrhein-Westfalen",
+          "score": 0.3463445425033569,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q206650",
+          "label": "Alpes Australes",
+          "description": "mountain range on the South Island in New Zealand",
+          "score": 0.3435702868455496,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q46831"
+          ]
+        },
+        {
+          "qid": "Q63344166",
+          "label": "Alpes",
+          "description": "French experimental rock band",
+          "score": 0.34274397909641263,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q47497915",
+          "label": "Alpes",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.3265739227334658,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q1262",
+          "label": "Alpes Graiae",
+          "description": "mountain range in the Western part of the Alps",
+          "score": 0.31586778789174325,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3958626",
+            "http://www.wikidata.org/entity/Q1437459"
+          ]
+        },
+        {
+          "qid": "Q189915",
+          "label": "Alpes Illyricae",
+          "description": "mountain range in Southeastern Europe",
+          "score": 0.30332378307978314,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q46831"
+          ]
+        },
+        {
+          "qid": "Q3139",
+          "label": "Alpes Maritimae",
+          "description": "praefectura Franciae",
+          "score": 0.301414737701416,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6465"
+          ]
+        },
+        {
+          "qid": "Q3131",
+          "label": "Alpes Provinciae",
+          "description": "praefectura Franciae",
+          "score": 0.29125125513357275,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6465"
+          ]
+        },
+        {
+          "qid": "Q660390",
+          "label": "Carnic Alps",
+          "description": "mountain group at the border Italy / Austria",
+          "score": 0.289105677918384,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3965305"
+          ]
+        },
+        {
+          "qid": "Q114308390",
+          "label": "Alpesh R Shah",
+          "description": "researcher",
+          "score": 0.288907240331173,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3125",
+          "label": "Alpes Superiores",
+          "description": "praefectura Franciae",
+          "score": 0.281885985817228,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6465"
+          ]
+        },
+        {
+          "qid": "Q159589",
+          "label": "Montes Albi",
+          "description": "montes Germaniae",
+          "score": 0.26361079843420737,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q674541"
+          ]
+        },
+        {
+          "qid": "Q19358536",
+          "label": "Alpes 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23445723028410048,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Caesaris",
+      "lemma": "Caesar",
+      "ner_label": "PERSON",
+      "start": 260,
+      "end": 268,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q105280718",
+          "label": "Caesarissa",
+          "description": "title held by many ancient Roman and Byzantine empresses and noblewomen",
+          "score": 0.31863943239053094,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q355567"
+          ]
+        },
+        {
+          "qid": "Q83485",
+          "label": "Caesaris Mons",
+          "description": "former commune in Haut-Rhin, France",
+          "score": 0.3045585635872114,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21869758",
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q177907",
+          "label": "fiscus",
+          "description": "personal wealth of the Roman emperor",
+          "score": 0.260343080357365,
+          "instance_of": []
+        },
+        {
+          "qid": "Q27564037",
+          "label": "Caesaris, Arnold de",
+          "description": "entry in the Allgemeine Deutsche Biographie",
+          "score": 0.2440620693895552,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q19389637"
+          ]
+        },
+        {
+          "qid": "Q19994385",
+          "label": "Caesaris horrea (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22990837861330082,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34605934",
+          "label": "Caesaris thronus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.229405102233092,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q1150044",
+          "label": "Caesarism",
+          "description": "form of government",
+          "score": 0.2292506857172531,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1307214"
+          ]
+        },
+        {
+          "qid": "Q19994384",
+          "label": "Caesaris forum (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2237751682860809,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19994386",
+          "label": "Caesaris horti (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22112143762540398,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q12899121",
+          "label": "Caesaris coniugium non facto modo turpi, sed etiam fama sinistra vacare debet",
+          "description": "quote by Julius Caesar",
+          "score": 0.19733052422018613,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q206287"
+          ]
+        },
+        {
+          "qid": "Q1247098",
+          "label": "Iulium sidus",
+          "description": "non-periodic comet",
+          "score": 0.1778191433927935,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1060455"
+          ]
+        },
+        {
+          "qid": "Q136482986",
+          "label": "Caesarism in the Post-Revolutionary Age",
+          "description": "",
+          "score": 0.1714237579481399,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Gallicum",
+      "lemma": "gallicus",
+      "ner_label": "NORP",
+      "start": 293,
+      "end": 301,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q23130",
+          "label": "Gallicus",
+          "description": "river in Aragon, Spain",
+          "score": 0.3394883970419566,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q65117396",
+          "label": "Gallicum",
+          "description": "town in ancient Macedonia",
+          "score": 0.31083624909321467,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15661340",
+            "http://www.wikidata.org/entity/Q1891165"
+          ]
+        },
+        {
+          "qid": "Q109289157",
+          "label": "Gallicus",
+          "description": "Romanum cognomen",
+          "score": 0.3005348667502403,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q106648141",
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q476682",
+          "label": "Venti",
+          "description": "group of Greek gods with their associated winds",
+          "score": 0.2847661402821541,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28061975"
+          ]
+        },
+        {
+          "qid": "Q1492422",
+          "label": "Gallicum",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.2544845096766949,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q117832980",
+          "label": "Gallicus 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2474757484945596,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q15811273",
+          "label": "Gallicus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.2465121865272522,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q104879429",
+          "label": "Gallicus Peterlinus",
+          "description": "",
+          "score": 0.24191284560494952,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109146834",
+          "label": "Gallicus 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23673885239689957,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q118114845",
+          "label": "Gallicum (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23601242328683536,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q95294286",
+          "label": "Gallicus Johannes",
+          "description": "",
+          "score": 0.23308484917879105,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q21849734",
+          "label": "Gallicum Labes",
+          "description": "labes on Lutetia",
+          "score": 0.23078167560425672,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3214330"
+          ]
+        },
+        {
+          "qid": "Q109146835",
+          "label": "Gallicus 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2301734819862188,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109146833",
+          "label": "Gallicus 3 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2264252424094022,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q118114844",
+          "label": "Gallicus ager (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21807324009032936,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Rhenum",
+      "lemma": "Rhenus",
+      "ner_label": "LOC",
+      "start": 302,
+      "end": 308,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q584",
+          "label": "Rhenus",
+          "description": "river in Western Europe to the North Sea",
+          "score": 0.37728525499502813,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1267889",
+            "http://www.wikidata.org/entity/Q1009249",
+            "http://www.wikidata.org/entity/Q573344"
+          ]
+        },
+        {
+          "qid": "Q658594",
+          "label": "Rhenus",
+          "description": "river in Italy",
+          "score": 0.36512189308802284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q1295929",
+          "label": "Rhenus",
+          "description": "personification or river god of the Rhine",
+          "score": 0.3602381509542465,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q32585054",
+            "http://www.wikidata.org/entity/Q465434"
+          ]
+        },
+        {
+          "qid": "Q130343611",
+          "label": "Rhine",
+          "description": "Roman personification of the Rhine River",
+          "score": 0.32652757138013844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q207174"
+          ]
+        },
+        {
+          "qid": "Q699628",
+          "label": "RHENUS",
+          "description": "logistics service company",
+          "score": 0.3089617443084717,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1468664"
+          ]
+        },
+        {
+          "qid": "Q130319374",
+          "label": "Rhenus",
+          "description": "",
+          "score": 0.2718245148658752,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q126415722",
+          "label": "Rhenus",
+          "description": "Jazzalbum von Robert Landfermann",
+          "score": 0.26655729338526724,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
+          ]
+        },
+        {
+          "qid": "Q12717",
+          "label": "Rhenus Inferior",
+          "description": "praefectura Franciae",
+          "score": 0.2612946680613926,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6465"
+          ]
+        },
+        {
+          "qid": "Q12722",
+          "label": "Rhenus Superior",
+          "description": "praefectura Franciae",
+          "score": 0.25720867131437575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6465"
+          ]
+        },
+        {
+          "qid": "Q117007500",
+          "label": "Rhenus (Schiff, 1999)",
+          "description": "Fahrgastmotorschiff auf dem Rhein",
+          "score": 0.2487585405508677,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2055880"
+          ]
+        },
+        {
+          "qid": "Q113530482",
+          "label": "Rhenus 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2349170484642188,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q113524547",
+          "label": "Rhenus 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2277637981871764,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q113524561",
+          "label": "Rhenus 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2233532742659251,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q113530476",
+          "label": "Rhenus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22333958158890405,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q76428915",
+          "label": "Q76428915",
+          "description": "",
+          "score": 0.13851554095745086,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Britannos",
+      "lemma": "Britannus",
+      "ner_label": "NORP",
+      "start": 341,
+      "end": 350,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q46997781",
+          "label": "Q46997781",
+          "description": "",
+          "score": 0.14321392625570298,
+          "instance_of": []
+        },
+        {
+          "qid": "Q110323316",
+          "label": "Britannus Berntsen",
+          "description": "",
+          "score": 0.042152239382267004,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

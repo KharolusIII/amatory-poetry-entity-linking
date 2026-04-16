@@ -1,0 +1,284 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_015.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Aureli",
+      "lemma": "Aurelius",
+      "ner_label": "PERSON",
+      "start": 33,
+      "end": 39,
+      "qid": "Q121029094",
+      "same_as": [
+        "Aurelius"
+      ],
+      "wikidata_label": "Aurelius Esculapius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Liber de acutis passionibus (ca. 6./8. Jh.)",
+      "score": 0.5920816547671954,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q121029094",
+      "candidates": [
+        {
+          "qid": "Q121029094",
+          "label": "Aurelius Esculapius",
+          "description": "Liber de acutis passionibus (ca. 6./8. Jh.)",
+          "score": 0.5920816547671954,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q129213475",
+          "label": "Aurelius",
+          "description": "Roman moneyer circa 192 BC",
+          "score": 0.5318096786737442,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q15635220",
+          "label": "Aurelius",
+          "description": "given name and family name",
+          "score": 0.39097224920988083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82799"
+          ]
+        },
+        {
+          "qid": "Q36987686",
+          "label": "Aurelius",
+          "description": "nomen gentilicium",
+          "score": 0.39070430646340054,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q32978882",
+          "label": "Aurelius",
+          "description": "Romanum nomen",
+          "score": 0.369280336300532,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q21043156",
+          "label": "Aurelius",
+          "description": "praenomen masculinum",
+          "score": 0.36099809408187866,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q20679502",
+          "label": "Aureliusz",
+          "description": "praenomen masculinum",
+          "score": 0.3519909942851347,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q3708340",
+          "label": "Aurelius",
+          "description": "human settlement in Cayuga County, New York, United States of America",
+          "score": 0.34664740065733596,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q106071004",
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q598727",
+          "label": "Aurelius Carthaginiensis",
+          "description": "Bishop of Carthage",
+          "score": 0.32552242696285244,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q347250",
+          "label": "Aurelius Prudentius Clemens",
+          "description": "Roman writer",
+          "score": 0.3020045708616575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q15635120",
+          "label": "Jan ter Gouw",
+          "description": "historian from Netherlands (1814–1894)",
+          "score": 0.3001525652408599,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q8018",
+          "label": "Augustinus",
+          "description": "Christian theologian, philosopher, and saint (354–430)",
+          "score": 0.2858540741755412,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q313934",
+          "label": "Ambrosius Theodosius Macrobius",
+          "description": "ancient Roman author (5th century)",
+          "score": 0.2408300373045837,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ueniam",
+      "lemma": "uenia",
+      "ner_label": "PERSON",
+      "start": 43,
+      "end": 49,
+      "qid": "Q183535",
+      "same_as": [
+        "Veniamin Borisovich Smekhov",
+        "Veniamin Borissovitch Smekhov",
+        "Veniamin Smekhov",
+        "Veniamine Borissovitch Smekhov"
+      ],
+      "wikidata_label": "Veniamin Smekhov",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Soviet and Russian theater and film actor, director, screenwriter, writer",
+      "score": 0.4269359422000972,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q183535",
+      "candidates": [
+        {
+          "qid": "Q183535",
+          "label": "Veniamin Smekhov",
+          "description": "Soviet and Russian theater and film actor, director, screenwriter, writer",
+          "score": 0.4269359422000972,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q102344382",
+          "label": "Veniamin Krotov",
+          "description": "",
+          "score": 0.41526382991245814,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q467741",
+          "label": "Beniaminus Kaverin",
+          "description": "Russian-Soviet writer and memoirist (1902-1989)",
+          "score": 0.2579471230506896,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q22078084",
+          "label": "Veniam",
+          "description": "American technology company",
+          "score": 0.24474527984857564,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1589009"
+          ]
+        },
+        {
+          "qid": "Q1045369",
+          "label": "4740 Veniamina",
+          "description": "asteroides",
+          "score": 0.24336347833275798,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q652990",
+          "label": "Beniaminus Basner",
+          "description": "Soviet and Russian composer (1925–1996)",
+          "score": 0.23847580105066296,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q7919957",
+          "label": "Veniamin",
+          "description": "praenomen masculinum",
+          "score": 0.2372746765613556,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q25409975",
+          "label": "Veniaminia",
+          "description": "genus of algae",
+          "score": 0.21991589814424517,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q4418833",
+          "label": "Veniamin Sidorov",
+          "description": "Russian particle physicist (1930-2006)",
+          "score": 0.209399391439828,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q929950",
+          "label": "Veniamin Kagan",
+          "description": "Russian mathematician (1869-1953)",
+          "score": 0.19495296686887736,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q4068088",
+          "label": "Veniamin Apostol",
+          "description": "actor",
+          "score": 0.17934602742845362,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q67896184",
+          "label": "Veniaminia polymorpha",
+          "description": "species of alga",
+          "score": 0.13199104886088106,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q460763",
+          "label": "Beniamin",
+          "description": "Biblical character",
+          "score": 0.006726451271346634,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        }
+      ]
+    }
+  ]
+}

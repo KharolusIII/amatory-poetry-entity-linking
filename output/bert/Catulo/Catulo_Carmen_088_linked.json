@@ -1,0 +1,636 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_088.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gelli",
+      "lemma": "Gellius",
+      "ner_label": "PERSON",
+      "start": 15,
+      "end": 20,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q294800",
+          "label": "Aulus Gellius",
+          "description": "2nd century Roman author and grammarian",
+          "score": 0.3582889628410339,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q41153778",
+          "label": "Gellius",
+          "description": "genus of sponges",
+          "score": 0.31117139458656307,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q61480358",
+          "label": "Gellius",
+          "description": "subgenus of sponges",
+          "score": 0.310615761578083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q92987735",
+          "label": "Gellius",
+          "description": "praenomen masculinum",
+          "score": 0.30543877631425853,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q674741",
+          "label": "Gnaeus Gellius",
+          "description": "2nd century BC Roman historian",
+          "score": 0.3020909476280212,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q488449",
+          "label": "Gellius Egnatius",
+          "description": "Samnite leader of the Varriani (died 295 BC)",
+          "score": 0.30126316638096523,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q32979209",
+          "label": "Gellius",
+          "description": "Romanum nomen",
+          "score": 0.286401995519797,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q259083",
+          "label": "Gellius Maximus",
+          "description": "Roman usurper of the imperial throne (died 219)",
+          "score": 0.28309770687059926,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109146375",
+          "label": "Gellius (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27216985444227854,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108275750",
+          "label": "Gellius 9 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2642352412144343,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108275749",
+          "label": "Gellius 10 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26061217396548303,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q106981931",
+          "label": "Gellius toxius",
+          "description": "species of sponges",
+          "score": 0.24931413978338243,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q116767024",
+          "label": "Gellius Flieringa",
+          "description": "Dutch management consultant",
+          "score": 0.23348883762955663,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q113379034",
+          "label": "Q113379034",
+          "description": "nomen gentilicium",
+          "score": 0.12121351758639018,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Gelli",
+      "lemma": "Gellius",
+      "ner_label": "PERSON",
+      "start": 190,
+      "end": 195,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q61480358",
+          "label": "Gellius",
+          "description": "subgenus of sponges",
+          "score": 0.3526175990700722,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q294800",
+          "label": "Aulus Gellius",
+          "description": "2nd century Roman author and grammarian",
+          "score": 0.3519824188947677,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q41153778",
+          "label": "Gellius",
+          "description": "genus of sponges",
+          "score": 0.347069650888443,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q92987735",
+          "label": "Gellius",
+          "description": "praenomen masculinum",
+          "score": 0.3324532479047775,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q32979209",
+          "label": "Gellius",
+          "description": "Romanum nomen",
+          "score": 0.30771582076946896,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q674741",
+          "label": "Gnaeus Gellius",
+          "description": "2nd century BC Roman historian",
+          "score": 0.3042894738912582,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q488449",
+          "label": "Gellius Egnatius",
+          "description": "Samnite leader of the Varriani (died 295 BC)",
+          "score": 0.2932687619458075,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106981931",
+          "label": "Gellius toxius",
+          "description": "species of sponges",
+          "score": 0.2807309478521347,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q259083",
+          "label": "Gellius Maximus",
+          "description": "Roman usurper of the imperial throne (died 219)",
+          "score": 0.2731466577811675,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109146375",
+          "label": "Gellius (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26751033435265226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108275749",
+          "label": "Gellius 10 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25887388794711147,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108275750",
+          "label": "Gellius 9 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25746238181988396,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116767024",
+          "label": "Gellius Flieringa",
+          "description": "Dutch management consultant",
+          "score": 0.2521879583597183,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q113379034",
+          "label": "Q113379034",
+          "description": "nomen gentilicium",
+          "score": 0.13921037564675015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Tethys",
+      "lemma": "Tethys",
+      "ner_label": "PERSON",
+      "start": 216,
+      "end": 222,
+      "qid": "Q208136",
+      "same_as": [
+        "Tethysmeer",
+        "Tethys",
+        "Tethys",
+        "Tetis",
+        "Neotethys",
+        "Tethys-Meer",
+        "Tethys-Ozean",
+        "Tethyssee",
+        "Neotethys",
+        "Tethys Sea",
+        "mar de Tethys",
+        "mar de Tetis",
+        "mar de Thetis",
+        "mar Tetis",
+        "oceano de Tethys",
+        "océano de Tethys",
+        "oceano de Tetis",
+        "océano de Tetis",
+        "oceano Tethys",
+        "océano Tethys",
+        "oceano Tetis",
+        "Mar della Tetide",
+        "Oceano Tetide"
+      ],
+      "wikidata_label": "Tethys (oceanus)",
+      "wikidata_type": [
+        "Q11802343"
+      ],
+      "description": "prehistoric ocean",
+      "score": 0.4001462829113007,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q208136",
+      "candidates": [
+        {
+          "qid": "Q208136",
+          "label": "Tethys (oceanus)",
+          "description": "prehistoric ocean",
+          "score": 0.4001462829113007,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11802343"
+          ]
+        },
+        {
+          "qid": "Q16679384",
+          "label": "Tethys",
+          "description": "genus of molluscs",
+          "score": 0.3684326410293579,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q184216",
+          "label": "Tethys",
+          "description": "ancient Greek mythological figure; mother of the river gods and the Oceanids",
+          "score": 0.3607462954521179,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3059255",
+            "http://www.wikidata.org/entity/Q205985",
+            "http://www.wikidata.org/entity/Q45713"
+          ]
+        },
+        {
+          "qid": "Q15047",
+          "label": "Tethys",
+          "description": "moon of Saturn",
+          "score": 0.34365157783031464,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1086783",
+            "http://www.wikidata.org/entity/Q1972"
+          ]
+        },
+        {
+          "qid": "Q18204998",
+          "label": "Tethys",
+          "description": "online knowledge management system",
+          "score": 0.3381268590688705,
+          "instance_of": []
+        },
+        {
+          "qid": "Q17488413",
+          "label": "Tethys",
+          "description": "fictional moon from the Serenityverse",
+          "score": 0.32953162491321564,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q108060255",
+            "http://www.wikidata.org/entity/Q17480853",
+            "http://www.wikidata.org/entity/Q17413155"
+          ]
+        },
+        {
+          "qid": "Q96334299",
+          "label": "Tethys",
+          "description": "scientific journal",
+          "score": 0.31802991032600403,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q98558062",
+          "label": "Téthys",
+          "description": "French scientific journal",
+          "score": 0.3030099493265152,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q134571510",
+          "label": "Tethys",
+          "description": "fictional character from Fire Emblem: The Sacred Stones",
+          "score": 0.29394368678331373,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15632617",
+            "http://www.wikidata.org/entity/Q1569167"
+          ]
+        },
+        {
+          "qid": "Q105767553",
+          "label": "Ocean Astro",
+          "description": "ship built in 2012",
+          "score": 0.28408323297897975,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1009600",
+            "http://www.wikidata.org/entity/Q15254"
+          ]
+        },
+        {
+          "qid": "Q14696533",
+          "label": "Tethystola",
+          "description": "genus of insects",
+          "score": 0.2811694830656052,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q133402",
+          "label": "Tethyshadros",
+          "description": "extinct genus of ornithopod dinosaurs (Ornithopoda)",
+          "score": 0.26846871972084047,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q4514853",
+          "label": "Tethysbaena",
+          "description": "genus of arthropods",
+          "score": 0.25878412162556363,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Oceanus",
+      "lemma": "Oceanus",
+      "ner_label": "PERSON",
+      "start": 252,
+      "end": 259,
+      "qid": "Q120599190",
+      "same_as": [],
+      "wikidata_label": "Oceanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "presbyter",
+      "score": 0.5309384971857071,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q120599190",
+      "candidates": [
+        {
+          "qid": "Q120599190",
+          "label": "Oceanus",
+          "description": "presbyter",
+          "score": 0.5309384971857071,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q97",
+          "label": "Oceanus Atlanticus",
+          "description": "ocean between Europe, Africa and the Americas",
+          "score": 0.36259543716907505,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9430"
+          ]
+        },
+        {
+          "qid": "Q9430",
+          "label": "Oceanus",
+          "description": "very large body of saline water",
+          "score": 0.3535736739635468,
+          "instance_of": []
+        },
+        {
+          "qid": "Q3880745",
+          "label": "oceanus",
+          "description": "very large dark area",
+          "score": 0.3491464465856552,
+          "instance_of": []
+        },
+        {
+          "qid": "Q83568156",
+          "label": "Oceanus",
+          "description": "ship built in 1996",
+          "score": 0.34590813020865124,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q42860875",
+          "label": "Oceanus",
+          "description": "praenomen masculinum",
+          "score": 0.34578149318695073,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q107549003",
+          "label": "Oceanus",
+          "description": "river encircling the earth in Greek mythology",
+          "score": 0.34143793384234106,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q24336031"
+          ]
+        },
+        {
+          "qid": "Q161419",
+          "label": "Oceanus",
+          "description": "ancient Greek god of the earth-encircling river, Oceanos",
+          "score": 0.336566301882267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3059255",
+            "http://www.wikidata.org/entity/Q207174",
+            "http://www.wikidata.org/entity/Q45713"
+          ]
+        },
+        {
+          "qid": "Q788",
+          "label": "Oceanus Arcticus",
+          "description": "smallest, shallowest, coldest, and northernmost of the world's major oceans",
+          "score": 0.3156742110848427,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9430"
+          ]
+        },
+        {
+          "qid": "Q6048400",
+          "label": "Oceanus",
+          "description": "hypothetical planet",
+          "score": 0.3148376256227493,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17444909"
+          ]
+        },
+        {
+          "qid": "Q1239",
+          "label": "Oceanus Indicus",
+          "description": "ocean bounded by Africa, Asia, Australia, and Antarctica",
+          "score": 0.3090037735483863,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794",
+            "http://www.wikidata.org/entity/Q9430",
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        },
+        {
+          "qid": "Q98",
+          "label": "Oceanus Pacificus",
+          "description": "ocean between Asia, Australia and the Americas",
+          "score": 0.30003655076026914,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9430"
+          ]
+        },
+        {
+          "qid": "Q7354",
+          "label": "Oceanus Australis",
+          "description": "ocean around Antarctica",
+          "score": 0.29991892725229263,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9430"
+          ]
+        },
+        {
+          "qid": "Q51513261",
+          "label": "Oceanus",
+          "description": "Woods Hole, Mass.,Woods Hole Oceanographic Institution | MBLWHOI Library",
+          "score": 0.2961391620337963,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1002697"
+          ]
+        },
+        {
+          "qid": "Q350134",
+          "label": "Oceanus Atlanticus Septentrionalis",
+          "description": "northern area of the Atlantic ocean",
+          "score": 0.2934636539940177,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        },
+        {
+          "qid": "Q7278053",
+          "label": "RV Oceanus",
+          "description": "American research vessel",
+          "score": 0.2838023488223553,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q391022"
+          ]
+        },
+        {
+          "qid": "Q34640",
+          "label": "Oceanus Britannicus",
+          "description": "arm of the Atlantic Ocean that separates southern England from northern France",
+          "score": 0.2835502702456254,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q37901",
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        },
+        {
+          "qid": "Q48851572",
+          "label": "OCEANUS",
+          "description": "2016/17 proposed orbiter space mission to Uranus",
+          "score": 0.24077686257660388,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q64728694",
+            "http://www.wikidata.org/entity/Q928667"
+          ]
+        }
+      ]
+    }
+  ]
+}

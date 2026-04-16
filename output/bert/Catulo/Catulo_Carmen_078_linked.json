@@ -1,0 +1,278 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_078.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gallus",
+      "lemma": "Gallus",
+      "ner_label": "NORP",
+      "start": 0,
+      "end": 6,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q37237027",
+          "label": "Gallus",
+          "description": "nomen gentilicium",
+          "score": 0.3941404844323794,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q116471680",
+          "label": "Gallus",
+          "description": "maternal grandfather of Roman emperor Anastasius I",
+          "score": 0.36557937413454056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q19967507",
+          "label": "Gallus",
+          "description": "praenomen masculinum",
+          "score": 0.3487901002168655,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q11899523",
+          "label": "Gallus",
+          "description": "opera di Luciano",
+          "score": 0.3319000959396362,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q447986",
+          "label": "Gallus",
+          "description": "district of Frankfurt, Germany",
+          "score": 0.32955646932125093,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q79416466"
+          ]
+        },
+        {
+          "qid": "Q58617",
+          "label": "Gallus",
+          "description": "Italiae municipium",
+          "score": 0.31997789144515987,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q780",
+          "label": "Gallus",
+          "description": "subspecie",
+          "score": 0.30903351306915283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55983715",
+            "http://www.wikidata.org/entity/Q213907",
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q222951",
+          "label": "Gallus",
+          "description": "taxon",
+          "score": 0.3090016153454781,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2048385",
+          "label": "Gallus",
+          "description": "Romanum cognomen",
+          "score": 0.30305706188082693,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q304434",
+          "label": "Gallus sonneratii",
+          "description": "species of bird",
+          "score": 0.2746182680130005,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q184774",
+          "label": "Gallus gallus",
+          "description": "taxon",
+          "score": 0.24963207610343635,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55983715",
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q180936",
+          "label": "Gallus",
+          "description": "sanctus",
+          "score": 0.11219061434268951,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2709769",
+          "label": "Gallus Claromontanus",
+          "description": "episcopus Arvernensis",
+          "score": 0.10859870731830595,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Gallus",
+      "lemma": "gallus",
+      "ner_label": "NORP",
+      "start": 88,
+      "end": 94,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q37237027",
+          "label": "Gallus",
+          "description": "nomen gentilicium",
+          "score": 0.3848550389210383,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q116471680",
+          "label": "Gallus",
+          "description": "maternal grandfather of Roman emperor Anastasius I",
+          "score": 0.36266056746244435,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q19967507",
+          "label": "Gallus",
+          "description": "praenomen masculinum",
+          "score": 0.351264625787735,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q447986",
+          "label": "Gallus",
+          "description": "district of Frankfurt, Germany",
+          "score": 0.32755888074636463,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q79416466"
+          ]
+        },
+        {
+          "qid": "Q11899523",
+          "label": "Gallus",
+          "description": "opera di Luciano",
+          "score": 0.3254630357027054,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q58617",
+          "label": "Gallus",
+          "description": "Italiae municipium",
+          "score": 0.32371276021003725,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q222951",
+          "label": "Gallus",
+          "description": "taxon",
+          "score": 0.3009275895357132,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q780",
+          "label": "Gallus",
+          "description": "subspecie",
+          "score": 0.2993204966187477,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55983715",
+            "http://www.wikidata.org/entity/Q213907",
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2048385",
+          "label": "Gallus",
+          "description": "Romanum cognomen",
+          "score": 0.2985432863235473,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q304434",
+          "label": "Gallus sonneratii",
+          "description": "species of bird",
+          "score": 0.2596671722829342,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q184774",
+          "label": "Gallus gallus",
+          "description": "taxon",
+          "score": 0.2367934278437966,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55983715",
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q180936",
+          "label": "Gallus",
+          "description": "sanctus",
+          "score": 0.10438271731138232,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2709769",
+          "label": "Gallus Claromontanus",
+          "description": "episcopus Arvernensis",
+          "score": 0.09974494993686672,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}
