@@ -10,7 +10,7 @@ Catulo_Carmen_004,linking_error,Cytore,Cytore,,Q5201382
 Catulo_Carmen_004,linking_error,Castor,Castor,Q11294144,Q18648001
 Catulo_Carmen_004,linking_error,Castoris,Castoris,Q12046224,Q18648001
 Catulo_Carmen_006,linking_error,Flavi,Flavi,,Q32979165
-Catulo_Carmen_006,linking_error,Syrio,Syrio,Q858,Q127830013
+Catulo_Carmen_006,linking_error,Syrio,Syrio,Q207118,Q127830013
 Catulo_Carmen_007,linking_error,Libyssae,Libyssae,Q65088659,Q1016
 Catulo_Carmen_007,linking_error,Batti,Batti,Q409834,Q791446
 Catulo_Carmen_008,false_negative,Catulle,,Q163079,
@@ -18,13 +18,12 @@ Catulo_Carmen_009,linking_error,Verani,Verani,,Q113471282
 Catulo_Carmen_010,linking_error,Varus,Varus,"Q1241376, Q8808",Q11954348
 Catulo_Carmen_010,linking_error,Cinna,Cinna,Q372100,Q97739293
 Catulo_Carmen_010,linking_error,Gaius,Gaius,Q2472899,Q5517401
-Catulo_Carmen_011,false_negative,Eoa,,,
 Catulo_Carmen_011,linking_error,Furi,Furi,Q250668,Q30113561
 Catulo_Carmen_011,linking_error,Aureli,Aureli,,Q32978882
 Catulo_Carmen_011,linking_error,Sacas,Sacas,Q131802,Q673001
 Catulo_Carmen_011,linking_error,Parthos,Parthos,Q28045596,Q1986139
 Catulo_Carmen_011,linking_error,Gallicum,Gallicum,,Q109289157
-Catulo_Carmen_011,linking_error,Britannos,Britannos,Q185103,Q849967
+Catulo_Carmen_011,linking_error,Britannos,Britannos,"Q185103,Q3240725",Q849967
 Catulo_Carmen_012,false_positive,,Asini,,Q32978860
 Catulo_Carmen_012,linking_error,Marrucine Asini,Marrucine,,Q1165749
 Catulo_Carmen_012,linking_error,Pollioni,Pollioni,Q319273,Q7225697
@@ -70,12 +69,12 @@ Catulo_Carmen_028,false_negative,Romuli,,"Q2197, Q2186",
 Catulo_Carmen_028,false_negative,Remi,,"Q2197, Q1242632",
 Catulo_Carmen_029,false_negative,Mamurram,,Q730426,
 Catulo_Carmen_029,false_negative,GaIlia,,Q38060,
-Catulo_Carmen_029,false_negative,Britannia,,Q185103,
+Catulo_Carmen_029,false_negative,Britannia,,"Q185103,Q3240725",
 Catulo_Carmen_029,false_negative,Romule,,"Q2197, Q2186",
 Catulo_Carmen_029,false_negative,Adoneus,,Q163920,
 Catulo_Carmen_029,false_negative,Tagus,,Q14294,
 Catulo_Carmen_029,false_negative,Galliae,,Q38060,
-Catulo_Carmen_029,false_negative,Britanniae,,Q185103,
+Catulo_Carmen_029,false_negative,Britanniae,,"Q185103,Q3240725",
 Catulo_Carmen_030,false_negative,Alfene,,Q1241376,
 Catulo_Carmen_031,linking_error,Bithynos,Bithynos,Q373189,Q2610423
 Catulo_Carmen_032,linking_error,Ipsithilla,Ipsithilla,,
@@ -111,7 +110,7 @@ Catulo_Carmen_036,false_negative,Hadriae,,Q13924,
 Catulo_Carmen_036,false_negative,Volusi,,Q23857947,
 Catulo_Carmen_037,linking_error,Egnati,Egnati,,Q32979099
 Catulo_Carmen_037,linking_error,Hibera,Hibera,Q186513,Q10965
-Catulo_Carmen_038,false_negative,hercule,,Q122248,
+Catulo_Carmen_038,false_negative,hercule,,"Q122248,Q240679",
 Catulo_Carmen_039,linking_error,Egnatius,Egnatius,,Q987887
 Catulo_Carmen_039,linking_error,Egnati,Egnati,,Q987887
 Catulo_Carmen_039,linking_error,Sabinus,Sabinus,Q779478,Q108356
@@ -124,20 +123,25 @@ Catulo_Carmen_041,false_negative,Ameana,,Q30880180,
 Catulo_Carmen_041,linking_error,Formiani,Formiani,Q730426,Q11014097
 Catulo_Carmen_042,linking_error,Gallicani,Gallicani,Q38060,
 Catulo_Carmen_043,linking_error,Formiani,Formiani,Q730426,Q11014097
+Catulo_Carmen_044,false_negative,Sabine,,Q779478,
+Catulo_Carmen_044,false_negative,Tiburs,,Q2273010,
+Catulo_Carmen_044,false_negative,Tiburtem,,Q2273010,
+Catulo_Carmen_044,false_negative,Catullum,,Q163079,
+Catulo_Carmen_044,false_negative,Sabinum,,Q779478,
+Catulo_Carmen_044,false_negative,Sabine,,Q779478,
+Catulo_Carmen_044,false_negative,Tiburs,,Q2273010,
 Catulo_Carmen_044,false_negative,Sestianus,,Q1241419,
 Catulo_Carmen_044,false_negative,Antium,,Q11905711,
 Catulo_Carmen_044,false_negative,Sesti,,Q1241419,
 Catulo_Carmen_044,false_negative,Sestio,,Q1241419,
 Catulo_Carmen_045,false_negative,Amor,,Q5011,
 Catulo_Carmen_045,false_negative,Amor,,Q5011,
+Catulo_Carmen_045,linking_error,Acmen,Acme,,
 Catulo_Carmen_045,linking_error,Septimius,Septimius,,Q32979408
-Catulo_Carmen_045,linking_error,Acme,Acme,,
 Catulo_Carmen_045,linking_error,Acme,Acme,,
 Catulo_Carmen_045,linking_error,Septimille,Septimille,,
 Catulo_Carmen_045,linking_error,Septimius,Septimius,,Q32979408
 Catulo_Carmen_045,linking_error,Acmen,Acmen,,
-Catulo_Carmen_045,linking_error,Syrias,Syrias,Q858,Q207118
-Catulo_Carmen_045,linking_error,Britannias,Britannias,Q185103,Q3240725
 Catulo_Carmen_045,linking_error,Septimio,Septimio,,Q32979408
 Catulo_Carmen_045,linking_error,Acme,Acme,,
 Catulo_Carmen_046,false_negative,Zephyri,,Q467515,
@@ -157,9 +161,8 @@ Catulo_Carmen_053,linking_error,Calvus,Calvus,Q551668,Q34492437
 Catulo_Carmen_054,false_positive,,Merrill,,Q16876847
 Catulo_Carmen_054,linking_error,Othonis,Othonis,,Q1416
 Catulo_Carmen_054,linking_error,Libonis,Libonis,,Q16853710
-Catulo_Carmen_054,linking_error,Fuficio,Fuficio,,Q32979171
+Catulo_Carmen_054,linking_error,Fufidio,Fuficio,,Q32979171
 Catulo_Carmen_055,linking_error,Magni,Magni,Q125414,Q21491273
-Catulo_Carmen_055,linking_error,Herculi,Herculi,Q122248,Q240679
 Catulo_Carmen_055,linking_error,camerium,camerium,,
 Catulo_Carmen_056,linking_error,Cato,Cato,Q1278967,Q11015791
 Catulo_Carmen_056,linking_error,Cato,Cato,Q1278967,Q11015791
@@ -299,6 +302,7 @@ Catulo_Carmen_062,false_negative,Hymenaee,,Q506770,
 Catulo_Carmen_062,false_negative,Hymen,,Q506770,
 Catulo_Carmen_062,false_negative,Hymenaee,,Q506770,
 Catulo_Carmen_063,false_negative,Attis,,Q262016,
+Catulo_Carmen_063,false_negative,Phrygium,,Q32579,
 Catulo_Carmen_063,false_negative,Cybelles,,Q188236,
 Catulo_Carmen_063,false_negative,Gallae,,Q273854,
 Catulo_Carmen_063,false_negative,Cybeles,,Q188236,
@@ -308,8 +312,8 @@ Catulo_Carmen_063,false_negative,Phrygiam,,Q32579,
 Catulo_Carmen_063,false_negative,Cybelles,,Q188236,
 Catulo_Carmen_063,false_negative,Phrygia,,Q32579,
 Catulo_Carmen_063,false_negative,Phryx,,Q149386,
-Catulo_Carmen_063,false_negative,Attis,,Q262016,
 Catulo_Carmen_063,false_negative,Idam,,Q1127771,
+Catulo_Carmen_063,false_negative,Attis,,Q262016,
 Catulo_Carmen_063,false_negative,Gallae,,Q273854,
 Catulo_Carmen_063,false_negative,Cybelles,,Q188236,
 Catulo_Carmen_063,false_negative,Cerere,,Q32102,
@@ -446,12 +450,12 @@ Catulo_Carmen_064,false_negative,Mavors,,Q3853003,
 Catulo_Carmen_064,false_negative,Tritonis,,Q107245681,
 Catulo_Carmen_064,false_negative,Rhamnusia,,Q185747,
 Catulo_Carmen_064,false_negative,Liber,,Q1145491,
-Catulo_Carmen_065,false_positive,,Ortale,,
 Catulo_Carmen_065,linking_error,Ortale,Ortale,Q320902,
 Catulo_Carmen_065,linking_error,Lethaeo,Lethaeo,Q161096,
 Catulo_Carmen_065,linking_error,Rhoeteo,Rhoeteo,Q127431133,
 Catulo_Carmen_065,linking_error,Daulias,Daulias,Q1231743,
 Catulo_Carmen_065,linking_error,Ityli,Ityli,Q1675360,Q1675357
+Catulo_Carmen_065,linking_error,Ortale,Ortale,Q320902,
 Catulo_Carmen_066,false_negative,Triviam,,Q131575,
 Catulo_Carmen_066,false_negative,Latmia,,Q1313279,
 Catulo_Carmen_066,false_negative,Conon,,Q354377,
@@ -485,11 +489,10 @@ Catulo_Carmen_066,false_negative,Rhamnusia,,Q185747,
 Catulo_Carmen_066,false_negative,Venerem,,Q47652,
 Catulo_Carmen_066,false_negative,Hydrochoi,,Q10576,
 Catulo_Carmen_066,false_negative,Oarion,,Q8860,
-Catulo_Carmen_067,false_negative,Brixia,,Q6221,
+Catulo_Carmen_067,false_negative,Brixia,,Q3645136,
 Catulo_Carmen_067,false_positive,,Ianua,,Q36794
-Catulo_Carmen_067,false_positive,,Caecilio,,Q32978976
 Catulo_Carmen_067,linking_error,Balbo,Balbo,,Q54370244
-Catulo_Carmen_067,linking_error,Brixia,Brixia,Q6221,Q3645136
+Catulo_Carmen_067,linking_error,Caecilio,Caecilio,,Q32978976
 Catulo_Carmen_067,linking_error,Postumio,Postumio,,Q32979370
 Catulo_Carmen_067,linking_error,Corneli,Corneli,,Q11915639
 Catulo_Carmen_068a,false_negative,Venus,,Q47652,
@@ -527,7 +530,7 @@ Catulo_Carmen_068b,false_negative,Laodamia,,Q754476,
 Catulo_Carmen_068b,false_negative,Grai,,Q539051,
 Catulo_Carmen_068b,false_negative,Pheneum,,Q12885741,
 Catulo_Carmen_068b,false_negative,Cylleneum,,Q1232572,
-Catulo_Carmen_068b,false_negative,Amphitryoniades,,Q122248,
+Catulo_Carmen_068b,false_negative,Amphitryoniades,,"Q122248,Q240679",
 Catulo_Carmen_068b,false_negative,Stymphalia,,Q2359730,
 Catulo_Carmen_068b,false_negative,Hebe,,Q131125,
 Catulo_Carmen_068b,false_negative,Cupido,,Q5011,
@@ -552,7 +555,6 @@ Catulo_Carmen_081,linking_error,Iuventi,Iuventi,,Q32979247
 Catulo_Carmen_082,linking_error,Quinti,Quinti,,Q17983455
 Catulo_Carmen_084,false_positive,,Hionios,,Q620874
 Catulo_Carmen_084,linking_error,Arrius,Arrius,Q11944242,Q122309432
-Catulo_Carmen_084,linking_error,Syriam,Syriam,Q858,Q207118
 Catulo_Carmen_084,linking_error,Ionios,Ionios,Q620874,Q465331
 Catulo_Carmen_084,linking_error,Arrius,Arrius,Q11944242,Q122309432
 Catulo_Carmen_084,linking_error,Ionios,Ionios,Q620874,Q465331
