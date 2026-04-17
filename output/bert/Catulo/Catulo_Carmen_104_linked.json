@@ -8,13 +8,15 @@
       "ner_label": "PERSON",
       "start": 137,
       "end": 144,
-      "qid": null,
+      "qid": "Q18428571",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Tappone",
+      "wikidata_type": [
+        "Q486972"
+      ],
+      "description": "human settlement in Italy",
+      "score": 0.34143366913000744,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18428571",
       "candidates": [
         {
           "qid": "Q18428571",

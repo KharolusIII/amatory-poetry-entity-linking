@@ -1,0 +1,20 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_021.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Aureli",
+      "lemma": "Aurelius",
+      "ner_label": "PERSON",
+      "start": 1,
+      "end": 7,
+      "qid": "Q32978882",
+      "wikidata_label": "Aurelius",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32978882"
+    }
+  ]
+}

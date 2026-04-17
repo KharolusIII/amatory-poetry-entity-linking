@@ -1,0 +1,35 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_114.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Firmanus",
+      "lemma": "Firmanus",
+      "ner_label": "NORP",
+      "start": 0,
+      "end": 8,
+      "country": "Firmum",
+      "qid": "Q127430243",
+      "wikidata_label": "Firmum",
+      "wikidata_type": [
+        "Q127430243"
+      ],
+      "description": "The mint at the ancient site of Firmum in Picenum",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q127430243"
+    },
+    {
+      "surface_form": "Mentula",
+      "lemma": "Mentula",
+      "ner_label": "PERSON",
+      "start": 25,
+      "end": 32,
+      "qid": "Q28317525",
+      "wikidata_label": "Mentula",
+      "wikidata_type": [
+        "Q28317525"
+      ],
+      "description": "family name",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q28317525"
+    }
+  ]
+}

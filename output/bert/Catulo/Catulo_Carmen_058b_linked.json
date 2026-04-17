@@ -8,14 +8,183 @@
       "ner_label": "PERSON",
       "start": 26,
       "end": 32,
-      "qid": null,
+      "qid": "Q81825247",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "wikidata_label": "Cret",
+      "wikidata_type": [
+        "Q101352"
+      ],
+      "description": "nomen gentilicium",
+      "score": 0.2875710345307986,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q81825247",
+      "candidates": [
+        {
+          "qid": "Q81825247",
+          "label": "Cret",
+          "description": "nomen gentilicium",
+          "score": 0.2875710345307986,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q5191483",
+          "label": "Crêt",
+          "description": "human settlement in France",
+          "score": 0.27784651712576547,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q56538071",
+          "label": "Crețu",
+          "description": "nomen gentilicium",
+          "score": 0.2740438930464513,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q34374",
+          "label": "Creta",
+          "description": "island of Greece",
+          "score": 0.26943337218327956,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1048163",
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q183670",
+          "label": "creta",
+          "description": "soft, white, porous sedimentary rock",
+          "score": 0.26094625265760857,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82480"
+          ]
+        },
+        {
+          "qid": "Q44626",
+          "label": "Aevum Cretaceum",
+          "description": "third and final period of the Mesozoic Era",
+          "score": 0.25054851269721984,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q403523",
+            "http://www.wikidata.org/entity/Q392928"
+          ]
+        },
+        {
+          "qid": "Q29744461",
+          "label": "ret",
+          "description": "protein-coding gene in the species Danio rerio",
+          "score": 0.25003179506460826,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q958049",
+          "label": "Crete",
+          "description": "city in Saline County, Nebraska, United States",
+          "score": 0.24404771698243688,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829"
+          ]
+        },
+        {
+          "qid": "Q2782723",
+          "label": "Cretingham",
+          "description": "village and civil parish in Suffolk, United Kingdom",
+          "score": 0.23811422685782113,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1115575",
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q338199",
+          "label": "Cretaceum superius",
+          "description": "second geologic series and epoch of the Cretaceous system and period",
+          "score": 0.2343769431114197,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q754897",
+            "http://www.wikidata.org/entity/Q312468"
+          ]
+        },
+        {
+          "qid": "Q46135",
+          "label": "Cristolium",
+          "description": "French commune and city in Val-de-Marne, Île-de-France",
+          "score": 0.21222779533801933,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q206990",
+          "label": "Cretaria",
+          "description": "Italiae municipium",
+          "score": 0.21163623694862638,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q193149",
+          "label": "Creticum mare",
+          "description": "Aegaei maris pars meridiana",
+          "score": 0.21026346985446778,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        },
+        {
+          "qid": "Q1681353",
+          "label": "Palus turfacea",
+          "description": "wetland that accumulates peat due to incomplete decomposition of plant leftovers",
+          "score": 0.20880406174063681,
+          "instance_of": []
+        },
+        {
+          "qid": "Q752187",
+          "label": "Cretaceum inferius",
+          "description": "first geologic series and epoch of the Cretaceous system and period",
+          "score": 0.20750463217496873,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q754897",
+            "http://www.wikidata.org/entity/Q312468"
+          ]
+        },
+        {
+          "qid": "Q531012",
+          "label": "congenital hypothyroidism",
+          "description": "hypothyroidism that is present at birth",
+          "score": 0.17616936147212983,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112193867"
+          ]
+        },
+        {
+          "qid": "Q5184698",
+          "label": "Cretaceous Research",
+          "description": "scientific journal",
+          "score": 0.16868761837482452,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q21619423",
+          "label": "Crêts en Belledonne",
+          "description": "commune in Isère, France",
+          "score": 0.14996032584110897,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Pegaseo",
@@ -23,14 +192,147 @@
       "ner_label": "PERSON",
       "start": 41,
       "end": 48,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "qid": "Q8864",
+      "same_as": [
+        "Pegasus",
+        "Pegasi",
+        "Peg",
+        "Peg",
+        "Cavallo alato",
+        "Pegasus (constellation)",
+        "Costellazione del Cavallo alato",
+        "Costellazione del Pegaso",
+        "Costellazione di Pegaso",
+        "Costellazione di Pegasus"
+      ],
+      "wikidata_label": "Pegasus",
+      "wikidata_type": [
+        "Q8928"
+      ],
+      "description": "constellation in the northern celestial hemisphere",
+      "score": 0.34881751946608225,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8864",
+      "candidates": [
+        {
+          "qid": "Q8864",
+          "label": "Pegasus",
+          "description": "constellation in the northern celestial hemisphere",
+          "score": 0.34881751946608225,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8928"
+          ]
+        },
+        {
+          "qid": "Q25397684",
+          "label": "Pegase",
+          "description": "groupe de pop électronique français",
+          "score": 0.33975197703410415,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q3411691",
+          "label": "French ship Pégase",
+          "description": "1781 Pégase-class third-rate ship of the line",
+          "score": 0.31974824043420647,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q892492"
+          ]
+        },
+        {
+          "qid": "Q1071927",
+          "label": "PEGASE",
+          "description": "design for a space observatory",
+          "score": 0.3122160874880277,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12826253"
+          ]
+        },
+        {
+          "qid": "Q122926983",
+          "label": "Pégase",
+          "description": "groupe de musique",
+          "score": 0.3061233241588641,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9212979",
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q98425634",
+          "label": "Pégase",
+          "description": "French nuclear test, #37",
+          "score": 0.28612079414037556,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q98607365"
+          ]
+        },
+        {
+          "qid": "Q65367237",
+          "label": "Pégase",
+          "description": "print in the National Gallery of Art (NGA 41977)",
+          "score": 0.28507949677415384,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11060274"
+          ]
+        },
+        {
+          "qid": "Q64485080",
+          "label": "Pégase",
+          "description": "video game award from France",
+          "score": 0.26833962520956994,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q107655869"
+          ]
+        },
+        {
+          "qid": "Q3411693",
+          "label": "Pégase",
+          "description": "1930 Redoutable-class submarine",
+          "score": 0.25436399596241804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5458453",
+            "http://www.wikidata.org/entity/Q4818021"
+          ]
+        },
+        {
+          "qid": "Q30262152",
+          "label": "Physiology, Environment, and Genetics for the Animal and Livestock Systems",
+          "description": "facility in Saint-Gilles, France",
+          "score": 0.2523405324400236,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13226383"
+          ]
+        },
+        {
+          "qid": "Q3411697",
+          "label": "Pégase",
+          "description": "1983 Tripartite-class minehunter",
+          "score": 0.21677816750911563,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2074370"
+          ]
+        },
+        {
+          "qid": "Q84950595",
+          "label": "Pégases 2020",
+          "description": "award ceremony",
+          "score": 0.18840711019933223,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4504495"
+          ]
+        },
+        {
+          "qid": "Q106016685",
+          "label": "Pégases 2021",
+          "description": "annual video game award ceremony",
+          "score": 0.18092947691679,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4504495"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Ladas",
@@ -317,14 +619,135 @@
       "ner_label": "PERSON",
       "start": 101,
       "end": 106,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "qid": "Q1061782",
+      "same_as": [
+        "Rhesus",
+        "Reso",
+        "Rhesos",
+        "Rhésus",
+        "Reso di Tracia"
+      ],
+      "wikidata_label": "Rhesus (rex Thracum)",
+      "wikidata_type": [
+        "Q23015925",
+        "Q22988604"
+      ],
+      "description": "mythical king and demigod",
+      "score": 0.5639601182937622,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1061782",
+      "candidates": [
+        {
+          "qid": "Q1061782",
+          "label": "Rhesus (rex Thracum)",
+          "description": "mythical king and demigod",
+          "score": 0.5639601182937622,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23015925",
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q29861046",
+          "label": "Rhesus",
+          "description": "genus of insects",
+          "score": 0.3431145191192627,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q667750",
+          "label": "Rhesus",
+          "description": "tragoedia quam Euripides docuit",
+          "score": 0.3404244512319565,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q116476516"
+          ]
+        },
+        {
+          "qid": "Q63721447",
+          "label": "Rhesus",
+          "description": "1918 Polish translation by Jan Kasprowicz",
+          "score": 0.3263645797967911,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21112633",
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q3429322",
+          "label": "Rhesus",
+          "description": "rock music group",
+          "score": 0.3237050622701645,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q116620503",
+          "label": "Rhèsos",
+          "description": "1884 French translation by Leconte de Lisle",
+          "score": 0.3124369717637698,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q58852930",
+          "label": "Rhesus",
+          "description": "1898 English translation by Arthur S. Way",
+          "score": 0.29350577592849736,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q157981",
+          "label": "(9142) Rhésos",
+          "description": "asteroides",
+          "score": 0.28931662857532503,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q28017090",
+          "label": "Rhesus",
+          "description": "painting by Richard Barrett Davis",
+          "score": 0.2827898479998112,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q156606",
+          "label": "Macaca mulatta",
+          "description": "species of Old World monkey",
+          "score": 0.2377684873342514,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q213907",
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q425832",
+          "label": "Rh blood group system",
+          "description": "human blood group system",
+          "score": 0.22244547337293627,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1024817"
+          ]
+        },
+        {
+          "qid": "Q743545",
+          "label": "fetal erythroblastosis",
+          "description": "Human disease",
+          "score": 0.11710639182674257,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112193867"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Cameri",

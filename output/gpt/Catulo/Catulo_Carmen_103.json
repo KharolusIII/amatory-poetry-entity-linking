@@ -1,0 +1,20 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_103.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Silo",
+      "lemma": "Silo",
+      "ner_label": "PERSON",
+      "start": 32,
+      "end": 36,
+      "qid": "Q1900374",
+      "wikidata_label": "Silo",
+      "wikidata_type": [
+        "Q101352"
+      ],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1900374"
+    }
+  ]
+}

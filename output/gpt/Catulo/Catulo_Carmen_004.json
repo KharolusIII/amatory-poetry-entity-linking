@@ -1,0 +1,154 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_004.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Hadriatici",
+      "lemma": "Hadriaticus",
+      "ner_label": "LOC",
+      "start": 120,
+      "end": 131,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Cycladas",
+      "lemma": "Cyclades",
+      "ner_label": "LOC",
+      "start": 154,
+      "end": 162,
+      "qid": "Q171132",
+      "wikidata_label": "Cyclades",
+      "wikidata_type": [
+        "Q82794"
+      ],
+      "description": "Greek island group in the Aegean Sea",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q171132"
+    },
+    {
+      "surface_form": "Rhodum",
+      "lemma": "Rhodus",
+      "ner_label": "LOC",
+      "start": 164,
+      "end": 170,
+      "qid": "Q43048",
+      "wikidata_label": "Rhodes",
+      "wikidata_type": [
+        "Q23442"
+      ],
+      "description": "island in Aegean sea, Greece",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q43048"
+    },
+    {
+      "surface_form": "Thraciam",
+      "lemma": "Thracia",
+      "ner_label": "LOC",
+      "start": 184,
+      "end": 192,
+      "qid": "Q41741",
+      "wikidata_label": "Thrace",
+      "wikidata_type": [
+        "Q82794"
+      ],
+      "description": "geographical and historical region in Southeast Europe",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q41741"
+    },
+    {
+      "surface_form": "Propontida",
+      "lemma": "Propontis",
+      "ner_label": "LOC",
+      "start": 193,
+      "end": 203,
+      "qid": "Q35367",
+      "wikidata_label": "Sea of Marmara",
+      "wikidata_type": [
+        "Q165"
+      ],
+      "description": "inland sea, entirely within the borders of Turkey",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q35367"
+    },
+    {
+      "surface_form": "Ponticum",
+      "lemma": "Ponticus",
+      "ner_label": "LOC",
+      "start": 215,
+      "end": 223,
+      "qid": "Q1239067",
+      "wikidata_label": "Ponticus",
+      "wikidata_type": [
+        "Q82794"
+      ],
+      "description": "",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1239067"
+    },
+    {
+      "surface_form": "Cytorio",
+      "lemma": "Cytorius",
+      "ner_label": "LOC",
+      "start": 282,
+      "end": 289,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Amastri Pontica",
+      "lemma": "Amastris Pontica",
+      "ner_label": "LOC",
+      "start": 355,
+      "end": 371,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Cytore",
+      "lemma": "Cytorus",
+      "ner_label": "LOC",
+      "start": 376,
+      "end": 382,
+      "qid": "Q5201382",
+      "wikidata_label": "Cytorus",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "ancient city of Pontus in modern-day Turkey",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5201382"
+    },
+    {
+      "surface_form": "Castor",
+      "lemma": "Castor",
+      "ner_label": "PERSON",
+      "start": 670,
+      "end": 676,
+      "qid": "Q18648001",
+      "wikidata_label": "Castor",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "male given name",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18648001"
+    },
+    {
+      "surface_form": "Castoris",
+      "lemma": "Castor",
+      "ner_label": "PERSON",
+      "start": 693,
+      "end": 701,
+      "qid": "Q18648001",
+      "wikidata_label": "Castor",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "male given name",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18648001"
+    }
+  ]
+}

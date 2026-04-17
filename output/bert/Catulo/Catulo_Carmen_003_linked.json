@@ -15,93 +15,7 @@
       "description": null,
       "score": null,
       "wikidata_url": null,
-      "candidates": [
-        {
-          "qid": "Q76417719",
-          "label": "Lugeon",
-          "description": "nomen gentilicium",
-          "score": 0.28409903785496043,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q101352"
-          ]
-        },
-        {
-          "qid": "Q6699773",
-          "label": "Lugeon",
-          "description": "",
-          "score": 0.2556037705730308,
-          "instance_of": []
-        },
-        {
-          "qid": "Q1451846",
-          "label": "Lugeon",
-          "description": "Wikimedia disambiguation page",
-          "score": 0.24943020235408436,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q4167410"
-          ]
-        },
-        {
-          "qid": "Q30504891",
-          "label": "Lugeol",
-          "description": "Wikimedia disambiguation page",
-          "score": 0.23219609748233447,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q4167410"
-          ]
-        },
-        {
-          "qid": "Q112332020",
-          "label": "Grave of Lugeol",
-          "description": "sepulchral chapel located in Paris, in France",
-          "score": 0.2228430117170016,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q1424583"
-          ]
-        },
-        {
-          "qid": "Q1876019",
-          "label": "Lugeon-Test",
-          "description": "",
-          "score": 0.22229739015593247,
-          "instance_of": []
-        },
-        {
-          "qid": "Q24828362",
-          "label": "Lugeon Bjerg",
-          "description": "Gebirgskamm in Grönland",
-          "score": 0.2053596231282926,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q740445"
-          ]
-        },
-        {
-          "qid": "Q135284927",
-          "label": "Angels of peace, look down from heav'n and mourn",
-          "description": "Latin Christian hymn text by Charles Coffin, as translated into English by Isaac Williams",
-          "score": 0.19296784014655993,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q63141557",
-            "http://www.wikidata.org/entity/Q602446"
-          ]
-        },
-        {
-          "qid": "Q135284921",
-          "label": "Lugete pacis Angeli",
-          "description": "Latin Christian hymn text by Charles Coffin",
-          "score": 0.16884811979532244,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q602446"
-          ]
-        },
-        {
-          "qid": "Q57835593",
-          "label": "Q57835593",
-          "description": "",
-          "score": 0.11240459829568863,
-          "instance_of": []
-        }
-      ]
+      "candidates": []
     },
     {
       "surface_form": "Ueneres",
@@ -304,14 +218,14 @@
         "Q1470705"
       ],
       "description": "Roman deity, counterpart of Eros",
-      "score": 0.5269012567400932,
+      "score": 0.5269013237953186,
       "wikidata_url": "https://www.wikidata.org/wiki/Q5011",
       "candidates": [
         {
           "qid": "Q5011",
           "label": "Amor",
           "description": "Roman deity, counterpart of Eros",
-          "score": 0.5269012567400932,
+          "score": 0.5269013237953186,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11688446",
             "http://www.wikidata.org/entity/Q2239243",
@@ -331,7 +245,7 @@
           "qid": "Q37461191",
           "label": "Cupido",
           "description": "nomen gentilicium",
-          "score": 0.38583428661028546,
+          "score": 0.38583425978819524,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
@@ -340,7 +254,7 @@
           "qid": "Q775842",
           "label": "Cupido",
           "description": "emotion of longing or hoping for a person, object, or outcome",
-          "score": 0.37816146910190584,
+          "score": 0.3781614020466805,
           "instance_of": [
             "http://www.wikidata.org/entity/Q9415"
           ]
@@ -349,7 +263,7 @@
           "qid": "Q42330030",
           "label": "Cupido",
           "description": "praenomen masculinum",
-          "score": 0.3537078902125359,
+          "score": 0.3537078633904457,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
           ]
@@ -358,7 +272,7 @@
           "qid": "Q50754405",
           "label": "Cupido",
           "description": "taxon subgenus of Cupido",
-          "score": 0.3535607308149338,
+          "score": 0.35356074422597883,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -376,7 +290,7 @@
           "qid": "Q286700",
           "label": "Cupido",
           "description": "genus of insects",
-          "score": 0.3325912207365036,
+          "score": 0.3325911939144135,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -391,10 +305,19 @@
           ]
         },
         {
+          "qid": "Q21078344",
+          "label": "Cupidinimus",
+          "description": "genus of mammals",
+          "score": 0.29728426903486255,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
           "qid": "Q243913",
           "label": "Cupido minimus",
           "description": "species of insect",
-          "score": 0.29207971497722296,
+          "score": 0.29207975521035817,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -403,7 +326,7 @@
           "qid": "Q123903663",
           "label": "Cupido",
           "description": "vocal track by Bankzitters; 2023 studio recording",
-          "score": 0.2797084458172321,
+          "score": 0.2797083854675293,
           "instance_of": [
             "http://www.wikidata.org/entity/Q55850593"
           ]
@@ -412,7 +335,7 @@
           "qid": "Q1361380",
           "label": "Erotes",
           "description": "Greek love deities",
-          "score": 0.2737599758803845,
+          "score": 0.27375995576381684,
           "instance_of": [
             "http://www.wikidata.org/entity/Q111252729"
           ]
@@ -425,6 +348,49 @@
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
+        },
+        {
+          "qid": "Q21118338",
+          "label": "Homer scaffold protein 2",
+          "description": "mammalian protein found in Homo sapiens",
+          "score": 0.26699769030014675,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8054"
+          ]
+        },
+        {
+          "qid": "Q21496475",
+          "label": "Homer scaffolding protein 2",
+          "description": "mammalian protein found in Mus musculus",
+          "score": 0.2642819804946582,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8054"
+          ]
+        },
+        {
+          "qid": "Q28561245",
+          "label": "Homer scaffold protein 2",
+          "description": "mammalian protein found in Rattus norvegicus",
+          "score": 0.24929337742427984,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8054"
+          ]
+        },
+        {
+          "qid": "Q20731854",
+          "label": "Cupidinimus halli",
+          "description": "species of mammal",
+          "score": 0.23766641868994787,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q28590952",
+          "label": "Q28590952",
+          "description": "",
+          "score": 0.1485270470380783,
+          "instance_of": []
         }
       ]
     },

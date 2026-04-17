@@ -8,13 +8,28 @@
       "ner_label": "PERSON",
       "start": 15,
       "end": 20,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q294800",
+      "same_as": [
+        "Gellio",
+        "Gellius",
+        "Gellius",
+        "Agellius",
+        "Agellius",
+        "Aulus Gellus",
+        "Aulus Gellius",
+        "Aulu Gelle",
+        "Aulus Gellius",
+        "Aulus-Gellius",
+        "Augellio",
+        "Gellius"
+      ],
+      "wikidata_label": "Aulus Gellius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "2nd century Roman author and grammarian",
+      "score": 0.3582889628410339,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q294800",
       "candidates": [
         {
           "qid": "Q294800",
@@ -150,13 +165,17 @@
       "ner_label": "PERSON",
       "start": 190,
       "end": 195,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q61480358",
+      "same_as": [
+        "Haliclona (Gellius)"
+      ],
+      "wikidata_label": "Gellius",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "subgenus of sponges",
+      "score": 0.3526175990700722,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q61480358",
       "candidates": [
         {
           "qid": "Q61480358",

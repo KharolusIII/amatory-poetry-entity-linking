@@ -8,14 +8,74 @@
       "ner_label": "PERSON",
       "start": 0,
       "end": 8,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "qid": "Q100926978",
+      "same_as": [
+        "Hesternworth (Walsrode)",
+        "Hesternworth, Walsrode"
+      ],
+      "wikidata_label": "Hesternworth",
+      "wikidata_type": [
+        "Q79007"
+      ],
+      "description": "street in Walsrode, Lower Saxony, Germany",
+      "score": 0.2969509876767794,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q100926978",
+      "candidates": [
+        {
+          "qid": "Q100926978",
+          "label": "Hesternworth",
+          "description": "street in Walsrode, Lower Saxony, Germany",
+          "score": 0.2969509876767794,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q79007"
+          ]
+        },
+        {
+          "qid": "Q18398564",
+          "label": "Hesterniasca",
+          "description": "extinct genus of beetles",
+          "score": 0.2810434528759548,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q11513930",
+          "label": "hesternal tense",
+          "description": "past tense for the current day",
+          "score": 0.2794234248995781,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q177691"
+          ]
+        },
+        {
+          "qid": "Q27161532",
+          "label": "Hesterna Rosa",
+          "description": "painting by Dante Gabriel Rossetti",
+          "score": 0.2601861664227077,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q18395807",
+          "label": "Hesterniasca lata",
+          "description": "extinct species of beetles",
+          "score": 0.25453629298852043,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q20718407",
+          "label": "Hesterniasca obesa",
+          "description": "extinct species of beetles",
+          "score": 0.2316800098006542,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Licini",
@@ -23,13 +83,17 @@
       "ner_label": "PERSON",
       "start": 10,
       "end": 16,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q4042858",
+      "same_as": [
+        "Scales"
+      ],
+      "wikidata_label": "Licinus",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of insects",
+      "score": 0.3389468759298324,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4042858",
       "candidates": [
         {
           "qid": "Q4042858",
@@ -138,13 +202,17 @@
       "ner_label": "PERSON",
       "start": 240,
       "end": 246,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q4042858",
+      "same_as": [
+        "Scales"
+      ],
+      "wikidata_label": "Licinus",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of insects",
+      "score": 0.34987644851207733,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4042858",
       "candidates": [
         {
           "qid": "Q4042858",

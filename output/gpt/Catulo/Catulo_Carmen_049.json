@@ -1,0 +1,48 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_049.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Romuli",
+      "lemma": "Romulus",
+      "ner_label": "PERSON",
+      "start": 13,
+      "end": 19,
+      "qid": "Q2186",
+      "wikidata_label": "Romulus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "legendary founder and first king of Rome",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2186"
+    },
+    {
+      "surface_form": "Marce Tulli",
+      "lemma": "Marcus Tullius",
+      "ner_label": "PERSON",
+      "start": 49,
+      "end": 61,
+      "qid": "Q1541",
+      "wikidata_label": "Cicero",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman statesman, lawyer, orator, and philosopher (106–43 BC)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1541"
+    },
+    {
+      "surface_form": "Catullus",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 110,
+      "end": 118,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    }
+  ]
+}

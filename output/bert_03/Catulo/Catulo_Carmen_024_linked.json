@@ -1,0 +1,287 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_024.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Iuuentiorum",
+      "lemma": "Iuuentiorum",
+      "ner_label": "NORP",
+      "start": 19,
+      "end": 30,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Midae",
+      "lemma": "Midas",
+      "ner_label": "PERSON",
+      "start": 119,
+      "end": 124,
+      "qid": "Q1931775",
+      "same_as": [],
+      "wikidata_label": "Midas",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Athenian potter active in the early 6th century BC",
+      "score": 0.550899654130141,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1931775",
+      "candidates": [
+        {
+          "qid": "Q1931775",
+          "label": "Midas",
+          "description": "ancient Athenian potter active in the early 6th century BC",
+          "score": 0.550899654130141,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3323842",
+          "label": "Midas",
+          "description": "the name of two fictional characters in the Marvel Universe",
+          "score": 0.505840480575959,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q95074"
+          ]
+        },
+        {
+          "qid": "Q308398",
+          "label": "Midas",
+          "description": "king with the power to turn whatever he touches to gold",
+          "score": 0.5041825167834759,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q20098682",
+          "label": "Midas",
+          "description": "mythological Greek character",
+          "score": 0.5034966088831425,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q37575889",
+          "label": "Midas",
+          "description": "nomen gentilicium",
+          "score": 0.34027162889639534,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q41155651",
+          "label": "Midas",
+          "description": "later homonym",
+          "score": 0.3137371420860291,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q6841111",
+          "label": "Midas",
+          "description": "ghost town in Elko County, Nevada, United States",
+          "score": 0.308812120060126,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q74047"
+          ]
+        },
+        {
+          "qid": "Q101427479",
+          "label": "Midas",
+          "description": "given name",
+          "score": 0.30582085698843,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444"
+          ]
+        },
+        {
+          "qid": "Q11936720",
+          "label": "Midaeium",
+          "description": "ancient city of Phrygia in modern-day Turkey",
+          "score": 0.2896902613532849,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15661340"
+          ]
+        },
+        {
+          "qid": "Q127430746",
+          "label": "Midaeum",
+          "description": "The mint at the ancient site of Midaeum in Phrygia",
+          "score": 0.2887660327057044,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q464780"
+          ]
+        },
+        {
+          "qid": "Q11779564",
+          "label": "Midas",
+          "description": "joint-stock company with its registered office in Warsaw, founded in 1994 as one of the National Investment Funds.",
+          "score": 0.28502828205625214,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6881511",
+            "http://www.wikidata.org/entity/Q4830453",
+            "http://www.wikidata.org/entity/Q891723"
+          ]
+        },
+        {
+          "qid": "Q1150590",
+          "label": "Midaeum",
+          "description": "titular see in Turkey",
+          "score": 0.28471043879787133,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15217609"
+          ]
+        },
+        {
+          "qid": "Q146531",
+          "label": "1981 Midas",
+          "description": "asteroides",
+          "score": 0.27868862345814704,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q59423687",
+            "http://www.wikidata.org/entity/Q265392",
+            "http://www.wikidata.org/entity/Q217526"
+          ]
+        },
+        {
+          "qid": "Q492687",
+          "label": "Midas",
+          "description": "2011 South Korean TV series",
+          "score": 0.27585529163479805,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5398426"
+          ]
+        },
+        {
+          "qid": "Q6841096",
+          "label": "Midas",
+          "description": "verse drama in blank verse by the Romantic writers Mary Shelley and Percy Bysshe Shelley",
+          "score": 0.2684313392887513,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q203034",
+          "label": "Midões",
+          "description": "civil parish and frmer town in Tábua",
+          "score": 0.26455309761293005,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q19833170",
+            "http://www.wikidata.org/entity/Q1131296"
+          ]
+        },
+        {
+          "qid": "Q17119392",
+          "label": "GOLPH3",
+          "description": "protein-coding gene in the species Homo sapiens",
+          "score": 0.24095295495043198,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q1160983",
+          "label": "Missile Defense Alarm System",
+          "description": "Satellite early warning system",
+          "score": 0.2310722552984953,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5326904"
+          ]
+        },
+        {
+          "qid": "Q20624943",
+          "label": "Qugom",
+          "description": "village in South Ossetia/Georgia",
+          "score": 0.22591206977764766,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q6841080",
+          "label": "Midaellobes",
+          "description": "genus of insects",
+          "score": 0.22449561581015587,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1294313",
+          "label": "European Association of Daily Newspapers in Minority and Regional Languages",
+          "description": "organization",
+          "score": 0.22424074269831182,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q43229"
+          ]
+        },
+        {
+          "qid": "Q182617",
+          "label": "Il-78",
+          "description": "inflight refueling tanker model by Ilyushin",
+          "score": 0.21763662861660124,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15056995"
+          ]
+        },
+        {
+          "qid": "Q21202979",
+          "label": "Golgi phosphoprotein 3",
+          "description": "mammalian protein found in Homo sapiens",
+          "score": 0.21637436584259073,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8054"
+          ]
+        },
+        {
+          "qid": "Q137921221",
+          "label": "Midae Fons (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1816822560644278,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q28666403",
+          "label": "Midagrabindon",
+          "description": "river in North Ossetia-Alania, Russia",
+          "score": 0.1573973968004187,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q13644626",
+          "label": "Midaellobes rubrostrigana",
+          "description": "species of insect",
+          "score": 0.14174988083541396,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q121984463",
+          "label": "Q121984463",
+          "description": "book edition published in 2016",
+          "score": 0.11710473547379176,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        }
+      ]
+    }
+  ]
+}

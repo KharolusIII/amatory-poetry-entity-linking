@@ -8,21 +8,131 @@
       "ner_label": "PERSON",
       "start": 87,
       "end": 94,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
+      "qid": "Q380896",
+      "same_as": [
+        "æmulatio"
+      ],
+      "wikidata_label": "Aemulatio",
       "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "description": "wetteifernde Nachahmung des Vorbildes aus Literatur und Kunst",
+      "score": 0.2721823565661907,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q380896",
       "candidates": [
+        {
+          "qid": "Q380896",
+          "label": "Aemulatio",
+          "description": "wetteifernde Nachahmung des Vorbildes aus Literatur und Kunst",
+          "score": 0.2721823565661907,
+          "instance_of": []
+        },
+        {
+          "qid": "Q14893798",
+          "label": "Aemulister",
+          "description": "genus of insects",
+          "score": 0.2557859483887167,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
         {
           "qid": "Q131816367",
           "label": "Aemulus Pro",
           "description": "",
-          "score": 0.24841149732470516,
+          "score": 0.24841147720813753,
           "instance_of": [
             "http://www.wikidata.org/entity/Q43229"
+          ]
+        },
+        {
+          "qid": "Q4687753",
+          "label": "Aemula",
+          "description": "genus of brachiopods",
+          "score": 0.24271389486698003,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14893794",
+          "label": "Aemulister hirsutus",
+          "description": "species of insect",
+          "score": 0.23861524273569767,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q134473319",
+          "label": "Aemulanthus decumbens",
+          "description": "species of bamboo",
+          "score": 0.23654988780617714,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4687758",
+          "label": "Aemulatrix",
+          "description": "genus of insects",
+          "score": 0.23570280004950134,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q18108030",
+          "label": "Aemulophora",
+          "description": "genus of insects",
+          "score": 0.20597666626175243,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q319676",
+          "label": "Aemulatio mercatoria",
+          "description": "rivalry between firms; ability of companies to take each others' market share in a given market",
+          "score": 0.20499893410338296,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q54445847",
+            "http://www.wikidata.org/entity/Q29028649",
+            "http://www.wikidata.org/entity/Q930933"
+          ]
+        },
+        {
+          "qid": "Q13230667",
+          "label": "Aemulatrix notognatha",
+          "description": "species of insect",
+          "score": 0.19558879307338167,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14893791",
+          "label": "Aemulister borgmeieri",
+          "description": "species of insect",
+          "score": 0.19435199360762323,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13230666",
+          "label": "Aemulatrix aequilibra",
+          "description": "species of insect",
+          "score": 0.1906076834670135,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14693975",
+          "label": "Aemulophora reichenspergeri",
+          "description": "species of insect",
+          "score": 0.14920149016029693,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
           ]
         }
       ]

@@ -1,0 +1,670 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_006.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Flaui",
+      "lemma": "Flauius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 5,
+      "qid": "Q32979165",
+      "same_as": [
+        "Flavio",
+        "Flavio",
+        "Flauius",
+        "Flauius",
+        "Flauius"
+      ],
+      "wikidata_label": "Flavius",
+      "wikidata_type": [
+        "Q3760158"
+      ],
+      "description": "Romanum nomen",
+      "score": 0.31090797851483026,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979165",
+      "candidates": [
+        {
+          "qid": "Q32979165",
+          "label": "Flavius",
+          "description": "Romanum nomen",
+          "score": 0.31090797851483026,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q16866033",
+          "label": "Flaum",
+          "description": "nomen gentilicium",
+          "score": 0.3053189835945765,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q32979164",
+          "label": "Flavia",
+          "description": "Romanum nomen",
+          "score": 0.3025139917478417,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q261606",
+          "label": "Flaux",
+          "description": "commune in Gard, France",
+          "score": 0.29735865394274397,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q37151587",
+          "label": "Flaugher",
+          "description": "nomen gentilicium",
+          "score": 0.2928785746678328,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q105418187",
+          "label": "Flaugergues",
+          "description": "nomen gentilicium",
+          "score": 0.28983603815237685,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q43444",
+          "label": "Gustavus Flaubert",
+          "description": "French novelist (1821–1880)",
+          "score": 0.27751126420039396,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q12902372",
+          "label": "Tibicen",
+          "description": "musician who plays the flute",
+          "score": 0.2714253650605679,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q66715801",
+            "http://www.wikidata.org/entity/Q12737077"
+          ]
+        },
+        {
+          "qid": "Q185476",
+          "label": "Flavius Aetius",
+          "description": "Roman general and statesman ( c. 390 – 454)",
+          "score": 0.27062398176926833,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2868353",
+          "label": "Flaunden",
+          "description": "village and civil parish in Hertfordshire, England",
+          "score": 0.26736608648147336,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1115575",
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q119815",
+          "label": "Flaucourt",
+          "description": "commune in Somme, France",
+          "score": 0.2654364014665286,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1105795",
+          "label": "Flaugnac",
+          "description": "former commune in Lot, France",
+          "score": 0.26328427398051973,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21869758",
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1080251",
+          "label": "Flaugeac",
+          "description": "commune in Dordogne, France",
+          "score": 0.25902666950073,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21869758",
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q578093",
+          "label": "Flaujagues",
+          "description": "commune in Gironde, France",
+          "score": 0.2539705990284097,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q106078384",
+          "label": "Flaumenhaft",
+          "description": "nomen gentilicium",
+          "score": 0.2517341914276282,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q363482",
+          "label": "Flavius Rufinus",
+          "description": "Roman general and consul 392",
+          "score": 0.2510864453695037,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1377242",
+          "label": "Flaujac-Poujols",
+          "description": "commune in Lot, France",
+          "score": 0.24447120226693878,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q23100994",
+          "label": "flagellar hook-associated protein FlgL YE2550",
+          "description": "microbial gene found in Yersinia enterocolitica subsp. enterocolitica 8081",
+          "score": 0.2425226446489493,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q23317523",
+          "label": "flagellar hook-associated protein 3 BN112_0386",
+          "description": "microbial gene found in Bordetella bronchiseptica 253",
+          "score": 0.23587816248337426,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q685221",
+          "label": "Flaumont-Waudrechies",
+          "description": "commune in Nord, France",
+          "score": 0.22679015894730886,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q187851",
+          "label": "Tibia recta",
+          "description": "woodwind musical instrument",
+          "score": 0.22461396656357324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q110295396"
+          ]
+        },
+        {
+          "qid": "Q1379910",
+          "label": "Flaujac-Gare",
+          "description": "commune in Lot, France",
+          "score": 0.2222216645350643,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q23370115",
+          "label": "flagellar hook-associated protein FlgL BP1383",
+          "description": "microbial gene found in Bordetella pertussis Tohama I",
+          "score": 0.21612011401603617,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q133286627",
+          "label": "Flavinia arva",
+          "description": "",
+          "score": 0.21171930506825448,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q27916659"
+          ]
+        },
+        {
+          "qid": "Q23086533",
+          "label": "flagellar basal body P-ring formation protein FlgA b1072",
+          "description": "microbial gene found in Escherichia coli str. K-12 substr. MG1655",
+          "score": 0.18831028866271177,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q137956215",
+          "label": "Flauij Iosephi… de antiquitatibus Iudæoru[m]",
+          "description": "Bodleian Library Broxb. 28.17",
+          "score": 0.14925471754635083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11396303"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catullo",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 21,
+      "end": 28,
+      "qid": "Q163079",
+      "same_as": [
+        "Catullo",
+        "Caius Valerius Catullus",
+        "Gaius Valerius Catullus",
+        "Cayo Valerio Catulo",
+        "Caio Valerio Catullo",
+        "Valerio Catullo",
+        "Caius Valerius Catullus",
+        "Catullus"
+      ],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8272239929437637,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8272239929437637,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q67135663",
+          "label": "Catullus",
+          "description": "Ancient Roman poet and mimograph",
+          "score": 0.5516840159893036,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q45179156",
+          "label": "Catullus",
+          "description": "dictionary entry",
+          "score": 0.3459353849291802,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1580166"
+          ]
+        },
+        {
+          "qid": "Q62030469",
+          "label": "Catullus",
+          "description": "Catullus-inspired fiction based Hungarian drama of Milán Füst",
+          "score": 0.3420019656419754,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q87494025",
+          "label": "Catullus",
+          "description": "episode of In Our Time",
+          "score": 0.3409962813059489,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q57608327"
+          ]
+        },
+        {
+          "qid": "Q2004789",
+          "label": "Catullus",
+          "description": "Dutch publishing house",
+          "score": 0.33385720998048785,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.3255431935191154,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.3016627735600752,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2132934",
+          "label": "Catullus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.2974248185753823,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q136065646",
+          "label": "Catullus",
+          "description": "",
+          "score": 0.29384137392044063,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.29038612936077446,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q25908307",
+          "label": "Catullus",
+          "description": "crater on Mercury",
+          "score": 0.28950951248407364,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3240715"
+          ]
+        },
+        {
+          "qid": "Q35337858",
+          "label": "Catullus 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2745368234667123,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q35337923",
+          "label": "Catullus 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27165039105742583,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q35337880",
+          "label": "Catullus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26080078853696,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q35337945",
+          "label": "Catullus 7 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2598612509521783,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q583961",
+          "label": "11965 Catullus",
+          "description": "asteroides",
+          "score": 0.25704042062163357,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q35338923",
+          "label": "Catullus 8 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2527510903629602,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q35338901",
+          "label": "Catullus 5 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25135846062033784,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q130323021",
+          "label": "Liber Catulli (ed. Merrill)",
+          "description": "edition of Catullus' poetry",
+          "score": 0.23202232437975268,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q138425069",
+          "label": "Laurentianus Plut.33.11",
+          "description": "manuscript of Catullus in the Biblioteca Medicea Laurenziana",
+          "score": 0.18198152947823207,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189",
+            "http://www.wikidata.org/entity/Q87167"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Syrio",
+      "lemma": "syrius",
+      "ner_label": "PERSON",
+      "start": 239,
+      "end": 244,
+      "qid": "Q131791696",
+      "same_as": [],
+      "wikidata_label": "SYRIUS",
+      "wikidata_type": [
+        "Q43229"
+      ],
+      "description": "",
+      "score": 0.34071559160947795,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q131791696",
+      "candidates": [
+        {
+          "qid": "Q131791696",
+          "label": "SYRIUS",
+          "description": "",
+          "score": 0.34071559160947795,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q43229"
+          ]
+        },
+        {
+          "qid": "Q9350419",
+          "label": "Sirius",
+          "description": "stellar god in Greek mythology",
+          "score": 0.3115997652212779,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30307328"
+          ]
+        },
+        {
+          "qid": "Q1293081",
+          "label": "Syrius",
+          "description": "Hungarian rock band",
+          "score": 0.30013657212257383,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q32026279",
+          "label": "Syrius",
+          "description": "mine in Matabeleland South Province, Zimbabwe",
+          "score": 0.29537086660663286,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q820477"
+          ]
+        },
+        {
+          "qid": "Q1303426",
+          "label": "Syriusz",
+          "description": "praenomen masculinum",
+          "score": 0.28647630220422377,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q67130293",
+          "label": "Syrius",
+          "description": "praenomen masculinum",
+          "score": 0.2853115133941173,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q786380",
+          "label": "Syrius",
+          "description": "1971 self-titled debut studio album by Syrius",
+          "score": 0.28454045206308365,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
+          ]
+        },
+        {
+          "qid": "Q3409",
+          "label": "Sirius",
+          "description": "binary star system in the constellation of Canis Major",
+          "score": 0.27543989668289826,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1993624",
+            "http://www.wikidata.org/entity/Q1547772",
+            "http://www.wikidata.org/entity/Q50053"
+          ]
+        },
+        {
+          "qid": "Q7530360",
+          "label": "Sirius",
+          "description": "novel by Olaf Stapledon",
+          "score": 0.2695741601288319,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q17493628",
+          "label": "Syrius",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.2646185725927353,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q713701",
+          "label": "Sirius Niger",
+          "description": "fictional character in J. K. Rowling's Harry Potter novels",
+          "score": 0.2610732056200504,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q33179355",
+            "http://www.wikidata.org/entity/Q15773347",
+            "http://www.wikidata.org/entity/Q15298259",
+            "http://www.wikidata.org/entity/Q12372870",
+            "http://www.wikidata.org/entity/Q3658341",
+            "http://www.wikidata.org/entity/Q830248"
+          ]
+        },
+        {
+          "qid": "Q1658754",
+          "label": "Syrius Eberle",
+          "description": "German sculptor and painter (1844-1903)",
+          "score": 0.2595486782883342,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3962041",
+          "label": "Sirius B",
+          "description": "White Dwarf in the constellation Canis Major",
+          "score": 0.25459360920247576,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2154519",
+            "http://www.wikidata.org/entity/Q50053",
+            "http://www.wikidata.org/entity/Q5871"
+          ]
+        },
+        {
+          "qid": "Q13415844",
+          "label": "Sirius A",
+          "description": "star the constellation Canis Major",
+          "score": 0.2472923379923616,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q71798788",
+            "http://www.wikidata.org/entity/Q67206785",
+            "http://www.wikidata.org/entity/Q66521853",
+            "http://www.wikidata.org/entity/Q2247863",
+            "http://www.wikidata.org/entity/Q1993624",
+            "http://www.wikidata.org/entity/Q471805"
+          ]
+        },
+        {
+          "qid": "Q9350420",
+          "label": "Syriusz Korngold",
+          "description": "",
+          "score": 0.2063694974238222,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3038314",
+          "label": "FK Sirijus Klaipėda",
+          "description": "defunct Lithuanian association football club",
+          "score": 0.20075368866324425,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q94579592"
+          ]
+        },
+        {
+          "qid": "Q115617433",
+          "label": "Es Patronat",
+          "description": "",
+          "score": 0.11735057681798935,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13393265"
+          ]
+        }
+      ]
+    }
+  ]
+}

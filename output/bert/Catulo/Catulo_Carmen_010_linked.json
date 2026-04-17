@@ -493,33 +493,143 @@
         "Q146083"
       ],
       "description": "Graeco-Egyptian god",
-      "score": 0.46014375992119316,
+      "score": 0.46014373645186424,
       "wikidata_url": "https://www.wikidata.org/wiki/Q214554",
       "candidates": [
         {
           "qid": "Q214554",
           "label": "Serapis",
           "description": "Graeco-Egyptian god",
-          "score": 0.46014375992119316,
+          "score": 0.46014373645186424,
           "instance_of": [
             "http://www.wikidata.org/entity/Q22989102",
             "http://www.wikidata.org/entity/Q146083"
           ]
         },
         {
+          "qid": "Q3955787",
+          "label": "Sarapion Sindoneus",
+          "description": "asceta",
+          "score": 0.4540031712651253,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q47482885",
+          "label": "Sarap",
+          "description": "nomen gentilicium",
+          "score": 0.32415483693281816,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q39228611",
+          "label": "Sarapidus",
+          "description": "genus of insects",
+          "score": 0.3155611604452133,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q18060145",
+          "label": "SAR1AP1",
+          "description": "pseudogene in the species Homo sapiens",
+          "score": 0.3050725529591243,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q277338",
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q28323391",
+          "label": "Sarapuu",
+          "description": "nomen gentilicium",
+          "score": 0.30494918667134785,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q60498660",
+          "label": "Sarap",
+          "description": "human settlement in Polba-Dadpur community development block, Chinsurah subdivision, Hooghly district, India",
+          "score": 0.2882040026287238,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q56436498"
+          ]
+        },
+        {
+          "qid": "Q26758260",
+          "label": "Sarap Island",
+          "description": "island in Pelalawan Regency, Riau Province, Indonesia",
+          "score": 0.2828407349685828,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q16166386",
+          "label": "Šarapatka",
+          "description": "nomen gentilicium",
+          "score": 0.26853131751219433,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q20517865",
+          "label": "Sarapony",
+          "description": "village in Belarus",
+          "score": 0.26711539427439374,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q65661087"
+          ]
+        },
+        {
+          "qid": "Q24841990",
+          "label": "Sarappo Keke Island",
+          "description": "island in Pangkajene and Islands Regency, South Sulawesi Province, Indonesia",
+          "score": 0.2638632620374362,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q207524"
+          ]
+        },
+        {
           "qid": "Q87812693",
           "label": "Serapis",
           "description": "Marble bust",
-          "score": 0.2591490710420268,
+          "score": 0.2591490576309817,
           "instance_of": [
             "http://www.wikidata.org/entity/Q241045"
+          ]
+        },
+        {
+          "qid": "Q2416939",
+          "label": "Sarapidus australis",
+          "description": "species of insect",
+          "score": 0.2537785950761575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q193505",
+          "label": "Sarapul",
+          "description": "human settlement in Russia, in the Udmurt Republic",
+          "score": 0.2502269259875729,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7930989",
+            "http://www.wikidata.org/entity/Q192287"
           ]
         },
         {
           "qid": "Q65105054",
           "label": "Sarapistonmäki",
           "description": "",
-          "score": 0.2328438609838486,
+          "score": 0.23284384086728097,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12131650"
           ]
@@ -528,24 +638,40 @@
           "qid": "Q26720688",
           "label": "Sarapis-Pluto Ra 29",
           "description": "sculpture stored in the musée Saint-Raymond of Toulouse",
-          "score": 0.21915072391430537,
+          "score": 0.2191507507363955,
           "instance_of": [
             "http://www.wikidata.org/entity/Q860861",
             "http://www.wikidata.org/entity/Q220659"
           ]
         },
         {
+          "qid": "Q19905027",
+          "label": "Säräpäle",
+          "description": "human settlement in Zäy District, Tatarstan",
+          "score": 0.1931075722972552,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q282",
+          "label": "vinum",
+          "description": "alcoholic drink typically made from grapes through the fermentation process",
+          "score": 0.18464318215847014,
+          "instance_of": []
+        },
+        {
           "qid": "Q115481061",
           "label": "Q115481061",
           "description": "",
-          "score": 0.16303342580795288,
+          "score": 0.1630334660410881,
           "instance_of": []
         },
         {
           "qid": "Q58332553",
           "label": "Q58332553",
           "description": "",
-          "score": 0.1317702680826187,
+          "score": 0.1317702814936638,
           "instance_of": []
         }
       ]

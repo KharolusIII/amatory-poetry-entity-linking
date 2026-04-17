@@ -8,13 +8,15 @@
       "ner_label": "PERSON",
       "start": 0,
       "end": 8,
-      "qid": null,
+      "qid": "Q93265598",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Suffenus",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of Hemiptera",
+      "score": 0.28083029985427854,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q93265598",
       "candidates": [
         {
           "qid": "Q93265598",
@@ -195,13 +197,15 @@
       "ner_label": "LOC",
       "start": 748,
       "end": 756,
-      "qid": null,
+      "qid": "Q93265598",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Suffenus",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of Hemiptera",
+      "score": 0.3155341148376465,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q93265598",
       "candidates": [
         {
           "qid": "Q93265598",

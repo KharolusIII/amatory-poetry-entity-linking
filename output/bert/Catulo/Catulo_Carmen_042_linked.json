@@ -8,13 +8,15 @@
       "ner_label": "NORP",
       "start": 294,
       "end": 303,
-      "qid": null,
+      "qid": "Q11923742",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Gallicanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "3rd-century Roman consul",
+      "score": 0.3587263971567154,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11923742",
       "candidates": [
         {
           "qid": "Q11923742",

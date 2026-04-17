@@ -1,0 +1,1471 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_044.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Tiburs",
+      "lemma": "tiburs",
+      "ner_label": "PERSON",
+      "start": 30,
+      "end": 36,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q2330524",
+          "label": "Saint Tiburtius",
+          "description": "Christian martyr",
+          "score": 0.29937044233083726,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q7402441",
+          "label": "Saints Tiburtius, Valerian and Maximus",
+          "description": "three Christian martyrs who were buried on 14 April of some unspecified year in the Catacombs of Praetextatus",
+          "score": 0.25026155240607983,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16334295"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Tiburtem",
+      "lemma": "tiburs",
+      "ner_label": "PERSON",
+      "start": 50,
+      "end": 58,
+      "qid": "Q112536665",
+      "same_as": [],
+      "wikidata_label": "Tiburtius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "",
+      "score": 0.5204414290189743,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q112536665",
+      "candidates": [
+        {
+          "qid": "Q112536665",
+          "label": "Tiburtius",
+          "description": "",
+          "score": 0.5204414290189743,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3528137",
+          "label": "Tiburtus",
+          "description": "personnage de la mythologie romaine, éponyme de Tibur",
+          "score": 0.4066648171345393,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q124940323"
+          ]
+        },
+        {
+          "qid": "Q110572083",
+          "label": "Tiburt Pögl, Herr von Reffenstein",
+          "description": "- Abt 1516",
+          "score": 0.40625882684821035,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q127786752",
+          "label": "Tiburtius",
+          "description": "Roman nomen",
+          "score": 0.35329318861166636,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q42327862",
+          "label": "Tiburtius",
+          "description": "nomen gentilicium",
+          "score": 0.34259354839722317,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q159605",
+          "label": "Tibur",
+          "description": "Italiae municipium",
+          "score": 0.32671240215951747,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q105097978",
+          "label": "Tiburtino",
+          "description": "former suburb of Rome, Italy",
+          "score": 0.3158756110598059,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q19953632",
+            "http://www.wikidata.org/entity/Q3502706"
+          ]
+        },
+        {
+          "qid": "Q15886105",
+          "label": "Tiburtius",
+          "description": "praenomen masculinum",
+          "score": 0.31149379432201385,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q127786822",
+          "label": "Tiburtius",
+          "description": "Roman gens",
+          "score": 0.31072359800338745,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q130237511",
+          "label": "Tiburtii (filius Chromatii)",
+          "description": "feast of Saint Tiburtius (son of Chromatius in Rome), Martyr",
+          "score": 0.30829207408995857,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q60075825",
+            "http://www.wikidata.org/entity/Q1445650",
+            "http://www.wikidata.org/entity/Q375011"
+          ]
+        },
+        {
+          "qid": "Q2062262",
+          "label": "Tiburtine Sibyl",
+          "description": "Roman Sibyl",
+          "score": 0.3072656417022581,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q38618822",
+            "http://www.wikidata.org/entity/Q273320"
+          ]
+        },
+        {
+          "qid": "Q954304",
+          "label": "Tiburtino",
+          "description": "6th quarter of Rome, Italy",
+          "score": 0.30489842926754673,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1074955"
+          ]
+        },
+        {
+          "qid": "Q134112672",
+          "label": "Tiburtii, Susannae",
+          "description": "celebration of Tiburtius and Susanna, Martyrs",
+          "score": 0.30255522246544175,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q60075825",
+            "http://www.wikidata.org/entity/Q1445650",
+            "http://www.wikidata.org/entity/Q375011"
+          ]
+        },
+        {
+          "qid": "Q1225800",
+          "label": "Tiburtina",
+          "description": "Rome Metro station",
+          "score": 0.3008042249609443,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808403",
+            "http://www.wikidata.org/entity/Q928830"
+          ]
+        },
+        {
+          "qid": "Q134112588",
+          "label": "Tiburtii, Valeriani",
+          "description": "celebration of Tiburtius, Valerian and Maximus, Martyrs",
+          "score": 0.2995846990744273,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q60075825",
+            "http://www.wikidata.org/entity/Q1445650",
+            "http://www.wikidata.org/entity/Q375011"
+          ]
+        },
+        {
+          "qid": "Q10716",
+          "label": "Tiburtius Sekelj",
+          "description": "Hungarian author and explorer (1912–1988)",
+          "score": 0.2956350093538111,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q62118726",
+          "label": "Tiburtius Gallus",
+          "description": "Hungarian Jesuit theologian (1906-1982)",
+          "score": 0.28884596282785585,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3991153",
+          "label": "Tiburtino Sud",
+          "description": "urban zone of Rome, Italy",
+          "score": 0.28651252899851115,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21011129"
+          ]
+        },
+        {
+          "qid": "Q7800551",
+          "label": "Tiburtius Massainus",
+          "description": "Italian composer",
+          "score": 0.2783304871320724,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3991152",
+          "label": "Tiburtino Nord",
+          "description": "urban zone of Rome, Italy",
+          "score": 0.27461149299686605,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21011129"
+          ]
+        },
+        {
+          "qid": "Q104903481",
+          "label": "Tiburtius Jašek",
+          "description": "",
+          "score": 0.2658803067037037,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q108792094",
+          "label": "Tiburtus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2614256755510966,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q79120656",
+          "label": "Terebinthus Neronis",
+          "description": "Mausoleum in Roma",
+          "score": 0.2563914389296984,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q173387"
+          ]
+        },
+        {
+          "qid": "Q60746873",
+          "label": "Tiburtine Sibyl and the Emperor Augustus",
+          "description": "print at the Cleveland Museum of Art",
+          "score": 0.21096792519092558,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11060274"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catullum",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 89,
+      "end": 97,
+      "qid": "Q163079",
+      "same_as": [
+        "Catullo",
+        "Caius Valerius Catullus",
+        "Gaius Valerius Catullus",
+        "Cayo Valerio Catulo",
+        "Caio Valerio Catullo",
+        "Valerio Catullo",
+        "Caius Valerius Catullus",
+        "Catullus"
+      ],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8113882711529732,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8113882711529732,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q67135663",
+          "label": "Catullus",
+          "description": "Ancient Roman poet and mimograph",
+          "score": 0.5186343997716903,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q87494025",
+          "label": "Catullus",
+          "description": "episode of In Our Time",
+          "score": 0.3390317241350809,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q57608327"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.3211904913187027,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q45179156",
+          "label": "Catullus",
+          "description": "dictionary entry",
+          "score": 0.31182200461626053,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1580166"
+          ]
+        },
+        {
+          "qid": "Q62030469",
+          "label": "Catullus",
+          "description": "Catullus-inspired fiction based Hungarian drama of Milán Füst",
+          "score": 0.3017104052007198,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2004789",
+          "label": "Catullus",
+          "description": "Dutch publishing house",
+          "score": 0.2992197863757611,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.2873437601327896,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q25908307",
+          "label": "Catullus",
+          "description": "crater on Mercury",
+          "score": 0.2846314057707786,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3240715"
+          ]
+        },
+        {
+          "qid": "Q136065646",
+          "label": "Catullus",
+          "description": "",
+          "score": 0.26714674234390257,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q35337945",
+          "label": "Catullus 7 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26670437081187376,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q2132934",
+          "label": "Catullus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.2637296549975872,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q35337858",
+          "label": "Catullus 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26167599333851943,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.2584004149436951,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q35337880",
+          "label": "Catullus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2583507113012613,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q35337923",
+          "label": "Catullus 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2546727858337701,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q130323021",
+          "label": "Liber Catulli (ed. Merrill)",
+          "description": "edition of Catullus' poetry",
+          "score": 0.25191905856132507,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q35338923",
+          "label": "Catullus 8 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25088696850865494,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q583961",
+          "label": "11965 Catullus",
+          "description": "asteroides",
+          "score": 0.24424277663230898,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q35338901",
+          "label": "Catullus 5 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24405589176743636,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q138425069",
+          "label": "Laurentianus Plut.33.11",
+          "description": "manuscript of Catullus in the Biblioteca Medicea Laurenziana",
+          "score": 0.19479736555020016,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189",
+            "http://www.wikidata.org/entity/Q87167"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Sabinum",
+      "lemma": "sabinus",
+      "ner_label": "PERSON",
+      "start": 134,
+      "end": 141,
+      "qid": "Q546629",
+      "same_as": [
+        "Aulus Sabinus",
+        "Aulus Sabinus",
+        "Aulo Sabino",
+        "Aulus Masurius Sabinus",
+        "Sabinus Poeta"
+      ],
+      "wikidata_label": "Sabinus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Latin poet",
+      "score": 0.8532822334766388,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q546629",
+      "candidates": [
+        {
+          "qid": "Q546629",
+          "label": "Sabinus",
+          "description": "Latin poet",
+          "score": 0.8532822334766388,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q123886834",
+          "label": "Sabinus",
+          "description": "Indonesian politician (born 1970 in Mempawah)",
+          "score": 0.6209986905256908,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q64780977",
+          "label": "Sabinus",
+          "description": "episcopus catholicus",
+          "score": 0.5851871132850647,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109916203",
+          "label": "Sabinus",
+          "description": "toreuticien antique",
+          "score": 0.5811023771762848,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q120355710",
+          "label": "Sabinus",
+          "description": "Greek church historian",
+          "score": 0.5725384995341302,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q97137582",
+          "label": "Sabinus",
+          "description": "gladiator and lover of empress Messalina",
+          "score": 0.5703110858798027,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q107615165",
+          "label": "Sabinus",
+          "description": "corinthiarius during the reign of Augustus",
+          "score": 0.5625952959060669,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11946577",
+          "label": "Sabinus",
+          "description": "sophist",
+          "score": 0.5404900446534157,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3460530",
+          "label": "Sabinus",
+          "description": "episcopus Canusinus",
+          "score": 0.3943484261631966,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q108356",
+          "label": "Sabini",
+          "description": "ancient Italic people",
+          "score": 0.37099386274814605,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4204501"
+          ]
+        },
+        {
+          "qid": "Q11946568",
+          "label": "Sabinus",
+          "description": "ancient Roman doctor",
+          "score": 0.36747840493917466,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q45263506",
+          "label": "Sabinus",
+          "description": "dictionary entry",
+          "score": 0.3635792374610901,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1580166"
+          ]
+        },
+        {
+          "qid": "Q61042185",
+          "label": "Sabinus",
+          "description": "Romanum cognomen",
+          "score": 0.3616447880864143,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q7396201",
+          "label": "Sabinus",
+          "description": "praenomen masculinum",
+          "score": 0.35794941484928133,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q779478",
+          "label": "Sabina",
+          "description": "region in Italy",
+          "score": 0.3577940959960986,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794"
+          ]
+        },
+        {
+          "qid": "Q3460596",
+          "label": "Sabinus Valière",
+          "description": "French journalist and politician (1880–1964)",
+          "score": 0.3381550940058448,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109937364",
+          "label": "Sabinus 36 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2855961194544127,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109937373",
+          "label": "Sabinus 28 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2855533650427154,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109937366",
+          "label": "Sabinus 35 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.28554156332304986,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q125993008",
+          "label": "Sabinum (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.28077679495016733,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q1242472",
+          "label": "Sabinus Baring-Gould",
+          "description": "English hagiographer, antiquarian, novelist, eclectic scholar, folk song collector (1834-1924)",
+          "score": 0.2637315230237113,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q204261",
+          "label": "Sabinus Berthelot",
+          "description": "botanicus",
+          "score": 0.2574004292488098,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q59769232",
+          "label": "Q59769232",
+          "description": "nomen gentilicium",
+          "score": 0.21688067833582558,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Tiburs",
+      "lemma": "tiburs",
+      "ner_label": "PERSON",
+      "start": 195,
+      "end": 201,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q2330524",
+          "label": "Saint Tiburtius",
+          "description": "Christian martyr",
+          "score": 0.29449555426836016,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q7402441",
+          "label": "Saints Tiburtius, Valerian and Maximus",
+          "description": "three Christian martyrs who were buried on 14 April of some unspecified year in the Catacombs of Praetextatus",
+          "score": 0.24744885392261273,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16334295"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Sestianus",
+      "lemma": "sestianus",
+      "ner_label": "PERSON",
+      "start": 350,
+      "end": 359,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q133571052",
+          "label": "Arae Sestianae",
+          "description": "Roman monument with 3 altars dedicated to Augustus on the Iberian coast",
+          "score": 0.23341218030323155,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4989906",
+            "http://www.wikidata.org/entity/Q101687"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Antium",
+      "lemma": "Antius",
+      "ner_label": "PERSON",
+      "start": 396,
+      "end": 402,
+      "qid": "Q19997822",
+      "same_as": [],
+      "wikidata_label": "Antius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "politician",
+      "score": 0.4643636554479599,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q19997822",
+      "candidates": [
+        {
+          "qid": "Q19997822",
+          "label": "Antius",
+          "description": "politician",
+          "score": 0.4643636554479599,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q12272222",
+          "label": "Antius Pollio",
+          "description": "römischer Politiker des 2. Jahrhunderts",
+          "score": 0.4314146928881344,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q32978718",
+          "label": "Antius",
+          "description": "Romanum nomen",
+          "score": 0.32099722797671953,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q106116177",
+          "label": "Antius",
+          "description": "building in Callús, Bages, Barcelona, Catalonia, Spain",
+          "score": 0.31704013148943583,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q585956"
+          ]
+        },
+        {
+          "qid": "Q11905764",
+          "label": "Colònia Antius",
+          "description": "human settlement in Spain",
+          "score": 0.29998387093345324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3055118",
+            "http://www.wikidata.org/entity/Q627236"
+          ]
+        },
+        {
+          "qid": "Q26777029",
+          "label": "Antius",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.2963177233934402,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q33136536",
+          "label": "Antius",
+          "description": "set index",
+          "score": 0.2654704421758652,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26214208"
+          ]
+        },
+        {
+          "qid": "Q574827",
+          "label": "anti-Americanism",
+          "description": "dislike of or opposition to the American government or its policies, or to Americans in general",
+          "score": 0.24460230718056364,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12909644",
+            "http://www.wikidata.org/entity/Q205555"
+          ]
+        },
+        {
+          "qid": "Q19989468",
+          "label": "Antius 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22370881448189417,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19989474",
+          "label": "Antius 10 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22012284670465737,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19989466",
+          "label": "Antius 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2192470938960711,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19989479",
+          "label": "Antius 15 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2182469097196415,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19989469",
+          "label": "Antius 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21465024362007779,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19989465",
+          "label": "Antius 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21385278264681498,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19989470",
+          "label": "Antius 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21271620998779933,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19989477",
+          "label": "Antius 13 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21111472819441107,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q46949576",
+          "label": "Antius 6a (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20738032211058882,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q50963557",
+          "label": "Antius 12a (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20690469096104305,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34611293",
+          "label": "Antius 6aa (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2006895969311396,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Sesti",
+      "lemma": "Sestius",
+      "ner_label": "PERSON",
+      "start": 350,
+      "end": 355,
+      "qid": "Q3958201",
+      "same_as": [],
+      "wikidata_label": "Sestino Giacomoni",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Italian politician",
+      "score": 0.39285377284342593,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3958201",
+      "candidates": [
+        {
+          "qid": "Q3958201",
+          "label": "Sestino Giacomoni",
+          "description": "Italian politician",
+          "score": 0.39285377284342593,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37539273",
+          "label": "Sesti",
+          "description": "nomen gentilicium",
+          "score": 0.32672525296608607,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q32979415",
+          "label": "Sestius",
+          "description": "Romanum nomen",
+          "score": 0.3134254323939482,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q104832377",
+          "label": "Sestier",
+          "description": "nomen gentilicium",
+          "score": 0.3116827527681987,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q52099",
+          "label": "Sestinum",
+          "description": "Italiae municipium",
+          "score": 0.3088460785150528,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q99981872",
+          "label": "Sestili",
+          "description": "nomen gentilicium",
+          "score": 0.30032886142532034,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q15847322",
+          "label": "Sestius",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.3000948838889599,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q58411834",
+          "label": "Sestini",
+          "description": "nomen gentilicium",
+          "score": 0.297978092978398,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q37502842",
+          "label": "Sestito",
+          "description": "nomen gentilicium",
+          "score": 0.2976568246881168,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q32979414",
+          "label": "Sestia",
+          "description": "Romanum nomen",
+          "score": 0.2975047051003485,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q10819536",
+          "label": "Sestia",
+          "description": "genus of insects",
+          "score": 0.2964324150573123,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q18168",
+          "label": "Sestinium",
+          "description": "Italian comune",
+          "score": 0.2910236641764641,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q105549097",
+          "label": "Sestieri",
+          "description": "nomen gentilicium",
+          "score": 0.27169762742825043,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q3480612",
+          "label": "Sestii",
+          "description": "gens Romana",
+          "score": 0.2650944570248777,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q104620683",
+          "label": "Sestina",
+          "description": "praenomen femininum",
+          "score": 0.2572639405727387,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q30176240",
+          "label": "Sestilio",
+          "description": "praenomen masculinum",
+          "score": 0.24736461731103748,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q104621429",
+          "label": "Sestilia",
+          "description": "praenomen femininum",
+          "score": 0.2373704248896012,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q52425",
+          "label": "Castellum",
+          "description": "quarter of Venice",
+          "score": 0.23544445085525512,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1067867"
+          ]
+        },
+        {
+          "qid": "Q117600440",
+          "label": "Sestius 8 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23337531338135403,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110255855",
+          "label": "Sestius 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22677097047368683,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110255852",
+          "label": "Sestius 13 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21932379736593274,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110255854",
+          "label": "Sestius 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21833418260018028,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110466621",
+          "label": "Sestius 12 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21725367515376118,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q126899628",
+          "label": "Sestius 10a (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21357294117995337,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110255853",
+          "label": "Sestius 7 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21164626876513165,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q52422",
+          "label": "Dorsum Durum",
+          "description": "One of the six sestieri of Venice, historical neighbourhood",
+          "score": 0.20996084052782793,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1067867"
+          ]
+        },
+        {
+          "qid": "Q137794219",
+          "label": "Q137794219",
+          "description": "",
+          "score": 0.07650131806731225,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Sestio",
+      "lemma": "Sestius",
+      "ner_label": "PERSON",
+      "start": 731,
+      "end": 737,
+      "qid": "Q1287419",
+      "same_as": [
+        "Sextus Paconianus",
+        "Sextus Paconianus"
+      ],
+      "wikidata_label": "Sextius Paconianus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Agent of Sejanus (died 35 AD)",
+      "score": 0.44117963922023773,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1287419",
+      "candidates": [
+        {
+          "qid": "Q1287419",
+          "label": "Sextius Paconianus",
+          "description": "Agent of Sejanus (died 35 AD)",
+          "score": 0.44117963922023773,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q94649512",
+          "label": "Sextius of Valence",
+          "description": "bishop of Valence (Roman Empire)",
+          "score": 0.41854013216495517,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q32979415",
+          "label": "Sestius",
+          "description": "Romanum nomen",
+          "score": 0.34440856794516245,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q32979420",
+          "label": "Sextius",
+          "description": "Romanum nomen",
+          "score": 0.3432918033997218,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q15847322",
+          "label": "Sestius",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.3249088108539582,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q3480612",
+          "label": "Sestii",
+          "description": "gens Romana",
+          "score": 0.28771774964836927,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q117600440",
+          "label": "Sestius 8 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2740262026588122,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110255855",
+          "label": "Sestius 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27137453059355415,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110255852",
+          "label": "Sestius 13 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27100091933301,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110466621",
+          "label": "Sestius 12 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2695036700277617,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q52959086",
+          "label": "Sestio Menas",
+          "description": "kindergarten in Rome, Rome, Lazio, Italy",
+          "score": 0.26932236949602767,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q126807"
+          ]
+        },
+        {
+          "qid": "Q110255854",
+          "label": "Sestius 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2652166212598483,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q4173274",
+          "label": "Sextius Niger",
+          "description": "Roman writer on pharmacology during the reign of Augustus",
+          "score": 0.2635662847757339,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q126899628",
+          "label": "Sestius 10a (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2623735280890091,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110255853",
+          "label": "Sestius 7 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24982216308514277,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q1150747",
+          "label": "Dysdera crocata",
+          "description": "species of spider",
+          "score": 0.1877735122567729,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1315557",
+          "label": "Harpactea sadistica",
+          "description": "species of arachnid",
+          "score": 0.17846349436044692,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q10063",
+          "label": "Dysderidae",
+          "description": "family of arachnids",
+          "score": 0.17185892596840857,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q47911705",
+          "label": "Dysdera cechica",
+          "description": "species of arachnid",
+          "score": 0.16107327816161243,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q54486",
+          "label": "Dysderoidea",
+          "description": "spider family",
+          "score": 0.15866299539804457,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2418994",
+          "label": "Harpactea rubicunda",
+          "description": "species of arachnid",
+          "score": 0.1272602012524238,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q27502216",
+          "label": "Dysdera moravica",
+          "description": "species of Arachnida",
+          "score": 0.12501846467229452,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q137561914",
+          "label": "Q137561914",
+          "description": "species of arachnid",
+          "score": 0.09266096353530884,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

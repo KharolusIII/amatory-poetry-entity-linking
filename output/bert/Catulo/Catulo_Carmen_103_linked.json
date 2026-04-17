@@ -8,13 +8,15 @@
       "ner_label": "PERSON",
       "start": 38,
       "end": 42,
-      "qid": null,
+      "qid": "Q107263984",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Silus",
+      "wikidata_type": [
+        "Q23038290"
+      ],
+      "description": "genus of crustaceans",
+      "score": 0.3110860332846641,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q107263984",
       "candidates": [
         {
           "qid": "Q107263984",

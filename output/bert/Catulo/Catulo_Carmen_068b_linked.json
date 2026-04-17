@@ -125,13 +125,17 @@
       "ner_label": "PERSON",
       "start": 34,
       "end": 38,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q12237901",
+      "same_as": [
+        "ʻAllūsh, Laylá"
+      ],
+      "wikidata_label": "Laylá Allūsh",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Palestinian poet",
+      "score": 0.3742170163594624,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q12237901",
       "candidates": [
         {
           "qid": "Q12237901",
@@ -271,13 +275,18 @@
       "ner_label": "PERSON",
       "start": 403,
       "end": 412,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q4740604",
+      "same_as": [
+        "Amathvsia",
+        "Amathvsia"
+      ],
+      "wikidata_label": "Amathusia",
+      "wikidata_type": [
+        "Q16685255"
+      ],
+      "description": "ancient Greek mythological epithet",
+      "score": 0.35478542745113373,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4740604",
       "candidates": [
         {
           "qid": "Q4740604",
@@ -556,13 +565,25 @@
       "ner_label": "LOC",
       "start": 528,
       "end": 539,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q194450",
+      "same_as": [
+        "Pylai",
+        "Thermophylae",
+        "Thermophylen",
+        "Thermopylæ",
+        "Thermopylai",
+        "Las Termopilas",
+        "Las Termópilas",
+        "Termopilas"
+      ],
+      "wikidata_label": "Thermopylae",
+      "wikidata_type": [
+        "Q1544071",
+        "Q839954"
+      ],
+      "description": "ancient fortified passage in central Greece",
+      "score": 0.38339418198319447,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q194450",
       "candidates": [
         {
           "qid": "Q194450",
@@ -717,12 +738,12 @@
             "http://www.wikidata.org/entity/Q71798788",
             "http://www.wikidata.org/entity/Q67206785",
             "http://www.wikidata.org/entity/Q66521853",
-            "http://www.wikidata.org/entity/Q50081",
-            "http://www.wikidata.org/entity/Q13890",
-            "http://www.wikidata.org/entity/Q6243",
             "http://www.wikidata.org/entity/Q3037794",
             "http://www.wikidata.org/entity/Q2247863",
-            "http://www.wikidata.org/entity/Q1547772"
+            "http://www.wikidata.org/entity/Q1547772",
+            "http://www.wikidata.org/entity/Q50081",
+            "http://www.wikidata.org/entity/Q13890",
+            "http://www.wikidata.org/entity/Q6243"
           ]
         },
         {
@@ -955,13 +976,15 @@
       "ner_label": "PERSON",
       "start": 1002,
       "end": 1008,
-      "qid": null,
+      "qid": "Q87589393",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Allius Maximus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "sénateur romain",
+      "score": 0.39960237234830853,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q87589393",
       "candidates": [
         {
           "qid": "Q87589393",
@@ -1354,130 +1377,109 @@
       "ner_label": "PERSON",
       "start": 1732,
       "end": 1738,
-      "qid": null,
+      "qid": "Q13538076",
       "same_as": [],
-      "wikidata_label": null,
+      "wikidata_label": "Parca",
       "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "description": "one of the Parcae (Fates) in Roman Mythology",
+      "score": 0.3782756487528483,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q13538076",
       "candidates": [
+        {
+          "qid": "Q13538076",
+          "label": "Parca",
+          "description": "one of the Parcae (Fates) in Roman Mythology",
+          "score": 0.3782756487528483,
+          "instance_of": []
+        },
         {
           "qid": "Q370547",
           "label": "Parcae",
           "description": "Fates in Roman mythology",
-          "score": 0.32152550915877026,
+          "score": 0.32152548233668005,
           "instance_of": [
             "http://www.wikidata.org/entity/Q20830276"
           ]
         },
         {
-          "qid": "Q193448",
-          "label": "Parciacum",
-          "description": "commune in Ille-et-Vilaine, France",
-          "score": 0.30564950079177367,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q484170"
-          ]
-        },
-        {
-          "qid": "Q107601641",
-          "label": "Topoisomerase IV",
-          "description": "macromolecular complex found in Escherichia coli K-12",
-          "score": 0.2927237679109429,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q107509287"
-          ]
-        },
-        {
-          "qid": "Q683595",
-          "label": "land parcel",
-          "description": "area of land described by a single entry in a land register",
-          "score": 0.2822343118679829,
-          "instance_of": []
-        },
-        {
-          "qid": "Q39073708",
-          "label": "Parce",
-          "description": "A Colombian brand of rum",
-          "score": 0.2695256825875152,
-          "instance_of": []
-        },
-        {
-          "qid": "Q7136426",
-          "label": "Parcell",
+          "qid": "Q106848471",
+          "label": "Parca",
           "description": "nomen gentilicium",
-          "score": 0.2667762566835452,
+          "score": 0.31763300026456515,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q104152122",
-          "label": "Parcerisa",
-          "description": "nomen gentilicium",
-          "score": 0.2630241005903199,
+          "qid": "Q7136410",
+          "label": "Parca",
+          "description": "genus of insects",
+          "score": 0.29728634282946587,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q101352"
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q23862296",
+          "label": "Parca",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.28715188751618065,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q3887922",
+          "label": "PARCA",
+          "description": "French rocket",
+          "score": 0.27787144780159,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41291"
           ]
         },
         {
           "qid": "Q103486166",
           "label": "Parcae",
           "description": "Martian canal",
-          "score": 0.2623382925987244,
+          "score": 0.2623382993042469,
           "instance_of": [
             "http://www.wikidata.org/entity/Q875660"
-          ]
-        },
-        {
-          "qid": "Q749948",
-          "label": "Parcey",
-          "description": "commune in Jura, France",
-          "score": 0.25539616743723553,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q484170"
           ]
         },
         {
           "qid": "Q19669738",
           "label": "Parcae 1 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.25276771942774456,
+          "score": 0.2527677462498347,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
         },
         {
-          "qid": "Q1529128",
-          "label": "postal service",
-          "description": "company or government agency in charge of transporting and delivering mail",
-          "score": 0.2501419634620349,
-          "instance_of": []
-        },
-        {
-          "qid": "Q57558483",
-          "label": "Parcerisas",
-          "description": "nomen gentilicium",
-          "score": 0.24965268472830457,
+          "qid": "Q1170859",
+          "label": "Parçay-Meslay",
+          "description": "commune in Indre-et-Loire, France",
+          "score": 0.23859876092636223,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q101352"
+            "http://www.wikidata.org/entity/Q484170"
           ]
         },
         {
-          "qid": "Q1765285",
-          "label": "Parcella",
-          "description": "genus of insects",
-          "score": 0.23769404681829304,
+          "qid": "Q7366",
+          "label": "Carmen",
+          "description": "musical composition for voice(s)",
+          "score": 0.2373426651954651,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
+            "http://www.wikidata.org/entity/Q107487333",
+            "http://www.wikidata.org/entity/Q4263830",
+            "http://www.wikidata.org/entity/Q483394"
           ]
         },
         {
-          "qid": "Q912273",
-          "label": "Parcé-sur-Sarthe",
-          "description": "commune in Sarthe, France",
-          "score": 0.23459843815366427,
+          "qid": "Q976313",
+          "label": "Parçay-sur-Vienne",
+          "description": "commune in Indre-et-Loire, France",
+          "score": 0.23451741110646362,
           "instance_of": [
             "http://www.wikidata.org/entity/Q484170"
           ]
@@ -1486,25 +1488,16 @@
           "qid": "Q138640686",
           "label": "Parcae 2 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.23345189849535625,
+          "score": 0.2334518783787886,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q98912138",
-          "label": "Parce",
-          "description": "2020 single by Maluma",
-          "score": 0.22897519360889088,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q134556"
           ]
         },
         {
           "qid": "Q136089416",
           "label": "Parcae 13C",
           "description": "American military ocean surveillance and SIGINT satellite",
-          "score": 0.22207365930080414,
+          "score": 0.22207368612289427,
           "instance_of": [
             "http://www.wikidata.org/entity/Q137669847"
           ]
@@ -1513,7 +1506,7 @@
           "qid": "Q136089415",
           "label": "Parcae 13A",
           "description": "American military ocean surveillance and SIGINT satellite",
-          "score": 0.2195648081600666,
+          "score": 0.21956478133797644,
           "instance_of": [
             "http://www.wikidata.org/entity/Q137669847"
           ]
@@ -1522,38 +1515,55 @@
           "qid": "Q180287",
           "label": "Moirae",
           "description": "personifications of fate in Greek mythology",
-          "score": 0.21373877624670665,
+          "score": 0.21373878965775173,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16979650",
             "http://www.wikidata.org/entity/Q3451071"
           ]
         },
         {
+          "qid": "Q1384808",
+          "label": "Parçay-les-Pins",
+          "description": "former commune in Maine-et-Loire, France",
+          "score": 0.21119995231429736,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21869758",
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
           "qid": "Q111498906",
           "label": "Parcae 13B",
           "description": "American military ocean surveillance and SIGINT satellite",
-          "score": 0.20914522409439085,
+          "score": 0.2091452307999134,
           "instance_of": [
             "http://www.wikidata.org/entity/Q137669847"
           ]
         },
         {
-          "qid": "Q18468799",
-          "label": "Parceiros e Azoia",
-          "description": "civil parish in Leiria",
-          "score": 0.19556857139088107,
+          "qid": "Q134426654",
+          "label": "Public Affairs Research Council of Alabama",
+          "description": "US organization",
+          "score": 0.20568473625928163,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q1131296"
+            "http://www.wikidata.org/entity/Q163740"
           ]
         },
         {
-          "qid": "Q37431869",
-          "label": "Q37431869",
-          "description": "nomen gentilicium",
-          "score": 0.12460844988624255,
+          "qid": "Q13516533",
+          "label": "Parca inusitata",
+          "description": "species of insect",
+          "score": 0.19313183724880217,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q101352"
+            "http://www.wikidata.org/entity/Q16521"
           ]
+        },
+        {
+          "qid": "Q3757179",
+          "label": "parçan of Occitania",
+          "description": "",
+          "score": 0.1718012012541294,
+          "instance_of": []
         }
       ]
     },
@@ -1563,13 +1573,17 @@
       "ner_label": "PERSON",
       "start": 1806,
       "end": 1813,
-      "qid": null,
+      "qid": "Q130237522",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Helenae",
+      "wikidata_type": [
+        "Q60075825",
+        "Q1445650",
+        "Q375011"
+      ],
+      "description": "feast of Saint Helen, Finder of the True Cross, Mother of Constantine the Great",
+      "score": 0.34771836996078487,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q130237522",
       "candidates": [
         {
           "qid": "Q130237522",
@@ -2055,13 +2069,15 @@
       "ner_label": "LOC",
       "start": 1907,
       "end": 1912,
-      "qid": null,
+      "qid": "Q4806523",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Asiaephorus",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of insects",
+      "score": 0.26521112620830534,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4806523",
       "candidates": [
         {
           "qid": "Q4806523",
@@ -2161,13 +2177,31 @@
       "ner_label": "LOC",
       "start": 1913,
       "end": 1920,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q458",
+      "same_as": [
+        "Europa",
+        "Europa",
+        "Europa",
+        "Unione",
+        "UE",
+        "Unión",
+        "UE",
+        "UE",
+        "Union Europea",
+        "U.E.",
+        "Union Européenne",
+        "ue"
+      ],
+      "wikidata_label": "Unio Europaea",
+      "wikidata_type": [
+        "Q120121699",
+        "Q4120211",
+        "Q1335818",
+        "Q170156"
+      ],
+      "description": "consociatio plurimarum Europae civitatum",
+      "score": 0.36721889495849613,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q458",
       "candidates": [
         {
           "qid": "Q458",
@@ -2929,13 +2963,15 @@
       "ner_label": "NORP",
       "start": 2428,
       "end": 2434,
-      "qid": null,
+      "qid": "Q50756365",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Graeca",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "subgenus of molluscs",
+      "score": 0.3396028637886047,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q50756365",
       "candidates": [
         {
           "qid": "Q50756365",
@@ -3370,19 +3406,32 @@
       "ner_label": "PERSON",
       "start": 2838,
       "end": 2853,
-      "qid": null,
+      "qid": "Q56691715",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "amphitryoniade s. m.",
+      "wikidata_type": [
+        "Q3055347",
+        "Q1580166"
+      ],
+      "description": "entry in Grand dictionnaire universel du XIXe siècle",
+      "score": 0.3023880002044496,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q56691715",
       "candidates": [
+        {
+          "qid": "Q56691715",
+          "label": "amphitryoniade s. m.",
+          "description": "entry in Grand dictionnaire universel du XIXe siècle",
+          "score": 0.3023880002044496,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3055347",
+            "http://www.wikidata.org/entity/Q1580166"
+          ]
+        },
         {
           "qid": "Q19986700",
           "label": "Amphitryoniades (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.24178540754145472,
+          "score": 0.2417853538972744,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -3395,14 +3444,151 @@
       "ner_label": "PERSON",
       "start": 2974,
       "end": 2978,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "qid": "Q131125",
+      "same_as": [
+        "Hebe",
+        "Ganymeda",
+        "Hébés"
+      ],
+      "wikidata_label": "Hebe",
+      "wikidata_type": [
+        "Q113103481",
+        "Q22989102",
+        "Q205985"
+      ],
+      "description": "ancient Greek goddess of youth",
+      "score": 0.5714250412583352,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q131125",
+      "candidates": [
+        {
+          "qid": "Q131125",
+          "label": "Hebe",
+          "description": "ancient Greek goddess of youth",
+          "score": 0.5714250412583352,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q113103481",
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q205985"
+          ]
+        },
+        {
+          "qid": "Q113297161",
+          "label": "Heberth Torres",
+          "description": "particle physicist",
+          "score": 0.3969448337952296,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q43536241",
+          "label": "Hebe",
+          "description": "given name",
+          "score": 0.3091542661190033,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444"
+          ]
+        },
+        {
+          "qid": "Q3144536",
+          "label": "Hébé",
+          "description": "1782 Hébé-class frigate",
+          "score": 0.30632263839244844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3090405"
+          ]
+        },
+        {
+          "qid": "Q311749",
+          "label": "Veronica subg. Hebe",
+          "description": "genus of plants",
+          "score": 0.3018585306406021,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q24740967",
+          "label": "Hébert",
+          "description": "nomen gentilicium",
+          "score": 0.29856000284353895,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q117024040",
+          "label": "Hebe",
+          "description": "crude oil tanker built in 2002",
+          "score": 0.29516365254918736,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14928"
+          ]
+        },
+        {
+          "qid": "Q107509",
+          "label": "6 Hebe",
+          "description": "asteroides",
+          "score": 0.27595065131783486,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q111802539",
+          "label": "Hebe",
+          "description": "Schaufelraddampfer der Ersten Donau-Dampfschiffahrtsgesellschaft",
+          "score": 0.26706020087003707,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q21208",
+          "label": "Hebei",
+          "description": "provincia Sericae",
+          "score": 0.2650939640899499,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1615742"
+          ]
+        },
+        {
+          "qid": "Q1303743",
+          "label": "Hebeloma",
+          "description": "genus of fungi",
+          "score": 0.2628596842288971,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q509243",
+          "label": "Hebertshausen",
+          "description": "municipality in the district of Dachau in Bavaria in Germany",
+          "score": 0.23545155300229204,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q116457956"
+          ]
+        },
+        {
+          "qid": "Q6105",
+          "label": "Hebe Camargo",
+          "description": "Brazilian recording artist, television host, actress and singer (1929–2012)",
+          "score": 0.22525543421506883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q133994210",
+          "label": "Q133994210",
+          "description": "ship built in 1962",
+          "score": 0.13488495151201885,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1752434"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Cupido",
@@ -4093,13 +4279,23 @@
       "ner_label": "PERSON",
       "start": 4105,
       "end": 4112,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q111954838",
+      "same_as": [
+        "anti-Assyrianism",
+        "Assyriophobia",
+        "Assyrophobia"
+      ],
+      "wikidata_label": "Anti-Assyrian sentiment",
+      "wikidata_type": [
+        "Q7451247",
+        "Q2729863",
+        "Q859781",
+        "Q169207",
+        "Q7257"
+      ],
+      "description": "strong aversion, prejudice and fear against Assyrians or their culture",
+      "score": 0.2668274478018284,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q111954838",
       "candidates": [
         {
           "qid": "Q111954838",
@@ -4202,13 +4398,17 @@
       "ner_label": "PERSON",
       "start": 349,
       "end": 353,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q12237901",
+      "same_as": [
+        "ʻAllūsh, Laylá"
+      ],
+      "wikidata_label": "Laylá Allūsh",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Palestinian poet",
+      "score": 0.33846573840607613,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q12237901",
       "candidates": [
         {
           "qid": "Q12237901",
@@ -4348,13 +4548,18 @@
       "ner_label": "LOC",
       "start": 4492,
       "end": 4498,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q159168",
+      "same_as": [
+        "Themis",
+        "Themis"
+      ],
+      "wikidata_label": "Themis",
+      "wikidata_type": [
+        "Q45713"
+      ],
+      "description": "in ancient Greek mythology, a titaness, the personification of divine order, fairness, law, natural law, and custom, whose symbols are the scales of justice",
+      "score": 0.3749055392543475,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q159168",
       "candidates": [
         {
           "qid": "Q159168",

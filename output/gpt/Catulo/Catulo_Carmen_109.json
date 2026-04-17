@@ -1,0 +1,18 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_109.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "mea vita",
+      "lemma": "mea vita",
+      "ner_label": "PERSON",
+      "start": 10,
+      "end": 18,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "wikidata_url": null
+    }
+  ]
+}

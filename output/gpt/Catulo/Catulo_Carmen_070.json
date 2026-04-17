@@ -1,0 +1,20 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_070.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Iuppiter",
+      "lemma": "Iuppiter",
+      "ner_label": "PERSON",
+      "start": 54,
+      "end": 62,
+      "qid": "Q4649",
+      "wikidata_label": "Jupiter",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "chief deity of Roman state religion",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4649"
+    }
+  ]
+}

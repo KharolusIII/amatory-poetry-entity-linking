@@ -638,13 +638,15 @@
       "ner_label": "NORP",
       "start": 155,
       "end": 159,
-      "qid": null,
+      "qid": "Q9306283",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Remus",
+      "wikidata_type": [
+        "Q101352"
+      ],
+      "description": "nomen gentilicium",
+      "score": 0.3787064502636592,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q9306283",
       "candidates": [
         {
           "qid": "Q9306283",

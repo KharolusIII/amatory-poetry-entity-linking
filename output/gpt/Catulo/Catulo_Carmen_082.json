@@ -1,0 +1,34 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_082.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Quinti",
+      "lemma": "Quintus",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 6,
+      "qid": "Q17983455",
+      "wikidata_label": "Quintus",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "male given name",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q17983455"
+    },
+    {
+      "surface_form": "Catullum",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 29,
+      "end": 37,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    }
+  ]
+}

@@ -8,144 +8,187 @@
       "ner_label": "PERSON",
       "start": 28,
       "end": 34,
-      "qid": "Q611138",
+      "qid": "Q11964338",
       "same_as": [],
-      "wikidata_label": "Auster",
+      "wikidata_label": "Austri",
       "wikidata_type": [
-        "Q11688446",
-        "Q207174"
+        "Q1189413"
       ],
-      "description": "Roman the embodiment of the sirocco south wind",
-      "score": 0.49470727145671844,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q611138",
+      "description": "Ship built in 1910",
+      "score": 0.39637477795283,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11964338",
       "candidates": [
         {
-          "qid": "Q611138",
-          "label": "Auster",
-          "description": "Roman the embodiment of the sirocco south wind",
-          "score": 0.49470727145671844,
+          "qid": "Q11964338",
+          "label": "Austri",
+          "description": "Ship built in 1910",
+          "score": 0.39637477795283,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q11688446",
-            "http://www.wikidata.org/entity/Q207174"
+            "http://www.wikidata.org/entity/Q1189413"
           ]
         },
         {
-          "qid": "Q122711238",
-          "label": "Auster",
-          "description": "ship built in 1974",
-          "score": 0.34760520408550893,
+          "qid": "Q116521001",
+          "label": "Austri",
+          "description": "Ship built in 1884",
+          "score": 0.36272173176209127,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q11446"
+            "http://www.wikidata.org/entity/Q1189413"
           ]
         },
         {
-          "qid": "Q25927304",
-          "label": "Auster",
-          "description": "Wind",
-          "score": 0.34015407264232633,
-          "instance_of": []
+          "qid": "Q28513",
+          "label": "Imperium Austro-Hungaricum",
+          "description": "1867–1918 empire in Central Europe",
+          "score": 0.3233224011690189,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
         },
         {
-          "qid": "Q120378595",
-          "label": "Auster",
-          "description": "Academic journal",
-          "score": 0.31753352880477903,
-          "instance_of": []
+          "qid": "Q131964",
+          "label": "Imperium Austriacum",
+          "description": "Central European multinational Empire from 1804 to 1867",
+          "score": 0.31675384911207055,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
         },
         {
-          "qid": "Q16479919",
-          "label": "Auster",
-          "description": "nomen gentilicium",
-          "score": 0.3160111824671427,
+          "qid": "Q135616334",
+          "label": "Austri",
+          "description": "family name",
+          "score": 0.3118332967162132,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q780756",
-          "label": "Auster Aircraft Limited",
-          "description": "1938-1961 aircraft manufacturer",
-          "score": 0.3136722666025162,
+          "qid": "Q40",
+          "label": "Austria",
+          "description": "civitas Europae",
+          "score": 0.30638613185057273,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q6881511",
-            "http://www.wikidata.org/entity/Q4830453"
+            "http://www.wikidata.org/entity/Q127693126",
+            "http://www.wikidata.org/entity/Q4209223",
+            "http://www.wikidata.org/entity/Q3624078",
+            "http://www.wikidata.org/entity/Q123480",
+            "http://www.wikidata.org/entity/Q7270",
+            "http://www.wikidata.org/entity/Q6256"
           ]
         },
         {
-          "qid": "Q1681626",
-          "label": "Auster",
-          "description": "1942 liaison aircraft family by Taylorcraft",
-          "score": 0.31178718283772466,
+          "qid": "Q16420110",
+          "label": "Austri",
+          "description": "praenomen masculinum",
+          "score": 0.3041837975382805,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q15056995"
+            "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
-          "qid": "Q18107596",
-          "label": "Auster",
-          "description": "genus of insects",
-          "score": 0.29924853295087817,
+          "qid": "Q25907813",
+          "label": "Austri",
+          "description": "crater on Callisto",
+          "score": 0.3012906663119793,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
+            "http://www.wikidata.org/entity/Q3240715"
           ]
         },
         {
-          "qid": "Q2472470",
-          "label": "19861 Auster",
-          "description": "asteroides",
-          "score": 0.2933506642282009,
+          "qid": "Q533534",
+          "label": "Cisleitania",
+          "description": "northern and western part of Austro-Hungary with Dalmatia and Istria (1867–1918)",
+          "score": 0.28448459577560425,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q3863"
+            "http://www.wikidata.org/entity/Q19953632",
+            "http://www.wikidata.org/entity/Q107390"
           ]
         },
         {
-          "qid": "Q96706053",
-          "label": "Auster",
-          "description": "",
-          "score": 0.2929838046431541,
+          "qid": "Q41358",
+          "label": "Styria",
+          "description": "federal state in the south of Austria",
+          "score": 0.2747212002674739,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5633421"
+            "http://www.wikidata.org/entity/Q261543",
+            "http://www.wikidata.org/entity/Q82794"
           ]
         },
         {
-          "qid": "Q2380583",
-          "label": "Austerlitz",
-          "description": "village in Zeist, the Netherlands",
-          "score": 0.28197663674751916,
+          "qid": "Q41967",
+          "label": "Austria Superior",
+          "description": "federal state in the North of Austria",
+          "score": 0.2514598313189935,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q13539802",
-            "http://www.wikidata.org/entity/Q1852859",
-            "http://www.wikidata.org/entity/Q532"
+            "http://www.wikidata.org/entity/Q261543"
           ]
         },
         {
-          "qid": "Q36911012",
-          "label": "Austerlitz",
-          "description": "nomen gentilicium",
-          "score": 0.2711953769127528,
+          "qid": "Q25666",
+          "label": "Österreichisches Biographisches Lexikon 1815–1950",
+          "description": "Austrian biographical dictionary",
+          "score": 0.22710676872730257,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q101352"
+            "http://www.wikidata.org/entity/Q47461344",
+            "http://www.wikidata.org/entity/Q1787111"
           ]
         },
         {
-          "qid": "Q193724",
-          "label": "Slaukovia",
-          "description": "town in the Czech Republic",
-          "score": 0.25807514900962514,
+          "qid": "Q303139",
+          "label": "Belvedere",
+          "description": "museum housed in the Belvedere palace, Vienna, Austria",
+          "score": 0.21542884958687647,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q15978299",
-            "http://www.wikidata.org/entity/Q7841907",
-            "http://www.wikidata.org/entity/Q7819319",
-            "http://www.wikidata.org/entity/Q5153359"
+            "http://www.wikidata.org/entity/Q3196771"
           ]
         },
         {
-          "qid": "Q14505153",
-          "label": "Austerocardiochiles",
-          "description": "taxon (Insecta)",
-          "score": 0.21209926319122313,
+          "qid": "Q203411",
+          "label": "Austrian schola oeconomica",
+          "description": "school of economic thought that advocates strict adherence to methodological individualism rather than focusing on aggregate variables, equilibrium analysis and societal groups",
+          "score": 0.2133999661323817,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
+            "http://www.wikidata.org/entity/Q3048444"
+          ]
+        },
+        {
+          "qid": "Q186867",
+          "label": "Factio Popularis Austriaca",
+          "description": "conservative political party in Austria",
+          "score": 0.2071151147574507,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7278"
+          ]
+        },
+        {
+          "qid": "Q176495",
+          "label": "Austria foederata",
+          "description": "civitas",
+          "score": 0.20536002892514932,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
+        },
+        {
+          "qid": "Q42497",
+          "label": "Austria Inferior",
+          "description": "federated state of Austria",
+          "score": 0.1945382767138274,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1620908",
+            "http://www.wikidata.org/entity/Q261543"
+          ]
+        },
+        {
+          "qid": "Q299015",
+          "label": "Academia Scientiarum Austriaca",
+          "description": "science academy in Austria",
+          "score": 0.1942117503139318,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2668072",
+            "http://www.wikidata.org/entity/Q1966910",
+            "http://www.wikidata.org/entity/Q414147"
           ]
         }
       ]
@@ -171,13 +214,24 @@
       "ner_label": "PERSON",
       "start": 81,
       "end": 87,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q109220",
+      "same_as": [
+        "Aquilo",
+        "Boréas",
+        "Boree",
+        "Aquilone",
+        "Βορέας",
+        "Aquilón",
+        "Septentrión"
+      ],
+      "wikidata_label": "Boreas",
+      "wikidata_type": [
+        "Q476682",
+        "Q207174"
+      ],
+      "description": "Greek mythological personification and god of the North wind, storms, and winter",
+      "score": 0.35158297717571263,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q109220",
       "candidates": [
         {
           "qid": "Q109220",
@@ -289,13 +343,20 @@
       "ner_label": "PERSON",
       "start": 92,
       "end": 101,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q2245728",
+      "same_as": [
+        "Apheliotes",
+        "Subsolanus",
+        "Apeliote",
+        "Subsolanus"
+      ],
+      "wikidata_label": "Apeliotes",
+      "wikidata_type": [
+        "Q476682"
+      ],
+      "description": "wind from the east in classical antiquity",
+      "score": 0.35986984620491663,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2245728",
       "candidates": [
         {
           "qid": "Q2245728",

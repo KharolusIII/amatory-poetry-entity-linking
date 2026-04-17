@@ -1,0 +1,21 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_101.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "prisco",
+      "lemma": "Priscus",
+      "ner_label": "NORP",
+      "start": 129,
+      "end": 135,
+      "country": null,
+      "qid": "Q18276375",
+      "wikidata_label": "Priscus",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18276375"
+    }
+  ]
+}

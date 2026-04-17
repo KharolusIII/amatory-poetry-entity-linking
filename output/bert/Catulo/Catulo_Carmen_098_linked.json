@@ -114,13 +114,18 @@
       "ner_label": "PERSON",
       "start": 209,
       "end": 214,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
+      "qid": "Q1851760",
+      "same_as": [
+        "victima",
+        "victimas",
+        "víctimas",
+        "victims"
+      ],
+      "wikidata_label": "victima",
       "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "description": "person who suffers as a result of a crime or other event",
+      "score": 0.30059292197227483,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1851760",
       "candidates": [
         {
           "qid": "Q1851760",

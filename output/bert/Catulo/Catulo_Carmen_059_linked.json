@@ -23,13 +23,18 @@
       "ner_label": "PERSON",
       "start": 38,
       "end": 44,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q32979294",
+      "same_as": [
+        "Menenio",
+        "Menenio"
+      ],
+      "wikidata_label": "Menenius",
+      "wikidata_type": [
+        "Q3760158"
+      ],
+      "description": "Romanum nomen",
+      "score": 0.35847690800825754,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979294",
       "candidates": [
         {
           "qid": "Q32979294",

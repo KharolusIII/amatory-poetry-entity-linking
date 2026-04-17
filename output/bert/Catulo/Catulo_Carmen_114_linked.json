@@ -8,13 +8,15 @@
       "ner_label": "PERSON",
       "start": 25,
       "end": 32,
-      "qid": null,
+      "qid": "Q28317525",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Mentula",
+      "wikidata_type": [
+        "Q101352"
+      ],
+      "description": "nomen gentilicium",
+      "score": 0.33754725555578863,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q28317525",
       "candidates": [
         {
           "qid": "Q28317525",

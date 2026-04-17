@@ -849,30 +849,154 @@
       "ner_label": "NORP",
       "start": 171,
       "end": 178,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q7140274",
+      "same_as": [
+        "Parthos"
+      ],
+      "wikidata_label": "Parthus",
+      "wikidata_type": [
+        "Q15661340"
+      ],
+      "description": "ancient city of the Illyrians, unlocated",
+      "score": 0.34030017822980885,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7140274",
       "candidates": [
         {
           "qid": "Q7140274",
           "label": "Parthus",
           "description": "ancient city of the Illyrians, unlocated",
-          "score": 0.3403001648187638,
+          "score": 0.34030017822980885,
           "instance_of": [
             "http://www.wikidata.org/entity/Q15661340"
+          ]
+        },
+        {
+          "qid": "Q10288",
+          "label": "Parthenon",
+          "description": "former temple of Athena on the Athenian Acropolis, Greece",
+          "score": 0.3084492787718773,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q96352513",
+            "http://www.wikidata.org/entity/Q93342462",
+            "http://www.wikidata.org/entity/Q570116",
+            "http://www.wikidata.org/entity/Q267596"
+          ]
+        },
+        {
+          "qid": "Q83375340",
+          "label": "Parth",
+          "description": "nomen gentilicium",
+          "score": 0.29606855461994813,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q112731132",
+          "label": "Parth",
+          "description": "praenomen masculinum",
+          "score": 0.2815820008516312,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q10757",
+          "label": "Parthenstein",
+          "description": "municipality in the Leipzig district in Saxony, Germany",
+          "score": 0.2644155028357841,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q116457956"
+          ]
+        },
+        {
+          "qid": "Q213315",
+          "label": "Parthiniacum",
+          "description": "commune in Deux-Sèvres, France",
+          "score": 0.262240111331145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q490863",
+          "label": "Parthenicum",
+          "description": "Italiae municipium",
+          "score": 0.2548274238904317,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
           ]
         },
         {
           "qid": "Q108722018",
           "label": "Parthos (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2488204605380694,
+          "score": 0.24882041359941165,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q157587",
+          "label": "Parthenocissus",
+          "description": "genus of plants",
+          "score": 0.23627686083316804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q183236",
+          "label": "parthenogenesis",
+          "description": "natural form of asexual reproduction in which growth and development of embryos occur without fertilization",
+          "score": 0.22336974495858478,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q130077803"
+          ]
+        },
+        {
+          "qid": "Q7140227",
+          "label": "Parthenina",
+          "description": "genus of molluscs",
+          "score": 0.2171374343773898,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q157968",
+          "label": "Parthenocissus quinquefolia",
+          "description": "species of plant",
+          "score": 0.1823736902529543,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q157979",
+          "label": "Parthenocissus tricuspidata",
+          "description": "species of plant",
+          "score": 0.18066440090537073,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3595850",
+          "label": "Parthenium hysterophorus",
+          "description": "species of plant",
+          "score": 0.1715131250023842,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q536839",
+          "label": "Parthenium argentatum",
+          "description": "species of plant",
+          "score": 0.1525276338947671,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
           ]
         }
       ]
@@ -883,172 +1007,6 @@
       "ner_label": "LOC",
       "start": 254,
       "end": 259,
-      "qid": "Q360922",
-      "same_as": [
-        "Alpes grées",
-        "Alpes Atrectionae"
-      ],
-      "wikidata_label": "Alpes Graiae",
-      "wikidata_type": [
-        "Q182547"
-      ],
-      "description": "Roman provincial administrative division located in the western Alps, encompassing parts of modern-day Savoie (France) and the Aosta Valley (Italy)",
-      "score": 0.5249999801317851,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q360922",
-      "candidates": [
-        {
-          "qid": "Q360922",
-          "label": "Alpes Graiae",
-          "description": "Roman provincial administrative division located in the western Alps, encompassing parts of modern-day Savoie (France) and the Aosta Valley (Italy)",
-          "score": 0.5249999801317851,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q182547"
-          ]
-        },
-        {
-          "qid": "Q1286",
-          "label": "Alpes",
-          "description": "major mountain range system in central Europe",
-          "score": 0.37845939199129736,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q46831"
-          ]
-        },
-        {
-          "qid": "Q43311297",
-          "label": "Alpes",
-          "description": "former French region (1956-1960)",
-          "score": 0.36086563318967824,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q36784"
-          ]
-        },
-        {
-          "qid": "Q136747996",
-          "label": "Alpes",
-          "description": "painting by Carmen Herrera, Kunstsammlung Nordrhein-Westfalen",
-          "score": 0.3463445425033569,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q3305213"
-          ]
-        },
-        {
-          "qid": "Q206650",
-          "label": "Alpes Australes",
-          "description": "mountain range on the South Island in New Zealand",
-          "score": 0.3435702868455496,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q46831"
-          ]
-        },
-        {
-          "qid": "Q63344166",
-          "label": "Alpes",
-          "description": "French experimental rock band",
-          "score": 0.34274397909641263,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q215380"
-          ]
-        },
-        {
-          "qid": "Q47497915",
-          "label": "Alpes",
-          "description": "article in Otto's encyclopedia",
-          "score": 0.3265739227334658,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q1262",
-          "label": "Alpes Graiae",
-          "description": "mountain range in the Western part of the Alps",
-          "score": 0.31586778789174325,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q3958626",
-            "http://www.wikidata.org/entity/Q1437459"
-          ]
-        },
-        {
-          "qid": "Q189915",
-          "label": "Alpes Illyricae",
-          "description": "mountain range in Southeastern Europe",
-          "score": 0.30332378307978314,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q46831"
-          ]
-        },
-        {
-          "qid": "Q3139",
-          "label": "Alpes Maritimae",
-          "description": "praefectura Franciae",
-          "score": 0.301414737701416,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q6465"
-          ]
-        },
-        {
-          "qid": "Q3131",
-          "label": "Alpes Provinciae",
-          "description": "praefectura Franciae",
-          "score": 0.29125125513357275,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q6465"
-          ]
-        },
-        {
-          "qid": "Q660390",
-          "label": "Carnic Alps",
-          "description": "mountain group at the border Italy / Austria",
-          "score": 0.289105677918384,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q3965305"
-          ]
-        },
-        {
-          "qid": "Q114308390",
-          "label": "Alpesh R Shah",
-          "description": "researcher",
-          "score": 0.288907240331173,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q3125",
-          "label": "Alpes Superiores",
-          "description": "praefectura Franciae",
-          "score": 0.281885985817228,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q6465"
-          ]
-        },
-        {
-          "qid": "Q159589",
-          "label": "Montes Albi",
-          "description": "montes Germaniae",
-          "score": 0.26361079843420737,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q674541"
-          ]
-        },
-        {
-          "qid": "Q19358536",
-          "label": "Alpes 1 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.23445723028410048,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        }
-      ]
-    },
-    {
-      "surface_form": "Caesaris",
-      "lemma": "Caesar",
-      "ner_label": "PERSON",
-      "start": 260,
-      "end": 268,
       "qid": null,
       "same_as": [],
       "wikidata_label": null,
@@ -1056,6 +1014,25 @@
       "description": null,
       "score": null,
       "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Caesaris",
+      "lemma": "Caesar",
+      "ner_label": "PERSON",
+      "start": 260,
+      "end": 268,
+      "qid": "Q105280718",
+      "same_as": [
+        "Kaisarissa"
+      ],
+      "wikidata_label": "Caesarissa",
+      "wikidata_type": [
+        "Q355567"
+      ],
+      "description": "title held by many ancient Roman and Byzantine empresses and noblewomen",
+      "score": 0.31863943239053094,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q105280718",
       "candidates": [
         {
           "qid": "Q105280718",
@@ -1172,38 +1149,35 @@
       "ner_label": "NORP",
       "start": 293,
       "end": 301,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q23130",
+      "same_as": [
+        "Gallego",
+        "Gallego",
+        "Rio Gallego",
+        "Río Gállego"
+      ],
+      "wikidata_label": "Gallicus",
+      "wikidata_type": [
+        "Q4022"
+      ],
+      "description": "river in Aragon, Spain",
+      "score": 0.3394884506861369,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q23130",
       "candidates": [
         {
           "qid": "Q23130",
           "label": "Gallicus",
           "description": "river in Aragon, Spain",
-          "score": 0.3394883970419566,
+          "score": 0.3394884506861369,
           "instance_of": [
             "http://www.wikidata.org/entity/Q4022"
-          ]
-        },
-        {
-          "qid": "Q65117396",
-          "label": "Gallicum",
-          "description": "town in ancient Macedonia",
-          "score": 0.31083624909321467,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q15661340",
-            "http://www.wikidata.org/entity/Q1891165"
           ]
         },
         {
           "qid": "Q109289157",
           "label": "Gallicus",
           "description": "Romanum cognomen",
-          "score": 0.3005348667502403,
+          "score": 0.3005348801612854,
           "instance_of": [
             "http://www.wikidata.org/entity/Q106648141",
             "http://www.wikidata.org/entity/Q777342"
@@ -1213,25 +1187,16 @@
           "qid": "Q476682",
           "label": "Venti",
           "description": "group of Greek gods with their associated winds",
-          "score": 0.2847661402821541,
+          "score": 0.28476615369319913,
           "instance_of": [
             "http://www.wikidata.org/entity/Q28061975"
-          ]
-        },
-        {
-          "qid": "Q1492422",
-          "label": "Gallicum",
-          "description": "Wikimedia disambiguation page",
-          "score": 0.2544845096766949,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q4167410"
           ]
         },
         {
           "qid": "Q117832980",
           "label": "Gallicus 4 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2474757484945596,
+          "score": 0.24747574178903708,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -1240,7 +1205,7 @@
           "qid": "Q15811273",
           "label": "Gallicus",
           "description": "pagina discretiva Vicimediorum",
-          "score": 0.2465121865272522,
+          "score": 0.2465121630579233,
           "instance_of": [
             "http://www.wikidata.org/entity/Q4167410"
           ]
@@ -1249,7 +1214,7 @@
           "qid": "Q104879429",
           "label": "Gallicus Peterlinus",
           "description": "",
-          "score": 0.24191284560494952,
+          "score": 0.24191287242703965,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -1258,16 +1223,7 @@
           "qid": "Q109146834",
           "label": "Gallicus 2 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.23673885239689957,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q118114845",
-          "label": "Gallicum (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.23601242328683536,
+          "score": 0.23673889263003478,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -1276,25 +1232,16 @@
           "qid": "Q95294286",
           "label": "Gallicus Johannes",
           "description": "",
-          "score": 0.23308484917879105,
+          "score": 0.23308486258983613,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q21849734",
-          "label": "Gallicum Labes",
-          "description": "labes on Lutetia",
-          "score": 0.23078167560425672,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q3214330"
           ]
         },
         {
           "qid": "Q109146835",
           "label": "Gallicus 1 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2301734819862188,
+          "score": 0.23017345516412863,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -1303,7 +1250,7 @@
           "qid": "Q109146833",
           "label": "Gallicus 3 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2264252424094022,
+          "score": 0.22642523570387968,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
@@ -1312,7 +1259,7 @@
           "qid": "Q118114844",
           "label": "Gallicus ager (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.21807324009032936,
+          "score": 0.2180732266792843,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -1325,13 +1272,19 @@
       "ner_label": "LOC",
       "start": 302,
       "end": 308,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q584",
+      "same_as": [
+        "le Rhin"
+      ],
+      "wikidata_label": "Rhenus",
+      "wikidata_type": [
+        "Q1267889",
+        "Q1009249",
+        "Q573344"
+      ],
+      "description": "river in Western Europe to the North Sea",
+      "score": 0.37728525499502813,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q584",
       "candidates": [
         {
           "qid": "Q584",
@@ -1478,26 +1431,227 @@
       "ner_label": "NORP",
       "start": 341,
       "end": 350,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q145",
+      "same_as": [
+        "Great Britain",
+        "Grande-Bretagne",
+        "Großbritannien",
+        "the United Kingdom of Great Britain and Northern Ireland",
+        "G B",
+        "G B R",
+        "U K",
+        "Vereinigte Königreich",
+        "Vereinigtes Königreich Großbritannien und Nordirland",
+        "G B",
+        "Great Britain and Northern Ireland",
+        "U K",
+        "United Kingdom of Great Britain and Northern Ireland",
+        "Reino Unido de Gran Bretaña e Irlanda del Norte",
+        "Reino Unido de la Gran Bretaña e Irlanda del Norte",
+        "R.-U.",
+        "R.U.",
+        "Royaume Uni",
+        "Royaume-uni",
+        "Royaume-Uni de Grande-Bretagne et d'Irlande du Nord",
+        "Royaume-Uni de Grande-Bretagne et Irlande du Nord",
+        "Gran Bretagna",
+        "Regno Unito di Gran Bretagna e Irlanda del Nord",
+        "the UK",
+        "the United Kingdom"
+      ],
+      "wikidata_label": "Britanniarum Regnum",
+      "wikidata_type": [
+        "Q20181813",
+        "Q3624078",
+        "Q112099",
+        "Q6256"
+      ],
+      "description": "civitas Europae",
+      "score": 0.45783356597890024,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q145",
       "candidates": [
+        {
+          "qid": "Q145",
+          "label": "Britanniarum Regnum",
+          "description": "civitas Europae",
+          "score": 0.45783356597890024,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20181813",
+            "http://www.wikidata.org/entity/Q3624078",
+            "http://www.wikidata.org/entity/Q112099",
+            "http://www.wikidata.org/entity/Q6256"
+          ]
+        },
+        {
+          "qid": "Q38272",
+          "label": "Insulae Britannicae",
+          "description": "group of islands in northwest Europe",
+          "score": 0.3478600312868754,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1402592",
+            "http://www.wikidata.org/entity/Q33837"
+          ]
+        },
+        {
+          "qid": "Q23666",
+          "label": "Britannia Maior",
+          "description": "island in the North Atlantic Ocean off the northwest coast of continental Europe",
+          "score": 0.34188952902952835,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q34640",
+          "label": "Oceanus Britannicus",
+          "description": "arm of the Atlantic Ocean that separates southern England from northern France",
+          "score": 0.3268139678239823,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q37901",
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        },
+        {
+          "qid": "Q185103",
+          "label": "Britannia",
+          "description": "Britain under Roman rule (43 AD - c.410 AD)",
+          "score": 0.32049104332923894,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q22890",
+          "label": "Hibernia",
+          "description": "island in the North Atlantic Ocean",
+          "score": 0.30707691589991254,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3502482",
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q161885",
+          "label": "Britannia",
+          "description": "regnum 1707-1801",
+          "score": 0.2997402558724086,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
+        },
+        {
+          "qid": "Q25305",
+          "label": "Virgineae insulae Britannicae",
+          "description": "British overseas territory in the Caribbean",
+          "score": 0.29346992746287703,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q46395"
+          ]
+        },
+        {
+          "qid": "Q455",
+          "label": "Encyclopaedia Britannica",
+          "description": "general knowledge English-language encyclopaedia, first published in Scotland in 1768",
+          "score": 0.28772133046597764,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q47461344"
+          ]
+        },
+        {
+          "qid": "Q918039",
+          "label": "Britannia",
+          "description": "academic journal",
+          "score": 0.2758937260508537,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21834496"
+          ]
+        },
+        {
+          "qid": "Q327",
+          "label": "Britannia Minor",
+          "description": "regio Franciae",
+          "score": 0.2721037167310715,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3502482",
+            "http://www.wikidata.org/entity/Q3024240",
+            "http://www.wikidata.org/entity/Q1620908"
+          ]
+        },
+        {
+          "qid": "Q12130",
+          "label": "Britannia Minor",
+          "description": "regio Franciae",
+          "score": 0.26710371673107147,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q36784"
+          ]
+        },
+        {
+          "qid": "Q174193",
+          "label": "Britanniarum Regnum",
+          "description": "historical sovereign state (1801–1922)",
+          "score": 0.25266940806593213,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
+        },
+        {
+          "qid": "Q1795492",
+          "label": "Britannia Royal Naval College",
+          "description": "initial officer training establishment of the British Royal Navy",
+          "score": 0.23364181173475163,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1898357"
+          ]
+        },
+        {
+          "qid": "Q81499",
+          "label": "Mare Verginium",
+          "description": "mare",
+          "score": 0.22819623412489892,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        },
+        {
+          "qid": "Q100430041",
+          "label": "Fousheé",
+          "description": "American singer-songwriter",
+          "score": 0.2247610163331032,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5375741",
+          "label": "Encyclopædia Britannica Online",
+          "description": "online edition of the Encyclopædia Britannica",
+          "score": 0.21674676199322163,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q615699"
+          ]
+        },
+        {
+          "qid": "Q4969322",
+          "label": "Britannica.com Inc.",
+          "description": "business",
+          "score": 0.20753375802721297,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4830453"
+          ]
+        },
         {
           "qid": "Q46997781",
           "label": "Q46997781",
           "description": "",
-          "score": 0.14321392625570298,
+          "score": 0.14321391955018042,
           "instance_of": []
         },
         {
           "qid": "Q110323316",
           "label": "Britannus Berntsen",
           "description": "",
-          "score": 0.042152239382267004,
+          "score": 0.042152266204357164,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]

@@ -8,13 +8,15 @@
       "ner_label": "NORP",
       "start": 0,
       "end": 6,
-      "qid": null,
+      "qid": "Q37237027",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Gallus",
+      "wikidata_type": [
+        "Q101352"
+      ],
+      "description": "nomen gentilicium",
+      "score": 0.3941404844323794,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q37237027",
       "candidates": [
         {
           "qid": "Q37237027",
@@ -144,13 +146,15 @@
       "ner_label": "NORP",
       "start": 88,
       "end": 94,
-      "qid": null,
+      "qid": "Q37237027",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Gallus",
+      "wikidata_type": [
+        "Q101352"
+      ],
+      "description": "nomen gentilicium",
+      "score": 0.3848550389210383,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q37237027",
       "candidates": [
         {
           "qid": "Q37237027",

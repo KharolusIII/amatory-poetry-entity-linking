@@ -1,0 +1,49 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_006.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Flavi",
+      "lemma": "Flavius",
+      "ner_label": "PERSON",
+      "start": 1,
+      "end": 6,
+      "qid": "Q32979165",
+      "wikidata_label": "Flavius",
+      "wikidata_type": [
+        "Q32979165"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979165"
+    },
+    {
+      "surface_form": "Catullo",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 20,
+      "end": 27,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": [
+        "Q163079"
+      ],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    },
+    {
+      "surface_form": "Syrio",
+      "lemma": "Syrius",
+      "ner_label": "NORP",
+      "start": 143,
+      "end": 149,
+      "country": "Syria",
+      "qid": "Q127830013",
+      "wikidata_label": "Syrio",
+      "wikidata_type": [
+        "Q127830013"
+      ],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q127830013"
+    }
+  ]
+}

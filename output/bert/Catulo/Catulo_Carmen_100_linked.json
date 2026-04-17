@@ -38,14 +38,94 @@
       "ner_label": "PERSON",
       "start": 45,
       "end": 55,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "qid": "Q8797",
+      "same_as": [
+        "Macer",
+        "Aemilius Macer Poeta",
+        "Aemilius Macer Veronensis",
+        "Macer Poeta"
+      ],
+      "wikidata_label": "Aemilius Macer",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman poet",
+      "score": 0.4069692299962044,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8797",
+      "candidates": [
+        {
+          "qid": "Q8797",
+          "label": "Aemilius Macer",
+          "description": "Roman poet",
+          "score": 0.4069692299962044,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q113766293",
+          "label": "Bartholomaeus Parthenius",
+          "description": "",
+          "score": 0.38330175573334974,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q539577",
+          "label": "Guarinus Veronensis",
+          "description": "Italian humanist",
+          "score": 0.27880081790274586,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q132885287",
+          "label": "Q132885287",
+          "description": "",
+          "score": 0.2738868499174714,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q132884434",
+          "label": "Q132884434",
+          "description": "",
+          "score": 0.2710813950747252,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3682090",
+          "label": "Codex Veronensis",
+          "description": "handwritten copy of the Bible in Latin",
+          "score": 0.24891989761438127,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q87167"
+          ]
+        },
+        {
+          "qid": "Q19515261",
+          "label": "Gaspare da Verona",
+          "description": "Veronese humanist, monk and university professor",
+          "score": 0.23707795033852258,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q136632733",
+          "label": "Q136632733",
+          "description": "",
+          "score": 0.05775091433897611,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Caeli",

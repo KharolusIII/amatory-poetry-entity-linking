@@ -8,14 +8,99 @@
       "ner_label": "PERSON",
       "start": 0,
       "end": 7,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q2973039",
+      "same_as": [
+        "Cinaed mac Conaing"
+      ],
+      "wikidata_label": "Cináed mac Conaing",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "9th-century Irish monarch",
+      "score": 0.4522545936465263,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2973039",
       "candidates": [
+        {
+          "qid": "Q2973039",
+          "label": "Cináed mac Conaing",
+          "description": "9th-century Irish monarch",
+          "score": 0.4522545936465263,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1114311",
+          "label": "Ciniod II",
+          "description": "King of the Picts",
+          "score": 0.4499120576335834,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5121143",
+          "label": "Cináed Ciarrge mac Cathussaig",
+          "description": "King in Ulaid",
+          "score": 0.42852118651072185,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5121144",
+          "label": "Cináed mac Flainn",
+          "description": "King of the Uí Failge",
+          "score": 0.41700188502669333,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5121141",
+          "label": "Cináed mac Artgail",
+          "description": "Irish king",
+          "score": 0.40026840744018555,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5121146",
+          "label": "Cináed mac Mugróin",
+          "description": "King of the Uí Failge",
+          "score": 0.3976332484071071,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5121149",
+          "label": "Cináed ua hArtacáin",
+          "description": "Irish poet",
+          "score": 0.3582971532146136,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q58927752",
+          "label": "Cinaedium",
+          "description": "genus of birds",
+          "score": 0.3127832396942027,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1562008",
+          "label": "Cináed mac Írgalaig",
+          "description": "8th-century Irish monarch",
+          "score": 0.2918395069470772,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
         {
           "qid": "Q1742320",
           "label": "Cinaedus",
@@ -26,83 +111,40 @@
           ]
         },
         {
-          "qid": "Q3704698",
-          "label": "defecography",
-          "description": "medical radiological imaging in which the mechanics of a patient's defecation are visualized in real time, using a fluoroscope",
-          "score": 0.24336641462816708,
-          "instance_of": []
-        },
-        {
-          "qid": "Q110449239",
-          "label": "Cinedelic Records",
-          "description": "",
-          "score": 0.20366097763180735,
-          "instance_of": []
-        },
-        {
-          "qid": "Q125609902",
-          "label": "Cinedeporte Sports Film Festival",
-          "description": "",
-          "score": 0.12350750989638842,
+          "qid": "Q96385960",
+          "label": "Kinaidokolpitai",
+          "description": "people inhabiting the Hejaz in western Arabia in the 2nd and 3rd centuries AD,",
+          "score": 0.28563405843395173,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q220505"
+            "http://www.wikidata.org/entity/Q4204501"
           ]
         },
         {
-          "qid": "Q73412721",
-          "label": "Q73412721",
-          "description": "",
-          "score": 0.10889342576265335,
-          "instance_of": []
+          "qid": "Q352800",
+          "label": "Kenneth II of Scotland",
+          "description": "10th century King of Alba (Scotland)",
+          "score": 0.25490627443790437,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
         },
         {
-          "qid": "Q71197373",
-          "label": "Q71197373",
-          "description": "",
-          "score": 0.10775712132453918,
-          "instance_of": []
+          "qid": "Q5121145",
+          "label": "Cináed",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.25146364467648363,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
         },
         {
-          "qid": "Q43342871",
-          "label": "Q43342871",
-          "description": "",
-          "score": 0.10583010166883469,
-          "instance_of": []
-        },
-        {
-          "qid": "Q73183094",
-          "label": "Q73183094",
-          "description": "",
-          "score": 0.10432779639959336,
-          "instance_of": []
-        },
-        {
-          "qid": "Q41429471",
-          "label": "Q41429471",
-          "description": "",
-          "score": 0.09429627098143101,
-          "instance_of": []
-        },
-        {
-          "qid": "Q43328706",
-          "label": "Q43328706",
-          "description": "",
-          "score": 0.07994090309366583,
-          "instance_of": []
-        },
-        {
-          "qid": "Q43339166",
-          "label": "Q43339166",
-          "description": "",
-          "score": 0.07259337957948446,
-          "instance_of": []
-        },
-        {
-          "qid": "Q75670937",
-          "label": "Q75670937",
-          "description": "",
-          "score": 0.0676299836486578,
-          "instance_of": []
+          "qid": "Q298263",
+          "label": "Kenneth MacAlpin",
+          "description": "King of the Picts",
+          "score": 0.2111219061911106,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
         }
       ]
     },
@@ -358,14 +400,134 @@
       "ner_label": "NORP",
       "start": 288,
       "end": 294,
-      "qid": null,
+      "qid": "Q64746541",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "wikidata_label": "Thynnus",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of hymenopterans",
+      "score": 0.3232362114466154,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q64746541",
+      "candidates": [
+        {
+          "qid": "Q64746541",
+          "label": "Thynnus",
+          "description": "genus of hymenopterans",
+          "score": 0.3232362114466154,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q7799658",
+          "label": "Thynne",
+          "description": "nomen gentilicium",
+          "score": 0.28280119399229686,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q7799654",
+          "label": "Thyne",
+          "description": "nomen gentilicium",
+          "score": 0.2810649506521947,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q2666932",
+          "label": "Thynes",
+          "description": "section of Dinant, Wallonia, Belgium",
+          "score": 0.2802205719053745,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q21447838",
+          "label": "Thynnidae",
+          "description": "family of insects",
+          "score": 0.27589778900146483,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5269980",
+          "label": "Thynnascaris",
+          "description": "genus of worms",
+          "score": 0.27098318686087924,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q110584007",
+          "label": "Thynnoides",
+          "description": "genus of insects",
+          "score": 0.26950680911540986,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3768364",
+          "label": "Thynnichthys",
+          "description": "genus of fishes",
+          "score": 0.262102942665418,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4051472",
+          "label": "Thynninae",
+          "description": "subfamily of insects",
+          "score": 0.24497775763273238,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3766067",
+          "label": "Thynnichthys sandkhol",
+          "description": "species of fish",
+          "score": 0.22959014061424468,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2919230",
+          "label": "Thynnichthys thynnoides",
+          "description": "species of fish",
+          "score": 0.2251425827371663,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3766152",
+          "label": "Thynnichthys vaillanti",
+          "description": "species of fish",
+          "score": 0.21745536795684267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3765088",
+          "label": "Thynnichthys polylepis",
+          "description": "species of fish",
+          "score": 0.20377722180315427,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
     }
   ]
 }

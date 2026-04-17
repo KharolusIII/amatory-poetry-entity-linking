@@ -1,0 +1,20 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_048.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Iuventi",
+      "lemma": "Iuventius",
+      "ner_label": "PERSON",
+      "start": 23,
+      "end": 30,
+      "qid": "Q32979247",
+      "wikidata_label": "Juventius",
+      "wikidata_type": [
+        "Q4167410"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979247"
+    }
+  ]
+}

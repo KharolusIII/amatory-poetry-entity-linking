@@ -1,0 +1,19 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_042.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gallicani",
+      "lemma": "Gallicanus",
+      "ner_label": "NORP",
+      "start": 156,
+      "end": 165,
+      "country": "Gallia",
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_040.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Ravide",
+      "lemma": "Ravidus",
+      "ner_label": "PERSON",
+      "start": 29,
+      "end": 35,
+      "qid": "Q118212260",
+      "wikidata_label": "Ravidus (Pauly-Wissowa)",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q118212260"
+    }
+  ]
+}

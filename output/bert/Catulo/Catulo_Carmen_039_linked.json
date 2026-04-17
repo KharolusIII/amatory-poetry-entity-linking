@@ -440,13 +440,17 @@
       "ner_label": "PERSON",
       "start": 402,
       "end": 408,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q2330524",
+      "same_as": [
+        "San Tiburzio"
+      ],
+      "wikidata_label": "Saint Tiburtius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Christian martyr",
+      "score": 0.2980095833539963,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2330524",
       "candidates": [
         {
           "qid": "Q2330524",

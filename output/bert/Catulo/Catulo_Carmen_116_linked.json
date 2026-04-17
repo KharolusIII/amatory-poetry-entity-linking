@@ -8,28 +8,42 @@
       "ner_label": "LOC",
       "start": 71,
       "end": 80,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q731607",
+      "same_as": [
+        "Battiads",
+        "Dinastia batiada"
+      ],
+      "wikidata_label": "Battiadae",
+      "wikidata_type": [
+        "Q164950"
+      ],
+      "description": "dynasty of ancient rulers of Cyrene",
+      "score": 0.27476572468876836,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q731607",
       "candidates": [
         {
           "qid": "Q731607",
           "label": "Battiadae",
           "description": "dynasty of ancient rulers of Cyrene",
-          "score": 0.27476569786667826,
+          "score": 0.27476572468876836,
           "instance_of": [
             "http://www.wikidata.org/entity/Q164950"
+          ]
+        },
+        {
+          "qid": "Q19999224",
+          "label": "Battiadai (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2124552719148935,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
           ]
         },
         {
           "qid": "Q192417",
           "label": "Callimachus",
           "description": "3rd-century BC Greek poet, scholar and librarian",
-          "score": 0.09722901105880738,
+          "score": 0.0972290177643299,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -42,13 +56,17 @@
       "ner_label": "PERSON",
       "start": 209,
       "end": 214,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q61480358",
+      "same_as": [
+        "Haliclona (Gellius)"
+      ],
+      "wikidata_label": "Gellius",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "subgenus of sponges",
+      "score": 0.31687248349189756,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q61480358",
       "candidates": [
         {
           "qid": "Q61480358",

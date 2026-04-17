@@ -1,0 +1,133 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_012.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Marrucine",
+      "lemma": "Marrucinus",
+      "ner_label": "NORP",
+      "start": 0,
+      "end": 9,
+      "country": "Marrucini",
+      "qid": "Q1165749",
+      "wikidata_label": "Marrucini",
+      "wikidata_type": [
+        "Q16334295"
+      ],
+      "description": "ancient Italic tribe in Abruzzo",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1165749"
+    },
+    {
+      "surface_form": "Asini",
+      "lemma": "Asinius",
+      "ner_label": "PERSON",
+      "start": 10,
+      "end": 15,
+      "qid": "Q32978860",
+      "wikidata_label": "Asinius",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32978860"
+    },
+    {
+      "surface_form": "Pollioni",
+      "lemma": "Pollio",
+      "ner_label": "PERSON",
+      "start": 97,
+      "end": 105,
+      "qid": "Q7225697",
+      "wikidata_label": "Pollio",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7225697"
+    },
+    {
+      "surface_form": "Saetaba",
+      "lemma": "Saetabus",
+      "ner_label": "NORP",
+      "start": 308,
+      "end": 315,
+      "country": "Saetabis",
+      "qid": "Q42907493",
+      "wikidata_label": "Saetabis",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "ancient Roman city, modern Xàtiva",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q42907493"
+    },
+    {
+      "surface_form": "Hiberis",
+      "lemma": "Hiberus",
+      "ner_label": "NORP",
+      "start": 319,
+      "end": 326,
+      "country": "Hispania",
+      "qid": "Q186513",
+      "wikidata_label": "Hispania",
+      "wikidata_type": [
+        "Q3336843"
+      ],
+      "description": "Roman province (218 BC - 472 AD)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q186513"
+    },
+    {
+      "surface_form": "Fabullus",
+      "lemma": "Fabullus",
+      "ner_label": "PERSON",
+      "start": 349,
+      "end": 357,
+      "qid": "Q116812828",
+      "wikidata_label": "Fabullus 1 (Pauly-Wissowa)",
+      "wikidata_type": [
+        "Q13442814"
+      ],
+      "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q116812828"
+    },
+    {
+      "surface_form": "Veranius",
+      "lemma": "Veranius",
+      "ner_label": "PERSON",
+      "start": 362,
+      "end": 370,
+      "qid": "Q110647352",
+      "wikidata_label": "Veranius",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q110647352"
+    },
+    {
+      "surface_form": "Veraniolum",
+      "lemma": "Veraniolus",
+      "ner_label": "PERSON",
+      "start": 399,
+      "end": 410,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Fabullum",
+      "lemma": "Fabullus",
+      "ner_label": "PERSON",
+      "start": 419,
+      "end": 427,
+      "qid": "Q116812828",
+      "wikidata_label": "Fabullus 1 (Pauly-Wissowa)",
+      "wikidata_type": [
+        "Q13442814"
+      ],
+      "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q116812828"
+    }
+  ]
+}

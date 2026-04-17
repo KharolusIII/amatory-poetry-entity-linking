@@ -1,0 +1,34 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_081.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Iuventi",
+      "lemma": "Iuventius",
+      "ner_label": "PERSON",
+      "start": 34,
+      "end": 41,
+      "qid": "Q32979247",
+      "wikidata_label": "Juventius",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979247"
+    },
+    {
+      "surface_form": "Pisauri",
+      "lemma": "Pisaurum",
+      "ner_label": "LOC",
+      "start": 92,
+      "end": 99,
+      "qid": "Q13134",
+      "wikidata_label": "Pesaro",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "town and comune in the Italian region of the Marche",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q13134"
+    }
+  ]
+}

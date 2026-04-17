@@ -8,13 +8,15 @@
       "ner_label": "PERSON",
       "start": 0,
       "end": 6,
-      "qid": null,
+      "qid": "Q3575662",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Zmyrna",
+      "wikidata_type": [
+        "Q7725634"
+      ],
+      "description": "opera di Elvio Cinna",
+      "score": 0.32974228560924534,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3575662",
       "candidates": [
         {
           "qid": "Q3575662",
@@ -42,147 +44,139 @@
       "ner_label": "PERSON",
       "start": 11,
       "end": 17,
-      "qid": "Q124547216",
-      "same_as": [
-        "brittxny",
-        "Cinnabrit",
-        "Sinna",
-        "SinnaMC"
-      ],
-      "wikidata_label": "Cinna",
+      "qid": "Q99907256",
+      "same_as": [],
+      "wikidata_label": "Cinnella",
       "wikidata_type": [
-        "Q5"
+        "Q101352"
       ],
-      "description": "Twitch streamer",
-      "score": 0.5091767229139805,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q124547216",
+      "description": "nomen gentilicium",
+      "score": 0.3313777167827655,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q99907256",
       "candidates": [
         {
-          "qid": "Q124547216",
-          "label": "Cinna",
-          "description": "Twitch streamer",
-          "score": 0.5091767229139805,
+          "qid": "Q99907256",
+          "label": "Cinnella",
+          "description": "nomen gentilicium",
+          "score": 0.3313777167827655,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q11913876",
-          "label": "Cinna",
-          "description": "late Roman Republican jurist and disciple of Servius Sulpicius",
-          "score": 0.5058969043195247,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q28165",
-          "label": "Cinnamum",
-          "description": "spice obtained from the inner bark of several tree species from the genus Cinnamomum",
-          "score": 0.36727609726098864,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q95997873",
-            "http://www.wikidata.org/entity/Q25403900",
-            "http://www.wikidata.org/entity/Q735160"
-          ]
-        },
-        {
-          "qid": "Q2115594",
-          "label": "Cinna",
-          "description": "genus of woodreed grasses",
-          "score": 0.33384442925453184,
+          "qid": "Q5121065",
+          "label": "Cinnerethica",
+          "description": "genus of insects",
+          "score": 0.2801858552238521,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q2972822",
-          "label": "Cinna",
-          "description": "tragedy by Pierre Corneille written for the Théâtre du Marais in 1639",
-          "score": 0.33026364992062246,
+          "qid": "Q12479077",
+          "label": "Cinenung",
+          "description": "village in Bone Regency, South Sulawesi, Indonesia",
+          "score": 0.2756499221424262,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q7725634"
+            "http://www.wikidata.org/entity/Q26211545"
           ]
         },
         {
-          "qid": "Q97739293",
-          "label": "Cinna",
-          "description": "Romanum cognomen",
-          "score": 0.304538157582283,
+          "qid": "Q116007354",
+          "label": "Cinnerbom",
+          "description": "family name",
+          "score": 0.26614648997783663,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q777342"
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q27282",
-          "label": "Cinnamomum",
-          "description": "genus of plants",
-          "score": 0.2977539703249931,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q56244994",
-          "label": "Cinna",
-          "description": "opera by Bonifacio Asioli",
-          "score": 0.27615993022918706,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q58483083"
-          ]
-        },
-        {
-          "qid": "Q370239",
-          "label": "Cinnamomum verum",
-          "description": "species of flowering plant",
-          "score": 0.2723078265786171,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q28917",
-          "label": "styrene",
+          "qid": "Q204036",
+          "label": "(E)-cinnamaldehyde",
           "description": "compositum chemicum",
-          "score": 0.25913060253858566,
+          "score": 0.2643190016540197,
           "instance_of": [
             "http://www.wikidata.org/entity/Q113145171"
           ]
         },
         {
-          "qid": "Q21156956",
-          "label": "Cinnamomum aromaticum",
+          "qid": "Q11424",
+          "label": "pellicula",
+          "description": "sequence of images that give the impression of movement, stored on film stock",
+          "score": 0.25562061415477233,
+          "instance_of": []
+        },
+        {
+          "qid": "Q21247413",
+          "label": "Cinnerethica tabghaella",
+          "description": "species of insect",
+          "score": 0.22706696041699115,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q136429760",
+          "label": "Cinnet Müstatili",
+          "description": "treatise by Ruşen Eşref Ünaydın (1930)",
+          "score": 0.22642844447067806,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q47461344"
+          ]
+        },
+        {
+          "qid": "Q13468239",
+          "label": "Cinnerethica optodes",
+          "description": "species of insect",
+          "score": 0.22144017930214221,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q122342612",
+          "label": "Cinnet",
+          "description": "2021 video game",
+          "score": 0.21296570636332038,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q146400",
+          "label": "Solanum nigrum",
           "description": "species of plant",
-          "score": 0.2513477325168523,
+          "score": 0.2053593021631241,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q204148",
-          "label": "Cinnamomum cassia",
-          "description": "species of plant",
-          "score": 0.24168765246868132,
+          "qid": "Q186341",
+          "label": "The Shining",
+          "description": "1980 film directed by Stanley Kubrick",
+          "score": 0.1852564862370491,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
+            "http://www.wikidata.org/entity/Q11424"
           ]
         },
         {
-          "qid": "Q158722",
-          "label": "Cinnamomum camphora",
-          "description": "species",
-          "score": 0.22518324702978132,
+          "qid": "Q1406501",
+          "label": "labia",
+          "description": "part of the female genitalia",
+          "score": 0.17441109031438828,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
+            "http://www.wikidata.org/entity/Q112826905",
+            "http://www.wikidata.org/entity/Q30029801"
           ]
         },
         {
-          "qid": "Q13127112",
-          "label": "Cinnamon Press",
-          "description": "UK publisher",
-          "score": 0.2205110365152359,
+          "qid": "Q177571",
+          "label": "decision theory",
+          "description": "branch of applied probability theory",
+          "score": 0.1417334304275838,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q2085381"
+            "http://www.wikidata.org/entity/Q11862829"
           ]
         }
       ]
@@ -193,14 +187,26 @@
       "ner_label": "PERSON",
       "start": 145,
       "end": 153,
-      "qid": null,
+      "qid": "Q60747079",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "wikidata_label": "Satrachak",
+      "wikidata_type": [
+        "Q56436498"
+      ],
+      "description": "villaggio dell'India",
+      "score": 0.3012924148755915,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q60747079",
+      "candidates": [
+        {
+          "qid": "Q60747079",
+          "label": "Satrachak",
+          "description": "villaggio dell'India",
+          "score": 0.3012924148755915,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q56436498"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Zmyrnam",
@@ -208,13 +214,21 @@
       "ner_label": "LOC",
       "start": 181,
       "end": 188,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q1379299",
+      "same_as": [
+        "New Smyrna",
+        "Smyrne",
+        "Smyrna"
+      ],
+      "wikidata_label": "Smyrna",
+      "wikidata_type": [
+        "Q839954",
+        "Q148837",
+        "Q133442"
+      ],
+      "description": "ancient Greek city, located in present day İzmir, Turkey",
+      "score": 0.3424401752154032,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1379299",
       "candidates": [
         {
           "qid": "Q1379299",

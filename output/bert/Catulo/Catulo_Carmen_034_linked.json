@@ -8,151 +8,151 @@
       "ner_label": "PERSON",
       "start": 0,
       "end": 6,
-      "qid": "Q255070",
+      "qid": "Q132543",
       "same_as": [
-        "Diane Colleen Lane",
-        "Diane Colleen Lane",
-        "Diane Colleen Lane"
+        "Dea Diana",
+        "Diane chasseresse",
+        "Jana",
+        "Diana cacciatrice",
+        "Diana Tifatina",
+        "Diana-Kult",
+        "Dianakult",
+        "Fósfora",
+        "Culte de diane"
       ],
-      "wikidata_label": "Diana Lane",
+      "wikidata_label": "Diana",
       "wikidata_type": [
-        "Q5"
+        "Q11688446",
+        "Q207869"
       ],
-      "description": "American actress",
-      "score": 0.5131668955087663,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q255070",
+      "description": "goddess of the hunt, the moon and birthing, equated with the Greek goddess Artemis",
+      "score": 0.6232250347733498,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q132543",
       "candidates": [
         {
-          "qid": "Q255070",
-          "label": "Diana Lane",
-          "description": "American actress",
-          "score": 0.5131668955087663,
+          "qid": "Q132543",
+          "label": "Diana",
+          "description": "goddess of the hunt, the moon and birthing, equated with the Greek goddess Artemis",
+          "score": 0.6232250347733498,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q207869"
+          ]
+        },
+        {
+          "qid": "Q78577805",
+          "label": "Diana",
+          "description": "Indonesian badminton player",
+          "score": 0.5494049698114395,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q237354",
-          "label": "Diane Warren",
-          "description": "American songwriter",
-          "score": 0.4830669912695885,
+          "qid": "Q36290",
+          "label": "Diana Ross",
+          "description": "American singer and actress (born 1944)",
+          "score": 0.5077939540147781,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q64539321",
-          "label": "Diane B. Miller",
-          "description": "researcher at NIOSH",
-          "score": 0.47555265426635746,
+          "qid": "Q27580499",
+          "label": "Emiliana Nchama",
+          "description": "pedilustrix",
+          "score": 0.4820575852692127,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q57118",
-          "label": "Diana Kruger",
-          "description": "German actress",
-          "score": 0.46795601546764376,
+          "qid": "Q113585184",
+          "label": "Diana A. Scannicchio",
+          "description": "particle physicist",
+          "score": 0.43030813843011856,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q138732359",
-          "label": "Diana Rossi",
-          "description": "Ukrainian pornographic actress, born 1979",
-          "score": 0.4418176971375942,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q113154014",
-          "label": "Diane Shoaleh Saadi",
-          "description": "researcher",
-          "score": 0.4313969523906708,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q106415142",
-          "label": "Diane Lynn Fairclough",
-          "description": "researcher",
-          "score": 0.42619841740681574,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q26904314",
-          "label": "Diane",
+          "qid": "Q18627541",
+          "label": "Diana",
           "description": "nomen gentilicium",
-          "score": 0.4093791871359854,
+          "score": 0.4196931521097819,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q3026175",
-          "label": "Diane",
+          "qid": "Q645412",
+          "label": "Diana",
           "description": "praenomen femininum",
-          "score": 0.3903284658085216,
+          "score": 0.400953258574009,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q111585271",
+          "label": "Diana",
+          "description": "genus of plants, synonym of Dianella Lam. ex Juss.",
+          "score": 0.3907043099403381,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3706735",
+          "label": "Diana",
+          "description": "ship of the Italian Regia Marina in World War II",
+          "score": 0.37475625375906624,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q852190",
+            "http://www.wikidata.org/entity/Q782984"
+          ]
+        },
+        {
+          "qid": "Q18085213",
+          "label": "Diána",
+          "description": "praenomen femininum",
+          "score": 0.3513036590814591,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q9685",
+          "label": "Diana Francisca Spencer",
+          "description": "member of the British royal family and Princess of Wales (1961–1997)",
+          "score": 0.3502701234817505,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q107274319",
           "label": "Dianaea",
           "description": "genus of cnidarians",
-          "score": 0.3478635036028348,
+          "score": 0.34786351701387996,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q86685393",
-          "label": "Diane",
-          "description": "1930 Diane-class submarine",
-          "score": 0.34283173422921787,
+          "qid": "Q121877",
+          "label": "78 Diana",
+          "description": "asteroides",
+          "score": 0.30468126058578493,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q2811"
-          ]
-        },
-        {
-          "qid": "Q102642",
-          "label": "Diana Keaton",
-          "description": "American actress and film director (1946–2025)",
-          "score": 0.3378741103410721,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q138428658",
-          "label": "Diane",
-          "description": "painting by Raymond Allègre in the Musée des Beaux-Arts de Marseille (inv. 1292)",
-          "score": 0.316645790049524,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q3305213"
-          ]
-        },
-        {
-          "qid": "Q1209018",
-          "label": "Diane",
-          "description": "1956 film by David Miller",
-          "score": 0.3132155601273883,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q11424"
+            "http://www.wikidata.org/entity/Q3863"
           ]
         },
         {
           "qid": "Q20894564",
           "label": "Diane",
           "description": "1822 Alvand-class frigate",
-          "score": 0.2960884284973144,
+          "score": 0.2960884687304497,
           "instance_of": [
             "http://www.wikidata.org/entity/Q161705"
           ]
@@ -161,7 +161,7 @@
           "qid": "Q68344472",
           "label": "Dianae oraculum (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2618747832270356,
+          "score": 0.2618747295828553,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -170,34 +170,26 @@
           "qid": "Q76559237",
           "label": "Dianae Ephesiae Templum (The Temple of Diana at Ephesus)",
           "description": "print in the National Gallery of Art (NGA 156112)",
-          "score": 0.2494051787962196,
+          "score": 0.24940513856308438,
           "instance_of": [
             "http://www.wikidata.org/entity/Q838948"
           ]
         },
         {
-          "qid": "Q4793714",
-          "label": "Diane E. Griffin",
-          "description": "American infectious disease virologist",
-          "score": 0.2256079602398371,
+          "qid": "Q218837",
+          "label": "Diana Ross et Supremae",
+          "description": "American female singing group",
+          "score": 0.23539504195962635,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q5502164",
-          "label": "French frigate Diane",
-          "description": "1796 frigate",
-          "score": 0.21030812676136307,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q161705"
+            "http://www.wikidata.org/entity/Q12376778",
+            "http://www.wikidata.org/entity/Q215380"
           ]
         },
         {
           "qid": "Q268261",
           "label": "21520 Dianaeheart",
           "description": "asteroides",
-          "score": 0.20895787842133465,
+          "score": 0.20895791194894733,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3863"
           ]
@@ -206,18 +198,9 @@
           "qid": "Q2725362",
           "label": "Neotima lucullana",
           "description": "species of cnidarian",
-          "score": 0.17250128589246586,
+          "score": 0.17250129259798838,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q135767415",
-          "label": "Q135767415",
-          "description": "jazz track by the Eddie Costa Trio",
-          "score": 0.08682842291891575,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q7302866"
           ]
         }
       ]
@@ -750,13 +733,15 @@
       "ner_label": "LOC",
       "start": 146,
       "end": 152,
-      "qid": null,
+      "qid": "Q21484602",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Delius",
+      "wikidata_type": [
+        "Q101352"
+      ],
+      "description": "nomen gentilicium",
+      "score": 0.3365643198291461,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q21484602",
       "candidates": [
         {
           "qid": "Q21484602",

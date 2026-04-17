@@ -1,0 +1,20 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_078b.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "puellae",
+      "lemma": "puella",
+      "ner_label": "PERSON",
+      "start": 27,
+      "end": 34,
+      "qid": "Q3031",
+      "wikidata_label": "girl",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "young female human",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3031"
+    }
+  ]
+}

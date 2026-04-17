@@ -1,0 +1,178 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_045.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Septimius",
+      "lemma": "Septimius",
+      "ner_label": "PERSON",
+      "start": 6,
+      "end": 16,
+      "qid": "Q32979408",
+      "wikidata_label": "Septimius",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979408"
+    },
+    {
+      "surface_form": "Acme",
+      "lemma": "Acme",
+      "ner_label": "PERSON",
+      "start": 17,
+      "end": 21,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Libya",
+      "lemma": "Libya",
+      "ner_label": "LOC",
+      "start": 120,
+      "end": 125,
+      "qid": "Q1016",
+      "wikidata_label": "Libya",
+      "wikidata_type": [
+        "Q6256"
+      ],
+      "description": "sovereign state in North Africa",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1016"
+    },
+    {
+      "surface_form": "India",
+      "lemma": "India",
+      "ner_label": "LOC",
+      "start": 126,
+      "end": 131,
+      "qid": "Q668",
+      "wikidata_label": "India",
+      "wikidata_type": [
+        "Q6256"
+      ],
+      "description": "country in South Asia",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q668"
+    },
+    {
+      "surface_form": "Acme",
+      "lemma": "Acme",
+      "ner_label": "PERSON",
+      "start": 260,
+      "end": 264,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Septimille",
+      "lemma": "Septimillus",
+      "ner_label": "PERSON",
+      "start": 287,
+      "end": 297,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Septimius",
+      "lemma": "Septimius",
+      "ner_label": "PERSON",
+      "start": 429,
+      "end": 439,
+      "qid": "Q32979408",
+      "wikidata_label": "Septimius",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979408"
+    },
+    {
+      "surface_form": "Acmen",
+      "lemma": "Acme",
+      "ner_label": "PERSON",
+      "start": 449,
+      "end": 454,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Syrias",
+      "lemma": "Syria",
+      "ner_label": "LOC",
+      "start": 470,
+      "end": 476,
+      "qid": "Q207118",
+      "wikidata_label": "Roman Syria",
+      "wikidata_type": [
+        "Q7210356"
+      ],
+      "description": "Roman province (64 BC - 198 AD)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q207118"
+    },
+    {
+      "surface_form": "Britannias",
+      "lemma": "Britannia",
+      "ner_label": "LOC",
+      "start": 477,
+      "end": 487,
+      "qid": "Q3240725",
+      "wikidata_label": "Britannia",
+      "wikidata_type": [
+        "Q6256"
+      ],
+      "description": "Latin name for Britain",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3240725"
+    },
+    {
+      "surface_form": "Septimio",
+      "lemma": "Septimius",
+      "ner_label": "PERSON",
+      "start": 497,
+      "end": 506,
+      "qid": "Q32979408",
+      "wikidata_label": "Septimius",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979408"
+    },
+    {
+      "surface_form": "Acme",
+      "lemma": "Acme",
+      "ner_label": "PERSON",
+      "start": 515,
+      "end": 519,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Venere",
+      "lemma": "Venus",
+      "ner_label": "PERSON",
+      "start": 573,
+      "end": 579,
+      "qid": "Q47652",
+      "wikidata_label": "Venus",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "Roman goddess of love, sexuality, procreation and pleasure",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q47652"
+    }
+  ]
+}

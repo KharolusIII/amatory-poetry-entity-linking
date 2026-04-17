@@ -1,0 +1,35 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_024.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Iuventiorum",
+      "lemma": "Iuventii",
+      "ner_label": "NORP",
+      "start": 20,
+      "end": 31,
+      "country": null,
+      "qid": "Q4533597",
+      "wikidata_label": "Juventia gens",
+      "wikidata_type": [
+        "Q4175034"
+      ],
+      "description": "Roman gens",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4533597"
+    },
+    {
+      "surface_form": "Midae",
+      "lemma": "Midas",
+      "ner_label": "PERSON",
+      "start": 87,
+      "end": 92,
+      "qid": "Q308398",
+      "wikidata_label": "Midas",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "king with the power to turn whatever he touches to gold",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q308398"
+    }
+  ]
+}

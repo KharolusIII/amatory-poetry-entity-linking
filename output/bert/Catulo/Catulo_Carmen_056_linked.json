@@ -471,13 +471,15 @@
       "ner_label": "PERSON",
       "start": 201,
       "end": 207,
-      "qid": null,
+      "qid": "Q4118972",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Dionaea",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of insects",
+      "score": 0.3207805686272107,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4118972",
       "candidates": [
         {
           "qid": "Q4118972",

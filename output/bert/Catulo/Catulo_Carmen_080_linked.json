@@ -8,13 +8,18 @@
       "ner_label": "PERSON",
       "start": 12,
       "end": 17,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q32979209",
+      "same_as": [
+        "Gellio",
+        "Gelio"
+      ],
+      "wikidata_label": "Gellius",
+      "wikidata_type": [
+        "Q3760158"
+      ],
+      "description": "Romanum nomen",
+      "score": 0.35334236870209373,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979209",
       "candidates": [
         {
           "qid": "Q32979209",
@@ -150,74 +155,18 @@
       "ner_label": "PERSON",
       "start": 262,
       "end": 270,
-      "qid": "Q563649",
-      "same_as": [
-        "Bagy",
-        "Victor Leandro Bagy",
-        "Victor Bagy"
-      ],
-      "wikidata_label": "Victor",
+      "qid": "Q135651134",
+      "same_as": [],
+      "wikidata_label": "Victoris",
       "wikidata_type": [
-        "Q5"
+        "Q60075825",
+        "Q1445650",
+        "Q375011"
       ],
-      "description": "Brazilian association football player, born 1983",
-      "score": 0.5158940255641937,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q563649",
+      "description": "commemoration of Victor, Bishop of Piacenza",
+      "score": 0.3322521716356278,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q135651134",
       "candidates": [
-        {
-          "qid": "Q563649",
-          "label": "Victor",
-          "description": "Brazilian association football player, born 1983",
-          "score": 0.5158940255641937,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q22102711",
-          "label": "Benjamin C. Victor",
-          "description": "ichthyologus",
-          "score": 0.5138281986117363,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q127989",
-          "label": "Victor I",
-          "description": "Pope and Bishop of Rome from 189 to 199",
-          "score": 0.47356181740760805,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q18087186",
-          "label": "Victor",
-          "description": "nomen gentilicium",
-          "score": 0.3531300301353137,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q101352"
-          ]
-        },
-        {
-          "qid": "Q30106749",
-          "label": "Viktor",
-          "description": "praenomen masculinum (Виктор)",
-          "score": 0.34964954257011416,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q12308941"
-          ]
-        },
-        {
-          "qid": "Q539581",
-          "label": "Victor",
-          "description": "praenomen masculinum",
-          "score": 0.33777280449867253,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q12308941"
-          ]
-        },
         {
           "qid": "Q135651134",
           "label": "Victoris",
@@ -230,19 +179,10 @@
           ]
         },
         {
-          "qid": "Q57389728",
-          "label": "Victor",
-          "description": "US record label; primary imprint of Victor Talking Machine Company",
-          "score": 0.3319799840450287,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q18127"
-          ]
-        },
-        {
           "qid": "Q130237391",
           "label": "Victoris Mauri",
           "description": "feast of Saint Victor Maurus, Martyr",
-          "score": 0.32438642504540355,
+          "score": 0.32438643845644866,
           "instance_of": [
             "http://www.wikidata.org/entity/Q60075825",
             "http://www.wikidata.org/entity/Q1445650",
@@ -250,38 +190,19 @@
           ]
         },
         {
-          "qid": "Q18224405",
-          "label": "Víctor",
-          "description": "praenomen masculinum",
-          "score": 0.3235174924135208,
+          "qid": "Q116728",
+          "label": "Victoria",
+          "description": "British princess (1840-1901), Empress of Germany and Queen consort of Prussia from March to June 1888",
+          "score": 0.2966963216662407,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q12308941"
-          ]
-        },
-        {
-          "qid": "Q99329989",
-          "label": "Victor",
-          "description": "Romanum cognomen",
-          "score": 0.31968456357717523,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q777342"
-          ]
-        },
-        {
-          "qid": "Q457948",
-          "label": "Victor",
-          "description": "pair of Christian martyrs",
-          "score": 0.30281340181827554,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q21070568",
-            "http://www.wikidata.org/entity/Q10648343"
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q134112595",
           "label": "Victoris et soc.",
           "description": "celebration of Victor of Marseilles et al., Martyrs",
-          "score": 0.29654907206694286,
+          "score": 0.29654901842276254,
           "instance_of": [
             "http://www.wikidata.org/entity/Q60075825",
             "http://www.wikidata.org/entity/Q1445650",
@@ -298,10 +219,28 @@
           ]
         },
         {
-          "qid": "Q535",
-          "label": "Victor Hugo",
-          "description": "French novelist, poet, dramatist and politician (1802–1885)",
-          "score": 0.2844748157788725,
+          "qid": "Q963152",
+          "label": "Victoria",
+          "description": "historical city in Hong Kong",
+          "score": 0.29159150446454685,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q150642",
+          "label": "Victorius Emmanuel III",
+          "description": "King of Italy from 1900 to 1946",
+          "score": 0.27986655342167815,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q234542",
+          "label": "Princess Victoria of the United Kingdom",
+          "description": "fourth child and second daughter of Edward VII and Alexandra of Denmark (1868-1935)",
+          "score": 0.27576070707577927,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -310,7 +249,7 @@
           "qid": "Q130237360",
           "label": "Victoris Bracharensis",
           "description": "feast of Saint Victor, Martyr at Braga",
-          "score": 0.27470248629306926,
+          "score": 0.27470247288202415,
           "instance_of": [
             "http://www.wikidata.org/entity/Q60075825",
             "http://www.wikidata.org/entity/Q1445650",
@@ -318,37 +257,58 @@
           ]
         },
         {
-          "qid": "Q590893",
-          "label": "Victoria",
-          "description": "praenomen femininum",
-          "score": 0.27249421998858453,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q11879590"
-          ]
-        },
-        {
-          "qid": "Q9963",
-          "label": "V",
-          "description": "littera abecedarii Latini canonici",
-          "score": 0.27238663583993916,
-          "instance_of": []
-        },
-        {
           "qid": "Q601846",
           "label": "Victor Tunnunensis",
           "description": "priest and chronicler",
-          "score": 0.27034339092347937,
+          "score": 0.27034336410138915,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q168691",
+          "label": "Victorius Emmanuel II",
+          "description": "King of Sardinia (1849–1861) and King of Italy (1861–1878)",
+          "score": 0.2678784453868866,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5505",
+          "label": "Lacus Victoria",
+          "description": "lake in east-central Africa",
+          "score": 0.2648801358331714,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3505788",
+            "http://www.wikidata.org/entity/Q23397"
           ]
         },
         {
           "qid": "Q36687",
           "label": "Victoria",
           "description": "state of Australia",
-          "score": 0.25071824342012405,
+          "score": 0.2507182501256466,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5852411"
+          ]
+        },
+        {
+          "qid": "Q57648",
+          "label": "Victoria of Baden",
+          "description": "Queen consort of Sweden (1907-1930)",
+          "score": 0.23147984005212785,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q57658",
+          "label": "Princess Victoria of Hesse and by Rhine",
+          "description": "Member of the House of Hesse-Darmstadt (1863–1950)",
+          "score": 0.17811604350805282,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
           ]
         }
       ]

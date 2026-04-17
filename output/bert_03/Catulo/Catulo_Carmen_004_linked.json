@@ -1,0 +1,1828 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_004.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Hadriatici",
+      "lemma": "hadriaticus",
+      "ner_label": "PERSON",
+      "start": 194,
+      "end": 204,
+      "qid": "Q13924",
+      "same_as": [
+        "Adria",
+        "Jadran",
+        "Adriatic Riviera",
+        "Gulf of Venice",
+        "Gulph of Venice",
+        "Mare Adriatico",
+        "Riviera Adriatica",
+        "the Adriatic",
+        "Adriatico",
+        "Adriatico",
+        "mar Adriatico",
+        "Mar Adriatico",
+        "Adriaticum mare",
+        "Superum mare"
+      ],
+      "wikidata_label": "Hadriaticum mare",
+      "wikidata_type": [
+        "Q166620",
+        "Q165"
+      ],
+      "description": "body of water between the Italian Peninsula and the Balkan Peninsula",
+      "score": 0.34152117511159497,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q13924",
+      "candidates": [
+        {
+          "qid": "Q13924",
+          "label": "Hadriaticum mare",
+          "description": "body of water between the Italian Peninsula and the Balkan Peninsula",
+          "score": 0.34152117511159497,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q166620",
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Rhodum",
+      "lemma": "Rhodos",
+      "ner_label": "LOC",
+      "start": 237,
+      "end": 243,
+      "qid": "Q43048",
+      "same_as": [
+        "Rhodos",
+        "Rodos",
+        "Rodos",
+        "Rodou",
+        "Ρόδος",
+        "Isla de Rodas",
+        "Unidad periferica de Rodas",
+        "Unidad periférica de Rodas",
+        "Isola di Rodi",
+        "Rodensi",
+        "Rhodos"
+      ],
+      "wikidata_label": "Rhodus",
+      "wikidata_type": [
+        "Q148837",
+        "Q23442"
+      ],
+      "description": "island in Aegean sea, Greece",
+      "score": 0.37149812797705334,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q43048",
+      "candidates": [
+        {
+          "qid": "Q43048",
+          "label": "Rhodus",
+          "description": "island in Aegean sea, Greece",
+          "score": 0.37149812797705334,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q148837",
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q25117213",
+          "label": "Rhodos",
+          "description": "",
+          "score": 0.33421674668788914,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q105767883",
+          "label": "Rhodos",
+          "description": "bulk carrier launched in 2011",
+          "score": 0.3223165127138297,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15276"
+          ]
+        },
+        {
+          "qid": "Q113628557",
+          "label": "Rhodos",
+          "description": "Czech book series",
+          "score": 0.3206280320882797,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q277759"
+          ]
+        },
+        {
+          "qid": "Q641286",
+          "label": "Rhode",
+          "description": "Goddess of Rhodes in Greek mythology",
+          "score": 0.3192860453959668,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1916821",
+            "http://www.wikidata.org/entity/Q182406"
+          ]
+        },
+        {
+          "qid": "Q106318510",
+          "label": "Covadonga I",
+          "description": "ship built in 1971",
+          "score": 0.3082786626617114,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1752434"
+          ]
+        },
+        {
+          "qid": "Q113628548",
+          "label": "Rhodos",
+          "description": "Czech publishing house",
+          "score": 0.303356671333313,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q12311981",
+          "label": "Forlaget Rhodos",
+          "description": "Danish publisher",
+          "score": 0.2895716865360737,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q10360409",
+          "label": "Rhodosciadium",
+          "description": "genus of plants",
+          "score": 0.2592879675720867,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q291889",
+          "label": "Rhodostrophia",
+          "description": "genus of insects",
+          "score": 0.25380952213155594,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5220015",
+          "label": "Rhodospatha",
+          "description": "genus of plants",
+          "score": 0.24492400100125986,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q747817",
+          "label": "Rhodostethia rosea",
+          "description": "species of bird",
+          "score": 0.24164468705654146,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q10653308",
+          "label": "Rhodosporidium",
+          "description": "genus of fungi",
+          "score": 0.23143271669745444,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q24301",
+          "label": "Rhodospirillaceae",
+          "description": "family of Proteobacteria",
+          "score": 0.22129868719240892,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q7321226",
+          "label": "Rhodostemonodaphne",
+          "description": "genus of plants",
+          "score": 0.21993067264556887,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62888702",
+          "label": "Rhodospirillum molischianum",
+          "description": "Art der Gattung Rhodospirillum",
+          "score": 0.21922804848714308,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1954865",
+          "label": "Rhodospirillum",
+          "description": "genus of Alphaproteobacteria",
+          "score": 0.21227988690137864,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q62888677",
+          "label": "Rhodospirillum centenum",
+          "description": "species",
+          "score": 0.18285145559187593,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q24303",
+          "label": "Rhodospirillum rubrum",
+          "description": "Proteobacterium",
+          "score": 0.1825875791410605,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q21102954",
+          "label": "Rhodospirillum rubrum ATCC 11170",
+          "description": "bacterial strain",
+          "score": 0.16502361634844226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q855769"
+          ]
+        },
+        {
+          "qid": "Q50380947",
+          "label": "Rhodospirillum rubrum ATCC 11170 chromosome",
+          "description": "bacterial chromosome",
+          "score": 0.13618233353659814,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q37748"
+          ]
+        },
+        {
+          "qid": "Q122003931",
+          "label": "Q122003931",
+          "description": "book edition published in 2008",
+          "score": 0.08845453883210819,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q122040280",
+          "label": "Q122040280",
+          "description": "book edition published in 2019",
+          "score": 0.07002343448499838,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q121944263",
+          "label": "Q121944263",
+          "description": "book edition published in 2004",
+          "score": 0.060818569657082364,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q122000124",
+          "label": "Q122000124",
+          "description": "book edition published in 2017",
+          "score": 0.057017984675864386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Thraciam",
+      "lemma": "Thracia",
+      "ner_label": "LOC",
+      "start": 267,
+      "end": 275,
+      "qid": "Q41741",
+      "same_as": [
+        "Thracia",
+        "Ancient Thrace and Ancient Thracians",
+        "Traco",
+        "Thrace"
+      ],
+      "wikidata_label": "Thracia",
+      "wikidata_type": [
+        "Q28171280",
+        "Q1620908",
+        "Q6266"
+      ],
+      "description": "geographical and historical region in Southeast Europe",
+      "score": 0.5493813029925029,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q41741",
+      "candidates": [
+        {
+          "qid": "Q41741",
+          "label": "Thracia",
+          "description": "geographical and historical region in Southeast Europe",
+          "score": 0.5493813029925029,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28171280",
+            "http://www.wikidata.org/entity/Q1620908",
+            "http://www.wikidata.org/entity/Q6266"
+          ]
+        },
+        {
+          "qid": "Q171323",
+          "label": "Thracia orientalis",
+          "description": "portion of Turkey that is located in South-eastern Europe",
+          "score": 0.4891722993840251,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794"
+          ]
+        },
+        {
+          "qid": "Q635058",
+          "label": "Thracia",
+          "description": "Roman province",
+          "score": 0.47272642105817797,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q5057691",
+          "label": "Thracia",
+          "description": "genus of molluscs",
+          "score": 0.29797675684094427,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q144964",
+          "label": "Thraces",
+          "description": "Indo-European people",
+          "score": 0.2746124696960816,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4204501"
+          ]
+        },
+        {
+          "qid": "Q7797099",
+          "label": "Thracia",
+          "description": "2009 video game",
+          "score": 0.2666796423494816,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q3803560",
+          "label": "Thracia condoni",
+          "description": "species of mollusc",
+          "score": 0.2537005351348357,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q35958",
+          "label": "Bosporus",
+          "description": "narrow strait in northwestern Turkey",
+          "score": 0.24873756984869638,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q37901"
+          ]
+        },
+        {
+          "qid": "Q13642143",
+          "label": "Thracia papyracea",
+          "description": "species of mollusc",
+          "score": 0.24151833876967427,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3792226",
+          "label": "Thracia rugosa",
+          "description": "species of mollusc",
+          "score": 0.24129204154014589,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3806589",
+          "label": "Thracia distorta",
+          "description": "species of mollusc",
+          "score": 0.23746262730463694,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14491419",
+          "label": "Thracia concinna",
+          "description": "species of mollusc",
+          "score": 0.23727193565472313,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q192860",
+          "label": "Paeninsula Callipolitana",
+          "description": "peninsula in northwestern Turkey",
+          "score": 0.236323857208093,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q34763"
+          ]
+        },
+        {
+          "qid": "Q14491440",
+          "label": "Thracia similis",
+          "description": "species of mollusc",
+          "score": 0.23620278923348947,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3803931",
+          "label": "Thracia stimpsoni",
+          "description": "species of mollusc",
+          "score": 0.23347956389188762,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3802615",
+          "label": "Thracia morrisoni",
+          "description": "species of mollusc",
+          "score": 0.2289045937359333,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3016590",
+          "label": "Thracia convexa",
+          "description": "species of mollusc",
+          "score": 0.2257135549052195,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14491423",
+          "label": "Thracia hainanensis",
+          "description": "species of mollusc",
+          "score": 0.21345144842679684,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3799461",
+          "label": "Thracia phaseolina",
+          "description": "species of mollusc",
+          "score": 0.20857855343818665,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3800997",
+          "label": "Thracia corbuloides",
+          "description": "species of mollusc",
+          "score": 0.20693030093724912,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14491420",
+          "label": "Thracia corbuloidea",
+          "description": "species of mollusc",
+          "score": 0.20646678839738553,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3803162",
+          "label": "Thracia pubescens",
+          "description": "species of mollusc",
+          "score": 0.2059391513466835,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3791818",
+          "label": "Thracia villosiuscula",
+          "description": "species of mollusc",
+          "score": 0.20393814221024514,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ponticum",
+      "lemma": "ponticus",
+      "ner_label": "LOC",
+      "start": 296,
+      "end": 304,
+      "qid": "Q242819",
+      "same_as": [
+        "Lucius Licinius Lucullus",
+        "Lucio Licinio Luculo",
+        "Ponticus",
+        "Lucullus",
+        "Luculo",
+        "Lúculo",
+        "Lucullo",
+        "Lucius Licinius Lucullus Ponticus",
+        "Lucius Lucullus",
+        "Lucio Lucullo",
+        "Lucius Lucullus"
+      ],
+      "wikidata_label": "Lucius Licinius Lucullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Roman statesman and general",
+      "score": 0.586177584528923,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q242819",
+      "candidates": [
+        {
+          "qid": "Q242819",
+          "label": "Lucius Licinius Lucullus",
+          "description": "ancient Roman statesman and general",
+          "score": 0.586177584528923,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1361100",
+          "label": "Ponticulus",
+          "description": "type of pedway",
+          "score": 0.34645190288623173,
+          "instance_of": []
+        },
+        {
+          "qid": "Q7402115",
+          "label": "Saint Ponticus",
+          "description": "French saint",
+          "score": 0.33707345396280286,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q15840780",
+          "label": "Ponticus",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.32873353362083435,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q106529188",
+          "label": "Pontic",
+          "description": "nomen gentilicium",
+          "score": 0.32274382086027237,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1239067",
+          "label": "Ponticus",
+          "description": "",
+          "score": 0.30415604338049884,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q34320",
+          "label": "Ponticulus",
+          "description": "Italiae municipium",
+          "score": 0.2980302770932516,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q753690",
+          "label": "Ponticola",
+          "description": "genus of fishes",
+          "score": 0.28653590565218645,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3832962",
+          "label": "Pontic",
+          "description": "proposed language macrofamily, comprising the Indo-European and Northwest Caucasian language families",
+          "score": 0.2858612643820899,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25295"
+          ]
+        },
+        {
+          "qid": "Q37217372",
+          "label": "Ponticelli",
+          "description": "nomen gentilicium",
+          "score": 0.2838624636332194,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q837773",
+          "label": "Ponticella",
+          "description": "parish (parroquia) in Asturias, Spain",
+          "score": 0.28268163482348124,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55102916",
+            "http://www.wikidata.org/entity/Q8776398"
+          ]
+        },
+        {
+          "qid": "Q23838686",
+          "label": "Ponticeras",
+          "description": "genus of molluscs (fossil)",
+          "score": 0.2764250534276168,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q26274052",
+          "label": "Ponticoccus",
+          "description": "genus of Alphaproteobacteria",
+          "score": 0.2735945081240252,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4547537",
+          "label": "Ponticocythereis",
+          "description": "genus of crustaceans",
+          "score": 0.26935975551605223,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1381822",
+          "label": "Pontis",
+          "description": "commune in Alpes-de-Haute-Provence, France",
+          "score": 0.2632850942157564,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q138828432",
+          "label": "Ponticus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2592690462867419,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q1984883",
+          "label": "Ponticola ratan",
+          "description": "species of fish",
+          "score": 0.255640424075334,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1193865",
+          "label": "Ponticola syrman",
+          "description": "species of fish",
+          "score": 0.24881720140576363,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3757391",
+          "label": "Ponticola rizensis",
+          "description": "species of fish",
+          "score": 0.24848996980832172,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q36748",
+          "label": "Lingua Pontica",
+          "description": "lingua",
+          "score": 0.2483304685354233,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1288568",
+            "http://www.wikidata.org/entity/Q34770"
+          ]
+        },
+        {
+          "qid": "Q581610",
+          "label": "Ponticola kessleri",
+          "description": "species of fish",
+          "score": 0.22174868718935895,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2408275",
+          "label": "Ponticola gorlap",
+          "description": "species of fish",
+          "score": 0.22050851792097093,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3757394",
+          "label": "Ponticola eurycephalus",
+          "description": "species of fish",
+          "score": 0.20826285082101822,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q33852",
+          "label": "Northwest Caucasian",
+          "description": "language family",
+          "score": 0.2007379049807787,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25295"
+          ]
+        },
+        {
+          "qid": "Q2186276",
+          "label": "Ponticola cephalargoides",
+          "description": "species of fish",
+          "score": 0.19581159695982936,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2232550",
+          "label": "Neogobius platyrostris",
+          "description": "species of fish",
+          "score": 0.1718688150048256,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q59357715",
+          "label": "Ludovicus Ponticus",
+          "description": "Italian writer and printer",
+          "score": 0.08530696170330049,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cytorio",
+      "lemma": "cytorius",
+      "ner_label": "PERSON",
+      "start": 365,
+      "end": 372,
+      "qid": "Q3175833",
+      "same_as": [],
+      "wikidata_label": "Cytora",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of molluscs",
+      "score": 0.3119442174067864,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3175833",
+      "candidates": [
+        {
+          "qid": "Q3175833",
+          "label": "Cytora",
+          "description": "genus of molluscs",
+          "score": 0.3119442174067864,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14923716",
+          "label": "Cytorrhinus",
+          "description": "genus of insects",
+          "score": 0.30999085063997067,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q18048855",
+          "label": "CYTOR",
+          "description": "non-coding RNA in the species Homo sapiens",
+          "score": 0.30187003190318745,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q427087",
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q3176921",
+          "label": "Cytora hispida",
+          "description": "species of mollusc",
+          "score": 0.27363443090157075,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q106097941",
+          "label": "Cytora torquillum",
+          "description": "species of mollusc",
+          "score": 0.27197591626644135,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3169337",
+          "label": "Cytora filicosta",
+          "description": "species of mollusc",
+          "score": 0.2715948635469312,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3176860",
+          "label": "Cytora torquilla",
+          "description": "species of mollusc",
+          "score": 0.2687370874311613,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3142936",
+          "label": "Cytora depressa",
+          "description": "species of mollusc",
+          "score": 0.2667707331802534,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3168262",
+          "label": "Cytora septentrionale",
+          "description": "species of mollusc",
+          "score": 0.2662889137864113,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q308555",
+          "label": "Cytora hirsutissima",
+          "description": "species of mollusc",
+          "score": 0.26611700587802467,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3172775",
+          "label": "Cytora pallida",
+          "description": "species of mollusc",
+          "score": 0.2645510307380131,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q106097934",
+          "label": "Cytora septentrionalis",
+          "description": "species of mollusc",
+          "score": 0.26431991000627647,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3168203",
+          "label": "Cytora chiltoni",
+          "description": "species of mollusc",
+          "score": 0.26414417272264307,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q106097923",
+          "label": "Cytora paparoa",
+          "description": "species of mollusc",
+          "score": 0.25254724685634883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3140475",
+          "label": "Cytora pannosa",
+          "description": "species of mollusc",
+          "score": 0.25142703567232405,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3169730",
+          "label": "Cytora solitaria",
+          "description": "species of mollusc",
+          "score": 0.24947134334108104,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5201379",
+          "label": "Cytori Therapeutics",
+          "description": "a regenerative-medicine company, based in San Diego",
+          "score": 0.24608366373512477,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4830453"
+          ]
+        },
+        {
+          "qid": "Q3142831",
+          "label": "Cytora aranea",
+          "description": "species of mollusc",
+          "score": 0.24446801692247394,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3168101",
+          "label": "Cytora ampla",
+          "description": "species of mollusc",
+          "score": 0.23875353203008054,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3139638",
+          "label": "Cytora lignaria",
+          "description": "species of mollusc",
+          "score": 0.23637588599866083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3173578",
+          "label": "Cytora annectens",
+          "description": "species of mollusc",
+          "score": 0.23634721105513368,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q16913567",
+          "label": "Cytorhabdovirus",
+          "description": "genus of viruses",
+          "score": 0.23443687065787938,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q18040259",
+          "label": "CRLF3",
+          "description": "protein-coding gene in the species Homo sapiens",
+          "score": 0.22924913542392927,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cytore",
+      "lemma": "Cytorus",
+      "ner_label": "PERSON",
+      "start": 436,
+      "end": 442,
+      "qid": "Q5201382",
+      "same_as": [
+        "Kytoros"
+      ],
+      "wikidata_label": "Cytorus",
+      "wikidata_type": [
+        "Q1529096",
+        "Q839954",
+        "Q148837",
+        "Q39594"
+      ],
+      "description": "ancient city of Pontus in modern-day Turkey",
+      "score": 0.4048342774311701,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5201382",
+      "candidates": [
+        {
+          "qid": "Q5201382",
+          "label": "Cytorus",
+          "description": "ancient city of Pontus in modern-day Turkey",
+          "score": 0.4048342774311701,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1529096",
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q148837",
+            "http://www.wikidata.org/entity/Q39594"
+          ]
+        },
+        {
+          "qid": "Q10262835",
+          "label": "Cytorea",
+          "description": "genus of insects",
+          "score": 0.3289733760632001,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1977435",
+          "label": "cytoreduction surgical procedures",
+          "description": "procedures carried out to reduce a mass of tissue, for example, on a tumor",
+          "score": 0.2582251644918793,
+          "instance_of": []
+        },
+        {
+          "qid": "Q96375802",
+          "label": "Cytoreductive surgery",
+          "description": "surgical procedure in cancer treatment",
+          "score": 0.21526652897397677,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15636229"
+          ]
+        },
+        {
+          "qid": "Q63831384",
+          "label": "Cytoreductive Surgery(CRS) Plus Hyperthermic Intraoperative Peritoneal Chemotherapy(HIPC) With Cisplatin to Treat Peritoneal Carcinomatosis From Upper Gastrointestinal Cancer",
+          "description": "clinical trial",
+          "score": 0.16927206783416524,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30612"
+          ]
+        },
+        {
+          "qid": "Q63315766",
+          "label": "Cytoreduction Followed by Normothermic Versus Hyperthermic Intraperitoneal Intraoperative Chemoperfusion (HIPEC): a Study in Peritoneal Carcinomatosis",
+          "description": "clinical trial",
+          "score": 0.15406822318768804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30612"
+          ]
+        },
+        {
+          "qid": "Q66067642",
+          "label": "Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy in Peritoneal Carcinomatosis From Ovarian Cancer (Cyto-chip 2)",
+          "description": "clinical trial",
+          "score": 0.14797257732627167,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30612"
+          ]
+        },
+        {
+          "qid": "Q65355209",
+          "label": "Cytoreductive Surgery (CRS) With/Without HIPEC in Gastric Cancer With Peritoneal Carcinomatosis",
+          "description": "clinical trial",
+          "score": 0.14795895490576239,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30612"
+          ]
+        },
+        {
+          "qid": "Q66074624",
+          "label": "Cytoreductive Surgery Combined With HIPEC and Chemotherapy for Gastric Cancer With Peritoneal Metastasis",
+          "description": "clinical trial",
+          "score": 0.1442363672965282,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30612"
+          ]
+        },
+        {
+          "qid": "Q67133544",
+          "label": "Cytoreduction With or Without Intraoperative Intraperitoneal Hyperthermic Chemotherapy (HIPEC) in Patients With Peritoneal Carcinomatosis From Ovarian Cancer, Fallopian Tube or Primary Peritoneal Carcinoma",
+          "description": "clinical trial",
+          "score": 0.1405944602950564,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30612"
+          ]
+        },
+        {
+          "qid": "Q66067626",
+          "label": "Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy in Peritoneal Carcinomatosis From Gastric Cancer",
+          "description": "clinical trial",
+          "score": 0.14002823669735978,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30612"
+          ]
+        },
+        {
+          "qid": "Q64695205",
+          "label": "Cytoreductive Surgery and Transarterial Chemoembolization (TACE) Versus TACE for Hepatocellular Carcinoma",
+          "description": "clinical trial",
+          "score": 0.13511927723884581,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30612"
+          ]
+        },
+        {
+          "qid": "Q63319302",
+          "label": "Cytoreduction and Intraperitoneal Chemotherapy Versus Systemic Chemotherapy in Colorectal Peritoneal Carcinomatosis",
+          "description": "clinical trial",
+          "score": 0.12442117299212785,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30612"
+          ]
+        },
+        {
+          "qid": "Q64602613",
+          "label": "Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy for Ovarian Cancer",
+          "description": "clinical trial",
+          "score": 0.11996706418933406,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30612"
+          ]
+        },
+        {
+          "qid": "Q65347261",
+          "label": "Cytoreductive Prostatectomy in Treating Patients With Newly Diagnosed, Metastatic Prostate Cancer",
+          "description": "clinical trial",
+          "score": 0.11628073201729701,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30612"
+          ]
+        },
+        {
+          "qid": "Q113917060",
+          "label": "CytoreductiveSurgery & HIPEC w/Gemcitabine+Chemotherapy w/Dacarbazine in Uterine Leiomyosarcoma",
+          "description": "clinical trial",
+          "score": 0.10528020161916228,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q30612"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Iuppiter",
+      "lemma": "Iuppiter",
+      "ner_label": "PERSON",
+      "start": 683,
+      "end": 691,
+      "qid": "Q4649",
+      "same_as": [
+        "Juppiter",
+        "Jove",
+        "Iuppiter",
+        "Iupiter",
+        "Jove",
+        "Diespiter",
+        "Dju Pater",
+        "Ioue",
+        "Jupiter (mythology)",
+        "Juppiter",
+        "Diespiter",
+        "Giove adventus",
+        "Giove Feretrio",
+        "Giove Ottimo Massimo",
+        "Giove Tonante",
+        "Iovius",
+        "Iupiter",
+        "Iurarius",
+        "Juppiter",
+        "Iovis",
+        "Diespiter"
+      ],
+      "wikidata_label": "Iuppiter",
+      "wikidata_type": [
+        "Q11688446",
+        "Q6058157",
+        "Q1589492"
+      ],
+      "description": "Maximus deus Romanorum",
+      "score": 0.46892669692635536,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4649",
+      "candidates": [
+        {
+          "qid": "Q4649",
+          "label": "Iuppiter",
+          "description": "Maximus deus Romanorum",
+          "score": 0.46892669692635536,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q6058157",
+            "http://www.wikidata.org/entity/Q1589492"
+          ]
+        },
+        {
+          "qid": "Q3768510",
+          "label": "Iuppiter Latiaris",
+          "description": "aspect of the Roman god Jupiter",
+          "score": 0.4084659649610519,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16685255",
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q890208",
+          "label": "Jupiter Dolichenus",
+          "description": "roman deity",
+          "score": 0.3822347819556792,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16685255",
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q319",
+          "label": "Iuppiter",
+          "description": "fifth planet in the Solar System and largest among all; gaseous giant mainly composed of hydrogen and helium",
+          "score": 0.3426630998651186,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q844911",
+            "http://www.wikidata.org/entity/Q121750",
+            "http://www.wikidata.org/entity/Q30014"
+          ]
+        },
+        {
+          "qid": "Q986329",
+          "label": "Iupiter",
+          "description": "town located in Palm Beach County, Florida, United States",
+          "score": 0.3354727886120478,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q15615462",
+          "label": "Iuppiter",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.2828101791441441,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q937369",
+          "label": "Iuppiter Hammon",
+          "description": "American writer and first known published African-American author",
+          "score": 0.2542327667707982,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q107372650",
+          "label": "Iuppiter Arborator",
+          "description": "a shrine of the god Iuppiter located in Regio XI of ancient Rome",
+          "score": 0.24895837434973472,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q27916659",
+            "http://www.wikidata.org/entity/Q697295"
+          ]
+        },
+        {
+          "qid": "Q104843770",
+          "label": "Iuppiter Victor, Templum",
+          "description": "temple on the Palatine Hill of ancient Rome",
+          "score": 0.20751464664936065,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q867143",
+            "http://www.wikidata.org/entity/Q44539"
+          ]
+        },
+        {
+          "qid": "Q11903183",
+          "label": "Iuppiter tragoedus",
+          "description": "opera di Luciano",
+          "score": 0.20370511292265012,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2579576",
+          "label": "Temple of Jupiter Stator",
+          "description": "an ancient Rome temple supposedly vowed by Romulus during the battle between the Romans and the Sabines",
+          "score": 0.20346830824017526,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q867143",
+            "http://www.wikidata.org/entity/Q44539"
+          ]
+        },
+        {
+          "qid": "Q19946846",
+          "label": "Iuppiter iratus ergo nefas",
+          "description": "",
+          "score": 0.20338943052817793,
+          "instance_of": []
+        },
+        {
+          "qid": "Q98821818",
+          "label": "Iuppiter (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20205440322558083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q11903181",
+          "label": "Iuppiter confutatus",
+          "description": "opera di Luciano",
+          "score": 0.19645903193288378,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q11345762",
+          "label": "Iuppiter et Callisto (Boucher)",
+          "description": "painting by François Boucher",
+          "score": 0.1892625915768899,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q108189051",
+          "label": "Iuppitersäulen (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.16244955711197434,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q586468",
+          "label": "Aedes Capitolina",
+          "description": "The poliadic temple of the ancient city of Rome",
+          "score": 0.1586497790194475,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14752696",
+            "http://www.wikidata.org/entity/Q867143",
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q44539"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Castor",
+      "lemma": "Castor",
+      "ner_label": "PERSON",
+      "start": 915,
+      "end": 921,
+      "qid": "Q11294144",
+      "same_as": [
+        "Kastor",
+        "Kastor",
+        "Castor"
+      ],
+      "wikidata_label": "Castor",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "Greek mythical figure, brother of Pollux",
+      "score": 0.5364693668484688,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11294144",
+      "candidates": [
+        {
+          "qid": "Q11294144",
+          "label": "Castor",
+          "description": "Greek mythical figure, brother of Pollux",
+          "score": 0.5364693668484688,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q128404842",
+          "label": "Castor",
+          "description": "navire de guerre français",
+          "score": 0.3712806070844333,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q177597"
+          ]
+        },
+        {
+          "qid": "Q18648002",
+          "label": "Castor",
+          "description": "nomen gentilicium",
+          "score": 0.3492111365000407,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q16038836",
+          "label": "Belgian patrol vessel Castor",
+          "description": "2014 Castor-class patrol vessel",
+          "score": 0.3410876747965813,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q331795"
+          ]
+        },
+        {
+          "qid": "Q13029",
+          "label": "Castor",
+          "description": "star in the constellation Gemini",
+          "score": 0.3393874592582385,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q878367"
+          ]
+        },
+        {
+          "qid": "Q2311667",
+          "label": "Castor",
+          "description": "village and civil parish in Peterborough, Cambridgeshire, England",
+          "score": 0.33033860425154365,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1115575",
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q18648001",
+          "label": "Castor",
+          "description": "praenomen masculinum",
+          "score": 0.3285369277000427,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q30917773",
+          "label": "Castor",
+          "description": "submarine",
+          "score": 0.3177170708775521,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2811"
+          ]
+        },
+        {
+          "qid": "Q47542",
+          "label": "Castor",
+          "description": "genus animalium",
+          "score": 0.3149945822358131,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q56300201",
+          "label": "Castor",
+          "description": "frigate",
+          "score": 0.3017791971564293,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q161705"
+          ]
+        },
+        {
+          "qid": "Q313737",
+          "label": "Drusus Iulius Caesar",
+          "description": "son of Emperor Tiberius",
+          "score": 0.299476112127304,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q206954",
+          "label": "Castoria",
+          "description": "city in Macedonia, Greece",
+          "score": 0.2991158326112089,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q30446",
+          "label": "Castor",
+          "description": "mountain in the Pennine Alps",
+          "score": 0.29366447250048316,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8502"
+          ]
+        },
+        {
+          "qid": "Q2941483",
+          "label": "Castor River",
+          "description": "watercourse in Ontario, Canada",
+          "score": 0.2927318851153056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q2205803",
+          "label": "Castor",
+          "description": "village in Bienville Parish, Louisiana, United States",
+          "score": 0.28724563072125114,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q751708"
+          ]
+        },
+        {
+          "qid": "Q11712898",
+          "label": "Castor",
+          "description": "1786 fifth-rate frigate",
+          "score": 0.27207151278853414,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q892554"
+          ]
+        },
+        {
+          "qid": "Q589790",
+          "label": "Ariadne",
+          "description": "genus of insects",
+          "score": 0.24858938686549664,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q81056",
+          "label": "Castor canadensis",
+          "description": "species of mammal",
+          "score": 0.24542087537321178,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808066",
+            "http://www.wikidata.org/entity/Q518808",
+            "http://www.wikidata.org/entity/Q80071",
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q181191",
+          "label": "Castor fiber",
+          "description": "species of beaver",
+          "score": 0.22832651138305665,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q7197",
+          "label": "Simona de Beauvoir",
+          "description": "French philosopher, social theorist and activist (1908–1986)",
+          "score": 0.1602888025343418,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Castoris",
+      "lemma": "Castor",
+      "ner_label": "PERSON",
+      "start": 933,
+      "end": 941,
+      "qid": "Q11294144",
+      "same_as": [
+        "Kastor",
+        "Kastor",
+        "Castor"
+      ],
+      "wikidata_label": "Castor",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "Greek mythical figure, brother of Pollux",
+      "score": 0.5357512322068214,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11294144",
+      "candidates": [
+        {
+          "qid": "Q11294144",
+          "label": "Castor",
+          "description": "Greek mythical figure, brother of Pollux",
+          "score": 0.5357512322068214,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q128404842",
+          "label": "Castor",
+          "description": "navire de guerre français",
+          "score": 0.36956454316775006,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q177597"
+          ]
+        },
+        {
+          "qid": "Q18648002",
+          "label": "Castor",
+          "description": "nomen gentilicium",
+          "score": 0.3552376310030619,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q13029",
+          "label": "Castor",
+          "description": "star in the constellation Gemini",
+          "score": 0.3442857764164607,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q878367"
+          ]
+        },
+        {
+          "qid": "Q18648001",
+          "label": "Castor",
+          "description": "praenomen masculinum",
+          "score": 0.3349753558635712,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q16038836",
+          "label": "Belgian patrol vessel Castor",
+          "description": "2014 Castor-class patrol vessel",
+          "score": 0.3319218558073044,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q331795"
+          ]
+        },
+        {
+          "qid": "Q2311667",
+          "label": "Castor",
+          "description": "village and civil parish in Peterborough, Cambridgeshire, England",
+          "score": 0.3287935378650824,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1115575",
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q30917773",
+          "label": "Castor",
+          "description": "submarine",
+          "score": 0.31418908089399333,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2811"
+          ]
+        },
+        {
+          "qid": "Q47542",
+          "label": "Castor",
+          "description": "genus animalium",
+          "score": 0.3139713731408119,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q313737",
+          "label": "Drusus Iulius Caesar",
+          "description": "son of Emperor Tiberius",
+          "score": 0.3074145522713661,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2941483",
+          "label": "Castor River",
+          "description": "watercourse in Ontario, Canada",
+          "score": 0.3056867537895838,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q56300201",
+          "label": "Castor",
+          "description": "frigate",
+          "score": 0.3049162350594997,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q161705"
+          ]
+        },
+        {
+          "qid": "Q206954",
+          "label": "Castoria",
+          "description": "city in Macedonia, Greece",
+          "score": 0.3002850378553073,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q30446",
+          "label": "Castor",
+          "description": "mountain in the Pennine Alps",
+          "score": 0.29655822734038034,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8502"
+          ]
+        },
+        {
+          "qid": "Q2205803",
+          "label": "Castor",
+          "description": "village in Bienville Parish, Louisiana, United States",
+          "score": 0.28906310896078746,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q751708"
+          ]
+        },
+        {
+          "qid": "Q11712898",
+          "label": "Castor",
+          "description": "1786 fifth-rate frigate",
+          "score": 0.27251272946596145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q892554"
+          ]
+        },
+        {
+          "qid": "Q589790",
+          "label": "Ariadne",
+          "description": "genus of insects",
+          "score": 0.24820586115121843,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q81056",
+          "label": "Castor canadensis",
+          "description": "species of mammal",
+          "score": 0.24728878584775058,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808066",
+            "http://www.wikidata.org/entity/Q518808",
+            "http://www.wikidata.org/entity/Q80071",
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q181191",
+          "label": "Castor fiber",
+          "description": "species of beaver",
+          "score": 0.23511100515723227,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q7197",
+          "label": "Simona de Beauvoir",
+          "description": "French philosopher, social theorist and activist (1908–1986)",
+          "score": 0.16117406613551655,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

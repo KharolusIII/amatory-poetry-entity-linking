@@ -36,6 +36,24 @@
           ]
         },
         {
+          "qid": "Q112126633",
+          "label": "Fabulla",
+          "description": "medical writer of the Roman Empire",
+          "score": 0.49733571431466517,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109040645",
+          "label": "Fabullinus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26715975625842225,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
           "qid": "Q109040617",
           "label": "Fabullus 4 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
@@ -48,7 +66,7 @@
           "qid": "Q116812827",
           "label": "Fabullus 3 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2526015974435152,
+          "score": 0.2526016242656053,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -57,7 +75,7 @@
           "qid": "Q116812828",
           "label": "Fabullus 1 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.251386409238273,
+          "score": 0.2513863555940927,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -72,10 +90,46 @@
           ]
         },
         {
+          "qid": "Q109040661",
+          "label": "Fabulla 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2429000566403071,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812830",
+          "label": "Fabulla 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23165069768826166,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040676",
+          "label": "Fabulla 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23132583523790043,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812829",
+          "label": "Fabulla 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22919129977623623,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
           "qid": "Q126873079",
           "label": "Fabulleuse Savonnerie",
           "description": "",
-          "score": 0.18710531848257986,
+          "score": 0.18710538553780523,
           "instance_of": [
             "http://www.wikidata.org/entity/Q43229"
           ]
@@ -413,38 +467,53 @@
       "ner_label": "PERSON",
       "start": 473,
       "end": 480,
-      "qid": "Q1395422",
+      "qid": "Q112126633",
       "same_as": [
-        "Amulius",
-        "Fabullus",
-        "Fabullus",
-        "Fabulus",
-        "Fabullus",
-        "Famulo",
-        "Famulus"
+        "Fabylla",
+        "Fabylla",
+        "Fabilla",
+        "Fabylla"
       ],
-      "wikidata_label": "Famulus",
+      "wikidata_label": "Fabulla",
       "wikidata_type": [
         "Q5"
       ],
-      "description": "Roman painter under Nero",
-      "score": 0.4801128362119198,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q1395422",
+      "description": "medical writer of the Roman Empire",
+      "score": 0.4881869809968131,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q112126633",
       "candidates": [
+        {
+          "qid": "Q112126633",
+          "label": "Fabulla",
+          "description": "medical writer of the Roman Empire",
+          "score": 0.4881869809968131,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
         {
           "qid": "Q1395422",
           "label": "Famulus",
           "description": "Roman painter under Nero",
-          "score": 0.4801128362119198,
+          "score": 0.48011281609535217,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109040645",
+          "label": "Fabullinus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2536584012064279,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q109040617",
           "label": "Fabullus 4 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.24472201837628493,
+          "score": 0.24472200496523988,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
@@ -453,7 +522,16 @@
           "qid": "Q116812828",
           "label": "Fabullus 1 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2331610269698442,
+          "score": 0.23316097332566388,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040661",
+          "label": "Fabulla 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23278556714455287,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -462,7 +540,7 @@
           "qid": "Q109040629",
           "label": "Fabullus 2 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.23155017940729272,
+          "score": 0.23155018611281525,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
@@ -471,7 +549,7 @@
           "qid": "Q126873079",
           "label": "Fabulleuse Savonnerie",
           "description": "",
-          "score": 0.23050041603630986,
+          "score": 0.23050044285840002,
           "instance_of": [
             "http://www.wikidata.org/entity/Q43229"
           ]
@@ -480,7 +558,34 @@
           "qid": "Q116812827",
           "label": "Fabullus 3 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.22892319037049425,
+          "score": 0.22892323060362946,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812829",
+          "label": "Fabulla 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21958413670460383,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812830",
+          "label": "Fabulla 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21430892224113146,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040676",
+          "label": "Fabulla 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20886934871474902,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]

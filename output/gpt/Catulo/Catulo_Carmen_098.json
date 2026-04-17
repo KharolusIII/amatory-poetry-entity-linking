@@ -1,0 +1,30 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_098.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Victi",
+      "lemma": "Victius",
+      "ner_label": "PERSON",
+      "start": 36,
+      "end": 41,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Victi",
+      "lemma": "Victius",
+      "ner_label": "PERSON",
+      "start": 153,
+      "end": 158,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    }
+  ]
+}

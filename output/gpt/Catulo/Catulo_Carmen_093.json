@@ -1,0 +1,20 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_093.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Caesar",
+      "lemma": "Caesar",
+      "ner_label": "PERSON",
+      "start": 20,
+      "end": 26,
+      "qid": "Q1048",
+      "wikidata_label": "Julius Caesar",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman general and dictator",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1048"
+    }
+  ]
+}

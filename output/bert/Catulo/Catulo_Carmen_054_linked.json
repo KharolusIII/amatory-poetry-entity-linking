@@ -8,140 +8,129 @@
       "ner_label": "PERSON",
       "start": 0,
       "end": 7,
-      "qid": "Q12901319",
-      "same_as": [
-        "Othon"
-      ],
-      "wikidata_label": "Otho",
+      "qid": "Q98687744",
+      "same_as": [],
+      "wikidata_label": "Othon",
       "wikidata_type": [
         "Q5"
       ],
-      "description": "episcopus Carcassonis",
-      "score": 0.5119781494140625,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q12901319",
+      "description": "French artist",
+      "score": 0.49921283622582757,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q98687744",
       "candidates": [
         {
-          "qid": "Q12901319",
-          "label": "Otho",
-          "description": "episcopus Carcassonis",
-          "score": 0.5119781494140625,
+          "qid": "Q98687744",
+          "label": "Othon",
+          "description": "French artist",
+          "score": 0.49921283622582757,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q120599065",
-          "label": "Otho",
-          "description": "cardinal, -1251",
-          "score": 0.46804722696542744,
+          "qid": "Q455258",
+          "label": "Othon Mataragas",
+          "description": "Greek musician",
+          "score": 0.46679996564984316,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q111474475",
-          "label": "Otho",
-          "description": "nomen gentilicium",
-          "score": 0.35639947007099787,
+          "qid": "Q4079207",
+          "label": "Othon Bastos",
+          "description": "Brazilian actor",
+          "score": 0.4198346512098062,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q101352"
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q21296588",
-          "label": "Otho",
-          "description": "praenomen masculinum",
-          "score": 0.35135705471038814,
+          "qid": "Q18546250",
+          "label": "Othon",
+          "description": "praenomen masculinum (Όθων)",
+          "score": 0.3743897904952367,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
-          "qid": "Q41617319",
-          "label": "Otho",
-          "description": "jurist (12th-13th century)",
-          "score": 0.3362500488758087,
+          "qid": "Q37546950",
+          "label": "Othon",
+          "description": "nomen gentilicium",
+          "score": 0.3680261790752411,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q19970353",
+          "label": "Othon",
+          "description": "praenomen masculinum",
+          "score": 0.36251181562741597,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q22350668",
+          "label": "Othón",
+          "description": "praenomen masculinum",
+          "score": 0.3615276822447777,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q19826245",
+          "label": "Oddone",
+          "description": "cardinal bishop of Albano",
+          "score": 0.3130964422225952,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q77067",
-          "label": "Otho",
-          "description": "King of Greece (1832-1862)",
-          "score": 0.3245878845453262,
+          "qid": "Q536485",
+          "label": "Othoniel",
+          "description": "first Judge of Israel",
+          "score": 0.29438201159238814,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q20552324",
-          "label": "Vita Othonis",
-          "description": "biography by Plutarch",
-          "score": 0.30512234315276143,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q7725634"
-          ]
-        },
-        {
-          "qid": "Q18113657",
-          "label": "Otho",
-          "description": "genus of insects",
-          "score": 0.30181223526597023,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q99160915",
-          "label": "Otho",
-          "description": "Romanum cognomen",
-          "score": 0.3002509415149689,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q777342"
+            "http://www.wikidata.org/entity/Q20643955"
           ]
         },
         {
           "qid": "Q5230439",
           "label": "Othonna",
           "description": "genus of plants",
-          "score": 0.2884781277179719,
+          "score": 0.288478154540062,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q110768621",
-          "label": "Otho",
-          "description": "eight part of The Twelve Caesars by Suetonius",
-          "score": 0.2749607816338539,
+          "qid": "Q1709166",
+          "label": "Othón P. Blanco Municipality",
+          "description": "municipality in the State of Quintana Roo, Mexico",
+          "score": 0.2826768822742231,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q7725634"
+            "http://www.wikidata.org/entity/Q1952852"
+          ]
+        },
+        {
+          "qid": "Q25908224",
+          "label": "Othon",
+          "description": "crater on Iapetus",
+          "score": 0.28215272625287374,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3240715"
           ]
         },
         {
           "qid": "Q708482",
           "label": "Othon Friesz",
           "description": "French artist (1879-1949)",
-          "score": 0.2720649720806825,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q76325",
-          "label": "Philippus Melanchthon",
-          "description": "theologus, vir doctus, et Martini Lutheri socius",
-          "score": 0.24867580254580457,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q1416",
-          "label": "Marcus Salvius Otho",
-          "description": "imperator Romanus",
-          "score": 0.23412058517336848,
+          "score": 0.27206493184754726,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -150,18 +139,18 @@
           "qid": "Q1209129",
           "label": "Diapontia Islands",
           "description": "Greek island group in Ionian Sea",
-          "score": 0.2176321662465731,
+          "score": 0.21763211260239282,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1402592"
           ]
         },
         {
-          "qid": "Q8442",
-          "label": "Otho de Bismarck",
-          "description": "German statesman and Chancellor (1815-1898)",
-          "score": 0.2136041721701622,
+          "qid": "Q50208291",
+          "label": "Othonna daucifolia",
+          "description": "species of plant",
+          "score": 0.21511669665575028,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         }
       ]
@@ -312,178 +301,133 @@
       "ner_label": "PERSON",
       "start": 135,
       "end": 142,
-      "qid": "Q97727318",
-      "same_as": [],
-      "wikidata_label": "Libo",
+      "qid": "Q14188596",
+      "same_as": [
+        "Ivan Terlecki"
+      ],
+      "wikidata_label": "Libon",
       "wikidata_type": [
         "Q5"
       ],
-      "description": "Catholic bishop",
-      "score": 0.5082414969801903,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q97727318",
+      "description": "French comics artist",
+      "score": 0.4784753372271856,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q14188596",
       "candidates": [
         {
-          "qid": "Q97727318",
-          "label": "Libo",
-          "description": "Catholic bishop",
-          "score": 0.5082414969801903,
+          "qid": "Q14188596",
+          "label": "Libon",
+          "description": "French comics artist",
+          "score": 0.4784753372271856,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q45586884",
-          "label": "Wang Zaiqian",
-          "description": "Ming dynasty person CBDB = 205627",
-          "score": 0.4740138751268387,
+          "qid": "Q493095",
+          "label": "Libon",
+          "description": "municipality of the Philippines in the province of Albay",
+          "score": 0.3522565335035324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q24764"
+          ]
+        },
+        {
+          "qid": "Q1823070",
+          "label": "Libon",
+          "description": "5th century BC architect of Ancient Greece",
+          "score": 0.34128267705440524,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q1825701",
-          "label": "Lincoln Boyhood National Memorial",
-          "description": "United States historic place in Spencer County, Indiana",
-          "score": 0.3233168430129687,
+          "qid": "Q357226",
+          "label": "Libona",
+          "description": "municipality of the Philippines in the province of Bukidnon",
+          "score": 0.33485380629698436,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q1967454"
+            "http://www.wikidata.org/entity/Q24764"
           ]
         },
         {
-          "qid": "Q26722340",
-          "label": "Libo",
-          "description": "barangay of the Philippines in the municipality of Enrique Villanueva, Siquijor",
-          "score": 0.32282915661732353,
+          "qid": "Q96621026",
+          "label": "Liboni",
+          "description": "nomen gentilicium",
+          "score": 0.33240606368352205,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q61878"
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q28946721",
-          "label": "Libo",
-          "description": "Libo barangay in Sibonga, Cebu",
-          "score": 0.32198002959291144,
+          "qid": "Q21519025",
+          "label": "Joseph Libon",
+          "description": "botanist (1821-1861)",
+          "score": 0.33009531736373904,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q61878"
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q119238300",
-          "label": "Libo",
-          "description": "barangay of the Philippines in the municipality of Carigara, Leyte",
-          "score": 0.3172762463490168,
+          "qid": "Q24088117",
+          "label": "Libonati",
+          "description": "nomen gentilicium",
+          "score": 0.2987914122144381,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q61878"
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q29000530",
-          "label": "Libo",
-          "description": "Libo barangay in Tuburan, Cebu",
-          "score": 0.31489842782417937,
+          "qid": "Q3240957",
+          "label": "Libonectes",
+          "description": "genus of reptiles (fossil)",
+          "score": 0.2850957739879103,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q61878"
+            "http://www.wikidata.org/entity/Q47487597"
           ]
         },
         {
-          "qid": "Q6544",
-          "label": "Liburnia",
-          "description": "commune in Gironde, France",
-          "score": 0.3090297398789256,
+          "qid": "Q61976719",
+          "label": "Libonatti",
+          "description": "nomen gentilicium",
+          "score": 0.27796413923303287,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q484170"
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q1010617",
-          "label": "Libochovice",
-          "description": "town in the Czech Republic",
-          "score": 0.3054530719916026,
+          "qid": "Q3237883",
+          "label": "Libon",
+          "description": "VoIP and instant messaging application for smartphones",
+          "score": 0.2637371954818567,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q15978299",
-            "http://www.wikidata.org/entity/Q7841907",
-            "http://www.wikidata.org/entity/Q5153359"
+            "http://www.wikidata.org/entity/Q7397"
           ]
         },
         {
-          "qid": "Q265409",
-          "label": "Libor",
-          "description": "praenomen masculinum",
-          "score": 0.29983414312203727,
+          "qid": "Q20872586",
+          "label": "Libonotos (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23173713187376657,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q12308941"
+            "http://www.wikidata.org/entity/Q1302249"
           ]
         },
         {
-          "qid": "Q113491944",
-          "label": "Libo",
-          "description": "historical administrative division of China",
-          "score": 0.28749934434890745,
+          "qid": "Q20872585",
+          "label": "Libona (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22534203834232241,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q28739697"
+            "http://www.wikidata.org/entity/Q1302249"
           ]
         },
         {
-          "qid": "Q16853710",
-          "label": "Libo",
-          "description": "Romanum cognomen",
-          "score": 0.283050786703825,
+          "qid": "Q106294787",
+          "label": "Q106294787",
+          "description": "nomen gentilicium",
+          "score": 0.18214071465261056,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q777342"
-          ]
-        },
-        {
-          "qid": "Q11755690",
-          "label": "Liborio",
-          "description": "praenomen masculinum",
-          "score": 0.279523569074544,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q12308941"
-          ]
-        },
-        {
-          "qid": "Q2340419",
-          "label": "Libocedrus",
-          "description": "genus of plants",
-          "score": 0.2342451267382678,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q4114665",
-          "label": "Libocedrus yateensis",
-          "description": "species of plant",
-          "score": 0.2075300173627006,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q4069268",
-          "label": "Libocedrus plumosa",
-          "description": "species of plant",
-          "score": 0.20467350244522095,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q255029",
-          "label": "Libocedrus bidwillii",
-          "description": "species of plant",
-          "score": 0.2017470608982775,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q3740633",
-          "label": "Libocedrus chevalieri",
-          "description": "species of plant",
-          "score": 0.19658044597932267,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
+            "http://www.wikidata.org/entity/Q101352"
           ]
         }
       ]

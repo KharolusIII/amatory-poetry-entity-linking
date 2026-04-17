@@ -1,0 +1,20 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_023.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Furi",
+      "lemma": "Furius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 4,
+      "qid": "Q30113561",
+      "wikidata_label": "Furius",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q30113561"
+    }
+  ]
+}

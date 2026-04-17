@@ -163,128 +163,77 @@
           ]
         },
         {
-          "qid": "Q4006307",
-          "label": "Urania",
-          "description": "praenomen femininum",
-          "score": 0.3576662540435791,
+          "qid": "Q116474530",
+          "label": "Uranie Marguerite Chion",
+          "description": "",
+          "score": 0.39927288129925725,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q11879590"
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q107639762",
-          "label": "Urania",
-          "description": "genus of plants, synonym of Ravenala Adans.",
-          "score": 0.3492742523550987,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q1040689",
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q3552124",
-          "label": "Urania",
-          "description": "genus of insects",
-          "score": 0.3489000707864761,
+          "qid": "Q1815107",
+          "label": "Uraniidae",
+          "description": "family of insects",
+          "score": 0.33664623769430013,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q110558450",
-          "label": "HNLMS Urania",
-          "description": "scrapped training ship built in 1928",
-          "score": 0.34678995380798977,
+          "qid": "Q1098",
+          "label": "uranium",
+          "description": "radioactive, metallic chemical element with symbol U and atomic number 92",
+          "score": 0.3212241912117371,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q123583886"
+            "http://www.wikidata.org/entity/Q3658631",
+            "http://www.wikidata.org/entity/Q1130479",
+            "http://www.wikidata.org/entity/Q11344"
           ]
         },
         {
-          "qid": "Q87179326",
-          "label": "Urania",
-          "description": "genus of plants",
-          "score": 0.34446939677000044,
+          "qid": "Q206467",
+          "label": "uraninite",
+          "description": "oxide mineral",
+          "score": 0.3165039074650178,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
+            "http://www.wikidata.org/entity/Q12089225"
           ]
         },
         {
-          "qid": "Q16682114",
-          "label": "Urania",
-          "description": "8th book of Herodotus' Histories",
-          "score": 0.3412843942642212,
+          "qid": "Q3552127",
+          "label": "Uranie",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.3011532091177427,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q88392887"
+            "http://www.wikidata.org/entity/Q4167410"
           ]
         },
         {
-          "qid": "Q150539",
-          "label": "30 Urania",
-          "description": "asteroides",
-          "score": 0.3323036280274391,
+          "qid": "Q26076182",
+          "label": "Uranie",
+          "description": "fresque de Pompéi conservée au musée du Louvre",
+          "score": 0.2992127212958458,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q3863"
+            "http://www.wikidata.org/entity/Q22669139"
           ]
         },
         {
-          "qid": "Q259553",
-          "label": "Urania",
-          "description": "architectural structure in Vienna",
-          "score": 0.32792673508326214,
+          "qid": "Q15750793",
+          "label": "Uranie",
+          "description": "journal",
+          "score": 0.27743730476269357,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q811979",
-            "http://www.wikidata.org/entity/Q253275",
-            "http://www.wikidata.org/entity/Q170087",
-            "http://www.wikidata.org/entity/Q62832",
-            "http://www.wikidata.org/entity/Q41253"
+            "http://www.wikidata.org/entity/Q5633421"
           ]
         },
         {
-          "qid": "Q109125032",
-          "label": "Urania",
-          "description": "Annual paperback, 1810–1848",
-          "score": 0.3246295526623726,
+          "qid": "Q3552126",
+          "label": "Uranie",
+          "description": "French trotter mare",
+          "score": 0.2754368126965486,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q1002697",
-            "http://www.wikidata.org/entity/Q171341",
-            "http://www.wikidata.org/entity/Q41298"
-          ]
-        },
-        {
-          "qid": "Q4006306",
-          "label": "Urania",
-          "description": "nave ospedale della Regia Marina",
-          "score": 0.3105470031499863,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q11446"
-          ]
-        },
-        {
-          "qid": "Q422141",
-          "label": "yellowcake",
-          "description": "uranium concentrate powder",
-          "score": 0.3022030201554299,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q169336"
-          ]
-        },
-        {
-          "qid": "Q4006309",
-          "label": "Urania",
-          "description": "Italian science fiction magazine",
-          "score": 0.29278731942176817,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q20655472",
-            "http://www.wikidata.org/entity/Q41298"
-          ]
-        },
-        {
-          "qid": "Q12404",
-          "label": "Urania",
-          "description": "canton of Switzerland",
-          "score": 0.26974490433931353,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q23058"
+            "http://www.wikidata.org/entity/Q726"
           ]
         },
         {
@@ -313,6 +262,63 @@
           "score": 0.2422812092245794,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12323"
+          ]
+        },
+        {
+          "qid": "Q19905492",
+          "label": "Uranietai (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2327348348914936,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q2018069",
+          "label": "Uranienborg",
+          "description": "neighborhood in the borough of Frogner in Oslo",
+          "score": 0.22331142748395602,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q123705"
+          ]
+        },
+        {
+          "qid": "Q6514688",
+          "label": "Uranienborg Church",
+          "description": "church in Oslo, Norway",
+          "score": 0.2106589470009009,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16970",
+            "http://www.wikidata.org/entity/Q358"
+          ]
+        },
+        {
+          "qid": "Q24827390",
+          "label": "Yef Baciek",
+          "description": "island in Raja Ampat Regency, Southwest Papua Province, Indonesia",
+          "score": 0.21037615634004275,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q14808",
+          "label": "Arausionis castrum",
+          "description": "town in Brandenburg state, Germany",
+          "score": 0.1973132627705733,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q42744322",
+            "http://www.wikidata.org/entity/Q1548518",
+            "http://www.wikidata.org/entity/Q134626"
+          ]
+        },
+        {
+          "qid": "Q19414179",
+          "label": "Uranie Alphonsine Colin-Libour",
+          "description": "French painter (1831–1916)",
+          "score": 0.18963231661835234,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
@@ -1040,157 +1046,14 @@
       "ner_label": "PERSON",
       "start": 353,
       "end": 359,
-      "qid": "Q75359255",
+      "qid": null,
       "same_as": [],
-      "wikidata_label": "Manilo Codatti",
-      "wikidata_type": [
-        "Q5"
-      ],
-      "description": "(born 1956)",
-      "score": 0.45848135292530057,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q75359255",
-      "candidates": [
-        {
-          "qid": "Q75359255",
-          "label": "Manilo Codatti",
-          "description": "(born 1956)",
-          "score": 0.45848135292530057,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q302762",
-          "label": "Barry Manilow",
-          "description": "American singer",
-          "score": 0.42466822643029056,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q109778071",
-          "label": "Manilo Monaco",
-          "description": "researcher",
-          "score": 0.42257315296875797,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q110837811",
-          "label": "Manilo Andruschik",
-          "description": "",
-          "score": 0.39459903317949047,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q1947751",
-          "label": "maniloquium",
-          "description": "Abstimmung von Angelegenheiten von Zünften, Gilden oder der Kaufmannschaft",
-          "score": 0.33143171022335693,
-          "instance_of": []
-        },
-        {
-          "qid": "Q16706264",
-          "label": "Manilo",
-          "description": "Wikimedia disambiguation page",
-          "score": 0.30631054788827894,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q4167410"
-          ]
-        },
-        {
-          "qid": "Q1461",
-          "label": "Manila",
-          "description": "capital city of the Philippines",
-          "score": 0.30613217949867255,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q108178728",
-            "http://www.wikidata.org/entity/Q29946056",
-            "http://www.wikidata.org/entity/Q1549591",
-            "http://www.wikidata.org/entity/Q200250",
-            "http://www.wikidata.org/entity/Q174844"
-          ]
-        },
-        {
-          "qid": "Q2165166",
-          "label": "Imperial Manila",
-          "description": "sentiment that Philippine political-economic discourse is set by Manila-based elites",
-          "score": 0.2993341798186302,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q545779"
-          ]
-        },
-        {
-          "qid": "Q61746039",
-          "label": "Manilow",
-          "description": "Barry Manilow concert residency",
-          "score": 0.2844651952959024,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q7315424"
-          ]
-        },
-        {
-          "qid": "Q6749749",
-          "label": "Manilow",
-          "description": "album by Barry Manilow",
-          "score": 0.26226504748830426,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q482994"
-          ]
-        },
-        {
-          "qid": "Q676154",
-          "label": "Manila Bay",
-          "description": "natural harbour, industrial port of Manila on Luzon",
-          "score": 0.24792253002524378,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q39594"
-          ]
-        },
-        {
-          "qid": "Q13580",
-          "label": "Metro Manila",
-          "description": "metropolitan area and region of the Philippines",
-          "score": 0.24221513718366625,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q1907114",
-            "http://www.wikidata.org/entity/Q1062177",
-            "http://www.wikidata.org/entity/Q174844",
-            "http://www.wikidata.org/entity/Q24698"
-          ]
-        },
-        {
-          "qid": "Q36219294",
-          "label": "Manilovsky",
-          "description": "river in Russia",
-          "score": 0.2406313302616278,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q4022"
-          ]
-        },
-        {
-          "qid": "Q6749751",
-          "label": "Manilow Sings Sinatra",
-          "description": "1998 studio album by Barry Manilow",
-          "score": 0.21390334169069924,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q482994"
-          ]
-        },
-        {
-          "qid": "Q12121162",
-          "label": "Manilo Ivan Vasyliovych",
-          "description": "Ukrainian poet, fabulist, publisher, editor",
-          "score": 0.20183540680285156,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        }
-      ]
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
     },
     {
       "surface_form": "Uenus",
@@ -1367,14 +1230,181 @@
       "ner_label": "LOC",
       "start": 479,
       "end": 483,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "qid": "Q48",
+      "same_as": [
+        "Asian continent",
+        "Continental Asia",
+        "continente asiático",
+        "continente de Asia",
+        "asiatischer Kontinent",
+        "Asia continental",
+        "Asie continentale",
+        "continent asiatique"
+      ],
+      "wikidata_label": "Asia",
+      "wikidata_type": [
+        "Q2418896",
+        "Q82794",
+        "Q5107"
+      ],
+      "description": "continens",
+      "score": 0.5203894227743149,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q48",
+      "candidates": [
+        {
+          "qid": "Q48",
+          "label": "Asia",
+          "description": "continens",
+          "score": 0.5203894227743149,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2418896",
+            "http://www.wikidata.org/entity/Q82794",
+            "http://www.wikidata.org/entity/Q5107"
+          ]
+        },
+        {
+          "qid": "Q210718",
+          "label": "Asia",
+          "description": "Roman province",
+          "score": 0.48739578425884245,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q11708",
+          "label": "Asia Meridiorientalis",
+          "description": "south-eastern region of Asia",
+          "score": 0.4755568687753244,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794"
+          ]
+        },
+        {
+          "qid": "Q37020313",
+          "label": "Asia",
+          "description": "nomen gentilicium",
+          "score": 0.37961798558632537,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q108528009",
+          "label": "Asia",
+          "description": "daughter of Themistocles",
+          "score": 0.36410006880760193,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106630257",
+          "label": "Asia",
+          "description": "set of mythological Greek characters",
+          "score": 0.36092264354228976,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26214208"
+          ]
+        },
+        {
+          "qid": "Q51846366",
+          "label": "Asia",
+          "description": "Nereid of Greek mythology",
+          "score": 0.3606123119592667,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q25796166",
+          "label": "Asia",
+          "description": "village in Yahukimo Regency, Highland Papua, Indonesia",
+          "score": 0.34769399861494704,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26211545",
+            "http://www.wikidata.org/entity/Q12488913"
+          ]
+        },
+        {
+          "qid": "Q3625042",
+          "label": "Asia",
+          "description": "praenomen femininum",
+          "score": 0.3457371830940247,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q54974383",
+          "label": "Asia",
+          "description": "American pornographic actress (born 1986)",
+          "score": 0.3231530368328095,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q98210107",
+          "label": "Asia",
+          "description": "print by Philip Galle, S.I 1741, Prints Department, Royal Library of Belgium",
+          "score": 0.3059677481651306,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11835431",
+            "http://www.wikidata.org/entity/Q11060274",
+            "http://www.wikidata.org/entity/Q838948"
+          ]
+        },
+        {
+          "qid": "Q98208947",
+          "label": "Asia",
+          "description": "print by Philip Galle, S.IV 2906, Prints Department, Royal Library of Belgium",
+          "score": 0.29366513937711713,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11835431",
+            "http://www.wikidata.org/entity/Q11060274",
+            "http://www.wikidata.org/entity/Q838948"
+          ]
+        },
+        {
+          "qid": "Q726891",
+          "label": "Asia",
+          "description": "British rock band",
+          "score": 0.2848117038607597,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q540597",
+          "label": "Asia Carrera",
+          "description": "American pornographic actress",
+          "score": 0.2843818736076355,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q25053390",
+          "label": "HMS Sir Francis Drake",
+          "description": "1797 fifth-rate frigate",
+          "score": 0.2819359001517296,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q852190",
+            "http://www.wikidata.org/entity/Q848944",
+            "http://www.wikidata.org/entity/Q161705"
+          ]
+        },
+        {
+          "qid": "Q6923",
+          "label": "UTC+6:30",
+          "description": "Identifier for a time offset from UTC of +6:30",
+          "score": 0.22849327141046527,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17272482"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Thespiae",
@@ -1382,13 +1412,17 @@
       "ner_label": "LOC",
       "start": 595,
       "end": 603,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q127431415",
+      "same_as": [
+        "Mint of Thespiae"
+      ],
+      "wikidata_label": "Thespiae",
+      "wikidata_type": [
+        "Q464780"
+      ],
+      "description": "The mint at the ancient site of Thespiae in Boeotia",
+      "score": 0.382230859498183,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q127431415",
       "candidates": [
         {
           "qid": "Q127431415",
@@ -1542,17 +1576,7 @@
       "description": null,
       "score": null,
       "wikidata_url": null,
-      "candidates": [
-        {
-          "qid": "Q615907",
-          "label": "Aonius Palearius",
-          "description": "humanista Italicus",
-          "score": 0.015484743362123299,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        }
-      ]
+      "candidates": []
     },
     {
       "surface_form": "Aganippe",
@@ -1560,14 +1584,154 @@
       "ner_label": "PERSON",
       "start": 661,
       "end": 669,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "qid": "Q390441",
+      "same_as": [
+        "Aganippe"
+      ],
+      "wikidata_label": "Aganippe",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "daughter of Aegyptus in Greek mythology",
+      "score": 0.5941751993695895,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q390441",
+      "candidates": [
+        {
+          "qid": "Q390441",
+          "label": "Aganippe",
+          "description": "daughter of Aegyptus in Greek mythology",
+          "score": 0.5941751993695895,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q390439",
+          "label": "Aganippe",
+          "description": "wife of Acrisius in Greek mythology",
+          "score": 0.5841564709941547,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q2066980",
+          "label": "Aganippe",
+          "description": "genus of arachnids",
+          "score": 0.3860380172729492,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q390448",
+          "label": "Aganippe",
+          "description": "nymph of a spring near Mt. Helicon",
+          "score": 0.38273418664932257,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3346693"
+          ]
+        },
+        {
+          "qid": "Q20043022",
+          "label": "Aganippe",
+          "description": "set of mythological Greek characters",
+          "score": 0.36523108929395676,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26214208"
+          ]
+        },
+        {
+          "qid": "Q42373028",
+          "label": "Aganippe",
+          "description": "epithet of Demeter",
+          "score": 0.36265655755996706,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16685255"
+          ]
+        },
+        {
+          "qid": "Q109277751",
+          "label": "Aganippea",
+          "description": "genus of plants, synonym of Jaegeria Kunth",
+          "score": 0.34625012822010937,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q23850596",
+          "label": "Aganippé",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.34611391822497056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q672899",
+          "label": "Aganippe simpsoni",
+          "description": "species of arachnid",
+          "score": 0.3293939626812935,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2969583",
+          "label": "Aganippe cupulifex",
+          "description": "species of arachnid",
+          "score": 0.3157926361148174,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2668505",
+          "label": "Aganippe modesta",
+          "description": "species of arachnid",
+          "score": 0.27297995388507845,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2469549",
+          "label": "Aganippe pelochroa",
+          "description": "species of arachnid",
+          "score": 0.2695137481276806,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q19981903",
+          "label": "Aganippe 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24513422696321618,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19981904",
+          "label": "Aganippe 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24415048657386906,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19981905",
+          "label": "Aganippe 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23198821766703737,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Hymenaee",
@@ -2141,13 +2305,15 @@
       "ner_label": "PERSON",
       "start": 1022,
       "end": 1029,
-      "qid": null,
+      "qid": "Q37570150",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Veneris",
+      "wikidata_type": [
+        "Q101352"
+      ],
+      "description": "nomen gentilicium",
+      "score": 0.3183523473285494,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q37570150",
       "candidates": [
         {
           "qid": "Q37570150",
@@ -4352,14 +4518,14 @@
         "Q5"
       ],
       "description": "episcopus Andegavensis",
-      "score": 0.516838828921318,
+      "score": 0.516838802099228,
       "wikidata_url": "https://www.wikidata.org/wiki/Q3519443",
       "candidates": [
         {
           "qid": "Q3519443",
           "label": "Thalassius",
           "description": "episcopus Andegavensis",
-          "score": 0.516838828921318,
+          "score": 0.516838802099228,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -4368,9 +4534,92 @@
           "qid": "Q772554",
           "label": "Talassio",
           "description": "Roman deity associated with matrimony",
-          "score": 0.515764148235321,
+          "score": 0.5157641080021859,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q14907225",
+          "label": "Talas",
+          "description": "",
+          "score": 0.4185158673673869,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15773317",
+            "http://www.wikidata.org/entity/Q3658341",
+            "http://www.wikidata.org/entity/Q838239"
+          ]
+        },
+        {
+          "qid": "Q6568314",
+          "label": "Talas",
+          "description": "mahalle (administrative quarter) in Demirci, Manisa, western Turkey",
+          "score": 0.3002756665150325,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17051044"
+          ]
+        },
+        {
+          "qid": "Q24831241",
+          "label": "Pulau Talas",
+          "description": "island in Indonesia",
+          "score": 0.29644667605559033,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q1240341",
+          "label": "Talasani",
+          "description": "commune in Haute-Corse, France",
+          "score": 0.295446871916453,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q836846",
+          "label": "Talas",
+          "description": "District and town in Kayseri Province, Turkey",
+          "score": 0.2916524852315585,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3957"
+          ]
+        },
+        {
+          "qid": "Q745859",
+          "label": "Talas River",
+          "description": "river in Kirgizstan and Kazakhstan",
+          "score": 0.29073110322157547,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q36945961",
+          "label": "Talas",
+          "description": "nomen gentilicium",
+          "score": 0.28173776666323347,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q82008063",
+          "label": "Talaš",
+          "description": "nomen gentilicium",
+          "score": 0.2784299979607264,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q793902",
+          "label": "Talas District",
+          "description": "district of Talas Province, Kyrgyzstan",
+          "score": 0.2754691630601883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4389100"
           ]
         },
         {
@@ -4380,6 +4629,42 @@
           "score": 0.27237442135810846,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q643955",
+          "label": "Talas",
+          "description": "town in Kyrgyzstan",
+          "score": 0.2689527491728465,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q61734933",
+          "label": "Tálas",
+          "description": "nomen gentilicium",
+          "score": 0.2569626698891322,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q185137",
+          "label": "thalassemia",
+          "description": "human disease",
+          "score": 0.25327163994312285,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112193867"
+          ]
+        },
+        {
+          "qid": "Q12005108",
+          "label": "Q12005108",
+          "description": "2011 debut solo studio album by Østgård",
+          "score": 0.05621132720261812,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
           ]
         }
       ]
@@ -10679,13 +10964,15 @@
       "ner_label": "PERSON",
       "start": 4884,
       "end": 4890,
-      "qid": null,
+      "qid": "Q115677887",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Manlius",
+      "wikidata_type": [
+        "Q88397339"
+      ],
+      "description": "railway point in Manitoba, Canada",
+      "score": 0.36686929861704504,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q115677887",
       "candidates": [
         {
           "qid": "Q115677887",
@@ -10832,14 +11119,120 @@
       "ner_label": "PERSON",
       "start": 5045,
       "end": 5054,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "qid": "Q192482",
+      "same_as": [
+        "Telemach",
+        "Telemaque"
+      ],
+      "wikidata_label": "Telemachus",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "mythological son of Odysseus and Penelope; character in Homero´s Odyssey",
+      "score": 0.5835368136564891,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q192482",
+      "candidates": [
+        {
+          "qid": "Q192482",
+          "label": "Telemachus",
+          "description": "mythological son of Odysseus and Penelope; character in Homero´s Odyssey",
+          "score": 0.5835368136564891,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q5090605",
+          "label": "Chemo",
+          "description": "English recording artist and record producer",
+          "score": 0.5049898017942905,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3982866",
+          "label": "Telemachus of Acragas",
+          "description": "leader of revolt against Phalaris",
+          "score": 0.4833158430457115,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106131679",
+          "label": "Telemachus",
+          "description": "genus of plants (fossil)",
+          "score": 0.3608432903885841,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q62026372",
+          "label": "Telemachus",
+          "description": "horse",
+          "score": 0.3307860270142555,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q726"
+          ]
+        },
+        {
+          "qid": "Q25908678",
+          "label": "Telemachus",
+          "description": "crater on Tethys",
+          "score": 0.32667660117149355,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3240715"
+          ]
+        },
+        {
+          "qid": "Q5769674",
+          "label": "Telemachus",
+          "description": "1795 cutter hired by the Royal Navy",
+          "score": 0.3163274854421616,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16969546",
+            "http://www.wikidata.org/entity/Q683363"
+          ]
+        },
+        {
+          "qid": "Q77239909",
+          "label": "Telemachus",
+          "description": "short story by Jim Shepard",
+          "score": 0.30000385642051697,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q141170",
+          "label": "(15913) Télémaque",
+          "description": "asteroides",
+          "score": 0.2874517020583153,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q28601581",
+          "label": "Telemachus",
+          "description": "first chapter of James Joyce's Ulysses",
+          "score": 0.2868513226509094,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1980247"
+          ]
+        },
+        {
+          "qid": "Q391843",
+          "label": "Telemachus Borba",
+          "description": "municipality of Paraná state, Brazil",
+          "score": 0.2454605841865906,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3184121"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Penelopeo",
@@ -10847,14 +11240,153 @@
       "ner_label": "PERSON",
       "start": 5066,
       "end": 5075,
-      "qid": null,
+      "qid": "Q165769",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "wikidata_label": "Penelope",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "wife of Odysseus in Greek mythology",
+      "score": 0.5808689002897225,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q165769",
+      "candidates": [
+        {
+          "qid": "Q165769",
+          "label": "Penelope",
+          "description": "wife of Odysseus in Greek mythology",
+          "score": 0.5808689002897225,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q114902254",
+          "label": "Penelope Kay",
+          "description": "American pornographic actress",
+          "score": 0.5533673434397753,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1275963",
+          "label": "Elena Berkova",
+          "description": "Russian ex-model, television presenter, singer and actress",
+          "score": 0.54239355464192,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q39666",
+          "label": "Penelope Cruz",
+          "description": "Spanish actress",
+          "score": 0.5166385744647546,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1242905",
+          "label": "Penelope",
+          "description": "praenomen femininum",
+          "score": 0.3877391675815862,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q982202",
+          "label": "Penelope",
+          "description": "town in Hill County, Texas, United States",
+          "score": 0.3806880930007673,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q20000896",
+          "label": "Penélope",
+          "description": "praenomen femininum",
+          "score": 0.3756343318960246,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q1071983",
+          "label": "Penelope",
+          "description": "genus of birds",
+          "score": 0.3720999712453169,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11707771",
+          "label": "Penelope",
+          "description": "cutter in Royal Navy service from 1794 to 1799",
+          "score": 0.3706178058888398,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16969546",
+            "http://www.wikidata.org/entity/Q683363"
+          ]
+        },
+        {
+          "qid": "Q29111961",
+          "label": "Pénélope",
+          "description": "praenomen femininum",
+          "score": 0.3606945752045687,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q25634039",
+          "label": "Gina Gerson",
+          "description": "Russian pornographic actress",
+          "score": 0.349682505975167,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3824931",
+          "label": "Penelope",
+          "description": "opera by Domenico Cimarosa",
+          "score": 0.3386306966052336,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q58483083"
+          ]
+        },
+        {
+          "qid": "Q1074032",
+          "label": "Penelope",
+          "description": "2006 film by Mark Palansky",
+          "score": 0.3158718446598333,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q137942560",
+          "label": "Penelope",
+          "description": "opera by Baldassare Galuppi",
+          "score": 0.30829947240212385,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q58483083"
+          ]
+        },
+        {
+          "qid": "Q146821",
+          "label": "201 Penelope",
+          "description": "asteroides",
+          "score": 0.2712165250322398,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        }
+      ]
     }
   ]
 }

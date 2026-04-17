@@ -8,13 +8,20 @@
       "ner_label": "LOC",
       "start": 41,
       "end": 46,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q1180120",
+      "same_as": [
+        "Museo",
+        "Musaios aus Ephesos",
+        "Musée d'Éphèse",
+        "Museo di Efeso"
+      ],
+      "wikidata_label": "Musaeus Ephesius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Ephesian epic poet attached to the court of the kings of Pergamon",
+      "score": 0.3482331166267395,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1180120",
       "candidates": [
         {
           "qid": "Q1180120",

@@ -1,0 +1,92 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_031.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Sirmio",
+      "lemma": "Sirmio",
+      "ner_label": "LOC",
+      "start": 17,
+      "end": 23,
+      "qid": "Q7530508",
+      "wikidata_label": "Sirmio",
+      "wikidata_type": [
+        "Q23442"
+      ],
+      "description": "promontory at Lake Garda, Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7530508"
+    },
+    {
+      "surface_form": "Neptunus",
+      "lemma": "Neptunus",
+      "ner_label": "PERSON",
+      "start": 92,
+      "end": 100,
+      "qid": "Q3954",
+      "wikidata_label": "Neptune",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "Roman god of water, particularly the sea, considered equivalent to the Greek Poseidon",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3954"
+    },
+    {
+      "surface_form": "Thyniam",
+      "lemma": "Thynia",
+      "ner_label": "LOC",
+      "start": 142,
+      "end": 149,
+      "qid": "Q3991590",
+      "wikidata_label": "Thynia",
+      "wikidata_type": [
+        "Q82794"
+      ],
+      "description": "region of Europe along the northern coast of the Propontis",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3991590"
+    },
+    {
+      "surface_form": "Bithynos",
+      "lemma": "Bithyni",
+      "ner_label": "NORP",
+      "start": 157,
+      "end": 165,
+      "country": "Bithynia",
+      "qid": "Q2610423",
+      "wikidata_label": "Bithyni",
+      "wikidata_type": [
+        "Q16334295"
+      ],
+      "description": "ancient Thracian tribe",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2610423"
+    },
+    {
+      "surface_form": "Sirmio",
+      "lemma": "Sirmio",
+      "ner_label": "LOC",
+      "start": 312,
+      "end": 318,
+      "qid": "Q7530508",
+      "wikidata_label": "Sirmio",
+      "wikidata_type": [
+        "Q23442"
+      ],
+      "description": "promontory at Lake Garda, Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7530508"
+    },
+    {
+      "surface_form": "Lydiae",
+      "lemma": "Lydius",
+      "ner_label": "NORP",
+      "start": 344,
+      "end": 350,
+      "country": "Lydia",
+      "qid": "Q620765",
+      "wikidata_label": "Lydia",
+      "wikidata_type": [
+        "Q3024240"
+      ],
+      "description": "Iron Age kingdom and then province in Asia Minor (1200–546 BC)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q620765"
+    }
+  ]
+}

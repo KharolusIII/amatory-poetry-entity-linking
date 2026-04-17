@@ -177,13 +177,15 @@
       "ner_label": "PERSON",
       "start": 431,
       "end": 438,
-      "qid": null,
+      "qid": "Q37570150",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Veneris",
+      "wikidata_type": [
+        "Q101352"
+      ],
+      "description": "nomen gentilicium",
+      "score": 0.3182273563884554,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q37570150",
       "candidates": [
         {
           "qid": "Q37570150",
@@ -312,13 +314,20 @@
       "ner_label": "PERSON",
       "start": 473,
       "end": 478,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q5802931",
+      "same_as": [
+        "Manlius, New York",
+        "Manlius, NY",
+        "Manlius, Nueva York"
+      ],
+      "wikidata_label": "Manlius",
+      "wikidata_type": [
+        "Q106071004",
+        "Q15127012"
+      ],
+      "description": "town in Onondaga County, New York, United States",
+      "score": 0.3437159473697345,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5802931",
       "candidates": [
         {
           "qid": "Q5802931",
@@ -465,13 +474,15 @@
       "ner_label": "PERSON",
       "start": 1145,
       "end": 1152,
-      "qid": null,
+      "qid": "Q7922371",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Veronaea",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of fungi",
+      "score": 0.2734801200032234,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7922371",
       "candidates": [
         {
           "qid": "Q7922371",
@@ -738,13 +749,15 @@
       "ner_label": "PERSON",
       "start": 1227,
       "end": 1232,
-      "qid": null,
+      "qid": "Q115677887",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Manlius",
+      "wikidata_type": [
+        "Q88397339"
+      ],
+      "description": "railway point in Manitoba, Canada",
+      "score": 0.3272981728116671,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q115677887",
       "candidates": [
         {
           "qid": "Q115677887",
@@ -891,14 +904,142 @@
       "ner_label": "LOC",
       "start": 1417,
       "end": 1422,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "qid": "Q1069139",
+      "same_as": [
+        "Romeo (first name)",
+        "Romeo (given name)",
+        "Romeus"
+      ],
+      "wikidata_label": "Romaeus",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "praenomen masculinum",
+      "score": 0.3089440062642098,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1069139",
+      "candidates": [
+        {
+          "qid": "Q1069139",
+          "label": "Romaeus",
+          "description": "praenomen masculinum",
+          "score": 0.3089440062642098,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q387165",
+          "label": "Romaero",
+          "description": "Romanian aerospace company",
+          "score": 0.28456029891967777,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4830453"
+          ]
+        },
+        {
+          "qid": "Q666621",
+          "label": "Parilia",
+          "description": "ancient Roman festival purifying shepherds and flocks of sheep, eventually taken as the anniversary of the founding of Rome",
+          "score": 0.2828416953032667,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q132241"
+          ]
+        },
+        {
+          "qid": "Q1247524",
+          "label": "Roma condita",
+          "description": "mythical tale",
+          "score": 0.26643037678379766,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q116181743",
+            "http://www.wikidata.org/entity/Q390248"
+          ]
+        },
+        {
+          "qid": "Q110819555",
+          "label": "In Romam",
+          "description": "oration by Aelius Aristides",
+          "score": 0.26077498421072964,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q861911"
+          ]
+        },
+        {
+          "qid": "Q584475",
+          "label": "anti-Romanyism",
+          "description": "bias, prejudice or discrimination against Romani people",
+          "score": 0.2549582315637515,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12909644",
+            "http://www.wikidata.org/entity/Q7451247"
+          ]
+        },
+        {
+          "qid": "Q8060",
+          "label": "Zingari",
+          "description": "Indo-Aryan ethnic group",
+          "score": 0.24430797778069974,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17150753",
+            "http://www.wikidata.org/entity/Q41710"
+          ]
+        },
+        {
+          "qid": "Q135640299",
+          "label": "Romae antiquae notitia: or, the antiquities of Rome. In two parts...",
+          "description": "ninth edition of Basil Kennett's work",
+          "score": 0.23697696268966753,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q83186",
+          "label": "Romeo and Juliet",
+          "description": "tragedy by William Shakespeare",
+          "score": 0.23619998693466185,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q116476516"
+          ]
+        },
+        {
+          "qid": "Q55829521",
+          "label": "Romaeuropa Festival",
+          "description": "Romaeuropa Festival",
+          "score": 0.22432114630937577,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q132241"
+          ]
+        },
+        {
+          "qid": "Q116476699",
+          "label": "Romaen Campbell",
+          "description": "rugby league footballer",
+          "score": 0.20594511181116104,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q60174208",
+          "label": "Romance Is a Bonus Book",
+          "description": "2019 South Korean television series",
+          "score": 0.1812758418066161,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5398426"
+          ]
+        },
+        {
+          "qid": "Q137130844",
+          "label": "Q137130844",
+          "description": "",
+          "score": -0.05516565218567848,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
     }
   ]
 }

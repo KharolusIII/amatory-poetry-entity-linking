@@ -1,0 +1,890 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_056.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Cato",
+      "lemma": "Cato",
+      "ner_label": "PERSON",
+      "start": 17,
+      "end": 21,
+      "qid": "Q193506",
+      "same_as": [
+        "Marcus Porcius Cato",
+        "Marcus Portius Cato",
+        "Cato Minor",
+        "Cato of Utica",
+        "Cato Uticensis",
+        "Marcus Porcius Cato Uticensis",
+        "Caton de Utica",
+        "Caton de Útica",
+        "Catón de Utica",
+        "Catón de Útica",
+        "Caton el Joven",
+        "Caton el Menor",
+        "Catón el Menor",
+        "Marco Porcio Caton el Joven",
+        "Marco Porcio Catón el Joven",
+        "Cantone Uticense",
+        "Catone da Utica",
+        "Catone il Giovane",
+        "Catone l'Uticense",
+        "Catone Uticense",
+        "Cato iunior",
+        "Cato minor",
+        "Cato Uticensis",
+        "Marcus Cato Uticensis",
+        "Marcus Porcius Cato minor"
+      ],
+      "wikidata_label": "Marcus Porcius Cato Uticensis",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman statesman, general and writer (95–46 BC)",
+      "score": 0.806872051358223,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q193506",
+      "candidates": [
+        {
+          "qid": "Q193506",
+          "label": "Marcus Porcius Cato Uticensis",
+          "description": "Roman statesman, general and writer (95–46 BC)",
+          "score": 0.806872051358223,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q116496285",
+          "label": "Cato",
+          "description": "scribe of medieval manuscript",
+          "score": 0.5577292054891586,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110867806",
+          "label": "CATO",
+          "description": "Record producer",
+          "score": 0.5421247705817223,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q23022911",
+          "label": "Cato",
+          "description": "nomen gentilicium",
+          "score": 0.4119732717672984,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1884444",
+          "label": "Cato",
+          "description": "civil town in Manitowoc County, Wisconsin",
+          "score": 0.3870169798533121,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15219655"
+          ]
+        },
+        {
+          "qid": "Q5053592",
+          "label": "Cato",
+          "description": "town in Cayuga County, New York, United States",
+          "score": 0.38618631313244506,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q106071004",
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q3461443",
+          "label": "Cato",
+          "description": "village in Cayuga County, New York, United States",
+          "score": 0.3767620096604029,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55237813",
+            "http://www.wikidata.org/entity/Q751708",
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q10981563",
+          "label": "Cato",
+          "description": "unisex given name",
+          "score": 0.36556801497936253,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3409032",
+            "http://www.wikidata.org/entity/Q202444"
+          ]
+        },
+        {
+          "qid": "Q11015791",
+          "label": "Cato",
+          "description": "Romanum cognomen",
+          "score": 0.34406553655862804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q486913",
+          "label": "Catodaix",
+          "description": "urbs Kazachstaniae",
+          "score": 0.3290243456761042,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q129725870",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q15635930",
+          "label": "Catops",
+          "description": "genus of insects",
+          "score": 0.32226897895336154,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q180081",
+          "label": "Marcus Porcius Cato maior",
+          "description": "Romanus politicus, miles et scriptor",
+          "score": 0.31659261475006745,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2450100",
+          "label": "Catocala",
+          "description": "Genus of moths",
+          "score": 0.3162714779376984,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2271225",
+          "label": "Catostomus",
+          "description": "genus of fishes",
+          "score": 0.30326080535139355,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q283676",
+          "label": "Robert R. Livingston",
+          "description": "(1746-1813) American lawyer, politician, diplomat and founding father",
+          "score": 0.302122453302145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1936472",
+          "label": "Catoptria",
+          "description": "genus of insects",
+          "score": 0.2957800309245403,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q771744",
+          "label": "Catocalinae",
+          "description": "subfamily of insects",
+          "score": 0.28548384785652164,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q135644",
+          "label": "Catopsis",
+          "description": "genus of plants",
+          "score": 0.28198188990354545,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q260871",
+          "label": "Catoosa Comitatus",
+          "description": "county in Georgia, United States",
+          "score": 0.274785397152106,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13410428"
+          ]
+        },
+        {
+          "qid": "Q10444035",
+          "label": "Catoxyethira",
+          "description": "genus of insects",
+          "score": 0.26680733114480976,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3071512",
+          "label": "Caton-with-Littledale",
+          "description": "civil parish in Lancashire, UK",
+          "score": 0.2600944565574328,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1115575"
+          ]
+        },
+        {
+          "qid": "Q826807",
+          "label": "Catostomidae",
+          "description": "taxon",
+          "score": 0.24910940527915953,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cato",
+      "lemma": "Cato",
+      "ner_label": "PERSON",
+      "start": 90,
+      "end": 94,
+      "qid": "Q193506",
+      "same_as": [
+        "Marcus Porcius Cato",
+        "Marcus Portius Cato",
+        "Cato Minor",
+        "Cato of Utica",
+        "Cato Uticensis",
+        "Marcus Porcius Cato Uticensis",
+        "Caton de Utica",
+        "Caton de Útica",
+        "Catón de Utica",
+        "Catón de Útica",
+        "Caton el Joven",
+        "Caton el Menor",
+        "Catón el Menor",
+        "Marco Porcio Caton el Joven",
+        "Marco Porcio Catón el Joven",
+        "Cantone Uticense",
+        "Catone da Utica",
+        "Catone il Giovane",
+        "Catone l'Uticense",
+        "Catone Uticense",
+        "Cato iunior",
+        "Cato minor",
+        "Cato Uticensis",
+        "Marcus Cato Uticensis",
+        "Marcus Porcius Cato minor"
+      ],
+      "wikidata_label": "Marcus Porcius Cato Uticensis",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman statesman, general and writer (95–46 BC)",
+      "score": 0.7887681865692138,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q193506",
+      "candidates": [
+        {
+          "qid": "Q193506",
+          "label": "Marcus Porcius Cato Uticensis",
+          "description": "Roman statesman, general and writer (95–46 BC)",
+          "score": 0.7887681865692138,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q116496285",
+          "label": "Cato",
+          "description": "scribe of medieval manuscript",
+          "score": 0.5474621385335923,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110867806",
+          "label": "CATO",
+          "description": "Record producer",
+          "score": 0.5441052198410035,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q23022911",
+          "label": "Cato",
+          "description": "nomen gentilicium",
+          "score": 0.40394759277502695,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1884444",
+          "label": "Cato",
+          "description": "civil town in Manitowoc County, Wisconsin",
+          "score": 0.38414398531119026,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15219655"
+          ]
+        },
+        {
+          "qid": "Q5053592",
+          "label": "Cato",
+          "description": "town in Cayuga County, New York, United States",
+          "score": 0.37726378391186394,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q106071004",
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q10981563",
+          "label": "Cato",
+          "description": "unisex given name",
+          "score": 0.37421243935823445,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3409032",
+            "http://www.wikidata.org/entity/Q202444"
+          ]
+        },
+        {
+          "qid": "Q3461443",
+          "label": "Cato",
+          "description": "village in Cayuga County, New York, United States",
+          "score": 0.3664614150921504,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55237813",
+            "http://www.wikidata.org/entity/Q751708",
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q11015791",
+          "label": "Cato",
+          "description": "Romanum cognomen",
+          "score": 0.3471024811267853,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q486913",
+          "label": "Catodaix",
+          "description": "urbs Kazachstaniae",
+          "score": 0.3345125476519267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q129725870",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q15635930",
+          "label": "Catops",
+          "description": "genus of insects",
+          "score": 0.3240010288357735,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2450100",
+          "label": "Catocala",
+          "description": "Genus of moths",
+          "score": 0.3216880917549133,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2271225",
+          "label": "Catostomus",
+          "description": "genus of fishes",
+          "score": 0.3091424605676106,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q283676",
+          "label": "Robert R. Livingston",
+          "description": "(1746-1813) American lawyer, politician, diplomat and founding father",
+          "score": 0.3029280212521553,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q180081",
+          "label": "Marcus Porcius Cato maior",
+          "description": "Romanus politicus, miles et scriptor",
+          "score": 0.300633377234141,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1936472",
+          "label": "Catoptria",
+          "description": "genus of insects",
+          "score": 0.29670639886305883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q771744",
+          "label": "Catocalinae",
+          "description": "subfamily of insects",
+          "score": 0.2939945909380913,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q135644",
+          "label": "Catopsis",
+          "description": "genus of plants",
+          "score": 0.2922546699643135,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q260871",
+          "label": "Catoosa Comitatus",
+          "description": "county in Georgia, United States",
+          "score": 0.27939850161472957,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13410428"
+          ]
+        },
+        {
+          "qid": "Q10444035",
+          "label": "Catoxyethira",
+          "description": "genus of insects",
+          "score": 0.26983141452074055,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q826807",
+          "label": "Catostomidae",
+          "description": "taxon",
+          "score": 0.2623058065772057,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3071512",
+          "label": "Caton-with-Littledale",
+          "description": "civil parish in Lancashire, UK",
+          "score": 0.26050495523611705,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1115575"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catullum",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 96,
+      "end": 104,
+      "qid": "Q163079",
+      "same_as": [
+        "Catullo",
+        "Caius Valerius Catullus",
+        "Gaius Valerius Catullus",
+        "Cayo Valerio Catulo",
+        "Caio Valerio Catullo",
+        "Valerio Catullo",
+        "Caius Valerius Catullus",
+        "Catullus"
+      ],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8278344503045081,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8278344503045081,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q67135663",
+          "label": "Catullus",
+          "description": "Ancient Roman poet and mimograph",
+          "score": 0.5539500266313553,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q87494025",
+          "label": "Catullus",
+          "description": "episode of In Our Time",
+          "score": 0.3724164287249247,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q57608327"
+          ]
+        },
+        {
+          "qid": "Q45179156",
+          "label": "Catullus",
+          "description": "dictionary entry",
+          "score": 0.3387576326727867,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1580166"
+          ]
+        },
+        {
+          "qid": "Q62030469",
+          "label": "Catullus",
+          "description": "Catullus-inspired fiction based Hungarian drama of Milán Füst",
+          "score": 0.3333755522966385,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.3331111669540405,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q25908307",
+          "label": "Catullus",
+          "description": "crater on Mercury",
+          "score": 0.33298731595277786,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3240715"
+          ]
+        },
+        {
+          "qid": "Q2004789",
+          "label": "Catullus",
+          "description": "Dutch publishing house",
+          "score": 0.32865899503231044,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q136065646",
+          "label": "Catullus",
+          "description": "",
+          "score": 0.3088117614388466,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q2132934",
+          "label": "Catullus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.2962670430541039,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.2901600795984268,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q35337923",
+          "label": "Catullus 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.28652903361647736,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q35337858",
+          "label": "Catullus 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.28544378502696166,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q583961",
+          "label": "11965 Catullus",
+          "description": "asteroides",
+          "score": 0.28307231187820436,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.2804403946399689,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q35337880",
+          "label": "Catullus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2771192543062509,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q35337945",
+          "label": "Catullus 7 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27320371194213044,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q35338901",
+          "label": "Catullus 5 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2698032609972299,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q35338923",
+          "label": "Catullus 8 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26927902324526914,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q130323021",
+          "label": "Liber Catulli (ed. Merrill)",
+          "description": "edition of Catullus' poetry",
+          "score": 0.24085913062095643,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q138425069",
+          "label": "Laurentianus Plut.33.11",
+          "description": "manuscript of Catullus in the Biblioteca Medicea Laurenziana",
+          "score": 0.18865654859344164,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189",
+            "http://www.wikidata.org/entity/Q87167"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Dionae",
+      "lemma": "Dione",
+      "ner_label": "PERSON",
+      "start": 201,
+      "end": 207,
+      "qid": "Q4118972",
+      "same_as": [],
+      "wikidata_label": "Dionaea",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of insects",
+      "score": 0.3207805686272107,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4118972",
+      "candidates": [
+        {
+          "qid": "Q4118972",
+          "label": "Dionaea",
+          "description": "genus of insects",
+          "score": 0.3207805686272107,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q12311673",
+          "label": "Dionaea",
+          "description": "genus of plants",
+          "score": 0.3148273654855215,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q155825",
+          "label": "Dionaea muscipula",
+          "description": "carnivorous plant",
+          "score": 0.3077347004955465,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q136092367",
+          "label": "Dionaea karinae",
+          "description": "taxon in the family Tachinidae",
+          "score": 0.30211280300503685,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q85630774",
+          "label": "Dionaeaceae",
+          "description": "family of plants",
+          "score": 0.2865932110477897,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q111729393",
+          "label": "Dionaea corymbosa",
+          "description": "species of plant",
+          "score": 0.24954019564649332,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q111729395",
+          "label": "Dionaea sensitiva",
+          "description": "species of plant",
+          "score": 0.24539489525815716,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14738324",
+          "label": "Dionaea brevidorceps",
+          "description": "species of insect",
+          "score": 0.23861122543995195,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14380789",
+          "label": "Dionaea magnifrons",
+          "description": "species of insect",
+          "score": 0.2378929704427719,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14380790",
+          "label": "Dionaea flavisquamis",
+          "description": "species of insect",
+          "score": 0.23748126442615802,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q111729396",
+          "label": "Dionaea sessiliflora",
+          "description": "species of plant",
+          "score": 0.23119385804121312,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q111729397",
+          "label": "Dionaea uniflora",
+          "description": "species of plant",
+          "score": 0.2295210247690027,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5279307",
+          "label": "Dionaea aurifrons",
+          "description": "species of insect",
+          "score": 0.2295191012646841,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5279310",
+          "label": "Dionaea muscipula ‘Sawtooth’",
+          "description": "cultivar of carnivorous plant",
+          "score": 0.22911411243326524,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4886"
+          ]
+        },
+        {
+          "qid": "Q5279308",
+          "label": "Dionaea muscipula ‘Fused Tooth’",
+          "description": "tooth found in carnivorous plants",
+          "score": 0.21662997398693284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4886"
+          ]
+        },
+        {
+          "qid": "Q5279311",
+          "label": "Dionaea muscipula ‘Wacky Traps’",
+          "description": "cultivar of carnivorous plant",
+          "score": 0.2152292139224104,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4886"
+          ]
+        },
+        {
+          "qid": "Q5279309",
+          "label": "Dionaea muscipula ‘Bohemian Garnet’",
+          "description": "cultivar of carnivorous plant",
+          "score": 0.19267340466016677,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4886"
+          ]
+        }
+      ]
+    }
+  ]
+}

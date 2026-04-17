@@ -1,0 +1,1490 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_084.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Chommoda",
+      "lemma": "chhommoda",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 8,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Arrius",
+      "lemma": "Arrius",
+      "ner_label": "PERSON",
+      "start": 63,
+      "end": 69,
+      "qid": "Q122309432",
+      "same_as": [],
+      "wikidata_label": "Arrius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman guy mentioned by Catull",
+      "score": 0.549037292599678,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q122309432",
+      "candidates": [
+        {
+          "qid": "Q122309432",
+          "label": "Arrius",
+          "description": "Roman guy mentioned by Catull",
+          "score": 0.549037292599678,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11150042",
+          "label": "Arrius Varus",
+          "description": "praetorian prefect and prefect of the annonae",
+          "score": 0.4686093345284462,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q77597208",
+          "label": "Arrius Alphius",
+          "description": "freedman of Arria Fadilla",
+          "score": 0.4680592799186707,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q19997971",
+          "label": "Arrius Menander",
+          "description": "juriste romain",
+          "score": 0.45339655492986947,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q56350400",
+          "label": "Arrius Maecius Gracchus",
+          "description": "Roman officer from the end of the 4th century",
+          "score": 0.43107572295542423,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q23854961",
+          "label": "Arrius",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.3564395422736804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q32978851",
+          "label": "Arrius",
+          "description": "Romanum nomen",
+          "score": 0.3467787350217501,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q12898830",
+          "label": "Arrius",
+          "description": "nomen gentile",
+          "score": 0.34396929542223614,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1515744",
+          "label": "Turbomeca Arrius",
+          "description": "turboshaft engine",
+          "score": 0.33444270312786106,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15057020"
+          ]
+        },
+        {
+          "qid": "Q15784060",
+          "label": "Arrius",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.3145770221948624,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q84403",
+          "label": "Arrius Nurus",
+          "description": "German poet, translator, Latinist and classical philologist (1907-1979)",
+          "score": 0.2712147653102875,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1132171",
+          "label": "Lucius Flavius Aper",
+          "description": "praetorian prefect under Roman emperor Carus and father-in-law of emperor Numerian",
+          "score": 0.26328787274220405,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q12277036",
+          "label": "Gnaeus Arrius Augur",
+          "description": "Roman consul 121 AD",
+          "score": 0.2597718450427055,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q743176",
+          "label": "5263 Arrius",
+          "description": "asteroides",
+          "score": 0.23806016080081463,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q21071276",
+          "label": "Arrius 45 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23264843423360138,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q21071275",
+          "label": "Arrius 44 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23175649915331153,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q21071248",
+          "label": "Arrius 18 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23156655852192193,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q21071259",
+          "label": "Arrius 30 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2281633918403938,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q20991194",
+          "label": "Arrius 9 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22614309350649514,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q20991196",
+          "label": "Arrius 10 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22486802984469678,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q20991185",
+          "label": "Arrius 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22426397810379664,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q20991201",
+          "label": "Arrius 13 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22377103317969588,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q21071278",
+          "label": "Arrius 46 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22010196570747642,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q21071178",
+          "label": "Arrius 47 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21439667914503363,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Syriam",
+      "lemma": "Syria",
+      "ner_label": "LOC",
+      "start": 255,
+      "end": 261,
+      "qid": "Q13415123",
+      "same_as": [
+        "the Levant",
+        "Syria-Palestine",
+        "Levant",
+        "Sham",
+        "al-Sham",
+        "Bilad al-Sham",
+        "Greater Syria",
+        "Grande Siria o Siria-Palestina",
+        "Shām",
+        "the Shaam"
+      ],
+      "wikidata_label": "Syria",
+      "wikidata_type": [
+        "Q1620908",
+        "Q82794"
+      ],
+      "description": "regio historica",
+      "score": 0.5314577996730805,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q13415123",
+      "candidates": [
+        {
+          "qid": "Q13415123",
+          "label": "Syria",
+          "description": "regio historica",
+          "score": 0.5314577996730805,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1620908",
+            "http://www.wikidata.org/entity/Q82794"
+          ]
+        },
+        {
+          "qid": "Q207118",
+          "label": "Syria",
+          "description": "Roman province (64 BC - 198 AD)",
+          "score": 0.5287864205241203,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q131404661",
+          "label": "Ba'athist Syria",
+          "description": "Syrian state from 1963 to 2024",
+          "score": 0.5021486450731755,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11514315",
+            "http://www.wikidata.org/entity/Q3024240"
+          ]
+        },
+        {
+          "qid": "Q858",
+          "label": "Syria",
+          "description": "country in West Asia",
+          "score": 0.3721825937430064,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q51576574",
+            "http://www.wikidata.org/entity/Q3624078",
+            "http://www.wikidata.org/entity/Q6256"
+          ]
+        },
+        {
+          "qid": "Q36882108",
+          "label": "Syria",
+          "description": "nomen gentilicium",
+          "score": 0.36484967569510146,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q3979196",
+          "label": "Syria",
+          "description": "Italian singer",
+          "score": 0.34472994655370715,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3076765",
+          "label": "Ottoman Syria",
+          "description": "the region of Syria under the Ottoman Empire (1516–1918)",
+          "score": 0.34184761166572575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11514315",
+            "http://www.wikidata.org/entity/Q1993723",
+            "http://www.wikidata.org/entity/Q1620908",
+            "http://www.wikidata.org/entity/Q161243"
+          ]
+        },
+        {
+          "qid": "Q21441670",
+          "label": "Syria",
+          "description": "subgenus of insects",
+          "score": 0.334742633998394,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q33538",
+          "label": "lingua Syriaca",
+          "description": "lingua",
+          "score": 0.3320151180028916,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2315359",
+            "http://www.wikidata.org/entity/Q839470",
+            "http://www.wikidata.org/entity/Q33742"
+          ]
+        },
+        {
+          "qid": "Q20001455",
+          "label": "Syria",
+          "description": "praenomen femininum",
+          "score": 0.3307190656661987,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q3509007",
+          "label": "Syria",
+          "description": "academic journal",
+          "score": 0.3238460123538971,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q21588897",
+          "label": "Syriamakos",
+          "description": "human settlement in Arcadia, Greece",
+          "score": 0.27331229026118914,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q3183526",
+          "label": "Bilad al-Sham",
+          "description": "provincial region of the Rashidun, Umayyad, Abbasid and Fatimid Islamic caliphates",
+          "score": 0.25957677111029626,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q19953632"
+          ]
+        },
+        {
+          "qid": "Q3934822",
+          "label": "Damascus eyalet",
+          "description": "Ottoman province in the Levant",
+          "score": 0.25733292544881503,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q44565"
+          ]
+        },
+        {
+          "qid": "Q27696539",
+          "label": "Syriam Point",
+          "description": "Kap in Myanmar",
+          "score": 0.24710926661888757,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q24529780"
+          ]
+        },
+        {
+          "qid": "Q178810",
+          "label": "Syrian Civil War",
+          "description": "2011–2024 armed conflict in Syria",
+          "score": 0.24579430619875592,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5153967",
+            "http://www.wikidata.org/entity/Q864113",
+            "http://www.wikidata.org/entity/Q8465"
+          ]
+        },
+        {
+          "qid": "Q1351317",
+          "label": "Universitas Damascena",
+          "description": "public university in Damascus, Syria",
+          "score": 0.24502763969428612,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q875538"
+          ]
+        },
+        {
+          "qid": "Q7075820",
+          "label": "Occupied Enemy Territory Administration",
+          "description": "joint British and French military administration over parts of the Levant and Mesopotamia",
+          "score": 0.2397955969721079,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q19953632",
+            "http://www.wikidata.org/entity/Q2577883"
+          ]
+        },
+        {
+          "qid": "Q190252",
+          "label": "UTC+2",
+          "description": "time zone",
+          "score": 0.23915941891670228,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12143"
+          ]
+        },
+        {
+          "qid": "Q131919765",
+          "label": "Syriam battles",
+          "description": "1605 battles",
+          "score": 0.23872744008898736,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q178561"
+          ]
+        },
+        {
+          "qid": "Q204175",
+          "label": "Mesocricetus auratus",
+          "description": "species of hamster",
+          "score": 0.20919931860346547,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2734515",
+          "label": "Thanlyin",
+          "description": "city in Yangon Region, Myanmar",
+          "score": 0.19413773419383246,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q134587884",
+            "http://www.wikidata.org/entity/Q7830262"
+          ]
+        },
+        {
+          "qid": "Q469482",
+          "label": "Universitas Americana Berytensis",
+          "description": "private university in Lebanon",
+          "score": 0.1673819788048665,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q902104"
+          ]
+        },
+        {
+          "qid": "Q67001449",
+          "label": "Q67001449",
+          "description": "",
+          "score": 0.12595891021192074,
+          "instance_of": []
+        },
+        {
+          "qid": "Q111183807",
+          "label": "Abu al-Hasan al-Hashimi al-Qurashi",
+          "description": "Iraqi Islamic State leader (died 2022)",
+          "score": 0.09346053421497341,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ionios",
+      "lemma": "ionius",
+      "ner_label": "LOC",
+      "start": 408,
+      "end": 414,
+      "qid": "Q1480871",
+      "same_as": [
+        "piede ionico"
+      ],
+      "wikidata_label": "Ionicus",
+      "wikidata_type": null,
+      "description": "4-syllable metrical foot of light-light-heavy-heavy (⏑⏑‒‒); occurs in ancient Greek and Latin poetry; e.g: Mĭsĕrārūm (e)st nĕqu(e) ămōrī dărĕ lūdūm nĕquĕ dūlcī (Horace)",
+      "score": 0.4130774441437843,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1480871",
+      "candidates": [
+        {
+          "qid": "Q1480871",
+          "label": "Ionicus",
+          "description": "4-syllable metrical foot of light-light-heavy-heavy (⏑⏑‒‒); occurs in ancient Greek and Latin poetry; e.g: Mĭsĕrārūm (e)st nĕqu(e) ămōrī dărĕ lūdūm nĕquĕ dūlcī (Horace)",
+          "score": 0.4130774441437843,
+          "instance_of": []
+        },
+        {
+          "qid": "Q50312675",
+          "label": "Ionius",
+          "description": "figure in the Greek mythology",
+          "score": 0.4064312718311946,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q12878453",
+          "label": "Ionius",
+          "description": "set of mythological Greek characters",
+          "score": 0.39729296237230305,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26214208"
+          ]
+        },
+        {
+          "qid": "Q28113634",
+          "label": "Ionius",
+          "description": "juriste romain",
+          "score": 0.39498200416564944,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37495",
+          "label": "Ionium mare",
+          "description": "an elongated bay of the Mediterranean Sea, south of the Adriatic Sea, bounded by Southern Italy (Calabria, Sicily, Salento peninsula) to the west, southern Albania to the north, and the west coast of Greece to the east",
+          "score": 0.38919274454767055,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q204894",
+            "http://www.wikidata.org/entity/Q166620"
+          ]
+        },
+        {
+          "qid": "Q620874",
+          "label": "Ionia",
+          "description": "historic region in western Asia Minor (modern-day Turkey)",
+          "score": 0.35694033304850264,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1620908"
+          ]
+        },
+        {
+          "qid": "Q3464122",
+          "label": "Ionius",
+          "description": "presbyter Castrensis martyr",
+          "score": 0.3495676994323731,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q504165",
+          "label": "Dialectus Ionica",
+          "description": "ancient Greek dialect",
+          "score": 0.33388962000608446,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q33384"
+          ]
+        },
+        {
+          "qid": "Q107145613",
+          "label": "Ionică",
+          "description": "nomen gentilicium",
+          "score": 0.32835878233114885,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q37452921",
+          "label": "Ionita",
+          "description": "nomen gentilicium",
+          "score": 0.3206562290589015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q115515518",
+          "label": "Ionius IX",
+          "description": "fictional character from Fire Emblem: Three Houses",
+          "score": 0.31824583977460863,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15632617",
+            "http://www.wikidata.org/entity/Q1569167"
+          ]
+        },
+        {
+          "qid": "Q465331",
+          "label": "Iones",
+          "description": "historical Greek ethnic group",
+          "score": 0.31635957929221065,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4204501"
+          ]
+        },
+        {
+          "qid": "Q30307205",
+          "label": "Ioniță",
+          "description": "nomen gentilicium",
+          "score": 0.31494441131750744,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q16329396",
+          "label": "Ionios School",
+          "description": "",
+          "score": 0.3109953917955097,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q423208"
+          ]
+        },
+        {
+          "qid": "Q987939",
+          "label": "Ionikos Nikaia F.C.",
+          "description": "Greek association football team",
+          "score": 0.3084627923598656,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15944511",
+            "http://www.wikidata.org/entity/Q476028"
+          ]
+        },
+        {
+          "qid": "Q16179212",
+          "label": "Ionidium",
+          "description": "genus of plants",
+          "score": 0.3027821664299284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093954",
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3154115",
+          "label": "Ionics",
+          "description": "journal",
+          "score": 0.3017798393964768,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q186161",
+          "label": "Radiatio ionizans",
+          "description": "radiation that carries enough energy to liberate electrons from atoms or molecules",
+          "score": 0.28832085311412814,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1293220"
+          ]
+        },
+        {
+          "qid": "Q20641951",
+          "label": "Ionica",
+          "description": "praenomen femininum",
+          "score": 0.28692443668842316,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q3502638",
+          "label": "Hainai",
+          "description": "indigenous American tribe",
+          "score": 0.2843267644047737,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3117863"
+          ]
+        },
+        {
+          "qid": "Q4053771",
+          "label": "Ioni",
+          "description": "lake in Chukotka, Russia",
+          "score": 0.27563631753126777,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23397"
+          ]
+        },
+        {
+          "qid": "Q116872238",
+          "label": "Ionius 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27314137677351635,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q136307020",
+          "label": "Ionios 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26926081041495004,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q492596",
+          "label": "Chibanian",
+          "description": "third age of the Pleistocene epoch",
+          "score": 0.25981676630102674,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1123245",
+            "http://www.wikidata.org/entity/Q568683"
+          ]
+        },
+        {
+          "qid": "Q2649422",
+          "label": "Ionica Smeets",
+          "description": "Dutch blogger, journalist, mathematician, university professor and television presenter",
+          "score": 0.2511783154387223,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q40049026",
+          "label": "Ionidium bicolor",
+          "description": "species of plant",
+          "score": 0.25109995996410195,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q12878458",
+          "label": "Ionios Phalanx",
+          "description": "",
+          "score": 0.24772502422332762,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q176799"
+          ]
+        },
+        {
+          "qid": "Q392110",
+          "label": "IONIS Education Group",
+          "description": "coetus privatus Francicus pro alta institutione",
+          "score": 0.24577456861734392,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q134161"
+          ]
+        },
+        {
+          "qid": "Q135798944",
+          "label": "Ionios Academy 2004 [Num294841]",
+          "description": "› Tokens - Milled - Greece",
+          "score": 0.2429227671913199,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q113813711"
+          ]
+        },
+        {
+          "qid": "Q40049135",
+          "label": "Ionidium commune",
+          "description": "species of plant",
+          "score": 0.23758724575692958,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q57390206",
+          "label": "Ionic Liquids in Synthesis, Second Edition",
+          "description": "article published in 2007",
+          "score": 0.22859481225411096,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q94663",
+          "label": "Ionia Comitatus",
+          "description": "county in Michigan, United States",
+          "score": 0.2277616095858993,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13410496"
+          ]
+        },
+        {
+          "qid": "Q6063685",
+          "label": "Ionicus",
+          "description": "English illustrator and cartoonist",
+          "score": 0.1700855784691297,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q107231376",
+          "label": "Q107231376",
+          "description": "nomen gentilicium",
+          "score": 0.15176845813790957,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Arrius",
+      "lemma": "Arrius",
+      "ner_label": "PERSON",
+      "start": 439,
+      "end": 445,
+      "qid": "Q122309432",
+      "same_as": [],
+      "wikidata_label": "Arrius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman guy mentioned by Catull",
+      "score": 0.5449461191892624,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q122309432",
+      "candidates": [
+        {
+          "qid": "Q122309432",
+          "label": "Arrius",
+          "description": "Roman guy mentioned by Catull",
+          "score": 0.5449461191892624,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11150042",
+          "label": "Arrius Varus",
+          "description": "praetorian prefect and prefect of the annonae",
+          "score": 0.4820231825113297,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q19997971",
+          "label": "Arrius Menander",
+          "description": "juriste romain",
+          "score": 0.46491819833006176,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q77597208",
+          "label": "Arrius Alphius",
+          "description": "freedman of Arria Fadilla",
+          "score": 0.45822740137577056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q56350400",
+          "label": "Arrius Maecius Gracchus",
+          "description": "Roman officer from the end of the 4th century",
+          "score": 0.4531895572769231,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q12898830",
+          "label": "Arrius",
+          "description": "nomen gentile",
+          "score": 0.37958650986353554,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q32978851",
+          "label": "Arrius",
+          "description": "Romanum nomen",
+          "score": 0.360994469622771,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q23854961",
+          "label": "Arrius",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.35770240674416226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q84403",
+          "label": "Arrius Nurus",
+          "description": "German poet, translator, Latinist and classical philologist (1907-1979)",
+          "score": 0.31414439231157304,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1515744",
+          "label": "Turbomeca Arrius",
+          "description": "turboshaft engine",
+          "score": 0.29536587491631505,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15057020"
+          ]
+        },
+        {
+          "qid": "Q12277036",
+          "label": "Gnaeus Arrius Augur",
+          "description": "Roman consul 121 AD",
+          "score": 0.28494594573974613,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q15784060",
+          "label": "Arrius",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.2800440639257431,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q743176",
+          "label": "5263 Arrius",
+          "description": "asteroides",
+          "score": 0.26804222509264947,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q1132171",
+          "label": "Lucius Flavius Aper",
+          "description": "praetorian prefect under Roman emperor Carus and father-in-law of emperor Numerian",
+          "score": 0.2679933793053907,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q21071248",
+          "label": "Arrius 18 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2513374832689121,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q20991185",
+          "label": "Arrius 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2510503546396891,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q20991194",
+          "label": "Arrius 9 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24245488057533898,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q20991201",
+          "label": "Arrius 13 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24178299878233223,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q21071278",
+          "label": "Arrius 46 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23944483671777989,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q21071275",
+          "label": "Arrius 44 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2389053371965244,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q21071259",
+          "label": "Arrius 30 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23856737886064794,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q21071276",
+          "label": "Arrius 45 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23408428106897622,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q21071178",
+          "label": "Arrius 47 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23230117533796574,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q20991196",
+          "label": "Arrius 10 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2321310361146286,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ionios",
+      "lemma": "ionius",
+      "ner_label": "NORP",
+      "start": 461,
+      "end": 467,
+      "qid": "Q465331",
+      "same_as": [
+        "Joni",
+        "Ionian Greeks",
+        "jónicos",
+        "Jonici"
+      ],
+      "wikidata_label": "Iones",
+      "wikidata_type": [
+        "Q4204501"
+      ],
+      "description": "historical Greek ethnic group",
+      "score": 0.5197021213444797,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q465331",
+      "candidates": [
+        {
+          "qid": "Q465331",
+          "label": "Iones",
+          "description": "historical Greek ethnic group",
+          "score": 0.5197021213444797,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4204501"
+          ]
+        },
+        {
+          "qid": "Q50312675",
+          "label": "Ionius",
+          "description": "figure in the Greek mythology",
+          "score": 0.4311674750844638,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q1480871",
+          "label": "Ionicus",
+          "description": "4-syllable metrical foot of light-light-heavy-heavy (⏑⏑‒‒); occurs in ancient Greek and Latin poetry; e.g: Mĭsĕrārūm (e)st nĕqu(e) ămōrī dărĕ lūdūm nĕquĕ dūlcī (Horace)",
+          "score": 0.4256733658986213,
+          "instance_of": []
+        },
+        {
+          "qid": "Q12878453",
+          "label": "Ionius",
+          "description": "set of mythological Greek characters",
+          "score": 0.41330135136842727,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26214208"
+          ]
+        },
+        {
+          "qid": "Q28113634",
+          "label": "Ionius",
+          "description": "juriste romain",
+          "score": 0.39843518733978267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37495",
+          "label": "Ionium mare",
+          "description": "an elongated bay of the Mediterranean Sea, south of the Adriatic Sea, bounded by Southern Italy (Calabria, Sicily, Salento peninsula) to the west, southern Albania to the north, and the west coast of Greece to the east",
+          "score": 0.3770204777067358,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q204894",
+            "http://www.wikidata.org/entity/Q166620"
+          ]
+        },
+        {
+          "qid": "Q3464122",
+          "label": "Ionius",
+          "description": "presbyter Castrensis martyr",
+          "score": 0.3574925810098648,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q620874",
+          "label": "Ionia",
+          "description": "historic region in western Asia Minor (modern-day Turkey)",
+          "score": 0.3568329910437266,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1620908"
+          ]
+        },
+        {
+          "qid": "Q115515518",
+          "label": "Ionius IX",
+          "description": "fictional character from Fire Emblem: Three Houses",
+          "score": 0.3494609859585762,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15632617",
+            "http://www.wikidata.org/entity/Q1569167"
+          ]
+        },
+        {
+          "qid": "Q504165",
+          "label": "Dialectus Ionica",
+          "description": "ancient Greek dialect",
+          "score": 0.325444108247757,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q33384"
+          ]
+        },
+        {
+          "qid": "Q37452921",
+          "label": "Ionita",
+          "description": "nomen gentilicium",
+          "score": 0.32429895053307217,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q107145613",
+          "label": "Ionică",
+          "description": "nomen gentilicium",
+          "score": 0.3232195357481639,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q987939",
+          "label": "Ionikos Nikaia F.C.",
+          "description": "Greek association football team",
+          "score": 0.3110485759606728,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15944511",
+            "http://www.wikidata.org/entity/Q476028"
+          ]
+        },
+        {
+          "qid": "Q30307205",
+          "label": "Ioniță",
+          "description": "nomen gentilicium",
+          "score": 0.3097108046213786,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q3154115",
+          "label": "Ionics",
+          "description": "journal",
+          "score": 0.29718214422464373,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q16329396",
+          "label": "Ionios School",
+          "description": "",
+          "score": 0.2923159249519047,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q423208"
+          ]
+        },
+        {
+          "qid": "Q186161",
+          "label": "Radiatio ionizans",
+          "description": "radiation that carries enough energy to liberate electrons from atoms or molecules",
+          "score": 0.29220843344926833,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1293220"
+          ]
+        },
+        {
+          "qid": "Q16179212",
+          "label": "Ionidium",
+          "description": "genus of plants",
+          "score": 0.28915886474507196,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093954",
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q116872238",
+          "label": "Ionius 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2840064690510432,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q20641951",
+          "label": "Ionica",
+          "description": "praenomen femininum",
+          "score": 0.283156818151474,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q136307020",
+          "label": "Ionios 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27762109498182935,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q4053771",
+          "label": "Ioni",
+          "description": "lake in Chukotka, Russia",
+          "score": 0.2657702005902926,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23397"
+          ]
+        },
+        {
+          "qid": "Q3502638",
+          "label": "Hainai",
+          "description": "indigenous American tribe",
+          "score": 0.2635191256403923,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3117863"
+          ]
+        },
+        {
+          "qid": "Q2649422",
+          "label": "Ionica Smeets",
+          "description": "Dutch blogger, journalist, mathematician, university professor and television presenter",
+          "score": 0.2493883164305436,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q135798944",
+          "label": "Ionios Academy 2004 [Num294841]",
+          "description": "› Tokens - Milled - Greece",
+          "score": 0.2493440694502882,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q113813711"
+          ]
+        },
+        {
+          "qid": "Q492596",
+          "label": "Chibanian",
+          "description": "third age of the Pleistocene epoch",
+          "score": 0.24203988290750064,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1123245",
+            "http://www.wikidata.org/entity/Q568683"
+          ]
+        },
+        {
+          "qid": "Q12878458",
+          "label": "Ionios Phalanx",
+          "description": "",
+          "score": 0.23973492473363875,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q176799"
+          ]
+        },
+        {
+          "qid": "Q40049026",
+          "label": "Ionidium bicolor",
+          "description": "species of plant",
+          "score": 0.23528282588178462,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q392110",
+          "label": "IONIS Education Group",
+          "description": "coetus privatus Francicus pro alta institutione",
+          "score": 0.23163716793060307,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q134161"
+          ]
+        },
+        {
+          "qid": "Q40049135",
+          "label": "Ionidium commune",
+          "description": "species of plant",
+          "score": 0.22154712622815914,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q57390206",
+          "label": "Ionic Liquids in Synthesis, Second Edition",
+          "description": "article published in 2007",
+          "score": 0.21999760816494626,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q94663",
+          "label": "Ionia Comitatus",
+          "description": "county in Michigan, United States",
+          "score": 0.2179591213482799,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13410496"
+          ]
+        },
+        {
+          "qid": "Q6063685",
+          "label": "Ionicus",
+          "description": "English illustrator and cartoonist",
+          "score": 0.1758681528843366,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q107231376",
+          "label": "Q107231376",
+          "description": "nomen gentilicium",
+          "score": 0.1337689111630122,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Hionios",
+      "lemma": "hionios",
+      "ner_label": "NORP",
+      "start": 478,
+      "end": 485,
+      "qid": "Q26264",
+      "same_as": [
+        "Kidariti",
+        "Regno Kidarita",
+        "Unni rossi"
+      ],
+      "wikidata_label": "Xionites",
+      "wikidata_type": [
+        "Q41710"
+      ],
+      "description": "Iranian-speaking people",
+      "score": 0.475361379981041,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q26264",
+      "candidates": [
+        {
+          "qid": "Q26264",
+          "label": "Xionites",
+          "description": "Iranian-speaking people",
+          "score": 0.475361379981041,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41710"
+          ]
+        },
+        {
+          "qid": "Q734677",
+          "label": "Chionis",
+          "description": "genus of birds",
+          "score": 0.35206600189208986,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q37575913",
+          "label": "Hionis",
+          "description": "nomen gentilicium",
+          "score": 0.34987795979548725,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1108149",
+          "label": "Chionides Comicus",
+          "description": "Athenian poet of Old Comedy",
+          "score": 0.3150594675540924,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1328260",
+          "label": "Eleusis",
+          "description": "eponymous hero of the town of Eleusis",
+          "score": 0.255753208398819,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q31273474",
+          "label": "Kokasoon",
+          "description": "stream in Estonia",
+          "score": 0.1845238585273425,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q47521"
+          ]
+        }
+      ]
+    }
+  ]
+}

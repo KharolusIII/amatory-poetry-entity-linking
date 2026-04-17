@@ -1,0 +1,407 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_080.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gelli",
+      "lemma": "Gellius",
+      "ner_label": "PERSON",
+      "start": 12,
+      "end": 17,
+      "qid": "Q32979209",
+      "same_as": [
+        "Gellio",
+        "Gelio"
+      ],
+      "wikidata_label": "Gellius",
+      "wikidata_type": [
+        "Q3760158"
+      ],
+      "description": "Romanum nomen",
+      "score": 0.3533423284689586,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979209",
+      "candidates": [
+        {
+          "qid": "Q32979209",
+          "label": "Gellius",
+          "description": "Romanum nomen",
+          "score": 0.3533423284689586,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q294800",
+          "label": "Aulus Gellius",
+          "description": "2nd century Roman author and grammarian",
+          "score": 0.35262381553649896,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q41153778",
+          "label": "Gellius",
+          "description": "genus of sponges",
+          "score": 0.33854966759681704,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q61480358",
+          "label": "Gellius",
+          "description": "subgenus of sponges",
+          "score": 0.32596839070320127,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q92987735",
+          "label": "Gellius",
+          "description": "praenomen masculinum",
+          "score": 0.31788273751735685,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q674741",
+          "label": "Gnaeus Gellius",
+          "description": "2nd century BC Roman historian",
+          "score": 0.3074206978082657,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1499750",
+          "label": "Gellius",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.3041216909885407,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q488449",
+          "label": "Gellius Egnatius",
+          "description": "Samnite leader of the Varriani (died 295 BC)",
+          "score": 0.2838320130239363,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106981931",
+          "label": "Gellius toxius",
+          "description": "species of sponges",
+          "score": 0.2833913907408715,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q106981929",
+          "label": "Gellius regius",
+          "description": "species of sponges",
+          "score": 0.2579929165542126,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q259083",
+          "label": "Gellius Maximus",
+          "description": "Roman usurper of the imperial throne (died 219)",
+          "score": 0.2578495369716124,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q118372382",
+          "label": "Gellius 8 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2516970674196879,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108275749",
+          "label": "Gellius 10 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2497269919424346,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109146375",
+          "label": "Gellius (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24818065981070203,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q118372366",
+          "label": "Gellius 24 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24690219669631033,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108275750",
+          "label": "Gellius 9 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24668691555658978,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q118372372",
+          "label": "Gellius 18 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24569894432118444,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q118352450",
+          "label": "Gellius 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24332561815778414,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q41164938",
+          "label": "Gellius flabelliformis",
+          "description": "species of sponge",
+          "score": 0.24103910018657815,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q106981926",
+          "label": "Gellius epocheomaius",
+          "description": "species of sponges",
+          "score": 0.24001109244094954,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q116767024",
+          "label": "Gellius Flieringa",
+          "description": "Dutch management consultant",
+          "score": 0.23247003406286237,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109146367",
+          "label": "Gellius 3 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22749560276667274,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q3462983",
+          "label": "Haliclona rava",
+          "description": "species of sponge",
+          "score": 0.1540610795021057,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q113379034",
+          "label": "Q113379034",
+          "description": "nomen gentilicium",
+          "score": 0.1489844727019469,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Uictoris",
+      "lemma": "Uictor",
+      "ner_label": "PERSON",
+      "start": 262,
+      "end": 270,
+      "qid": "Q135651134",
+      "same_as": [],
+      "wikidata_label": "Victoris",
+      "wikidata_type": [
+        "Q60075825",
+        "Q1445650",
+        "Q375011"
+      ],
+      "description": "commemoration of Victor, Bishop of Piacenza",
+      "score": 0.3322521716356278,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q135651134",
+      "candidates": [
+        {
+          "qid": "Q135651134",
+          "label": "Victoris",
+          "description": "commemoration of Victor, Bishop of Piacenza",
+          "score": 0.3322521716356278,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q60075825",
+            "http://www.wikidata.org/entity/Q1445650",
+            "http://www.wikidata.org/entity/Q375011"
+          ]
+        },
+        {
+          "qid": "Q130237391",
+          "label": "Victoris Mauri",
+          "description": "feast of Saint Victor Maurus, Martyr",
+          "score": 0.32438643845644866,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q60075825",
+            "http://www.wikidata.org/entity/Q1445650",
+            "http://www.wikidata.org/entity/Q375011"
+          ]
+        },
+        {
+          "qid": "Q116728",
+          "label": "Victoria",
+          "description": "British princess (1840-1901), Empress of Germany and Queen consort of Prussia from March to June 1888",
+          "score": 0.2966963216662407,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q134112595",
+          "label": "Victoris et soc.",
+          "description": "celebration of Victor of Marseilles et al., Martyrs",
+          "score": 0.29654901842276254,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q60075825",
+            "http://www.wikidata.org/entity/Q1445650",
+            "http://www.wikidata.org/entity/Q375011"
+          ]
+        },
+        {
+          "qid": "Q9439",
+          "label": "Victoria",
+          "description": "Queen of the United Kingdom from 1837 to 1901, Empress of India from 1876 to 1901 (1819–1901)",
+          "score": 0.29233761668205266,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q963152",
+          "label": "Victoria",
+          "description": "historical city in Hong Kong",
+          "score": 0.29159150446454685,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q150642",
+          "label": "Victorius Emmanuel III",
+          "description": "King of Italy from 1900 to 1946",
+          "score": 0.27986655342167815,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q234542",
+          "label": "Princess Victoria of the United Kingdom",
+          "description": "fourth child and second daughter of Edward VII and Alexandra of Denmark (1868-1935)",
+          "score": 0.27576070707577927,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q130237360",
+          "label": "Victoris Bracharensis",
+          "description": "feast of Saint Victor, Martyr at Braga",
+          "score": 0.27470247288202415,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q60075825",
+            "http://www.wikidata.org/entity/Q1445650",
+            "http://www.wikidata.org/entity/Q375011"
+          ]
+        },
+        {
+          "qid": "Q601846",
+          "label": "Victor Tunnunensis",
+          "description": "priest and chronicler",
+          "score": 0.27034336410138915,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q168691",
+          "label": "Victorius Emmanuel II",
+          "description": "King of Sardinia (1849–1861) and King of Italy (1861–1878)",
+          "score": 0.2678784453868866,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5505",
+          "label": "Lacus Victoria",
+          "description": "lake in east-central Africa",
+          "score": 0.2608609970771905,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3505788",
+            "http://www.wikidata.org/entity/Q23397"
+          ]
+        },
+        {
+          "qid": "Q36687",
+          "label": "Victoria",
+          "description": "state of Australia",
+          "score": 0.2507182501256466,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5852411"
+          ]
+        },
+        {
+          "qid": "Q57648",
+          "label": "Victoria of Baden",
+          "description": "Queen consort of Sweden (1907-1930)",
+          "score": 0.21527984005212786,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q57658",
+          "label": "Princess Victoria of Hesse and by Rhine",
+          "description": "Member of the House of Hesse-Darmstadt (1863–1950)",
+          "score": 0.17811604350805282,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

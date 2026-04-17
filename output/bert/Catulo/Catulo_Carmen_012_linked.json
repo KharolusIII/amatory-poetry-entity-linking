@@ -182,57 +182,211 @@
       "ner_label": "LOC",
       "start": 464,
       "end": 471,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q10965",
+      "same_as": [
+        "río Ebro",
+        "Ebre",
+        "Iberus"
+      ],
+      "wikidata_label": "Hiberus",
+      "wikidata_type": [
+        "Q4022"
+      ],
+      "description": "river in Spain",
+      "score": 0.313243571917216,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q10965",
       "candidates": [
         {
           "qid": "Q10965",
           "label": "Hiberus",
           "description": "river in Spain",
-          "score": 0.31324355850617086,
+          "score": 0.313243571917216,
           "instance_of": [
             "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q37259304",
+          "label": "Hiber",
+          "description": "nomen gentilicium",
+          "score": 0.3046498532096545,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q22890",
+          "label": "Hibernia",
+          "description": "island in the North Atlantic Ocean",
+          "score": 0.29264430605605535,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3502482",
+            "http://www.wikidata.org/entity/Q23442"
           ]
         },
         {
           "qid": "Q124152416",
           "label": "Hiberus",
           "description": "Romanum cognomen",
-          "score": 0.28738439828157425,
+          "score": 0.28738442510366435,
           "instance_of": [
             "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q192597",
+          "label": "Hibernian F.C.",
+          "description": "association football club in Edinburgh, Scotland",
+          "score": 0.28426895418003495,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q476028"
+          ]
+        },
+        {
+          "qid": "Q41735",
+          "label": "Mare Hibernicum",
+          "description": "sea that separates the islands of Ireland and Great Britain",
+          "score": 0.27730649068167335,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q165"
           ]
         },
         {
           "qid": "Q18816344",
           "label": "Hiberius",
           "description": "1st century AD Roman freedman who was briefly governor of Egypt",
-          "score": 0.27566026091575624,
+          "score": 0.2756602072715759,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q377916",
+          "label": "Hibero-America",
+          "description": "countries in the Americas which were formerly colonies of Spain or Portugal",
+          "score": 0.2716661901701064,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q137186904"
+          ]
+        },
+        {
+          "qid": "Q499857",
+          "label": "hibernoma",
+          "description": "rare benign slow growing adipose tissue tumor, characterized by the presence of polygonal brown fat cells with multivacuolated and/or granular cytoplasm. The tumor is usually painless and is most often seen in young adults",
+          "score": 0.2704202788571517,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12136"
+          ]
+        },
+        {
+          "qid": "Q170826",
+          "label": "Hiberni",
+          "description": "Celtic people",
+          "score": 0.26662336162158423,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41710"
+          ]
+        },
+        {
+          "qid": "Q936187",
+          "label": "Hibernians F.C.",
+          "description": "association football club in Malta",
+          "score": 0.2664077784978982,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q476028"
+          ]
+        },
+        {
+          "qid": "Q190992",
+          "label": "Hibērī",
+          "description": "historical ethnical group of the Iberian peninsula",
+          "score": 0.26211930192433874,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4204501"
+          ]
+        },
+        {
+          "qid": "Q302980",
+          "label": "Hibernia",
+          "description": "Classical Latin name for Ireland",
+          "score": 0.262001880466938,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q134607850"
+          ]
+        },
+        {
+          "qid": "Q1075293",
+          "label": "Hibernus Americanus",
+          "description": "ethnic group; Americans of Irish birth or descent",
+          "score": 0.2612815517645616,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25380035"
+          ]
+        },
+        {
+          "qid": "Q159408",
+          "label": "hibernation",
+          "description": "physiological state of dormant inactivity in order to pass the winter season",
+          "score": 0.2611460248629252,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2996394"
           ]
         },
         {
           "qid": "Q21849731",
           "label": "Hiberus Fossa",
           "description": "fossa on Lutetia",
-          "score": 0.24973937749862668,
+          "score": 0.24973933726549147,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1439394"
+          ]
+        },
+        {
+          "qid": "Q683732",
+          "label": "Hiberniae scripta",
+          "description": "writings from the island of Ireland",
+          "score": 0.22992300838232038,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q109551565"
+          ]
+        },
+        {
+          "qid": "Q27",
+          "label": "Hibernia",
+          "description": "civitas Europae",
+          "score": 0.2294969102591276,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q127693126",
+            "http://www.wikidata.org/entity/Q3624078",
+            "http://www.wikidata.org/entity/Q112099",
+            "http://www.wikidata.org/entity/Q6256"
+          ]
+        },
+        {
+          "qid": "Q2834369",
+          "label": "hibernating myocardium",
+          "description": "state when some segments of the myocardium exhibit abnormalities of contractile function",
+          "score": 0.22206768423318865,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112193867"
           ]
         },
         {
           "qid": "Q125199249",
           "label": "Hiberus 2 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2187409664193789,
+          "score": 0.21874099324146906,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q26",
+          "label": "Hibernia Septentrionalis",
+          "description": "part of the United Kingdom situated on the island of Ireland",
+          "score": 0.21719230466311978,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3336843"
           ]
         },
         {
@@ -397,23 +551,41 @@
         "Q5"
       ],
       "description": "Roman painter under Nero",
-      "score": 0.5025837329030037,
+      "score": 0.5025837463140488,
       "wikidata_url": "https://www.wikidata.org/wiki/Q1395422",
       "candidates": [
         {
           "qid": "Q1395422",
           "label": "Famulus",
           "description": "Roman painter under Nero",
-          "score": 0.5025837329030037,
+          "score": 0.5025837463140488,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q112126633",
+          "label": "Fabulla",
+          "description": "medical writer of the Roman Empire",
+          "score": 0.47411875396966935,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109040645",
+          "label": "Fabullinus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27806551082461484,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q109040629",
           "label": "Fabullus 2 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.26060164792864926,
+          "score": 0.26060162110655916,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
@@ -422,7 +594,7 @@
           "qid": "Q109040617",
           "label": "Fabullus 4 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.25702187790005815,
+          "score": 0.25702186448901304,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
@@ -431,7 +603,7 @@
           "qid": "Q116812827",
           "label": "Fabullus 3 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.25352598054736264,
+          "score": 0.25352599395840775,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -440,7 +612,43 @@
           "qid": "Q116812828",
           "label": "Fabullus 1 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.24867869241564877,
+          "score": 0.24867870582669388,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812829",
+          "label": "Fabulla 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22949216153585547,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040661",
+          "label": "Fabulla 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22553163852655525,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040676",
+          "label": "Fabulla 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22346746411287424,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812830",
+          "label": "Fabulla 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2192613513406479,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]

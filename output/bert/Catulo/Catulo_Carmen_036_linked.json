@@ -287,157 +287,14 @@
       "ner_label": "PERSON",
       "start": 80,
       "end": 88,
-      "qid": "Q5011",
-      "same_as": [
-        "Amor",
-        "Cupido",
-        "Amoretten",
-        "Cupido",
-        "Amor",
-        "Amour",
-        "Amore",
-        "Amore",
-        "Cupido"
-      ],
-      "wikidata_label": "Amor",
-      "wikidata_type": [
-        "Q11688446",
-        "Q2239243",
-        "Q1470705"
-      ],
-      "description": "Roman deity, counterpart of Eros",
-      "score": 0.5071622234582901,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q5011",
-      "candidates": [
-        {
-          "qid": "Q5011",
-          "label": "Amor",
-          "description": "Roman deity, counterpart of Eros",
-          "score": 0.5071622234582901,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q11688446",
-            "http://www.wikidata.org/entity/Q2239243",
-            "http://www.wikidata.org/entity/Q1470705"
-          ]
-        },
-        {
-          "qid": "Q21509655",
-          "label": "Christopher N. Cupido",
-          "description": "botanist",
-          "score": 0.49926170974969863,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q37461191",
-          "label": "Cupido",
-          "description": "nomen gentilicium",
-          "score": 0.3689822355906169,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q101352"
-          ]
-        },
-        {
-          "qid": "Q3699549",
-          "label": "Cupid",
-          "description": "fresco by Piero della Francesca in the Basilica of San Francesco in Arezzo",
-          "score": 0.3438016376892726,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q22669139"
-          ]
-        },
-        {
-          "qid": "Q42330030",
-          "label": "Cupido",
-          "description": "praenomen masculinum",
-          "score": 0.3287586122751236,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q12308941"
-          ]
-        },
-        {
-          "qid": "Q50754405",
-          "label": "Cupido",
-          "description": "taxon subgenus of Cupido",
-          "score": 0.3275790840387345,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q775842",
-          "label": "Cupido",
-          "description": "emotion of longing or hoping for a person, object, or outcome",
-          "score": 0.3232661858201027,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q9415"
-          ]
-        },
-        {
-          "qid": "Q286700",
-          "label": "Cupido",
-          "description": "genus of insects",
-          "score": 0.3140008434653282,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q156988",
-          "label": "(763) Cupidon",
-          "description": "asteroides",
-          "score": 0.28670465320348737,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q3863"
-          ]
-        },
-        {
-          "qid": "Q123903663",
-          "label": "Cupido",
-          "description": "vocal track by Bankzitters; 2023 studio recording",
-          "score": 0.2830271363258362,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q55850593"
-          ]
-        },
-        {
-          "qid": "Q21078344",
-          "label": "Cupidinimus",
-          "description": "genus of mammals",
-          "score": 0.2811645066267565,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q23038290"
-          ]
-        },
-        {
-          "qid": "Q243913",
-          "label": "Cupido minimus",
-          "description": "species of insect",
-          "score": 0.26101953881708057,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q20731854",
-          "label": "Cupidinimus halli",
-          "description": "species of mammal",
-          "score": 0.22854739642143249,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q23038290"
-          ]
-        },
-        {
-          "qid": "Q286921",
-          "label": "Cupido argiades",
-          "description": "species of insect",
-          "score": 0.22711409841264996,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        }
-      ]
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
     },
     {
       "surface_form": "Ancona",
@@ -614,13 +471,20 @@
       "ner_label": "NORP",
       "start": 447,
       "end": 453,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q3561710",
+      "same_as": [
+        "Golgi"
+      ],
+      "wikidata_label": "Golgi",
+      "wikidata_type": [
+        "Q3395377",
+        "Q3257686",
+        "Q839954",
+        "Q486972"
+      ],
+      "description": "ancient place on Cyprus with Aphrodite sanctuary",
+      "score": 0.3330557060241699,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3561710",
       "candidates": [
         {
           "qid": "Q3561710",
@@ -750,13 +614,19 @@
       "ner_label": "LOC",
       "start": 474,
       "end": 481,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q34615",
+      "same_as": [
+        "Atria",
+        "Atri"
+      ],
+      "wikidata_label": "Hadria",
+      "wikidata_type": [
+        "Q747074",
+        "Q148837"
+      ],
+      "description": "Italiae municipium",
+      "score": 0.35254787504673,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q34615",
       "candidates": [
         {
           "qid": "Q34615",
@@ -774,10 +644,10 @@
           "description": "central district and city in Edirne Province, Turkey",
           "score": 0.33227018872896835,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q1549591",
             "http://www.wikidata.org/entity/Q1147395",
             "http://www.wikidata.org/entity/Q15284",
-            "http://www.wikidata.org/entity/Q515"
+            "http://www.wikidata.org/entity/Q515",
+            "http://www.wikidata.org/entity/Q1549591"
           ]
         },
         {

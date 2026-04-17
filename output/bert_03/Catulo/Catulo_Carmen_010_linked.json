@@ -1,0 +1,1383 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_010.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Uarus",
+      "lemma": "Uarus",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 5,
+      "qid": "Q214765",
+      "same_as": [
+        "Varus",
+        "Varo",
+        "Varo",
+        "Publius Quinctilius Varus",
+        "Publio Quintillo Varo"
+      ],
+      "wikidata_label": "Publius Quinctilius Varus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Roman politician and governor; known for being defeated by the Germans led by Arminius at the battle of the Teutoburg Forest",
+      "score": 0.47889971008896826,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q214765",
+      "candidates": [
+        {
+          "qid": "Q214765",
+          "label": "Publius Quinctilius Varus",
+          "description": "ancient Roman politician and governor; known for being defeated by the Germans led by Arminius at the battle of the Teutoburg Forest",
+          "score": 0.47889971008896826,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q100255096",
+          "label": "Varus",
+          "description": "playable character from the game League of Legends",
+          "score": 0.44881913930177686,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q95074"
+          ]
+        },
+        {
+          "qid": "Q125147290",
+          "label": "Varus",
+          "description": "grammarian and character in the Deipnosophists",
+          "score": 0.43645503068963687,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q114428702",
+          "label": "Varusca Brusegan",
+          "description": "researcher",
+          "score": 0.3522076105432851,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2443822",
+          "label": "varus deformity",
+          "description": "medical term for the inward angulation of the distal segment of a bone or joint",
+          "score": 0.2660691207647324,
+          "instance_of": []
+        },
+        {
+          "qid": "Q933979",
+          "label": "Varus",
+          "description": "river in Southern France",
+          "score": 0.26584275434414545,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q573344"
+          ]
+        },
+        {
+          "qid": "Q4468491",
+          "label": "Varus",
+          "description": "Soviet parson and deacon (1880-1938)",
+          "score": 0.2606844139099121,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q23853721",
+          "label": "Varus",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.2423714473346869,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q134059",
+          "label": "Uaru",
+          "description": "genus of fishes",
+          "score": 0.2310436156888803,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q133934609",
+          "label": "Varus",
+          "description": "family name",
+          "score": 0.2240148515254259,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q111993414",
+          "label": "Varustin",
+          "description": "nomen gentilicium",
+          "score": 0.21481824235465283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q114944216",
+          "label": "Varus",
+          "description": "retail chain",
+          "score": 0.2037329089641571,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q18043413"
+          ]
+        },
+        {
+          "qid": "Q119167456",
+          "label": "Varus",
+          "description": "taxon",
+          "score": 0.19702517695724964,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q12789",
+          "label": "Varus",
+          "description": "praefectura Franciae",
+          "score": 0.19682051435112952,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6465"
+          ]
+        },
+        {
+          "qid": "Q11954348",
+          "label": "Varus",
+          "description": "Romanum cognomen",
+          "score": 0.19411886267364026,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q2510961",
+          "label": "Varus-Kurier",
+          "description": "German popular scientific journal in the field of provincial Roman archaeology",
+          "score": 0.1850908189865888,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1002697"
+          ]
+        },
+        {
+          "qid": "Q1762",
+          "label": "Elagabalus",
+          "description": "Roman Emperor (218-222)",
+          "score": 0.1819516230374575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q209572",
+          "label": "military service",
+          "description": "performing the service in the armed forces of a state",
+          "score": 0.17694255468391237,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1914636"
+          ]
+        },
+        {
+          "qid": "Q114277435",
+          "label": "Varus 13 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.17373646094795617,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q2510968",
+          "label": "varus gonarthrosis",
+          "description": "",
+          "score": 0.15282591297898604,
+          "instance_of": []
+        },
+        {
+          "qid": "Q24646653",
+          "label": "Varus-Gesellschaft zur Förderung der Vor- und Frühgeschichtlichen Ausgrabungen im Osnabrücker Land",
+          "description": "",
+          "score": 0.11798634012636629,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1238998"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Bithynia",
+      "lemma": "Bithynia",
+      "ner_label": "LOC",
+      "start": 213,
+      "end": 221,
+      "qid": "Q373189",
+      "same_as": [],
+      "wikidata_label": "Bithynia",
+      "wikidata_type": [
+        "Q3024240",
+        "Q1620908",
+        "Q1414991",
+        "Q34876"
+      ],
+      "description": "ancient region of Asia Minor",
+      "score": 0.5423681944608688,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q373189",
+      "candidates": [
+        {
+          "qid": "Q373189",
+          "label": "Bithynia",
+          "description": "ancient region of Asia Minor",
+          "score": 0.5423681944608688,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3024240",
+            "http://www.wikidata.org/entity/Q1620908",
+            "http://www.wikidata.org/entity/Q1414991",
+            "http://www.wikidata.org/entity/Q34876"
+          ]
+        },
+        {
+          "qid": "Q25535434",
+          "label": "Bithynia",
+          "description": "province romaine",
+          "score": 0.5149339437484741,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q913382",
+          "label": "Bithynia et Pontus",
+          "description": "provincia Romana",
+          "score": 0.47462884169358477,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q151256",
+          "label": "Bithynia",
+          "description": "genus of molluscs",
+          "score": 0.3616059228777886,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3762571",
+          "label": "Bithynia (regnum)",
+          "description": "hellenistic kingdom that existed from the 4th century BC to 74 BC",
+          "score": 0.3614776667952537,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3932025"
+          ]
+        },
+        {
+          "qid": "Q21091887",
+          "label": "Bithynia",
+          "description": "theme (province) of the Byzantine Empire",
+          "score": 0.3555216401815414,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q379817"
+          ]
+        },
+        {
+          "qid": "Q130237170",
+          "label": "Bithynia",
+          "description": "Roman personification of the region and province of Bithynia",
+          "score": 0.3534387707710266,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q207174"
+          ]
+        },
+        {
+          "qid": "Q21439901",
+          "label": "Bithynia",
+          "description": "subgenus of molluscs",
+          "score": 0.35328719913959505,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q111080635",
+          "label": "SS Rembrandt",
+          "description": "freight ship, 1857-1913",
+          "score": 0.30159169778227807,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105999"
+          ]
+        },
+        {
+          "qid": "Q835427",
+          "label": "Bithynia tentaculata",
+          "description": "species of gastropod",
+          "score": 0.3000920972653798,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4918878",
+          "label": "Bithynia siamensis",
+          "description": "species of mollusc",
+          "score": 0.2930156524364765,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q16842533",
+          "label": "Bithynia walkeri",
+          "description": "species of mollusc",
+          "score": 0.2905897289514542,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5388575",
+          "label": "Bithynia funiculata",
+          "description": "species of mollusc",
+          "score": 0.28754253172212174,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3202448",
+          "label": "Bithynia leachii",
+          "description": "species of mollusc",
+          "score": 0.27910413444042204,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4918873",
+          "label": "Bithynia majorcina",
+          "description": "species of mollusc",
+          "score": 0.2742625857775028,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4918881",
+          "label": "Bithynia troschelii",
+          "description": "species of mollusc",
+          "score": 0.2739939027362399,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13439634",
+          "label": "Bithynia forcarti",
+          "description": "species of mollusc",
+          "score": 0.2707443109750748,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q106125240",
+          "label": "Bithynia leberonensis",
+          "description": "species of mollusc",
+          "score": 0.26737036288812244,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q19993839",
+          "label": "Bithynia (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2531663502256076,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q10728235",
+          "label": "Bithynia transsilvanica",
+          "description": "species of mollusc",
+          "score": 0.24946921251473886,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13439638",
+          "label": "Bithynia starmuehlneri",
+          "description": "species of mollusc",
+          "score": 0.24864878982305527,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13439635",
+          "label": "Bithynia mazandaranensis",
+          "description": "species of mollusc",
+          "score": 0.2363316833972931,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q7134553",
+          "label": "Parafossarulus manchouricus",
+          "description": "species of mollusc",
+          "score": 0.2020615690946579,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catulle",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 874,
+      "end": 881,
+      "qid": "Q163079",
+      "same_as": [
+        "Catullo",
+        "Caius Valerius Catullus",
+        "Gaius Valerius Catullus",
+        "Cayo Valerio Catulo",
+        "Caio Valerio Catullo",
+        "Valerio Catullo",
+        "Caius Valerius Catullus",
+        "Catullus"
+      ],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8090432426333427,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8090432426333427,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q67135663",
+          "label": "Catullus",
+          "description": "Ancient Roman poet and mimograph",
+          "score": 0.5373760804533959,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q87494025",
+          "label": "Catullus",
+          "description": "episode of In Our Time",
+          "score": 0.3649420509735743,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q57608327"
+          ]
+        },
+        {
+          "qid": "Q45179156",
+          "label": "Catullus",
+          "description": "dictionary entry",
+          "score": 0.3605948776006699,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1580166"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.34185239225625996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q25908307",
+          "label": "Catullus",
+          "description": "crater on Mercury",
+          "score": 0.3208475440740586,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3240715"
+          ]
+        },
+        {
+          "qid": "Q136065646",
+          "label": "Catullus",
+          "description": "",
+          "score": 0.3078590877354145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q62030469",
+          "label": "Catullus",
+          "description": "Catullus-inspired fiction based Hungarian drama of Milán Füst",
+          "score": 0.30443827211856844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2004789",
+          "label": "Catullus",
+          "description": "Dutch publishing house",
+          "score": 0.29968008697032933,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.29889760382035196,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q2132934",
+          "label": "Catullus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.29836659580469127,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.26547563616571757,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q35338923",
+          "label": "Catullus 8 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2652517534646333,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q35337923",
+          "label": "Catullus 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26097511871188295,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q35338901",
+          "label": "Catullus 5 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2586919016990007,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q35337880",
+          "label": "Catullus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25803274883359084,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q35337858",
+          "label": "Catullus 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25451387836068284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q35337945",
+          "label": "Catullus 7 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24918524099915634,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q130323021",
+          "label": "Liber Catulli (ed. Merrill)",
+          "description": "edition of Catullus' poetry",
+          "score": 0.2466754339197103,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q583961",
+          "label": "11965 Catullus",
+          "description": "asteroides",
+          "score": 0.23269865464419126,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q138425069",
+          "label": "Laurentianus Plut.33.11",
+          "description": "manuscript of Catullus in the Biblioteca Medicea Laurenziana",
+          "score": 0.1992270471493403,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189",
+            "http://www.wikidata.org/entity/Q87167"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Sarapim",
+      "lemma": "Sarapis",
+      "ner_label": "PERSON",
+      "start": 917,
+      "end": 924,
+      "qid": "Q214554",
+      "same_as": [
+        "Sarapis",
+        "Sarapis",
+        "Sárapis",
+        "Sérapis",
+        "User Hep",
+        "User-Hep",
+        "Sarapide",
+        "Sarapis",
+        "Serapis",
+        "Sarapis"
+      ],
+      "wikidata_label": "Serapis",
+      "wikidata_type": [
+        "Q22989102",
+        "Q146083"
+      ],
+      "description": "Graeco-Egyptian god",
+      "score": 0.4601437766849995,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q214554",
+      "candidates": [
+        {
+          "qid": "Q214554",
+          "label": "Serapis",
+          "description": "Graeco-Egyptian god",
+          "score": 0.4601437766849995,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q146083"
+          ]
+        },
+        {
+          "qid": "Q3955787",
+          "label": "Sarapion Sindoneus",
+          "description": "asceta",
+          "score": 0.45400319808721545,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q124666145",
+          "label": "Sarapson",
+          "description": "nomen gentilicium",
+          "score": 0.3274768195549647,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q47482885",
+          "label": "Sarap",
+          "description": "nomen gentilicium",
+          "score": 0.32415481011072794,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q39228611",
+          "label": "Sarapidus",
+          "description": "genus of insects",
+          "score": 0.3155611604452133,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q112243951",
+          "label": "Sarapik",
+          "description": "nomen gentilicium",
+          "score": 0.30855871708620164,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q18060145",
+          "label": "SAR1AP1",
+          "description": "pseudogene in the species Homo sapiens",
+          "score": 0.3050725395480792,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q277338",
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q28323391",
+          "label": "Sarapuu",
+          "description": "nomen gentilicium",
+          "score": 0.30494920008239296,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q61950700",
+          "label": "Sarapää",
+          "description": "nomen gentilicium",
+          "score": 0.2968133493548348,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q60498660",
+          "label": "Sarap",
+          "description": "human settlement in Polba-Dadpur community development block, Chinsurah subdivision, Hooghly district, India",
+          "score": 0.2882039691011111,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q56436498"
+          ]
+        },
+        {
+          "qid": "Q111773460",
+          "label": "Sarapatková",
+          "description": "nomen gentilicium",
+          "score": 0.28792511522769926,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q26758260",
+          "label": "Sarap Island",
+          "description": "island in Pelalawan Regency, Riau Province, Indonesia",
+          "score": 0.2828407349685828,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q16166386",
+          "label": "Šarapatka",
+          "description": "nomen gentilicium",
+          "score": 0.268531263868014,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q20517865",
+          "label": "Sarapony",
+          "description": "village in Belarus",
+          "score": 0.2671154076854388,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q65661087"
+          ]
+        },
+        {
+          "qid": "Q19731919",
+          "label": "Sarapat",
+          "description": "village in East Barito Regency, Central Kalimantan, Indonesia",
+          "score": 0.2669146112388089,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26211545"
+          ]
+        },
+        {
+          "qid": "Q24841990",
+          "label": "Sarappo Keke Island",
+          "description": "island in Pangkajene and Islands Regency, South Sulawesi Province, Indonesia",
+          "score": 0.2638632419208686,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q207524"
+          ]
+        },
+        {
+          "qid": "Q87812693",
+          "label": "Serapis",
+          "description": "Marble bust",
+          "score": 0.2591490643365043,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q241045"
+          ]
+        },
+        {
+          "qid": "Q2416939",
+          "label": "Sarapidus australis",
+          "description": "species of insect",
+          "score": 0.2537786084872026,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q25019989",
+          "label": "Sarappo Lompo Island",
+          "description": "island in Pangkajene and Islands Regency, South Sulawesi Province, Indonesia",
+          "score": 0.25286704468622545,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q207524"
+          ]
+        },
+        {
+          "qid": "Q193505",
+          "label": "Sarapul",
+          "description": "human settlement in Russia, in the Udmurt Republic",
+          "score": 0.2502269595151856,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7930989",
+            "http://www.wikidata.org/entity/Q192287"
+          ]
+        },
+        {
+          "qid": "Q65105054",
+          "label": "Sarapistonmäki",
+          "description": "",
+          "score": 0.2328438609838486,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12131650"
+          ]
+        },
+        {
+          "qid": "Q106264503",
+          "label": "Q106264503",
+          "description": "nomen gentilicium",
+          "score": 0.22939012814043225,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q19997291",
+          "label": "Sarapion 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2222048410412037,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q26720688",
+          "label": "Sarapis-Pluto Ra 29",
+          "description": "sculpture stored in the musée Saint-Raymond of Toulouse",
+          "score": 0.20991999491667135,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q860861",
+            "http://www.wikidata.org/entity/Q220659"
+          ]
+        },
+        {
+          "qid": "Q110074570",
+          "label": "Sarapion 1a (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20659316895054836,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19905027",
+          "label": "Säräpäle",
+          "description": "human settlement in Zäy District, Tatarstan",
+          "score": 0.19310759911934533,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q282",
+          "label": "vinum",
+          "description": "alcoholic drink typically made from grapes through the fermentation process",
+          "score": 0.1846432089805603,
+          "instance_of": []
+        },
+        {
+          "qid": "Q115481061",
+          "label": "Q115481061",
+          "description": "",
+          "score": 0.1630334123969078,
+          "instance_of": []
+        },
+        {
+          "qid": "Q58332553",
+          "label": "Q58332553",
+          "description": "",
+          "score": 0.13177029490470887,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Cinna",
+      "lemma": "Cinna",
+      "ner_label": "PERSON",
+      "start": 1026,
+      "end": 1031,
+      "qid": "Q14329531",
+      "same_as": [],
+      "wikidata_label": "Cinna",
+      "wikidata_type": [
+        "Q15773347",
+        "Q15632617",
+        "Q3658341",
+        "Q95074"
+      ],
+      "description": "fictional character",
+      "score": 0.5309684574604034,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q14329531",
+      "candidates": [
+        {
+          "qid": "Q14329531",
+          "label": "Cinna",
+          "description": "fictional character",
+          "score": 0.5309684574604034,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15773347",
+            "http://www.wikidata.org/entity/Q15632617",
+            "http://www.wikidata.org/entity/Q3658341",
+            "http://www.wikidata.org/entity/Q95074"
+          ]
+        },
+        {
+          "qid": "Q11913876",
+          "label": "Cinna",
+          "description": "late Roman Republican jurist and disciple of Servius Sulpicius",
+          "score": 0.5204958528280258,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q124547216",
+          "label": "Cinna",
+          "description": "Twitch streamer",
+          "score": 0.4974527403712272,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q57519954",
+          "label": "Cinna",
+          "description": "mythical spouse of Phoroneus",
+          "score": 0.49674184769392016,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q1092524",
+          "label": "Cinna",
+          "description": "ancient city of Galatia, in modern-day Turkey",
+          "score": 0.35433453122774755,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15217609"
+          ]
+        },
+        {
+          "qid": "Q2115594",
+          "label": "Cinna",
+          "description": "genus of woodreed grasses",
+          "score": 0.3245648443698883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2972822",
+          "label": "Cinna",
+          "description": "tragedy by Pierre Corneille written for the Théâtre du Marais in 1639",
+          "score": 0.3212485107282797,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q28917",
+          "label": "styrene",
+          "description": "compositum chemicum",
+          "score": 0.3000246418210177,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q113145171"
+          ]
+        },
+        {
+          "qid": "Q28165",
+          "label": "Cinnamum",
+          "description": "spice obtained from the inner bark of several tree species from the genus Cinnamomum",
+          "score": 0.299761570416964,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q95997873",
+            "http://www.wikidata.org/entity/Q25403900",
+            "http://www.wikidata.org/entity/Q735160"
+          ]
+        },
+        {
+          "qid": "Q27282",
+          "label": "Cinnamomum",
+          "description": "genus of plants",
+          "score": 0.2892052337527275,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q56244994",
+          "label": "Cinna",
+          "description": "opera by Bonifacio Asioli",
+          "score": 0.285418164730072,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q58483083"
+          ]
+        },
+        {
+          "qid": "Q370239",
+          "label": "Cinnamomum verum",
+          "description": "species of flowering plant",
+          "score": 0.28461974263191225,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q97739293",
+          "label": "Cinna",
+          "description": "Romanum cognomen",
+          "score": 0.28382541537284856,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q21156956",
+          "label": "Cinnamomum aromaticum",
+          "description": "species of plant",
+          "score": 0.2613079279390248,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1661611",
+          "label": "Cinnamomum tamala",
+          "description": "species of plant",
+          "score": 0.2582222771644592,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q204148",
+          "label": "Cinnamomum cassia",
+          "description": "species of plant",
+          "score": 0.2579719066619873,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5121028",
+          "label": "Cinnamomum subavenium",
+          "description": "species of plant",
+          "score": 0.23799375341488763,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3442586",
+          "label": "Ligne Roset",
+          "description": "French modern furniture company",
+          "score": 0.23505456119775772,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q43229"
+          ]
+        },
+        {
+          "qid": "Q158722",
+          "label": "Cinnamomum camphora",
+          "description": "species",
+          "score": 0.23146715462207795,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11324437",
+          "label": "Cinnamomum sieboldii",
+          "description": "species of plant",
+          "score": 0.23144051343202593,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q12892282",
+          "label": "Cinnamomum zeylanicum",
+          "description": "species of plant",
+          "score": 0.23097553895070003,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13127112",
+          "label": "Cinnamon Press",
+          "description": "UK publisher",
+          "score": 0.21829865068981524,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Gaius",
+      "lemma": "Gaius",
+      "ner_label": "PERSON",
+      "start": 1036,
+      "end": 1041,
+      "qid": "Q7170",
+      "same_as": [
+        "Sallustio",
+        "Sallustius",
+        "Gaius Sallustius Crispus",
+        "Cayo Salustio Crispo",
+        "Gayo Salustio Crispo",
+        "Qay Krisp Sallyusti",
+        "C. Sallustius Qui. Crispus"
+      ],
+      "wikidata_label": "Gaius Sallustius Crispus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman historian and politician (86 BC - c. 35 BC)",
+      "score": 0.760556371152401,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7170",
+      "candidates": [
+        {
+          "qid": "Q7170",
+          "label": "Gaius Sallustius Crispus",
+          "description": "Roman historian and politician (86 BC - c. 35 BC)",
+          "score": 0.760556371152401,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.7249543823416416,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1048",
+          "label": "Gaius Iulius Caesar",
+          "description": "vir publicus Romanus",
+          "score": 0.7085456266999244,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q298376",
+          "label": "Gaius Iulius Hyginus",
+          "description": "Roman freedman and writer (c. 64 BC – AD 17)",
+          "score": 0.5682273608446121,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q21798156",
+          "label": "Gaius",
+          "description": "ancient sculptor from Lystra",
+          "score": 0.48562296479940414,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1405",
+          "label": "Augustus",
+          "description": "princeps civitatis",
+          "score": 0.485060855606023,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q666745",
+          "label": "Gaius Charles",
+          "description": "American actor",
+          "score": 0.4568850805362065,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q368219",
+          "label": "Gaius Licinius Verres",
+          "description": "1st-century BC Roman magistrate, notorious for his misgovernment of Sicily",
+          "score": 0.4318102981237804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q53628544",
+          "label": "Gaius",
+          "description": "genus of mygalomorph spiders",
+          "score": 0.34522954821586604,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q367122",
+          "label": "Gaius",
+          "description": "praenomen masculinum",
+          "score": 0.34462086111307144,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q313439",
+          "label": "Gaius",
+          "description": "Roman jurist (2nd century AD)",
+          "score": 0.33162755668163296,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2441699",
+          "label": "Gaius",
+          "description": "ealry 3rd-century Christian author",
+          "score": 0.3172383975982666,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5517401",
+          "label": "Gaius",
+          "description": "Romanus praenomen",
+          "score": 0.3162194862961769,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1240901"
+          ]
+        },
+        {
+          "qid": "Q23852946",
+          "label": "Gaius",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.302677425245444,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q1409",
+          "label": "Caligula",
+          "description": "third Roman emperor (37–41)",
+          "score": 0.2937221032381057,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q314710",
+          "label": "Gaius Iulius Caesar",
+          "description": "Roman senator and father of Julius Caesar (c.140 BC - 85 BC)",
+          "score": 0.24879595339298244,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q82778",
+          "label": "Gaius Plinius Secundus",
+          "description": "miles, scriptor",
+          "score": 0.23687911242246623,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q168707",
+          "label": "Gaius Plinius Caecilius Secundus",
+          "description": "Roman lawyer, author and magistrate (61 – c.113)",
+          "score": 0.2329042648077011,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q10133",
+          "label": "Suetonius",
+          "description": "late 1st/early 2nd-century Roman historian",
+          "score": 0.19891328449760165,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18916998",
+          "label": "Waltraut Nicolas",
+          "description": "German writer",
+          "score": 0.09941975979932716,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

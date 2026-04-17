@@ -8,14 +8,48 @@
       "ner_label": "PERSON",
       "start": 194,
       "end": 204,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "qid": "Q13924",
+      "same_as": [
+        "Adria",
+        "Adria",
+        "Jadran",
+        "Adriaküste",
+        "Adriaraum",
+        "Adriatische",
+        "Jadransko More",
+        "Adriatic Riviera",
+        "Gulf of Venice",
+        "Gulph of Venice",
+        "Mare Adriatico",
+        "Riviera Adriatica",
+        "the Adriatic",
+        "Adriatico",
+        "Adriatico",
+        "mar Adriatico",
+        "Mar Adriatico",
+        "Adriaticum mare",
+        "Superum mare"
+      ],
+      "wikidata_label": "Hadriaticum mare",
+      "wikidata_type": [
+        "Q166620",
+        "Q165"
+      ],
+      "description": "body of water between the Italian Peninsula and the Balkan Peninsula",
+      "score": 0.34152117511159497,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q13924",
+      "candidates": [
+        {
+          "qid": "Q13924",
+          "label": "Hadriaticum mare",
+          "description": "body of water between the Italian Peninsula and the Balkan Peninsula",
+          "score": 0.34152117511159497,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q166620",
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Rhodum",
@@ -23,13 +57,33 @@
       "ner_label": "LOC",
       "start": 237,
       "end": 243,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q43048",
+      "same_as": [
+        "Rhodos",
+        "Rodos",
+        "Rodos",
+        "Rodos",
+        "Rhodier",
+        "Rhódos",
+        "Ryodier",
+        "Ryodos",
+        "Rodou",
+        "Ρόδος",
+        "Isla de Rodas",
+        "Unidad periferica de Rodas",
+        "Unidad periférica de Rodas",
+        "Isola di Rodi",
+        "Rodensi",
+        "Rhodos"
+      ],
+      "wikidata_label": "Rhodus",
+      "wikidata_type": [
+        "Q148837",
+        "Q23442"
+      ],
+      "description": "island in Aegean sea, Greece",
+      "score": 0.37149815479914344,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q43048",
       "candidates": [
         {
           "qid": "Q43048",
@@ -187,10 +241,10 @@
       "end": 275,
       "qid": "Q41741",
       "same_as": [
-        "Thrace",
         "Thracia",
         "Ancient Thrace and Ancient Thracians",
-        "Traco"
+        "Traco",
+        "Thrace"
       ],
       "wikidata_label": "Thracia",
       "wikidata_type": [
@@ -378,23 +432,30 @@
         "Q5"
       ],
       "description": "ancient Roman statesman and general",
-      "score": 0.586177584528923,
+      "score": 0.5861775711178779,
       "wikidata_url": "https://www.wikidata.org/wiki/Q242819",
       "candidates": [
         {
           "qid": "Q242819",
           "label": "Lucius Licinius Lucullus",
           "description": "ancient Roman statesman and general",
-          "score": 0.586177584528923,
+          "score": 0.5861775711178779,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
+          "qid": "Q1361100",
+          "label": "Ponticulus",
+          "description": "type of pedway",
+          "score": 0.34645187606414163,
+          "instance_of": []
+        },
+        {
           "qid": "Q7402115",
           "label": "Saint Ponticus",
           "description": "French saint",
-          "score": 0.3370734405517578,
+          "score": 0.3370734807848931,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -403,18 +464,100 @@
           "qid": "Q15840780",
           "label": "Ponticus",
           "description": "Wikimedia disambiguation page",
-          "score": 0.3287335202097893,
+          "score": 0.32873353362083435,
           "instance_of": [
             "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q106529188",
+          "label": "Pontic",
+          "description": "nomen gentilicium",
+          "score": 0.32274382086027237,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
           "qid": "Q1239067",
           "label": "Ponticus",
           "description": "",
-          "score": 0.30415600985288616,
+          "score": 0.3041560500860214,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q34320",
+          "label": "Ponticulus",
+          "description": "Italiae municipium",
+          "score": 0.2980302770932516,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q753690",
+          "label": "Ponticola",
+          "description": "genus of fishes",
+          "score": 0.28653587883009635,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3832962",
+          "label": "Pontic",
+          "description": "proposed language macrofamily, comprising the Indo-European and Northwest Caucasian language families",
+          "score": 0.28586123755999976,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25295"
+          ]
+        },
+        {
+          "qid": "Q37217372",
+          "label": "Ponticelli",
+          "description": "nomen gentilicium",
+          "score": 0.2838624904553096,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q837773",
+          "label": "Ponticella",
+          "description": "parish (parroquia) in Asturias, Spain",
+          "score": 0.28268163482348124,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55102916",
+            "http://www.wikidata.org/entity/Q8776398"
+          ]
+        },
+        {
+          "qid": "Q23838686",
+          "label": "Ponticeras",
+          "description": "genus of molluscs (fossil)",
+          "score": 0.27642513389388723,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q4547537",
+          "label": "Ponticocythereis",
+          "description": "genus of crustaceans",
+          "score": 0.26935975551605223,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1381822",
+          "label": "Pontis",
+          "description": "commune in Alpes-de-Haute-Provence, France",
+          "score": 0.2632850606881437,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
           ]
         },
         {
@@ -424,6 +567,43 @@
           "score": 0.25926901946465175,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q1193865",
+          "label": "Ponticola syrman",
+          "description": "species of fish",
+          "score": 0.24881720811128616,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q36748",
+          "label": "Lingua Pontica",
+          "description": "lingua",
+          "score": 0.24833045512437824,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1288568",
+            "http://www.wikidata.org/entity/Q34770"
+          ]
+        },
+        {
+          "qid": "Q581610",
+          "label": "Ponticola kessleri",
+          "description": "species of fish",
+          "score": 0.22174869389488147,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q33852",
+          "label": "Northwest Caucasian",
+          "description": "language family",
+          "score": 0.2007378748059273,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q25295"
           ]
         },
         {
@@ -443,14 +623,162 @@
       "ner_label": "PERSON",
       "start": 365,
       "end": 372,
-      "qid": null,
+      "qid": "Q3175833",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "wikidata_label": "Cytora",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of molluscs",
+      "score": 0.3119442174067864,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3175833",
+      "candidates": [
+        {
+          "qid": "Q3175833",
+          "label": "Cytora",
+          "description": "genus of molluscs",
+          "score": 0.3119442174067864,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14923716",
+          "label": "Cytorrhinus",
+          "description": "genus of insects",
+          "score": 0.30999082381788057,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q18048855",
+          "label": "CYTOR",
+          "description": "non-coding RNA in the species Homo sapiens",
+          "score": 0.3018700587252776,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q427087",
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q3176921",
+          "label": "Cytora hispida",
+          "description": "species of mollusc",
+          "score": 0.27363444431261585,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q106097941",
+          "label": "Cytora torquillum",
+          "description": "species of mollusc",
+          "score": 0.2719759430885315,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3169337",
+          "label": "Cytora filicosta",
+          "description": "species of mollusc",
+          "score": 0.2715948635469312,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3176860",
+          "label": "Cytora torquilla",
+          "description": "species of mollusc",
+          "score": 0.26873716789743174,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3168262",
+          "label": "Cytora septentrionale",
+          "description": "species of mollusc",
+          "score": 0.26628898084163666,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q308555",
+          "label": "Cytora hirsutissima",
+          "description": "species of mollusc",
+          "score": 0.2661170327001148,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3172775",
+          "label": "Cytora pallida",
+          "description": "species of mollusc",
+          "score": 0.26455101732696806,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q106097934",
+          "label": "Cytora septentrionalis",
+          "description": "species of mollusc",
+          "score": 0.2643198831841863,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3140475",
+          "label": "Cytora pannosa",
+          "description": "species of mollusc",
+          "score": 0.25142698202814373,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3142831",
+          "label": "Cytora aranea",
+          "description": "species of mollusc",
+          "score": 0.244468030333519,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3139638",
+          "label": "Cytora lignaria",
+          "description": "species of mollusc",
+          "score": 0.23637589940970594,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3173578",
+          "label": "Cytora annectens",
+          "description": "species of mollusc",
+          "score": 0.23634726469931394,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q16913567",
+          "label": "Cytorhabdovirus",
+          "description": "genus of viruses",
+          "score": 0.23443690418549207,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Cytore",
@@ -584,6 +912,19 @@
       "qid": "Q4649",
       "same_as": [
         "Juppiter",
+        "Iovis",
+        "Diespiter",
+        "Giove adventus",
+        "Giove Feretrio",
+        "Giove Ottimo Massimo",
+        "Giove Tonante",
+        "Iovius",
+        "Iupiter",
+        "Iurarius",
+        "Juppiter",
+        "Iovis",
+        "Diespiter",
+        "Juppiter",
         "Jove",
         "Iuppiter",
         "Iuppiter",
@@ -604,20 +945,7 @@
         "Diespiter",
         "Dju Pater",
         "Ioue",
-        "Jupiter (mythology)",
-        "Juppiter",
-        "Iovis",
-        "Diespiter",
-        "Giove adventus",
-        "Giove Feretrio",
-        "Giove Ottimo Massimo",
-        "Giove Tonante",
-        "Iovius",
-        "Iupiter",
-        "Iurarius",
-        "Juppiter",
-        "Iovis",
-        "Diespiter"
+        "Jupiter (mythology)"
       ],
       "wikidata_label": "Iuppiter",
       "wikidata_type": [

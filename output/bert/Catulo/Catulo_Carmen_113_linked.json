@@ -329,19 +329,48 @@
       "ner_label": "PERSON",
       "start": 44,
       "end": 53,
-      "qid": null,
+      "qid": "Q6729085",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Maecilius Fuscus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "governor of Britannia Inferior some time between 238 and 244",
+      "score": 0.4932326093316078,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6729085",
       "candidates": [
+        {
+          "qid": "Q6729085",
+          "label": "Maecilius Fuscus",
+          "description": "governor of Britannia Inferior some time between 238 and 244",
+          "score": 0.4932326093316078,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1225215",
+          "label": "Mecilius Hilarianus",
+          "description": "Roman consul 332 AD",
+          "score": 0.47028931140899655,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
         {
           "qid": "Q32979286",
           "label": "Maecilia",
           "description": "Romanum nomen",
-          "score": 0.3526274929443995,
+          "score": 0.35262750635544454,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q32979287",
+          "label": "Maecilius",
+          "description": "Romanum nomen",
+          "score": 0.3339043636719386,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
           ]
@@ -350,7 +379,7 @@
           "qid": "Q11924003",
           "label": "Maecilii",
           "description": "gens Romana",
-          "score": 0.3127391743659973,
+          "score": 0.31273920118808746,
           "instance_of": [
             "http://www.wikidata.org/entity/Q899409"
           ]
@@ -359,9 +388,63 @@
           "qid": "Q224211",
           "label": "Mecilianum",
           "description": "Italiae municipium",
-          "score": 0.31116140688720506,
+          "score": 0.3111614471203402,
           "instance_of": [
             "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q11936299",
+          "label": "Maecilius",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.29792813351925684,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        },
+        {
+          "qid": "Q108616795",
+          "label": "Maecilius 2 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.29032272259394326,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q109718994",
+          "label": "Maecilius (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27027801035931615,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108616794",
+          "label": "Maecilius 5 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26258886913458507,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q109718991",
+          "label": "Maecilius 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24845089177290597,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q125419250",
+          "label": "Maecilius 4a (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23981666415929795,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         }
       ]

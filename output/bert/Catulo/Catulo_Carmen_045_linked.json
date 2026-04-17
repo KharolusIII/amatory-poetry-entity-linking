@@ -152,13 +152,17 @@
       "ner_label": "PERSON",
       "start": 0,
       "end": 4,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q1510236",
+      "same_as": [
+        "Acme, WA"
+      ],
+      "wikidata_label": "Acme",
+      "wikidata_type": [
+        "Q498162"
+      ],
+      "description": "census-designated place (CDP) in Whatcom County, Washington, United States",
+      "score": 0.39009532431761423,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1510236",
       "candidates": [
         {
           "qid": "Q1510236",
@@ -298,13 +302,27 @@
       "ner_label": "LOC",
       "start": 178,
       "end": 183,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q1016",
+      "same_as": [
+        "ly",
+        "Staat Libyen",
+        "LBA",
+        "State of Libya",
+        "Estado de Libia",
+        "l’État de Libye",
+        "LY",
+        "Stato dell'Africa del Nord",
+        "Repubblica libica"
+      ],
+      "wikidata_label": "Libya",
+      "wikidata_type": [
+        "Q51576574",
+        "Q3624078",
+        "Q6256"
+      ],
+      "description": "sovereign state in North Africa",
+      "score": 0.37024924407402676,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1016",
       "candidates": [
         {
           "qid": "Q1016",
@@ -839,13 +857,17 @@
       "ner_label": "PERSON",
       "start": 61,
       "end": 65,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q1510236",
+      "same_as": [
+        "Acme, WA"
+      ],
+      "wikidata_label": "Acme",
+      "wikidata_type": [
+        "Q498162"
+      ],
+      "description": "census-designated place (CDP) in Whatcom County, Washington, United States",
+      "score": 0.3554668659965197,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1510236",
       "candidates": [
         {
           "qid": "Q1510236",
@@ -1316,13 +1338,15 @@
       "ner_label": "PERSON",
       "start": 0,
       "end": 5,
-      "qid": null,
+      "qid": "Q2655304",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Acmena",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "former genus of plants, synonym of Syzygium Gaertn.",
+      "score": 0.32547713111747395,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2655304",
       "candidates": [
         {
           "qid": "Q2655304",
@@ -1795,13 +1819,17 @@
       "ner_label": "PERSON",
       "start": 300,
       "end": 304,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q341968",
+      "same_as": [
+        "Acme (Alberta)"
+      ],
+      "wikidata_label": "Acme",
+      "wikidata_type": [
+        "Q532"
+      ],
+      "description": "village in Alberta, Canada",
+      "score": 0.31713442454735435,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q341968",
       "candidates": [
         {
           "qid": "Q341968",

@@ -341,14 +341,136 @@
       "ner_label": "PERSON",
       "start": 255,
       "end": 265,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "qid": "Q99641315",
+      "same_as": [
+        "Simonide"
+      ],
+      "wikidata_label": "Simonides",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Greek painter, active 2nd-1st centuries BCE",
+      "score": 0.5633223321877028,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q99641315",
+      "candidates": [
+        {
+          "qid": "Q99641315",
+          "label": "Simonides",
+          "description": "Greek painter, active 2nd-1st centuries BCE",
+          "score": 0.5633223321877028,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q20101832",
+          "label": "Simonides",
+          "description": "ancient Greek historian of the 4th century BCE",
+          "score": 0.5629339751444364,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q21899348",
+          "label": "Simonides",
+          "description": "Greek painter of the 5nd century BCE",
+          "score": 0.5526543286285902,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11949818",
+          "label": "Simonides Magnes",
+          "description": "ancient Greek poet",
+          "score": 0.5154137881902547,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q137782564",
+          "label": "Simonides minor",
+          "description": "writer of geographical works on Ethiopia",
+          "score": 0.5024155648350715,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q125846021",
+          "label": "Simonides of Zacynthus",
+          "description": "ancient Greek rhapsode",
+          "score": 0.4976228058338166,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q273003",
+          "label": "Simonides",
+          "description": "Greek lyric poet (c. 556–468 BC)",
+          "score": 0.37792042669497034,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q60578157",
+          "label": "Simonides",
+          "description": "nomen gentilicium",
+          "score": 0.3727449960353082,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q381049",
+          "label": "Semonides Amorginus",
+          "description": "lyricus",
+          "score": 0.33249013712531644,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110342699",
+          "label": "Simonides 9 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2674392012593983,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110342700",
+          "label": "Simonides 8 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2628937957523106,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110342696",
+          "label": "Simonides 10 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25994599396199514,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q137796083",
+          "label": "Simonides 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2550144312618015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
     }
   ]
 }

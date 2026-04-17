@@ -135,13 +135,18 @@
       "ner_label": "LOC",
       "start": 124,
       "end": 131,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q13134",
+      "same_as": [
+        "Pesaro",
+        "Pisaurum"
+      ],
+      "wikidata_label": "Pisaurum",
+      "wikidata_type": [
+        "Q747074"
+      ],
+      "description": "town and comune in the Italian region of the Marche",
+      "score": 0.3699559248487155,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q13134",
       "candidates": [
         {
           "qid": "Q13134",

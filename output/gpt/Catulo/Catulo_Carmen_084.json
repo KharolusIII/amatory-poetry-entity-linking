@@ -1,0 +1,93 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_084.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Arrius",
+      "lemma": "Arrius",
+      "ner_label": "PERSON",
+      "start": 54,
+      "end": 60,
+      "qid": "Q122309432",
+      "wikidata_label": "Arrius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman guy mentioned by Catull",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q122309432"
+    },
+    {
+      "surface_form": "Syriam",
+      "lemma": "Syria",
+      "ner_label": "LOC",
+      "start": 222,
+      "end": 228,
+      "qid": "Q207118",
+      "wikidata_label": "Roman Syria",
+      "wikidata_type": [
+        "Q3024240"
+      ],
+      "description": "Roman province (64 BC - 198 AD)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q207118"
+    },
+    {
+      "surface_form": "Ionios",
+      "lemma": "Ionius",
+      "ner_label": "NORP",
+      "start": 340,
+      "end": 346,
+      "country": "Ionia",
+      "qid": "Q465331",
+      "wikidata_label": "Ionians",
+      "wikidata_type": [
+        "Q41710"
+      ],
+      "description": "historical Greek ethnic group",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q465331"
+    },
+    {
+      "surface_form": "Arrius",
+      "lemma": "Arrius",
+      "ner_label": "PERSON",
+      "start": 374,
+      "end": 380,
+      "qid": "Q122309432",
+      "wikidata_label": "Arrius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman guy mentioned by Catull",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q122309432"
+    },
+    {
+      "surface_form": "Ionios",
+      "lemma": "Ionius",
+      "ner_label": "NORP",
+      "start": 399,
+      "end": 405,
+      "country": "Ionia",
+      "qid": "Q465331",
+      "wikidata_label": "Ionians",
+      "wikidata_type": [
+        "Q41710"
+      ],
+      "description": "historical Greek ethnic group",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q465331"
+    },
+    {
+      "surface_form": "Hionios",
+      "lemma": "Ionius",
+      "ner_label": "NORP",
+      "start": 423,
+      "end": 430,
+      "country": "Ionia",
+      "qid": "Q620874",
+      "wikidata_label": "Ionia",
+      "wikidata_type": [
+        "Q82794"
+      ],
+      "description": "historic region in western Asia Minor (modern-day Turkey)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q620874"
+    }
+  ]
+}

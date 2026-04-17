@@ -1,0 +1,20 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_030.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Fides",
+      "lemma": "Fides",
+      "ner_label": "PERSON",
+      "start": 370,
+      "end": 375,
+      "qid": "Q605139",
+      "wikidata_label": "Fides",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "Roman goddess of trust",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q605139"
+    }
+  ]
+}

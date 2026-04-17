@@ -1,0 +1,20 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_078.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gallus",
+      "lemma": "Gallus",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 6,
+      "qid": "Q2048385",
+      "wikidata_label": "Gallus",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2048385"
+    }
+  ]
+}

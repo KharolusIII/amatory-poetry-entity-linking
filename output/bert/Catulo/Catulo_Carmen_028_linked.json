@@ -8,106 +8,84 @@
       "ner_label": "PERSON",
       "start": 0,
       "end": 7,
-      "qid": "Q103050986",
-      "same_as": [
-        "Piso, Epigrammaticus",
-        "Piso Epigrammaticus"
-      ],
-      "wikidata_label": "Piso",
+      "qid": "Q37550089",
+      "same_as": [],
+      "wikidata_label": "Pisoni",
       "wikidata_type": [
-        "Q5"
+        "Q101352"
       ],
-      "description": "epigrammaticus Graecus",
-      "score": 0.4235104940831661,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q103050986",
+      "description": "nomen gentilicium",
+      "score": 0.28852309913207325,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q37550089",
       "candidates": [
         {
-          "qid": "Q103050986",
-          "label": "Piso",
-          "description": "epigrammaticus Graecus",
-          "score": 0.4235104940831661,
+          "qid": "Q37550089",
+          "label": "Pisoni",
+          "description": "nomen gentilicium",
+          "score": 0.28852309913207325,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q311807",
-          "label": "Lucius Calpurnius Piso Frugi",
-          "description": "3rd century Roman imperial usurper",
-          "score": 0.29895123630762094,
+          "qid": "Q37235283",
+          "label": "Pison",
+          "description": "nomen gentilicium",
+          "score": 0.2723379902541638,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q17193",
-          "label": "Philippine peso",
-          "description": "official currency of the Philippines",
-          "score": 0.2920951490104199,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q244696",
-            "http://www.wikidata.org/entity/Q8142"
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
           "qid": "Q4046999",
           "label": "Pison",
           "description": "genus of insects",
-          "score": 0.26551898022492726,
+          "score": 0.2655190070470174,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q89979140",
-          "label": "Piso",
-          "description": "nomen gentilicium",
-          "score": 0.25862375150124234,
+          "qid": "Q111405",
+          "label": "Pisoneis",
+          "description": "Italiae municipium",
+          "score": 0.26099459916353224,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q101352"
-          ]
-        },
-        {
-          "qid": "Q103817344",
-          "label": "Pisolithus tinctorius",
-          "description": "species of fungi in the genus Pisolithus",
-          "score": 0.25681238422791164,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q23865935",
-          "label": "Piso",
-          "description": "article in Otto's encyclopedia",
-          "score": 0.2513799330840508,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
+            "http://www.wikidata.org/entity/Q747074"
           ]
         },
         {
           "qid": "Q135334",
           "label": "Pisonia",
           "description": "genus of plants",
-          "score": 0.24957589864730836,
+          "score": 0.24957587182521823,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q1385325",
-          "label": "Gulielmus Piso",
-          "description": "medicus",
-          "score": 0.24852502390742298,
+          "qid": "Q14543829",
+          "label": "Pisoniamyia",
+          "description": "genus of insects",
+          "score": 0.22534208446741105,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q92612037",
+          "label": "Pisoniviricetes",
+          "description": "class of viruses",
+          "score": 0.22329646213488147,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q1780",
           "label": "Bratislavia",
           "description": "urbs Slovaciae",
-          "score": 0.2185350286687414,
+          "score": 0.21853502699236077,
           "instance_of": [
             "http://www.wikidata.org/entity/Q6784672",
             "http://www.wikidata.org/entity/Q1549591",
@@ -115,10 +93,10 @@
           ]
         },
         {
-          "qid": "Q1315936",
-          "label": "Pisolithus arhizus",
-          "description": "species of fungus",
-          "score": 0.21571563807725908,
+          "qid": "Q10350082",
+          "label": "Pisoniella",
+          "description": "genus of plants",
+          "score": 0.217531063013217,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -127,35 +105,17 @@
           "qid": "Q1268528",
           "label": "Coniuratio Pisonis",
           "description": "Roman conspiracy against Emperor Nero (AD 65)",
-          "score": 0.21559373700618745,
+          "score": 0.2155937235951424,
           "instance_of": [
             "http://www.wikidata.org/entity/Q930164",
             "http://www.wikidata.org/entity/Q81672"
           ]
         },
         {
-          "qid": "Q235598",
-          "label": "Piso",
-          "description": "Romanum cognomen",
-          "score": 0.21198553815484047,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q777342"
-          ]
-        },
-        {
-          "qid": "Q1484997",
-          "label": "11240 Piso",
-          "description": "asteroides",
-          "score": 0.21145097099244595,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q3863"
-          ]
-        },
-        {
           "qid": "Q1965169",
           "label": "Itaballia pandosia",
           "description": "species of insect",
-          "score": 0.21064953887462617,
+          "score": 0.21064953216910365,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -164,7 +124,7 @@
           "qid": "Q27222542",
           "label": "Pisonis and Heliotrope Cover",
           "description": "",
-          "score": 0.19107828348875044,
+          "score": 0.1910782700777054,
           "instance_of": [
             "http://www.wikidata.org/entity/Q4421"
           ]
@@ -173,7 +133,16 @@
           "qid": "Q15238862",
           "label": "Pisonia aculeata",
           "description": "species of plant",
-          "score": 0.18530446815749874,
+          "score": 0.18530445474645366,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2383292",
+          "label": "Pisonia grandis",
+          "description": "species of plant",
+          "score": 0.1841530384326523,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -182,7 +151,7 @@
           "qid": "Q3725162",
           "label": "Pisonia umbellifera",
           "description": "species of plant",
-          "score": 0.1729738626915675,
+          "score": 0.17297386939709003,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -195,13 +164,22 @@
       "ner_label": "NORP",
       "start": 64,
       "end": 70,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q104867931",
+      "same_as": [
+        "Flaccus Veranius",
+        "Veracius",
+        "Veratius",
+        "Flaccus Veranius",
+        "Veracius",
+        "Veratius"
+      ],
+      "wikidata_label": "Veranius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "author of legal opinions on sacral matters; generally thought to have lived in late Republican times",
+      "score": 0.2964516802912667,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q104867931",
       "candidates": [
         {
           "qid": "Q104867931",
@@ -380,23 +358,41 @@
         "Q5"
       ],
       "description": "Roman painter under Nero",
-      "score": 0.5095769827067852,
+      "score": 0.5095769692957401,
       "wikidata_url": "https://www.wikidata.org/wiki/Q1395422",
       "candidates": [
         {
           "qid": "Q1395422",
           "label": "Famulus",
           "description": "Roman painter under Nero",
-          "score": 0.5095769827067852,
+          "score": 0.5095769692957401,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q112126633",
+          "label": "Fabulla",
+          "description": "medical writer of the Roman Empire",
+          "score": 0.48399935535022187,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109040645",
+          "label": "Fabullinus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2606682471784891,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q116812827",
           "label": "Fabullus 3 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2460494972619356,
+          "score": 0.2460495240840257,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -405,7 +401,7 @@
           "qid": "Q116812828",
           "label": "Fabullus 1 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.24114647282689222,
+          "score": 0.24114645271032464,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -414,7 +410,7 @@
           "qid": "Q109040617",
           "label": "Fabullus 4 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.23194960726826797,
+          "score": 0.2319495938572229,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
@@ -423,16 +419,52 @@
           "qid": "Q109040629",
           "label": "Fabullus 2 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2299590326699556,
+          "score": 0.22995905949204576,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q109040676",
+          "label": "Fabulla 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21677902887264885,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109040661",
+          "label": "Fabulla 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21290440360705057,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812830",
+          "label": "Fabulla 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21242159257332485,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q116812829",
+          "label": "Fabulla 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21122129733363787,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q126873079",
           "label": "Fabulleuse Savonnerie",
           "description": "",
-          "score": 0.19850898491925206,
+          "score": 0.19850901844686475,
           "instance_of": [
             "http://www.wikidata.org/entity/Q43229"
           ]

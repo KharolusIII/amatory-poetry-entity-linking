@@ -1,0 +1,207 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_021.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Aureli",
+      "lemma": "Aurelius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 6,
+      "qid": "Q121029094",
+      "same_as": [
+        "Aurelius"
+      ],
+      "wikidata_label": "Aurelius Esculapius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Liber de acutis passionibus (ca. 6./8. Jh.)",
+      "score": 0.5815229109923046,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q121029094",
+      "candidates": [
+        {
+          "qid": "Q121029094",
+          "label": "Aurelius Esculapius",
+          "description": "Liber de acutis passionibus (ca. 6./8. Jh.)",
+          "score": 0.5815229109923046,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q129213475",
+          "label": "Aurelius",
+          "description": "Roman moneyer circa 192 BC",
+          "score": 0.5322238653898239,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3629836",
+          "label": "Aurelius Theodotus",
+          "description": "3rd century Roman eques and general",
+          "score": 0.4847704346363361,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q36987686",
+          "label": "Aurelius",
+          "description": "nomen gentilicium",
+          "score": 0.39441330532232916,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q15635220",
+          "label": "Aurelius",
+          "description": "given name and family name",
+          "score": 0.3811785116791725,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82799"
+          ]
+        },
+        {
+          "qid": "Q205565",
+          "label": "Aurelius of Asturias",
+          "description": "king of Asturia",
+          "score": 0.3768313613763223,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q32978882",
+          "label": "Aurelius",
+          "description": "Romanum nomen",
+          "score": 0.37411947051684064,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q21043156",
+          "label": "Aurelius",
+          "description": "praenomen masculinum",
+          "score": 0.3632536306977272,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q10859169",
+          "label": "Aurelius",
+          "description": "grape variety",
+          "score": 0.3516966626048088,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q958314"
+          ]
+        },
+        {
+          "qid": "Q3708340",
+          "label": "Aurelius",
+          "description": "human settlement in Cayuga County, New York, United States of America",
+          "score": 0.3516485134760539,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q106071004",
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q20679502",
+          "label": "Aureliusz",
+          "description": "praenomen masculinum",
+          "score": 0.351129790614633,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q598727",
+          "label": "Aurelius Carthaginiensis",
+          "description": "Bishop of Carthage",
+          "score": 0.3416915741562843,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q15635120",
+          "label": "Jan ter Gouw",
+          "description": "historian from Netherlands (1814–1894)",
+          "score": 0.3230669584870339,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q16962930",
+          "label": "Aurelius",
+          "description": "Irish-bred Thoroughbred racehorse",
+          "score": 0.3188979536294937,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q726"
+          ]
+        },
+        {
+          "qid": "Q275606",
+          "label": "Sextus Aurelius Victor",
+          "description": "4th century Roman historian and politician",
+          "score": 0.30744561959867894,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q8018",
+          "label": "Augustinus",
+          "description": "Christian theologian, philosopher, and saint (354–430)",
+          "score": 0.2976258603884624,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q34391241",
+          "label": "Aurelius 184 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2787096788485845,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q347250",
+          "label": "Aurelius Prudentius Clemens",
+          "description": "Roman writer",
+          "score": 0.2772699501117071,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q34234393",
+          "label": "Aurelius 67 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26453878195512864,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q313934",
+          "label": "Ambrosius Theodosius Macrobius",
+          "description": "ancient Roman author (5th century)",
+          "score": 0.24601009369773025,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

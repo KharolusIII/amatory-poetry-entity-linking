@@ -329,13 +329,18 @@
       "ner_label": "LOC",
       "start": 89,
       "end": 93,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q50711037",
+      "same_as": [
+        "Como romana",
+        "Comum"
+      ],
+      "wikidata_label": "Novum Comum",
+      "wikidata_type": [
+        "Q756780"
+      ],
+      "description": "Roman city located on the site of present-day Como, Italy",
+      "score": 0.35657127618789675,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q50711037",
       "candidates": [
         {
           "qid": "Q50711037",
@@ -448,13 +453,22 @@
       "ner_label": "LOC",
       "start": 101,
       "end": 107,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q5970070",
+      "same_as": [
+        "Lares, Puerto Rico",
+        "Lares (Puerto Rico)",
+        "Lares (Lares)",
+        "Lares Barrio",
+        "Lares, Lares",
+        "Barrio Lares"
+      ],
+      "wikidata_label": "Lares",
+      "wikidata_type": [
+        "Q3677932"
+      ],
+      "description": "barrio in Lares, Puerto Rico",
+      "score": 0.3335619221131007,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5970070",
       "candidates": [
         {
           "qid": "Q5970070",
@@ -563,13 +577,15 @@
       "ner_label": "PERSON",
       "start": 395,
       "end": 402,
-      "qid": null,
+      "qid": "Q20720035",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Dindymus",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of insects",
+      "score": 0.3549836963415146,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q20720035",
       "candidates": [
         {
           "qid": "Q20720035",

@@ -172,14 +172,55 @@
       "ner_label": "LOC",
       "start": 85,
       "end": 93,
-      "qid": null,
+      "qid": "Q65088659",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "wikidata_label": "Libyssa",
+      "wikidata_type": [
+        "Q15661340"
+      ],
+      "description": "ancient city of Bithynia in modern-day Turkey",
+      "score": 0.5982604775826137,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q65088659",
+      "candidates": [
+        {
+          "qid": "Q65088659",
+          "label": "Libyssa",
+          "description": "ancient city of Bithynia in modern-day Turkey",
+          "score": 0.5982604775826137,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15661340"
+          ]
+        },
+        {
+          "qid": "Q206116",
+          "label": "Libyssa",
+          "description": "district and town of Kocaeli Province, Turkey",
+          "score": 0.3145009250640869,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q149621",
+            "http://www.wikidata.org/entity/Q15284",
+            "http://www.wikidata.org/entity/Q3957"
+          ]
+        },
+        {
+          "qid": "Q34404165",
+          "label": "Libyssos (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2571093360582987,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34404157",
+          "label": "Libyssa (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2551014632307073,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Cyrenis",
@@ -187,13 +228,26 @@
       "ner_label": "LOC",
       "start": 123,
       "end": 130,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q44112",
+      "same_as": [
+        "Cyrene",
+        "Cyrene, Libya",
+        "Cirenaico",
+        "Kyrene",
+        "Cyraenae",
+        "Cyrenae"
+      ],
+      "wikidata_label": "Cyrene",
+      "wikidata_type": [
+        "Q69391739",
+        "Q16124843",
+        "Q839954",
+        "Q655593",
+        "Q148837"
+      ],
+      "description": "ancient Greek and Roman city near present-day Shahhat, Libya",
+      "score": 0.37354591757059097,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q44112",
       "candidates": [
         {
           "qid": "Q44112",
@@ -330,6 +384,19 @@
       "qid": "Q4649",
       "same_as": [
         "Juppiter",
+        "Iovis",
+        "Diespiter",
+        "Giove adventus",
+        "Giove Feretrio",
+        "Giove Ottimo Massimo",
+        "Giove Tonante",
+        "Iovius",
+        "Iupiter",
+        "Iurarius",
+        "Juppiter",
+        "Iovis",
+        "Diespiter",
+        "Juppiter",
         "Jove",
         "Iuppiter",
         "Iuppiter",
@@ -350,20 +417,7 @@
         "Diespiter",
         "Dju Pater",
         "Ioue",
-        "Jupiter (mythology)",
-        "Juppiter",
-        "Iovis",
-        "Diespiter",
-        "Giove adventus",
-        "Giove Feretrio",
-        "Giove Ottimo Massimo",
-        "Giove Tonante",
-        "Iovius",
-        "Iupiter",
-        "Iurarius",
-        "Juppiter",
-        "Iovis",
-        "Diespiter"
+        "Jupiter (mythology)"
       ],
       "wikidata_label": "Iuppiter",
       "wikidata_type": [

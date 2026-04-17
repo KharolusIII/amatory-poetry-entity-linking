@@ -1,0 +1,285 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_022.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Suffenus",
+      "lemma": "Suffenus",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 8,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q93265598",
+          "label": "Suffenus",
+          "description": "genus of Hemiptera",
+          "score": 0.28083029985427854,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q113105408",
+          "label": "Suffenus fusconervosus",
+          "description": "taxon, (Motschulsky, 1863) species of rhyparochromidae",
+          "score": 0.19134954318404196,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Uare",
+      "lemma": "Uarus",
+      "ner_label": "PERSON",
+      "start": 16,
+      "end": 20,
+      "qid": "Q214765",
+      "same_as": [
+        "Varus",
+        "Varo",
+        "Varo",
+        "Publius Quinctilius Varus",
+        "Publio Quintillo Varo"
+      ],
+      "wikidata_label": "Publius Quinctilius Varus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Roman politician and governor; known for being defeated by the Germans led by Arminius at the battle of the Teutoburg Forest",
+      "score": 0.4845484825074673,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q214765",
+      "candidates": [
+        {
+          "qid": "Q214765",
+          "label": "Publius Quinctilius Varus",
+          "description": "ancient Roman politician and governor; known for being defeated by the Germans led by Arminius at the battle of the Teutoburg Forest",
+          "score": 0.4845484825074673,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q125147290",
+          "label": "Varus",
+          "description": "grammarian and character in the Deipnosophists",
+          "score": 0.4745325616995493,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q100255096",
+          "label": "Varus",
+          "description": "playable character from the game League of Legends",
+          "score": 0.47104640424251554,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q95074"
+          ]
+        },
+        {
+          "qid": "Q114428702",
+          "label": "Varusca Brusegan",
+          "description": "researcher",
+          "score": 0.3792004836457116,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q933979",
+          "label": "Varus",
+          "description": "river in Southern France",
+          "score": 0.276605044255654,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q573344"
+          ]
+        },
+        {
+          "qid": "Q4468491",
+          "label": "Varus",
+          "description": "Soviet parson and deacon (1880-1938)",
+          "score": 0.274152549803257,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q134059",
+          "label": "Uaru",
+          "description": "genus of fishes",
+          "score": 0.2470251222451528,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2443822",
+          "label": "varus deformity",
+          "description": "medical term for the inward angulation of the distal segment of a bone or joint",
+          "score": 0.24260032832622527,
+          "instance_of": []
+        },
+        {
+          "qid": "Q133934609",
+          "label": "Varus",
+          "description": "family name",
+          "score": 0.24061200886964798,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q23853721",
+          "label": "Varus",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.23236915799478688,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q111993414",
+          "label": "Varustin",
+          "description": "nomen gentilicium",
+          "score": 0.2315236804768061,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q12789",
+          "label": "Varus",
+          "description": "praefectura Franciae",
+          "score": 0.22865300446748732,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6465"
+          ]
+        },
+        {
+          "qid": "Q11954348",
+          "label": "Varus",
+          "description": "Romanum cognomen",
+          "score": 0.22303434319794177,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q119167456",
+          "label": "Varus",
+          "description": "taxon",
+          "score": 0.20629398606717586,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q114944216",
+          "label": "Varus",
+          "description": "retail chain",
+          "score": 0.20176151886582375,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q18043413"
+          ]
+        },
+        {
+          "qid": "Q209572",
+          "label": "military service",
+          "description": "performing the service in the armed forces of a state",
+          "score": 0.20131937621563087,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1914636"
+          ]
+        },
+        {
+          "qid": "Q2510961",
+          "label": "Varus-Kurier",
+          "description": "German popular scientific journal in the field of provincial Roman archaeology",
+          "score": 0.18719933031528602,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1002697"
+          ]
+        },
+        {
+          "qid": "Q114277435",
+          "label": "Varus 13 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1823573590010062,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q1762",
+          "label": "Elagabalus",
+          "description": "Roman Emperor (218-222)",
+          "score": 0.17450940161943435,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2510968",
+          "label": "varus gonarthrosis",
+          "description": "",
+          "score": 0.12338106120612632,
+          "instance_of": []
+        },
+        {
+          "qid": "Q24646653",
+          "label": "Varus-Gesellschaft zur Förderung der Vor- und Frühgeschichtlichen Ausgrabungen im Osnabrücker Land",
+          "description": "",
+          "score": 0.12119850670394389,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1238998"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Suffenum",
+      "lemma": "Suffenus",
+      "ner_label": "LOC",
+      "start": 748,
+      "end": 756,
+      "qid": "Q93265598",
+      "same_as": [],
+      "wikidata_label": "Suffenus",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of Hemiptera",
+      "score": 0.3155341148376465,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q93265598",
+      "candidates": [
+        {
+          "qid": "Q93265598",
+          "label": "Suffenus",
+          "description": "genus of Hemiptera",
+          "score": 0.3155341148376465,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q113105408",
+          "label": "Suffenus fusconervosus",
+          "description": "taxon, (Motschulsky, 1863) species of rhyparochromidae",
+          "score": 0.24660348474979404,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

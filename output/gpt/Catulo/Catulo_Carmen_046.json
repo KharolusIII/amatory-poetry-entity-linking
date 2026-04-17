@@ -1,0 +1,63 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_046.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Catulle",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 74,
+      "end": 81,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    },
+    {
+      "surface_form": "Phrygii",
+      "lemma": "Phrygius",
+      "ner_label": "NORP",
+      "start": 65,
+      "end": 72,
+      "country": "Phrygia",
+      "qid": "Q32579",
+      "wikidata_label": "Phrygia",
+      "wikidata_type": [
+        "Q82794"
+      ],
+      "description": "ancient kingdom in Asia Minor",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32579"
+    },
+    {
+      "surface_form": "Nicaeae",
+      "lemma": "Nicaea",
+      "ner_label": "LOC",
+      "start": 83,
+      "end": 90,
+      "qid": "Q739037",
+      "wikidata_label": "Nicaea",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "ancient city of Bithynia in modern-day Turkey",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q739037"
+    },
+    {
+      "surface_form": "Asia",
+      "lemma": "Asia",
+      "ner_label": "LOC",
+      "start": 120,
+      "end": 125,
+      "qid": "Q210718",
+      "wikidata_label": "Asia",
+      "wikidata_type": [
+        "Q1048835"
+      ],
+      "description": "Roman province",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q210718"
+    }
+  ]
+}

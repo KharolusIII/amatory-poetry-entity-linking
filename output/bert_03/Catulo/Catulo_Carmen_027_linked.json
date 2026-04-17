@@ -1,0 +1,194 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_027.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Postumiae",
+      "lemma": "Postumia",
+      "ner_label": "PERSON",
+      "start": 64,
+      "end": 73,
+      "qid": "Q100347549",
+      "same_as": [],
+      "wikidata_label": "Postumia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "daughter of the Roman Dictator Aulus Postumius Tubertus",
+      "score": 0.4940302617847919,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q100347549",
+      "candidates": [
+        {
+          "qid": "Q100347549",
+          "label": "Postumia",
+          "description": "daughter of the Roman Dictator Aulus Postumius Tubertus",
+          "score": 0.4940302617847919,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q108479479",
+          "label": "Postumia Varia",
+          "description": "sister-in-law of Roman empress Flavia Titiana",
+          "score": 0.47784702750769525,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11942503",
+          "label": "Postumia",
+          "description": "wife of Servius Sulpicius Rufus",
+          "score": 0.46819179803133015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q91615986",
+          "label": "Postumia",
+          "description": "mother of Decimus Junius Brutus Albinus",
+          "score": 0.46667826771736143,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q100347483",
+          "label": "Postumia",
+          "description": "Vestal Virgin in the early Roman Republic",
+          "score": 0.46494179206589853,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q117743194",
+          "label": "Postumia",
+          "description": "Roman vestal (5thC BC)",
+          "score": 0.4560289859771729,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18502236",
+          "label": "Postumia",
+          "description": "City in Italy",
+          "score": 0.33196335236231483,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q18498618",
+          "label": "Postumia",
+          "description": "human settlement in Italy",
+          "score": 0.3082923079530398,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q2242799",
+          "label": "Municipium Postumarum",
+          "description": "municipality of Slovenia",
+          "score": 0.2801043067872524,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q328584"
+          ]
+        },
+        {
+          "qid": "Q107513554",
+          "label": "Postumianus",
+          "description": "Romani cognomen et agnomen",
+          "score": 0.27282209550602393,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2596516",
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q32979369",
+          "label": "Postumia",
+          "description": "Romanum nomen",
+          "score": 0.2643171491722266,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q15901",
+          "label": "Arae Postumiae",
+          "description": "city in Slovenia",
+          "score": 0.25234111587206526,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q25908759",
+          "label": "Postumia",
+          "description": "crater on Vesta",
+          "score": 0.2500460907816887,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3240715"
+          ]
+        },
+        {
+          "qid": "Q997450",
+          "label": "Postumii",
+          "description": "gens Romana",
+          "score": 0.23724465861916544,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q7234507",
+          "label": "Postumia",
+          "description": "pagina discretiva",
+          "score": 0.2270343266427517,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        },
+        {
+          "qid": "Q124830933",
+          "label": "Postumiae antiquarium",
+          "description": "Italian museum in Gazoldo degli Ippoliti",
+          "score": 0.21137465799848237,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q124830213",
+            "http://www.wikidata.org/entity/Q3329412"
+          ]
+        },
+        {
+          "qid": "Q109914666",
+          "label": "Postumianus 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20522791983576508,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Thyonianus",
+      "lemma": "thyonianus",
+      "ner_label": "PERSON",
+      "start": 209,
+      "end": 219,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    }
+  ]
+}

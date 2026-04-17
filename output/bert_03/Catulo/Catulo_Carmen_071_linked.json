@@ -1,0 +1,176 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_071.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Aemulus",
+      "lemma": "aemulus",
+      "ner_label": "PERSON",
+      "start": 87,
+      "end": 94,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q380896",
+          "label": "Aemulatio",
+          "description": "wetteifernde Nachahmung des Vorbildes aus Literatur und Kunst",
+          "score": 0.27218236997723577,
+          "instance_of": []
+        },
+        {
+          "qid": "Q134473197",
+          "label": "Aemulanthus",
+          "description": "genus of bamboo",
+          "score": 0.270928422609965,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14893798",
+          "label": "Aemulister",
+          "description": "genus of insects",
+          "score": 0.25578593497767166,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4687753",
+          "label": "Aemula",
+          "description": "genus of brachiopods",
+          "score": 0.2427138881614575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q131816367",
+          "label": "Aemulus Pro",
+          "description": "",
+          "score": 0.2425781572858493,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q43229"
+          ]
+        },
+        {
+          "qid": "Q14893794",
+          "label": "Aemulister hirsutus",
+          "description": "species of insect",
+          "score": 0.23861521591360751,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q134473319",
+          "label": "Aemulanthus decumbens",
+          "description": "species of bamboo",
+          "score": 0.2365499146282673,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4687758",
+          "label": "Aemulatrix",
+          "description": "genus of insects",
+          "score": 0.2357028134605464,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4687756",
+          "label": "Aemulor",
+          "description": "emulator of the earlier 26-bit addressing-mode ARM microprocessors",
+          "score": 0.2283674154962812,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202871"
+          ]
+        },
+        {
+          "qid": "Q18108030",
+          "label": "Aemulophora",
+          "description": "genus of insects",
+          "score": 0.20597664614518485,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q319676",
+          "label": "Aemulatio mercatoria",
+          "description": "rivalry between firms; ability of companies to take each others' market share in a given market",
+          "score": 0.20499892069233788,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q54445847",
+            "http://www.wikidata.org/entity/Q29028649",
+            "http://www.wikidata.org/entity/Q930933"
+          ]
+        },
+        {
+          "qid": "Q13230667",
+          "label": "Aemulatrix notognatha",
+          "description": "species of insect",
+          "score": 0.19558877966233662,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14893791",
+          "label": "Aemulister borgmeieri",
+          "description": "species of insect",
+          "score": 0.19435204054628102,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13230666",
+          "label": "Aemulatrix aequilibra",
+          "description": "species of insect",
+          "score": 0.1906077169946262,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q137363159",
+          "label": "Aemula",
+          "description": "Brazilian short film directed by Rodrigo Mazutti",
+          "score": 0.1890452276772031,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q24862",
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q14693975",
+          "label": "Aemulophora reichenspergeri",
+          "description": "species of insect",
+          "score": 0.14920150357134201,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2306024",
+          "label": "Monolepta",
+          "description": "genus of leaf beetles",
+          "score": 0.12781095281243324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

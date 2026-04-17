@@ -1,0 +1,48 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_072.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Catullum",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 32,
+      "end": 40,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    },
+    {
+      "surface_form": "Lesbia",
+      "lemma": "Lesbia",
+      "ner_label": "PERSON",
+      "start": 42,
+      "end": 48,
+      "qid": "Q1235482",
+      "wikidata_label": "Lesbia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "lover of Catullus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1235482"
+    },
+    {
+      "surface_form": "Iovem",
+      "lemma": "Iuppiter",
+      "ner_label": "PERSON",
+      "start": 71,
+      "end": 76,
+      "qid": "Q4649",
+      "wikidata_label": "Jupiter",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "chief deity of Roman state religion",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4649"
+    }
+  ]
+}

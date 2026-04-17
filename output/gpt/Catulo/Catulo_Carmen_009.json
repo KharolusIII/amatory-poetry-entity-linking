@@ -1,0 +1,35 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_009.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Verani",
+      "lemma": "Veranus",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 6,
+      "qid": "Q113471282",
+      "wikidata_label": "Veranus (Pauly-Wissowa)",
+      "wikidata_type": [
+        "Q13442814"
+      ],
+      "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q113471282"
+    },
+    {
+      "surface_form": "Hiberum",
+      "lemma": "Hiberus",
+      "ner_label": "NORP",
+      "start": 109,
+      "end": 116,
+      "country": "Hispania",
+      "qid": "Q186513",
+      "wikidata_label": "Hispania",
+      "wikidata_type": [
+        "Q3336843"
+      ],
+      "description": "Roman province (218 BC - 472 AD)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q186513"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_007.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Lesbia",
+      "lemma": "Lesbia",
+      "ner_label": "PERSON",
+      "start": 34,
+      "end": 40,
+      "qid": "Q1235482",
+      "wikidata_label": "Lesbia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "lover of Catullus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1235482"
+    },
+    {
+      "surface_form": "Libyssae",
+      "lemma": "Libyssa",
+      "ner_label": "NORP",
+      "start": 74,
+      "end": 82,
+      "country": "Libya",
+      "qid": "Q1016",
+      "wikidata_label": "Libya",
+      "wikidata_type": [
+        "Q6256"
+      ],
+      "description": "sovereign state in North Africa",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1016"
+    },
+    {
+      "surface_form": "Cyrenis",
+      "lemma": "Cyrene",
+      "ner_label": "LOC",
+      "start": 108,
+      "end": 115,
+      "qid": "Q44112",
+      "wikidata_label": "Cyrene",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "ancient Greek and Roman city near present-day Shahhat, Libya",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q44112"
+    },
+    {
+      "surface_form": "Iovis",
+      "lemma": "Iuppiter",
+      "ner_label": "PERSON",
+      "start": 127,
+      "end": 132,
+      "qid": "Q4649",
+      "wikidata_label": "Jupiter",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "chief deity of Roman state religion",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4649"
+    },
+    {
+      "surface_form": "Batti",
+      "lemma": "Battus",
+      "ner_label": "PERSON",
+      "start": 154,
+      "end": 159,
+      "qid": "Q791446",
+      "wikidata_label": "Battus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "mythological Greek character",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q791446"
+    },
+    {
+      "surface_form": "Catullo",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 246,
+      "end": 253,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    }
+  ]
+}

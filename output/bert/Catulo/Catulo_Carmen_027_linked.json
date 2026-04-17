@@ -8,14 +8,126 @@
       "ner_label": "PERSON",
       "start": 64,
       "end": 73,
-      "qid": null,
+      "qid": "Q100347549",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "wikidata_label": "Postumia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "daughter of the Roman Dictator Aulus Postumius Tubertus",
+      "score": 0.4940302684903145,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q100347549",
+      "candidates": [
+        {
+          "qid": "Q100347549",
+          "label": "Postumia",
+          "description": "daughter of the Roman Dictator Aulus Postumius Tubertus",
+          "score": 0.4940302684903145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q108479479",
+          "label": "Postumia Varia",
+          "description": "sister-in-law of Roman empress Flavia Titiana",
+          "score": 0.4778470543297854,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11942503",
+          "label": "Postumia",
+          "description": "wife of Servius Sulpicius Rufus",
+          "score": 0.468191784620285,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q91615986",
+          "label": "Postumia",
+          "description": "mother of Decimus Junius Brutus Albinus",
+          "score": 0.4666782543063164,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q100347483",
+          "label": "Postumia",
+          "description": "Vestal Virgin in the early Roman Republic",
+          "score": 0.4649418255935112,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q117743194",
+          "label": "Postumia",
+          "description": "Roman vestal (5thC BC)",
+          "score": 0.4560289893299341,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18502236",
+          "label": "Postumia",
+          "description": "City in Italy",
+          "score": 0.3319633657733599,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q18498618",
+          "label": "Postumia",
+          "description": "human settlement in Italy",
+          "score": 0.30829229454199475,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q32979369",
+          "label": "Postumia",
+          "description": "Romanum nomen",
+          "score": 0.26431706870595617,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q997450",
+          "label": "Postumii",
+          "description": "gens Romana",
+          "score": 0.23724469214677812,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q7234507",
+          "label": "Postumia",
+          "description": "pagina discretiva",
+          "score": 0.22703429646790027,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        },
+        {
+          "qid": "Q124830933",
+          "label": "Postumiae antiquarium",
+          "description": "Italian museum in Gazoldo degli Ippoliti",
+          "score": 0.21137460770706334,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q124830213",
+            "http://www.wikidata.org/entity/Q3329412"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Thyonianus",

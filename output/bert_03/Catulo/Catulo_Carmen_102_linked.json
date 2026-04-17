@@ -1,0 +1,396 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_102.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Corneli",
+      "lemma": "Cornelius",
+      "ner_label": "PERSON",
+      "start": 126,
+      "end": 133,
+      "qid": "Q109594",
+      "same_as": [
+        "Cornelio Nepos",
+        "Nep.",
+        "Nepote",
+        "Cornelius Nepos Historicus"
+      ],
+      "wikidata_label": "Cornelius Nepos",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman historian and biographer (c.110 BC–c.25 BC)",
+      "score": 0.8288572818040849,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q109594",
+      "candidates": [
+        {
+          "qid": "Q109594",
+          "label": "Cornelius Nepos",
+          "description": "Roman historian and biographer (c.110 BC–c.25 BC)",
+          "score": 0.8288572818040849,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q108450744",
+          "label": "Cornelius",
+          "description": "episcopus catholicus",
+          "score": 0.6022256582975388,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q108546850",
+          "label": "Cornelius",
+          "description": "episcopus catholicus",
+          "score": 0.6022256582975388,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106014204",
+          "label": "Cornelius",
+          "description": "antiker römischer Toreut (Metallbildner)",
+          "score": 0.5886016324162483,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3693689",
+          "label": "Cornelius",
+          "description": "vescovo e santo romano",
+          "score": 0.5818156838417053,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1133707",
+          "label": "Cornelius",
+          "description": "accuser of Mamercus Aemilius Scaurus",
+          "score": 0.5489357978105546,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q778539",
+          "label": "Cornelius",
+          "description": "Japanese singer-songwriter, music producer, composer",
+          "score": 0.5233095571398735,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q310926",
+          "label": "Chevy Chase",
+          "description": "American actor, comedian and writer (born 1943)",
+          "score": 0.45561411172151567,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18536476",
+          "label": "Cornelius",
+          "description": "nomen gentilicium",
+          "score": 0.40951726684967676,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q11915639",
+          "label": "Cornelius",
+          "description": "Romanum nomen",
+          "score": 0.386539144317309,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q17518364",
+          "label": "Cornelius",
+          "description": "praenomen masculinum",
+          "score": 0.3790393158793449,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q16189866",
+          "label": "Cornelius",
+          "description": "centurion romain",
+          "score": 0.3727835059165954,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2028004",
+          "label": "Cornelius",
+          "description": "town in Mecklenburg County, North Carolina, United States",
+          "score": 0.3543584028879801,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q132680629",
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q1822776",
+          "label": "Cornelius",
+          "description": "city in Oregon, USA",
+          "score": 0.35075493554274245,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q63440326"
+          ]
+        },
+        {
+          "qid": "Q54798",
+          "label": "Cornelius",
+          "description": "pope Saint (251 to 253)",
+          "score": 0.3474085614085198,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q128316675",
+          "label": "Cornelius",
+          "description": "duovir navalis in 282 BC",
+          "score": 0.3268234016994636,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2161",
+          "label": "Cornelius Tacitus",
+          "description": "Roman historian and senator (c. 56 – c. 120)",
+          "score": 0.30861817726722135,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2997613",
+          "label": "Cornélius",
+          "description": "French publisher",
+          "score": 0.302738626797994,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q158030",
+          "label": "Cornelius Castoriades",
+          "description": "Greek-French philosopher (1922–1997)",
+          "score": 0.2946941384673118,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q313721",
+          "label": "Cornelius Vanderbilt",
+          "description": "American businessman and tycoon (1794–1877)",
+          "score": 0.2881593771021942,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q336095",
+          "label": "Cornelius Iohannes van Houten",
+          "description": "Dutch astronomer (1920–2002)",
+          "score": 0.26465913742780683,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q435987",
+          "label": "Cornelius",
+          "description": "first Gentile to convert to Christianity",
+          "score": 0.1629736286401749,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20643955"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Harpocratem",
+      "lemma": "Harpocrates",
+      "ner_label": "PERSON",
+      "start": 158,
+      "end": 169,
+      "qid": "Q787492",
+      "same_as": [
+        "Harpocrates",
+        "Harpocrate",
+        "Hor pa khred"
+      ],
+      "wikidata_label": "Harpocrates",
+      "wikidata_type": [
+        "Q22989102",
+        "Q146083"
+      ],
+      "description": "God-child in Egyptian mythology",
+      "score": 0.526318241606156,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q787492",
+      "candidates": [
+        {
+          "qid": "Q787492",
+          "label": "Harpocrates",
+          "description": "God-child in Egyptian mythology",
+          "score": 0.526318241606156,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q146083"
+          ]
+        },
+        {
+          "qid": "Q64570766",
+          "label": "Harpocrates",
+          "description": "drawing in the National Gallery of Art (NGA 53110)",
+          "score": 0.31158400873343145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q93184"
+          ]
+        },
+        {
+          "qid": "Q116444710",
+          "label": "Harpocrates",
+          "description": "amulet, child deity at the Metropolitan Museum of Art (MET, 08.202.40d)",
+          "score": 0.30819506794214246,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q131557"
+          ]
+        },
+        {
+          "qid": "Q26720973",
+          "label": "Harpocrates Ra 40",
+          "description": "sculpture stored in the musée Saint-Raymond of Toulouse",
+          "score": 0.3073010822846776,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q860861",
+            "http://www.wikidata.org/entity/Q220659"
+          ]
+        },
+        {
+          "qid": "Q116429378",
+          "label": "Harpocrates",
+          "description": "amulet, child deity at the Metropolitan Museum of Art (MET, 08.202.40a)",
+          "score": 0.30354926735162735,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q131557"
+          ]
+        },
+        {
+          "qid": "Q74038703",
+          "label": "Harpocrates",
+          "description": "print in the National Gallery of Art (NGA 61237)",
+          "score": 0.3032516325513522,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11060274"
+          ]
+        },
+        {
+          "qid": "Q139309425",
+          "label": "Harpocrates statuette",
+          "description": "bronze figurine of the Egyptian Hellenistic period - Roman period, in the collection of Museo Egizio, Turin, Italy (Suppl. 17601)",
+          "score": 0.301135257879893,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10855061",
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q139309348",
+          "label": "Harpocrates statuette",
+          "description": "bronze figurine of the Late Period (?) of ancient Egypt, 712–332 BCE, in the collection of Museo Egizio, Turin, Italy (Cat. 425)",
+          "score": 0.299206897119681,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10855061",
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q139309406",
+          "label": "Harpocrates statuette",
+          "description": "bronze figurine of the Twenty–sixth Dynasty (?) of Egypt (Late Period of ancient Egypt), in the collection of Museo Egizio, Turin, Italy (Suppl. 22)",
+          "score": 0.2988965521256129,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10855061",
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q139309405",
+          "label": "Harpocrates statuette",
+          "description": "bronze figurine of the Late Period of ancient Egypt, 712–332 BCE, in the collection of Museo Egizio, Turin, Italy (Suppl. 20)",
+          "score": 0.2937810296813647,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10855061",
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q117395186",
+          "label": "Harpocrates statuette",
+          "description": "bronze figurine of the Egyptian Late Period, 722–332 BCE, in the collection of Museo Egizio, Turin, Italy (Cat.409)",
+          "score": 0.2934803942839304,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10855061",
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q139309344",
+          "label": "Harpocrates statuette",
+          "description": "bronze figurine of the Late Period of ancient Egypt, 712–332 BCE, in the collection of Museo Egizio, Turin, Italy (Cat. 422)",
+          "score": 0.2909024025003116,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10855061",
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q63439462",
+          "label": "Harpocrates-MAHG A 2004-56",
+          "description": "statuette of Harpocrates",
+          "score": 0.2168972435231144,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1066288",
+            "http://www.wikidata.org/entity/Q220659"
+          ]
+        },
+        {
+          "qid": "Q84122",
+          "label": "Horus",
+          "description": "Egyptian sky deity",
+          "score": 0.2053068618476391,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41863069"
+          ]
+        },
+        {
+          "qid": "Q63438503",
+          "label": "Harpocrates-MAHG A 1998-318dt",
+          "description": "statuette of Harpocrates",
+          "score": 0.1937559676170349,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1066288",
+            "http://www.wikidata.org/entity/Q220659"
+          ]
+        }
+      ]
+    }
+  ]
+}

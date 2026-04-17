@@ -8,13 +8,17 @@
       "ner_label": "PERSON",
       "start": 30,
       "end": 36,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q2330524",
+      "same_as": [
+        "San Tiburzio"
+      ],
+      "wikidata_label": "Saint Tiburtius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Christian martyr",
+      "score": 0.29937044233083726,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2330524",
       "candidates": [
         {
           "qid": "Q2330524",
@@ -42,19 +46,182 @@
       "ner_label": "PERSON",
       "start": 50,
       "end": 58,
-      "qid": null,
+      "qid": "Q112536665",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Tiburtius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "",
+      "score": 0.5204414290189743,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q112536665",
       "candidates": [
+        {
+          "qid": "Q112536665",
+          "label": "Tiburtius",
+          "description": "",
+          "score": 0.5204414290189743,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110572083",
+          "label": "Tiburt Pögl, Herr von Reffenstein",
+          "description": "- Abt 1516",
+          "score": 0.40625882684821035,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q42327862",
+          "label": "Tiburtius",
+          "description": "nomen gentilicium",
+          "score": 0.34259354839722317,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q15886105",
+          "label": "Tiburtius",
+          "description": "praenomen masculinum",
+          "score": 0.31149379432201385,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q127786822",
+          "label": "Tiburtius",
+          "description": "Roman gens",
+          "score": 0.31072359800338745,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q130237511",
+          "label": "Tiburtii (filius Chromatii)",
+          "description": "feast of Saint Tiburtius (son of Chromatius in Rome), Martyr",
+          "score": 0.30829207408995857,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q60075825",
+            "http://www.wikidata.org/entity/Q1445650",
+            "http://www.wikidata.org/entity/Q375011"
+          ]
+        },
+        {
+          "qid": "Q2062262",
+          "label": "Tiburtine Sibyl",
+          "description": "Roman Sibyl",
+          "score": 0.3072656417022581,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q38618822",
+            "http://www.wikidata.org/entity/Q273320"
+          ]
+        },
         {
           "qid": "Q2330524",
           "label": "Saint Tiburtius",
           "description": "Christian martyr",
-          "score": 0.3062977567315102,
+          "score": 0.30629777014255527,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q954304",
+          "label": "Tiburtino",
+          "description": "6th quarter of Rome, Italy",
+          "score": 0.30489842926754673,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1074955"
+          ]
+        },
+        {
+          "qid": "Q134112672",
+          "label": "Tiburtii, Susannae",
+          "description": "celebration of Tiburtius and Susanna, Martyrs",
+          "score": 0.30255522246544175,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q60075825",
+            "http://www.wikidata.org/entity/Q1445650",
+            "http://www.wikidata.org/entity/Q375011"
+          ]
+        },
+        {
+          "qid": "Q1225800",
+          "label": "Tiburtina",
+          "description": "Rome Metro station",
+          "score": 0.3008042249609443,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808403",
+            "http://www.wikidata.org/entity/Q928830"
+          ]
+        },
+        {
+          "qid": "Q134112588",
+          "label": "Tiburtii, Valeriani",
+          "description": "celebration of Tiburtius, Valerian and Maximus, Martyrs",
+          "score": 0.2995846990744273,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q60075825",
+            "http://www.wikidata.org/entity/Q1445650",
+            "http://www.wikidata.org/entity/Q375011"
+          ]
+        },
+        {
+          "qid": "Q10716",
+          "label": "Tiburtius Sekelj",
+          "description": "Hungarian author and explorer (1912–1988)",
+          "score": 0.2956350093538111,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q62118726",
+          "label": "Tiburtius Gallus",
+          "description": "Hungarian Jesuit theologian (1906-1982)",
+          "score": 0.28884596282785585,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3991153",
+          "label": "Tiburtino Sud",
+          "description": "urban zone of Rome, Italy",
+          "score": 0.28651252899851115,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21011129"
+          ]
+        },
+        {
+          "qid": "Q7800551",
+          "label": "Tiburtius Massainus",
+          "description": "Italian composer",
+          "score": 0.2783304871320724,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3991152",
+          "label": "Tiburtino Nord",
+          "description": "urban zone of Rome, Italy",
+          "score": 0.27461149299686605,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21011129"
+          ]
+        },
+        {
+          "qid": "Q104903481",
+          "label": "Tiburtius Jašek",
+          "description": "",
+          "score": 0.2658803067037037,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -66,6 +233,24 @@
           "score": 0.26347802873106974,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16334295"
+          ]
+        },
+        {
+          "qid": "Q108792094",
+          "label": "Tiburtus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2614256755510966,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q79120656",
+          "label": "Terebinthus Neronis",
+          "description": "Mausoleum in Roma",
+          "score": 0.2563914389296984,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q173387"
           ]
         }
       ]
@@ -396,13 +581,17 @@
       "ner_label": "PERSON",
       "start": 195,
       "end": 201,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q2330524",
+      "same_as": [
+        "San Tiburzio"
+      ],
+      "wikidata_label": "Saint Tiburtius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Christian martyr",
+      "score": 0.29449555426836016,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2330524",
       "candidates": [
         {
           "qid": "Q2330524",
@@ -430,14 +619,31 @@
       "ner_label": "PERSON",
       "start": 350,
       "end": 359,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "qid": "Q133571052",
+      "same_as": [
+        "Arae Augusti Sestianae",
+        "Sestian Altars"
+      ],
+      "wikidata_label": "Arae Sestianae",
+      "wikidata_type": [
+        "Q4989906",
+        "Q101687"
+      ],
+      "description": "Roman monument with 3 altars dedicated to Augustus on the Iberian coast",
+      "score": 0.23341218030323155,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q133571052",
+      "candidates": [
+        {
+          "qid": "Q133571052",
+          "label": "Arae Sestianae",
+          "description": "Roman monument with 3 altars dedicated to Augustus on the Iberian coast",
+          "score": 0.23341218030323155,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4989906",
+            "http://www.wikidata.org/entity/Q101687"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Antium",
@@ -445,13 +651,16 @@
       "ner_label": "PERSON",
       "start": 396,
       "end": 402,
-      "qid": null,
+      "qid": "Q16010710",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Antium",
+      "wikidata_type": [
+        "Q15661340",
+        "Q839954"
+      ],
+      "description": "ancient coastal town in Latium, Italy",
+      "score": 0.36967640469471613,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16010710",
       "candidates": [
         {
           "qid": "Q16010710",
@@ -560,13 +769,15 @@
       "ner_label": "PERSON",
       "start": 350,
       "end": 355,
-      "qid": null,
+      "qid": "Q3958201",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Sestino Giacomoni",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Italian politician",
+      "score": 0.3928537661379034,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3958201",
       "candidates": [
         {
           "qid": "Q3958201",

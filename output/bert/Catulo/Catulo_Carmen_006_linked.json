@@ -8,19 +8,29 @@
       "ner_label": "PERSON",
       "start": 0,
       "end": 5,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q32979165",
+      "same_as": [
+        "Flavio",
+        "Flavio",
+        "Flauius",
+        "Flauius",
+        "Flauius",
+        "Flauius",
+        "Flauius"
+      ],
+      "wikidata_label": "Flavius",
+      "wikidata_type": [
+        "Q3760158"
+      ],
+      "description": "Romanum nomen",
+      "score": 0.3109079449872176,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979165",
       "candidates": [
         {
           "qid": "Q32979165",
           "label": "Flavius",
           "description": "Romanum nomen",
-          "score": 0.3109079651037852,
+          "score": 0.3109079449872176,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
           ]
@@ -29,43 +39,172 @@
           "qid": "Q32979164",
           "label": "Flavia",
           "description": "Romanum nomen",
-          "score": 0.30251392469261634,
+          "score": 0.30251395822022903,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q261606",
+          "label": "Flaux",
+          "description": "commune in Gard, France",
+          "score": 0.2973586941758792,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q12902372",
+          "label": "Tibicen",
+          "description": "musician who plays the flute",
+          "score": 0.2714253382384777,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q66715801",
+            "http://www.wikidata.org/entity/Q12737077"
           ]
         },
         {
           "qid": "Q185476",
           "label": "Flavius Aetius",
           "description": "Roman general and statesman ( c. 390 – 454)",
-          "score": 0.27062395494717817,
+          "score": 0.27062398176926833,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2868353",
+          "label": "Flaunden",
+          "description": "village and civil parish in Hertfordshire, England",
+          "score": 0.2673659926041579,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1115575",
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q119815",
+          "label": "Flaucourt",
+          "description": "commune in Somme, France",
+          "score": 0.26543638134996095,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1080251",
+          "label": "Flaugeac",
+          "description": "commune in Dordogne, France",
+          "score": 0.25902664267863984,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21869758",
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q578093",
+          "label": "Flaujagues",
+          "description": "commune in Gironde, France",
+          "score": 0.2539706124394548,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
           ]
         },
         {
           "qid": "Q363482",
           "label": "Flavius Rufinus",
           "description": "Roman general and consul 392",
-          "score": 0.25108643195845864,
+          "score": 0.25108647219159386,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1377242",
+          "label": "Flaujac-Poujols",
+          "description": "commune in Lot, France",
+          "score": 0.24447117544484862,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q23100994",
+          "label": "flagellar hook-associated protein FlgL YE2550",
+          "description": "microbial gene found in Yersinia enterocolitica subsp. enterocolitica 8081",
+          "score": 0.24252269158760706,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q23317523",
+          "label": "flagellar hook-associated protein 3 BN112_0386",
+          "description": "microbial gene found in Bordetella bronchiseptica 253",
+          "score": 0.23587819601098695,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q685221",
+          "label": "Flaumont-Waudrechies",
+          "description": "commune in Nord, France",
+          "score": 0.22679011871417365,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q187851",
+          "label": "Tibia recta",
+          "description": "woodwind musical instrument",
+          "score": 0.22461394644700566,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q110295396"
+          ]
+        },
+        {
+          "qid": "Q1379910",
+          "label": "Flaujac-Gare",
+          "description": "commune in Lot, France",
+          "score": 0.22222169135715447,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q23370115",
+          "label": "flagellar hook-associated protein FlgL BP1383",
+          "description": "microbial gene found in Bordetella pertussis Tohama I",
+          "score": 0.2161200955758492,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
           ]
         },
         {
           "qid": "Q133286627",
           "label": "Flavinia arva",
           "description": "",
-          "score": 0.21171925812959674,
+          "score": 0.2117192380130291,
           "instance_of": [
             "http://www.wikidata.org/entity/Q27916659"
+          ]
+        },
+        {
+          "qid": "Q23086533",
+          "label": "flagellar basal body P-ring formation protein FlgA b1072",
+          "description": "microbial gene found in Escherichia coli str. K-12 substr. MG1655",
+          "score": 0.18831030710289876,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
           ]
         },
         {
           "qid": "Q137956215",
           "label": "Flauij Iosephi… de antiquitatibus Iudæoru[m]",
           "description": "Bodleian Library Broxb. 28.17",
-          "score": 0.14925471754635083,
+          "score": 0.14925469072426067,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11396303"
           ]
@@ -227,13 +366,17 @@
       "ner_label": "PERSON",
       "start": 239,
       "end": 244,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q131791696",
+      "same_as": [
+        "SYRIUS"
+      ],
+      "wikidata_label": "SYRIUS",
+      "wikidata_type": [
+        "Q43229"
+      ],
+      "description": "",
+      "score": 0.348215591609478,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q131791696",
       "candidates": [
         {
           "qid": "Q131791696",

@@ -8,13 +8,17 @@
       "ner_label": "LOC",
       "start": 0,
       "end": 6,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q7725",
+      "same_as": [
+        "mediatarde"
+      ],
+      "wikidata_label": "vesper",
+      "wikidata_type": [
+        "Q1260524"
+      ],
+      "description": "period of the day between afternoon and nighttime",
+      "score": 0.34469977021217346,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7725",
       "candidates": [
         {
           "qid": "Q7725",
@@ -29,7 +33,7 @@
           "qid": "Q106010",
           "label": "Vesper Sanctus",
           "description": "evening or entire day before Christmas Day",
-          "score": 0.3107802981138229,
+          "score": 0.3107803249359131,
           "instance_of": [
             "http://www.wikidata.org/entity/Q60075825",
             "http://www.wikidata.org/entity/Q1197685",
@@ -41,7 +45,7 @@
           "qid": "Q28745161",
           "label": "Vesper",
           "description": "nomen gentilicium",
-          "score": 0.2913738975922267,
+          "score": 0.29137383053700133,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
@@ -50,7 +54,7 @@
           "qid": "Q642437",
           "label": "Vespertilioninae",
           "description": "subfamily of vesper bats (Vespertilionidae)",
-          "score": 0.26243687272071836,
+          "score": 0.26243684589862826,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -59,7 +63,7 @@
           "qid": "Q2060340",
           "label": "Vesper",
           "description": "village in Wood County, Wisconsin",
-          "score": 0.26193591604630156,
+          "score": 0.2619359562794368,
           "instance_of": [
             "http://www.wikidata.org/entity/Q15221242"
           ]
@@ -68,7 +72,7 @@
           "qid": "Q210358",
           "label": "Vespertilionidae",
           "description": "family of vesper bats",
-          "score": 0.2614353448152542,
+          "score": 0.26143537163734437,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -77,7 +81,7 @@
           "qid": "Q14799662",
           "label": "Vesperus",
           "description": "genus of insects",
-          "score": 0.25813640845673425,
+          "score": 0.25813644868986946,
           "instance_of": [
             "http://www.wikidata.org/entity/Q310890"
           ]
@@ -95,7 +99,7 @@
           "qid": "Q535824",
           "label": "Vesperidae",
           "description": "family of beetles",
-          "score": 0.2486682265996933,
+          "score": 0.24866817966103555,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -104,7 +108,7 @@
           "qid": "Q590793",
           "label": "Vesper",
           "description": "potio",
-          "score": 0.23279648125171665,
+          "score": 0.23279644101858143,
           "instance_of": [
             "http://www.wikidata.org/entity/Q2536409"
           ]
@@ -113,7 +117,7 @@
           "qid": "Q112705638",
           "label": "Vesper",
           "description": "2022 film by Kristina Buožytė and Bruno Samper",
-          "score": 0.22611843496561054,
+          "score": 0.22611844167113307,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11424"
           ]
@@ -122,7 +126,7 @@
           "qid": "Q1762568",
           "label": "Vespertilio",
           "description": "genus of mammals",
-          "score": 0.21765907735509032,
+          "score": 0.2176590572385227,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -131,7 +135,7 @@
           "qid": "Q3075689",
           "label": "Vespericola",
           "description": "genus of molluscs",
-          "score": 0.21257701520534122,
+          "score": 0.2125769883832511,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -140,7 +144,7 @@
           "qid": "Q232644",
           "label": "Vespertilio murinus",
           "description": "species of mammal",
-          "score": 0.19711748239994048,
+          "score": 0.19711745557785035,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -149,25 +153,16 @@
           "qid": "Q1833588",
           "label": "Vespertilio sinensis",
           "description": "species of mammal",
-          "score": 0.18461308020811815,
+          "score": 0.18461305338602801,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q20572396",
-          "label": "Asselborn-Kehmen",
-          "description": "",
-          "score": 0.10924547136845913,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q181307"
           ]
         },
         {
           "qid": "Q132532338",
           "label": "Q132532338",
           "description": "2011 hardcover edition (en)",
-          "score": 0.06741232592612506,
+          "score": 0.06741238795220852,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3331189"
           ]
@@ -180,13 +175,19 @@
       "ner_label": "LOC",
       "start": 43,
       "end": 49,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q11939325",
+      "same_as": [
+        "Olympos of Sikyon",
+        "Olympus of Sicyon",
+        "Olimpo di Sicione"
+      ],
+      "wikidata_label": "Olympus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Greek sculptor from Sicyon",
+      "score": 0.36719254851341243,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11939325",
       "candidates": [
         {
           "qid": "Q11939325",

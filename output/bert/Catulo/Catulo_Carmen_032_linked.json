@@ -8,13 +8,17 @@
       "ner_label": "PERSON",
       "start": 0,
       "end": 5,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q25093290",
+      "same_as": [
+        "Amaboe River"
+      ],
+      "wikidata_label": "Air Amabu",
+      "wikidata_type": [
+        "Q4022"
+      ],
+      "description": "river in Papua Province, Indonesia",
+      "score": 0.2511323114820555,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q25093290",
       "candidates": [
         {
           "qid": "Q25093290",

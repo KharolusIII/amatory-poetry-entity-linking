@@ -1,0 +1,178 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_042.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gallicani",
+      "lemma": "gallicanus",
+      "ner_label": "NORP",
+      "start": 294,
+      "end": 303,
+      "qid": "Q11923742",
+      "same_as": [],
+      "wikidata_label": "Gallicanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "3rd-century Roman consul",
+      "score": 0.3587263435125351,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11923742",
+      "candidates": [
+        {
+          "qid": "Q11923742",
+          "label": "Gallicanus",
+          "description": "3rd-century Roman consul",
+          "score": 0.3587263435125351,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q16965184",
+          "label": "Saint Gallicanus",
+          "description": "Roman martyr in Egypt in 363 AD",
+          "score": 0.3544166139761607,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21070598",
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q121306269",
+          "label": "Gallicanus",
+          "description": "\"declamator\" mentioned by Fronto",
+          "score": 0.3521763622760773,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q217269",
+          "label": "Gallicanus",
+          "description": "Italiae municipium",
+          "score": 0.34093868434429164,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q63315998",
+          "label": "Gallicanus",
+          "description": "1923 English translation of Hrotsvitha's drama",
+          "score": 0.3362263381481171,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q63315683",
+          "label": "Gallicanus",
+          "description": "10th-century drama by Hrotsvitha",
+          "score": 0.32792693972587583,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q116476516"
+          ]
+        },
+        {
+          "qid": "Q1492425",
+          "label": "Gallicanus",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.3275959551334381,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q519913",
+          "label": "Flavius Gallicanus",
+          "description": "Roman consul 330 AD",
+          "score": 0.29292423725128175,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109146837",
+          "label": "Gallicanus 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.28216910477270163,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109146836",
+          "label": "Gallicanus 5 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27450050826658284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q118114852",
+          "label": "Gallicanus 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27359976883520165,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q117832981",
+          "label": "Gallicanus 8 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27114371027339973,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q118114850",
+          "label": "Gallicanus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2709646862327007,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q118114849",
+          "label": "Gallicanus 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27064137275804556,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q118114847",
+          "label": "Gallicanus 7 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26429877992261924,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109146839",
+          "label": "Gallicanus 1 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26207639541019473,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q722678",
+          "label": "Historia Augusta",
+          "description": "late Roman collection of biographies, written in Latin, of the Roman Emperors, their junior colleagues, designated heirs and usurpers of the period 117–284; much of its content is regarded as fictional",
+          "score": 0.22594700548450153,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        }
+      ]
+    }
+  ]
+}

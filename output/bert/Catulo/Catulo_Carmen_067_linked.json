@@ -537,13 +537,22 @@
       "ner_label": "LOC",
       "start": 1300,
       "end": 1306,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q3645136",
+      "same_as": [
+        "Brescia romana",
+        "Brixia. Parco Archeologico di Brescia Romana"
+      ],
+      "wikidata_label": "Brixia",
+      "wikidata_type": [
+        "Q124830213",
+        "Q3363945",
+        "Q839954",
+        "Q213468",
+        "Q33506"
+      ],
+      "description": "gallo-roman city, ancestor of Brescia, Italy",
+      "score": 0.3774897634983063,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3645136",
       "candidates": [
         {
           "qid": "Q3645136",
@@ -694,13 +703,17 @@
       "ner_label": "LOC",
       "start": 1372,
       "end": 1377,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q257575",
+      "same_as": [
+        "Rio Mella"
+      ],
+      "wikidata_label": "Mella",
+      "wikidata_type": [
+        "Q4022"
+      ],
+      "description": "river in Italy",
+      "score": 0.3931913847724597,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q257575",
       "candidates": [
         {
           "qid": "Q257575",
@@ -839,13 +852,22 @@
       "ner_label": "LOC",
       "start": 1379,
       "end": 1385,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q3645136",
+      "same_as": [
+        "Brescia romana",
+        "Brixia. Parco Archeologico di Brescia Romana"
+      ],
+      "wikidata_label": "Brixia",
+      "wikidata_type": [
+        "Q124830213",
+        "Q3363945",
+        "Q839954",
+        "Q213468",
+        "Q33506"
+      ],
+      "description": "gallo-roman city, ancestor of Brescia, Italy",
+      "score": 0.3834184512495995,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3645136",
       "candidates": [
         {
           "qid": "Q3645136",
@@ -917,21 +939,30 @@
           ]
         },
         {
+          "qid": "Q10435780",
+          "label": "Brixia nigripennis",
+          "description": "species of insect",
+          "score": 0.2757194131612778,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q10435772",
+          "label": "Brixia modesta",
+          "description": "species of insect",
+          "score": 0.27375806212425235,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
           "qid": "Q499176",
           "label": "Brixia Tour",
           "description": "Italian bicycle race",
           "score": 0.2735040042330237,
           "instance_of": [
             "http://www.wikidata.org/entity/Q18608583"
-          ]
-        },
-        {
-          "qid": "Q10435714",
-          "label": "Brixia antsingensis",
-          "description": "species of insect",
-          "score": 0.2673496173024178,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
@@ -978,15 +1009,6 @@
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
-        },
-        {
-          "qid": "Q10435707",
-          "label": "Brixia afrotropicalis",
-          "description": "species of insect",
-          "score": 0.24261076996723813,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
         }
       ]
     },
@@ -996,13 +1018,15 @@
       "ner_label": "PERSON",
       "start": 1436,
       "end": 1443,
-      "qid": null,
+      "qid": "Q7922371",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Veronaea",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of fungi",
+      "score": 0.3014138114452362,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7922371",
       "candidates": [
         {
           "qid": "Q7922371",
@@ -1120,14 +1144,161 @@
       "ner_label": "PERSON",
       "start": 1420,
       "end": 1428,
-      "qid": null,
+      "qid": "Q20101536",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "wikidata_label": "Postumius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "appointed governor of Sicily in 49 BC but refused",
+      "score": 0.5639346400896709,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q20101536",
+      "candidates": [
+        {
+          "qid": "Q20101536",
+          "label": "Postumius",
+          "description": "appointed governor of Sicily in 49 BC but refused",
+          "score": 0.5639346400896709,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q443983",
+          "label": "Aulus Postumius Albinus",
+          "description": "Roman consul 150 BC",
+          "score": 0.4414015030287779,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1219081",
+          "label": "Postumius Aebutius Helva Cornicen",
+          "description": "5th-century BC Roman senator and general",
+          "score": 0.4216226026800371,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q100347697",
+          "label": "Postumius Tubertus",
+          "description": "son of the Roman Dictator Aulus Postumius Tubertus",
+          "score": 0.4161325186491013,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q24951270",
+          "label": "Postumius Rufius Festus Avienus",
+          "description": "proconsul of Achaia and Africa in 366",
+          "score": 0.38365327546993894,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q100324900",
+          "label": "Postumius Albinus Regillensis",
+          "description": "Roman censor 366 BC",
+          "score": 0.38112544997742304,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q7234509",
+          "label": "Postumius Suagrus",
+          "description": "urban prefect 275",
+          "score": 0.3648335967642756,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q32979370",
+          "label": "Postumius",
+          "description": "Romanum nomen",
+          "score": 0.3002983398238818,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q3909481",
+          "label": "Postumius",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.2839055602252484,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        },
+        {
+          "qid": "Q366793",
+          "label": "Avienus",
+          "description": "Latin writer and one of the most prolific producer of didactic poetry in late antiquity",
+          "score": 0.254639539978443,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q113628707",
+          "label": "Postumius 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23691951284805934,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q113628706",
+          "label": "Postumius 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.233790689210097,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109914655",
+          "label": "Postumius 26 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23035636075713614,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109914664",
+          "label": "Postumius 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22935735310117406,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110391927",
+          "label": "Postumius 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22762041489283247,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109914638",
+          "label": "Postumius 91 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2244714667735336,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Corneli",

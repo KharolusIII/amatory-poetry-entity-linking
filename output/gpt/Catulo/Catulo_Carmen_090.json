@@ -1,0 +1,50 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_090.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gelli",
+      "lemma": "Gellius",
+      "ner_label": "PERSON",
+      "start": 23,
+      "end": 28,
+      "qid": "Q32979209",
+      "wikidata_label": "Gellius",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979209"
+    },
+    {
+      "surface_form": "Persicum",
+      "lemma": "Persicus",
+      "ner_label": "NORP",
+      "start": 57,
+      "end": 65,
+      "country": "Persia",
+      "qid": "Q794",
+      "wikidata_label": "Iran",
+      "wikidata_type": [
+        "Q6256"
+      ],
+      "description": "country in Western Asia",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q794"
+    },
+    {
+      "surface_form": "Persarum",
+      "lemma": "Persa",
+      "ner_label": "NORP",
+      "start": 120,
+      "end": 128,
+      "country": "Persia",
+      "qid": "Q794",
+      "wikidata_label": "Iran",
+      "wikidata_type": [
+        "Q6256"
+      ],
+      "description": "country in Western Asia",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q794"
+    }
+  ]
+}

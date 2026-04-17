@@ -8,13 +8,28 @@
       "ner_label": "PERSON",
       "start": 10,
       "end": 15,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q294800",
+      "same_as": [
+        "Gellio",
+        "Gellius",
+        "Gellius",
+        "Agellius",
+        "Agellius",
+        "Aulus Gellus",
+        "Aulus Gellius",
+        "Aulu Gelle",
+        "Aulus Gellius",
+        "Aulus-Gellius",
+        "Augellio",
+        "Gellius"
+      ],
+      "wikidata_label": "Aulus Gellius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "2nd century Roman author and grammarian",
+      "score": 0.34962416708469385,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q294800",
       "candidates": [
         {
           "qid": "Q294800",

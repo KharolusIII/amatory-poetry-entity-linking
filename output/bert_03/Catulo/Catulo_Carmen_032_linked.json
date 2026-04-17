@@ -1,0 +1,76 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_032.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Amabo",
+      "lemma": "amo",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 5,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q25093290",
+          "label": "Air Amabu",
+          "description": "river in Papua Province, Indonesia",
+          "score": 0.2511323114820555,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q138532161",
+          "label": "Amabou",
+          "description": "douar in Morocco",
+          "score": 0.24703409774511148,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23925393"
+          ]
+        },
+        {
+          "qid": "Q134971115",
+          "label": "amabooks",
+          "description": "Publishing company based in Zimbabwe",
+          "score": 0.2387046728760768,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q115136433",
+          "label": "Mashan",
+          "description": "Village in Zonzon, Atyap chiefdom, Kaduna State, Nigeria",
+          "score": 0.22592436011785116,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q498478",
+          "label": "South Africa national rugby union team",
+          "description": "national rugby union team representing South Africa",
+          "score": 0.18896045434474945,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q58840819"
+          ]
+        },
+        {
+          "qid": "Q55532100",
+          "label": "Q55532100",
+          "description": "natürliches Fließgewässer in Nigeria",
+          "score": 0.1453679765264193,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q47521"
+          ]
+        }
+      ]
+    }
+  ]
+}

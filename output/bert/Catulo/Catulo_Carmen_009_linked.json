@@ -8,13 +8,22 @@
       "ner_label": "NORP",
       "start": 0,
       "end": 6,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q104867931",
+      "same_as": [
+        "Flaccus Veranius",
+        "Veracius",
+        "Veratius",
+        "Flaccus Veranius",
+        "Veracius",
+        "Veratius"
+      ],
+      "wikidata_label": "Veranius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "author of legal opinions on sacral matters; generally thought to have lived in late Republican times",
+      "score": 0.305765624273391,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q104867931",
       "candidates": [
         {
           "qid": "Q104867931",

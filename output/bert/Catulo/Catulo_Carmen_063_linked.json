@@ -8,13 +8,15 @@
       "ner_label": "LOC",
       "start": 18,
       "end": 23,
-      "qid": null,
+      "qid": "Q87907900",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Attis",
+      "wikidata_type": [
+        "Q662620"
+      ],
+      "description": "terracotta thymiaterion (incense burner), 2nd or 1st century BCE, made in Tarsus",
+      "score": 0.3563590223590533,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q87907900",
       "candidates": [
         {
           "qid": "Q87907900",
@@ -160,14 +162,107 @@
       "ner_label": "PERSON",
       "start": 361,
       "end": 369,
-      "qid": null,
+      "qid": "Q86706610",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "wikidata_label": "Cybelle Morales Futalan",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "researcher",
+      "score": 0.4281405211216019,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q86706610",
+      "candidates": [
+        {
+          "qid": "Q86706610",
+          "label": "Cybelle Morales Futalan",
+          "description": "researcher",
+          "score": 0.4281405211216019,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q104746950",
+          "label": "Cybelle Frazão Costa Braga",
+          "description": "researcher",
+          "score": 0.40316927950171866,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q101094275",
+          "label": "Cybelle",
+          "description": "praenomen femininum",
+          "score": 0.3748698079586029,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q5197663",
+          "label": "Cybellela",
+          "description": "genus of trilobites",
+          "score": 0.3427753522115595,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q63226487",
+          "label": "Cybella",
+          "description": "genus of arachnids",
+          "score": 0.3197149795293808,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q90831595",
+          "label": "Cybellinae",
+          "description": "subfamily of arachnids",
+          "score": 0.2958366359273593,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q63230341",
+          "label": "Cybella gelanggi",
+          "description": "species of pseudoscorpions",
+          "score": 0.2642747431993484,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q63230327",
+          "label": "Cybella bedosae",
+          "description": "species of pseudoscorpions",
+          "score": 0.26142238158246744,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q63230348",
+          "label": "Cybella weygoldti",
+          "description": "species of pseudoscorpions",
+          "score": 0.256657485306263,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q63230330",
+          "label": "Cybella deharvengi",
+          "description": "species of pseudoscorpions",
+          "score": 0.24520802532251063,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Gallae",
@@ -175,13 +270,24 @@
       "ner_label": "PERSON",
       "start": 505,
       "end": 511,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q1007723",
+      "same_as": [
+        "Gallaeci",
+        "Galläkien",
+        "Callaici",
+        "Galaico",
+        "Gallaicoi",
+        "Callaeci",
+        "Galléciens",
+        "Calleci"
+      ],
+      "wikidata_label": "Gallaeci",
+      "wikidata_type": [
+        "Q4204501"
+      ],
+      "description": "large Celtic tribal federation who inhabited Gallaecia, the north-western corner of Iberia",
+      "score": 0.32318598687648775,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1007723",
       "candidates": [
         {
           "qid": "Q1007723",
@@ -482,14 +588,14 @@
         "Q178885"
       ],
       "description": "epithet of an Anatolian mother goddess",
-      "score": 0.5295463871799018,
+      "score": 0.5295463737688566,
       "wikidata_url": "https://www.wikidata.org/wiki/Q5278015",
       "candidates": [
         {
           "qid": "Q5278015",
           "label": "Dindymene",
           "description": "epithet of an Anatolian mother goddess",
-          "score": 0.5295463871799018,
+          "score": 0.5295463737688566,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16685255",
             "http://www.wikidata.org/entity/Q178885"
@@ -499,7 +605,16 @@
           "qid": "Q5278016",
           "label": "Dindymene",
           "description": "genus of trilobites",
-          "score": 0.34393122164826645,
+          "score": 0.3439312484703566,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q33141021",
+          "label": "Dindymeninae",
+          "description": "Unterfamilie der Familie Encrinuridae",
+          "score": 0.3379159558903087,
           "instance_of": [
             "http://www.wikidata.org/entity/Q23038290"
           ]
@@ -508,7 +623,7 @@
           "qid": "Q20717772",
           "label": "Dindymene fridericiaugusti",
           "description": "species of trilobite (fossil)",
-          "score": 0.23146262243390087,
+          "score": 0.23146264255046844,
           "instance_of": [
             "http://www.wikidata.org/entity/Q23038290"
           ]
@@ -517,7 +632,7 @@
           "qid": "Q95594607",
           "label": "Dindymene (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.22305525504407425,
+          "score": 0.22305530868825457,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -526,7 +641,7 @@
           "qid": "Q2181863",
           "label": "Travisia concinna",
           "description": "species of annelid",
-          "score": 0.17958371308114796,
+          "score": 0.17958375331428317,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -539,13 +654,15 @@
       "ner_label": "PERSON",
       "start": 741,
       "end": 748,
-      "qid": null,
+      "qid": "Q37570150",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Veneris",
+      "wikidata_type": [
+        "Q101352"
+      ],
+      "description": "nomen gentilicium",
+      "score": 0.30655000404942606,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q37570150",
       "candidates": [
         {
           "qid": "Q37570150",
@@ -832,14 +949,107 @@
       "ner_label": "LOC",
       "start": 848,
       "end": 856,
-      "qid": null,
+      "qid": "Q101094275",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "wikidata_label": "Cybelle",
+      "wikidata_type": [
+        "Q11879590"
+      ],
+      "description": "praenomen femininum",
+      "score": 0.3306803876161575,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q101094275",
+      "candidates": [
+        {
+          "qid": "Q101094275",
+          "label": "Cybelle",
+          "description": "praenomen femininum",
+          "score": 0.3306803876161575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q5197663",
+          "label": "Cybellela",
+          "description": "genus of trilobites",
+          "score": 0.31933949729975536,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q63226487",
+          "label": "Cybella",
+          "description": "genus of arachnids",
+          "score": 0.2950214368104935,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q90831595",
+          "label": "Cybellinae",
+          "description": "subfamily of arachnids",
+          "score": 0.29413309792677567,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q63230341",
+          "label": "Cybella gelanggi",
+          "description": "species of pseudoscorpions",
+          "score": 0.25629745125770564,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q63230327",
+          "label": "Cybella bedosae",
+          "description": "species of pseudoscorpions",
+          "score": 0.24334012198707333,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q63230348",
+          "label": "Cybella weygoldti",
+          "description": "species of pseudoscorpions",
+          "score": 0.24040403628349305,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q63230330",
+          "label": "Cybella deharvengi",
+          "description": "species of pseudoscorpions",
+          "score": 0.2372541490655679,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q86706610",
+          "label": "Cybelle Morales Futalan",
+          "description": "researcher",
+          "score": 0.2067238130396412,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q104746950",
+          "label": "Cybelle Frazão Costa Braga",
+          "description": "researcher",
+          "score": 0.1868753425338689,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Phrygia",
@@ -1311,13 +1521,13 @@
       "ner_label": "LOC",
       "start": 1307,
       "end": 1311,
-      "qid": null,
+      "qid": "Q17055706",
       "same_as": [],
-      "wikidata_label": null,
+      "wikidata_label": "Idam",
       "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "description": "sanskrit/Tamil/Pali word which denotes location, position, or place",
+      "score": 0.34238419532775877,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q17055706",
       "candidates": [
         {
           "qid": "Q17055706",
@@ -1762,14 +1972,107 @@
       "ner_label": "LOC",
       "start": 1533,
       "end": 1541,
-      "qid": null,
+      "qid": "Q101094275",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "wikidata_label": "Cybelle",
+      "wikidata_type": [
+        "Q11879590"
+      ],
+      "description": "praenomen femininum",
+      "score": 0.35849111318588256,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q101094275",
+      "candidates": [
+        {
+          "qid": "Q101094275",
+          "label": "Cybelle",
+          "description": "praenomen femininum",
+          "score": 0.35849111318588256,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q5197663",
+          "label": "Cybellela",
+          "description": "genus of trilobites",
+          "score": 0.32688771626528573,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q63226487",
+          "label": "Cybella",
+          "description": "genus of arachnids",
+          "score": 0.32383843332529066,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q90831595",
+          "label": "Cybellinae",
+          "description": "subfamily of arachnids",
+          "score": 0.31386421869198483,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q63230341",
+          "label": "Cybella gelanggi",
+          "description": "species of pseudoscorpions",
+          "score": 0.2692697539925575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q63230327",
+          "label": "Cybella bedosae",
+          "description": "species of pseudoscorpions",
+          "score": 0.2627532802846121,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q63230348",
+          "label": "Cybella weygoldti",
+          "description": "species of pseudoscorpions",
+          "score": 0.2600889694094658,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q63230330",
+          "label": "Cybella deharvengi",
+          "description": "species of pseudoscorpions",
+          "score": 0.24589601193483057,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q86706610",
+          "label": "Cybelle Morales Futalan",
+          "description": "researcher",
+          "score": 0.24256315462050898,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q104746950",
+          "label": "Cybelle Frazão Costa Braga",
+          "description": "researcher",
+          "score": 0.19822549890069402,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Cerere",
@@ -1919,13 +2222,15 @@
       "ner_label": "PERSON",
       "start": 1848,
       "end": 1853,
-      "qid": null,
+      "qid": "Q877989",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Attin",
+      "wikidata_type": [
+        "Q484170"
+      ],
+      "description": "commune in Pas-de-Calais, France",
+      "score": 0.34279085348049804,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q877989",
       "candidates": [
         {
           "qid": "Q877989",
@@ -2359,13 +2664,17 @@
       "ner_label": "LOC",
       "start": 2298,
       "end": 2302,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q5987235",
+      "same_as": [
+        "Idae"
+      ],
+      "wikidata_label": "Idae (area)",
+      "wikidata_type": [
+        "Q15642541"
+      ],
+      "description": "place in South Korea",
+      "score": 0.3326399333278338,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5987235",
       "candidates": [
         {
           "qid": "Q5987235",
@@ -2674,13 +2983,18 @@
       "ner_label": "LOC",
       "start": 3137,
       "end": 3141,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q1656974",
+      "same_as": [
+        "Idaes",
+        "Idaes"
+      ],
+      "wikidata_label": "Idães",
+      "wikidata_type": [
+        "Q1131296"
+      ],
+      "description": "civil parish in Felgueiras",
+      "score": 0.29734094853202503,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1656974",
       "candidates": [
         {
           "qid": "Q1656974",
@@ -3184,14 +3498,27 @@
       "ner_label": "PERSON",
       "start": 3487,
       "end": 3493,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "qid": "Q114432364",
+      "same_as": [
+        "Agedi Boto"
+      ],
+      "wikidata_label": "Agedi N Boto",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "researcher",
+      "score": 0.3755039273202419,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q114432364",
       "candidates": [
+        {
+          "qid": "Q114432364",
+          "label": "Agedi N Boto",
+          "description": "researcher",
+          "score": 0.3755039273202419,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
         {
           "qid": "Q27243138",
           "label": "Ageduma",
@@ -3199,6 +3526,134 @@
           "score": 0.29697427035142215,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q47519326",
+          "label": "Ågedal",
+          "description": "nomen gentilicium",
+          "score": 0.24453877682487168,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q212420",
+          "label": "Agedincum",
+          "description": "commune in Yonne, France",
+          "score": 0.24403223664561907,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q137409140",
+          "label": "AG Editor (Uruguay)",
+          "description": "company in Montevideo, Uruguay",
+          "score": 0.23609597244362035,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4830453"
+          ]
+        },
+        {
+          "qid": "Q3540219",
+          "label": "aged",
+          "description": "a person 65 through 79 years of age",
+          "score": 0.22806586891412733,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q851990"
+          ]
+        },
+        {
+          "qid": "Q437458",
+          "label": "elderly care",
+          "description": "fulfillment of the special needs and requirements that are unique to senior citizens",
+          "score": 0.1962967131435871,
+          "instance_of": []
+        },
+        {
+          "qid": "Q2191986",
+          "label": "senes",
+          "description": "demographic",
+          "score": 0.19457515157759192,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5932254",
+            "http://www.wikidata.org/entity/Q1303415",
+            "http://www.wikidata.org/entity/Q851990"
+          ]
+        },
+        {
+          "qid": "Q59639596",
+          "label": "Aged",
+          "description": "2014 film directed by Philip Hoffman",
+          "score": 0.16894427582621574,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q193384",
+          "label": "cosmic dust",
+          "description": "dust floating in space",
+          "score": 0.16415095634261767,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17444909"
+          ]
+        },
+        {
+          "qid": "Q19250560",
+          "label": "Agedillus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.16016028468967766,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19982123",
+          "label": "Agedincum (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.15887620646947173,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19982122",
+          "label": "Agedana (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.14598614874499283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q10384",
+          "label": "geriatrics",
+          "description": "specialty that focuses on health care of elderly people",
+          "score": 0.13349595390937546,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11862829",
+            "http://www.wikidata.org/entity/Q930752"
+          ]
+        },
+        {
+          "qid": "Q5550842",
+          "label": "Gerontological Nursing",
+          "description": "specialty of nursing pertaining to older adults",
+          "score": 0.11958421275991461,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q69960115"
+          ]
+        },
+        {
+          "qid": "Q135831510",
+          "label": "Q135831510",
+          "description": "environmental and developmental NGO in Burkina Faso",
+          "score": 0.09274572959790628,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1899015",
+            "http://www.wikidata.org/entity/Q79913"
           ]
         }
       ]
@@ -3317,13 +3772,15 @@
       "ner_label": "PERSON",
       "start": 3961,
       "end": 3966,
-      "qid": null,
+      "qid": "Q877989",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Attin",
+      "wikidata_type": [
+        "Q484170"
+      ],
+      "description": "commune in Pas-de-Calais, France",
+      "score": 0.3580328012506167,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q877989",
       "candidates": [
         {
           "qid": "Q877989",
@@ -3576,13 +4033,15 @@
       "ner_label": "PERSON",
       "start": 4116,
       "end": 4123,
-      "qid": null,
+      "qid": "Q20720035",
       "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
+      "wikidata_label": "Dindymus",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of insects",
+      "score": 0.37662602514028554,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q20720035",
       "candidates": [
         {
           "qid": "Q20720035",

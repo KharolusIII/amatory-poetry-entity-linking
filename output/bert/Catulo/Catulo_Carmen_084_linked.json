@@ -772,14 +772,76 @@
       "ner_label": "NORP",
       "start": 478,
       "end": 485,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "qid": "Q26264",
+      "same_as": [
+        "Rote Hunnen",
+        "Kidariti",
+        "Regno Kidarita",
+        "Unni rossi"
+      ],
+      "wikidata_label": "Xionites",
+      "wikidata_type": [
+        "Q41710"
+      ],
+      "description": "Iranian-speaking people",
+      "score": 0.475361379981041,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q26264",
+      "candidates": [
+        {
+          "qid": "Q26264",
+          "label": "Xionites",
+          "description": "Iranian-speaking people",
+          "score": 0.475361379981041,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41710"
+          ]
+        },
+        {
+          "qid": "Q734677",
+          "label": "Chionis",
+          "description": "genus of birds",
+          "score": 0.35206600189208986,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q37575913",
+          "label": "Hionis",
+          "description": "nomen gentilicium",
+          "score": 0.34987795979548725,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1328260",
+          "label": "Eleusis",
+          "description": "eponymous hero of the town of Eleusis",
+          "score": 0.31784455455266514,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q1108149",
+          "label": "Chionides Comicus",
+          "description": "Athenian poet of Old Comedy",
+          "score": 0.3150594675540924,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q31273474",
+          "label": "Kokasoon",
+          "description": "stream in Estonia",
+          "score": 0.1845238585273425,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q47521"
+          ]
+        }
+      ]
     }
   ]
 }
