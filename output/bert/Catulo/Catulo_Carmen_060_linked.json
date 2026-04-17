@@ -11,8 +11,6 @@
       "qid": "Q19629308",
       "same_as": [
         "Gilles Alpen",
-        "SCY-LLA",
-        "Gilles Alpen",
         "SCY-LLA"
       ],
       "wikidata_label": "Scylla",
@@ -20,14 +18,14 @@
         "Q5"
       ],
       "description": "Belgian hip-hop rapper",
-      "score": 0.49895999431610105,
+      "score": 0.5371102333068848,
       "wikidata_url": "https://www.wikidata.org/wiki/Q19629308",
       "candidates": [
         {
           "qid": "Q19629308",
           "label": "Scylla",
           "description": "Belgian hip-hop rapper",
-          "score": 0.49895999431610105,
+          "score": 0.5371102333068848,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -36,7 +34,7 @@
           "qid": "Q1415180",
           "label": "Scylla (Nisi filia)",
           "description": "Greek mythological figure, daughter of Nisos",
-          "score": 0.4669440002441407,
+          "score": 0.4632701517343521,
           "instance_of": [
             "http://www.wikidata.org/entity/Q22988604"
           ]
@@ -45,7 +43,7 @@
           "qid": "Q49072080",
           "label": "Scylla",
           "description": "mountain in Fresno County, California, United States",
-          "score": 0.35366532007853185,
+          "score": 0.3559105436007182,
           "instance_of": [
             "http://www.wikidata.org/entity/Q8502"
           ]
@@ -54,71 +52,81 @@
           "qid": "Q193115",
           "label": "Scylla",
           "description": "nymph transformed into a sea monster by Circe in Greek mythology",
-          "score": 0.3462793550888697,
+          "score": 0.3426657284299533,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3059255",
             "http://www.wikidata.org/entity/Q920028"
           ]
         },
         {
-          "qid": "Q5812023",
+          "qid": "Q1415273",
           "label": "Scylla",
-          "description": "genus of crustaceans",
-          "score": 0.3299296182394028,
+          "description": "episode of Prison Break",
+          "score": 0.3360235095024109,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
+            "http://www.wikidata.org/entity/Q21191270"
           ]
         },
         {
           "qid": "Q3544834",
           "label": "Scylla serrata",
           "description": "species of crustacean in Africa, Asia",
-          "score": 0.31709884146849315,
+          "score": 0.3306486372152964,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5812023",
+          "label": "Scylla",
+          "description": "genus of crustaceans",
+          "score": 0.32940730452537537,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q768675",
+          "label": "L.17 Scylla",
+          "description": "airliner model by Short Brothers",
+          "score": 0.3154229578375817,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15056995"
+          ]
+        },
+        {
+          "qid": "Q2261795",
+          "label": "Scylla",
+          "description": "Swiss shipping company",
+          "score": 0.3145068019628525,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1807108",
+            "http://www.wikidata.org/entity/Q740752"
           ]
         },
         {
           "qid": "Q140704",
           "label": "155 Scylla",
           "description": "asteroides",
-          "score": 0.30250334709882737,
+          "score": 0.31302717521786694,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3863"
           ]
         },
         {
-          "qid": "Q3476562",
-          "label": "Scyllarus",
-          "description": "genus of crustaceans",
-          "score": 0.287381177842617,
+          "qid": "Q28549178",
+          "label": "Scylla",
+          "description": "painting by Ithell Colquhoun",
+          "score": 0.31067279204726217,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q134705",
-          "label": "Siculum fretum",
-          "description": "strait between Sicily and Calabria",
-          "score": 0.2869317546215925,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q37901"
-          ]
-        },
-        {
-          "qid": "Q1019149",
-          "label": "Scyllaridae",
-          "description": "family of crustaceans",
-          "score": 0.27938655830481474,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
+            "http://www.wikidata.org/entity/Q3305213"
           ]
         },
         {
           "qid": "Q28957065",
           "label": "Scylla",
           "description": "free distributed NoSQL column-oriented data store",
-          "score": 0.2791001074016094,
+          "score": 0.29362929835915563,
           "instance_of": [
             "http://www.wikidata.org/entity/Q989016",
             "http://www.wikidata.org/entity/Q425567",
@@ -127,10 +135,82 @@
           ]
         },
         {
+          "qid": "Q3476562",
+          "label": "Scyllarus",
+          "description": "genus of crustaceans",
+          "score": 0.2880688291788101,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q134705",
+          "label": "Siculum fretum",
+          "description": "strait between Sicily and Calabria",
+          "score": 0.28323839304122056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q37901"
+          ]
+        },
+        {
+          "qid": "Q1019149",
+          "label": "Scyllaridae",
+          "description": "family of crustaceans",
+          "score": 0.2753418538500281,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q28455",
+          "label": "Scyllarus arctus",
+          "description": "species of slipper lobster",
+          "score": 0.2739073594862764,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14325349",
+          "label": "Scylla olivacea",
+          "description": "species of crab",
+          "score": 0.27133849476064953,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q29814617",
+          "label": "Scylla Dmel_CG7590",
+          "description": "protein found in Drosophila melanogaster",
+          "score": 0.2681602689872185,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8054"
+          ]
+        },
+        {
+          "qid": "Q2704325",
+          "label": "Scyllarides",
+          "description": "genus of crustaceans",
+          "score": 0.26579231803908066,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1493127",
+          "label": "Scyllarides latus",
+          "description": "species of crustacean",
+          "score": 0.2555540301229643,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
           "qid": "Q387364",
           "label": "Scylla paramamosain",
           "description": "species of crab",
-          "score": 0.19230492275953293,
+          "score": 0.20580312621593477,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]

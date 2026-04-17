@@ -1,0 +1,366 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_068b.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "id": 0,
+      "surface_form": "Allius",
+      "qid": "Q109779576",
+      "wikidata_label": "Allius",
+      "wikidata_type": ["Q109779576"],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q109779576"
+    },
+    {
+      "id": 1,
+      "surface_form": "Allius",
+      "qid": "Q109779576",
+      "wikidata_label": "Allius",
+      "wikidata_type": ["Q109779576"],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q109779576"
+    },
+    {
+      "id": 2,
+      "surface_form": "Amathusia",
+      "qid": "Q4740604",
+      "wikidata_label": "Amathusia",
+      "wikidata_type": ["Q4740604"],
+      "description": "ancient Greek mythological epithet",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4740604"
+    },
+    {
+      "id": 3,
+      "surface_form": "Trinacria",
+      "qid": "Q1460",
+      "wikidata_label": "Sicily",
+      "wikidata_type": ["Q1460"],
+      "description": "island in the Mediterranean, region of Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1460"
+    },
+    {
+      "id": 4,
+      "surface_form": "Oetaeis",
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "id": 5,
+      "surface_form": "Malia",
+      "qid": "Q284463",
+      "wikidata_label": "Malia",
+      "wikidata_type": ["Q284463"],
+      "description": "town in the Heraklion regional unit, Crete, Greece",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q284463"
+    },
+    {
+      "id": 6,
+      "surface_form": "Thermopylis",
+      "qid": "Q194450",
+      "wikidata_label": "Thermopylae",
+      "wikidata_type": ["Q194450"],
+      "description": "ancient fortified passage in central Greece",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q194450"
+    },
+    {
+      "id": 7,
+      "surface_form": "Pollucis",
+      "qid": "Q12046224",
+      "wikidata_label": "Pollux",
+      "wikidata_type": ["Q12046224"],
+      "description": "Greek mythical figure, brother of Castor",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q12046224"
+    },
+    {
+      "id": 8,
+      "surface_form": "Castoris",
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "id": 9,
+      "surface_form": "Allius",
+      "qid": "Q109779576",
+      "wikidata_label": "Allius",
+      "wikidata_type": ["Q109779576"],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q109779576"
+    },
+    {
+      "id": 10,
+      "surface_form": "Protesilaeam",
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "id": 11,
+      "surface_form": "Laodamia",
+      "qid": "Q754476",
+      "wikidata_label": "Laodamia",
+      "wikidata_type": ["Q754476"],
+      "description": "Greek mythology character, wife of Protesilaus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q754476"
+    },
+    {
+      "id": 12,
+      "surface_form": "Rhamnusia",
+      "qid": "Q185747",
+      "wikidata_label": "Nemesis",
+      "wikidata_type": ["Q185747"],
+      "description": "goddess of Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q185747"
+    },
+    {
+      "id": 13,
+      "surface_form": "Laodamia",
+      "qid": "Q754476",
+      "wikidata_label": "Laodamia",
+      "wikidata_type": ["Q754476"],
+      "description": "Greek mythology character, wife of Protesilaus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q754476"
+    },
+    {
+      "id": 14,
+      "surface_form": "Parcae",
+      "qid": "Q370547",
+      "wikidata_label": "Parcae",
+      "wikidata_type": ["Q370547"],
+      "description": "Fates in Roman mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q370547"
+    },
+    {
+      "id": 15,
+      "surface_form": "Iliacos",
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "id": 16,
+      "surface_form": "Helenae",
+      "qid": "Q164061",
+      "wikidata_label": "Helen of Troy",
+      "wikidata_type": ["Q164061"],
+      "description": "daughter of Zeus in Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q164061"
+    },
+    {
+      "id": 17,
+      "surface_form": "Argivorum",
+      "qid": "Q189901",
+      "wikidata_label": "Argos",
+      "wikidata_type": ["Q189901"],
+      "description": "city in Argolis, Peloponnese, Greece",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q189901"
+    },
+    {
+      "id": 18,
+      "surface_form": "Troia",
+      "qid": "Q22647",
+      "wikidata_label": "Troy",
+      "wikidata_type": ["Q22647"],
+      "description": "ancient Homeric-era city in northwest Asia Minor",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q22647"
+    },
+    {
+      "id": 19,
+      "surface_form": "Troia",
+      "qid": "Q22647",
+      "wikidata_label": "Troy",
+      "wikidata_type": ["Q22647"],
+      "description": "ancient Homeric-era city in northwest Asia Minor",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q22647"
+    },
+    {
+      "id": 20,
+      "surface_form": "Asia",
+      "qid": "Q48",
+      "wikidata_label": "Asia",
+      "wikidata_type": ["Q48"],
+      "description": "terrestrial continent",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q48"
+    },
+    {
+      "id": 21,
+      "surface_form": "Europa",
+      "qid": "Q46",
+      "wikidata_label": "Europe",
+      "wikidata_type": ["Q46"],
+      "description": "terrestrial continent",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q46"
+    },
+    {
+      "id": 22,
+      "surface_form": "Troia",
+      "qid": "Q22647",
+      "wikidata_label": "Troy",
+      "wikidata_type": ["Q22647"],
+      "description": "ancient Homeric-era city in northwest Asia Minor",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q22647"
+    },
+    {
+      "id": 23,
+      "surface_form": "Troia",
+      "qid": "Q22647",
+      "wikidata_label": "Troy",
+      "wikidata_type": ["Q22647"],
+      "description": "ancient Homeric-era city in northwest Asia Minor",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q22647"
+    },
+    {
+      "id": 24,
+      "surface_form": "Graeca",
+      "qid": "Q35497",
+      "wikidata_label": "Ancient Greek",
+      "wikidata_type": ["Q35497"],
+      "description": "forms of Greek used from around the 9th century BCE to the 6th century CE",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q35497"
+    },
+    {
+      "id": 25,
+      "surface_form": "Paris",
+      "qid": "Q167646",
+      "wikidata_label": "Paris",
+      "wikidata_type": ["Q167646"],
+      "description": "mythological son of Priam, king of Troy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q167646"
+    },
+    {
+      "id": 26,
+      "surface_form": "Laodamia",
+      "qid": "Q754476",
+      "wikidata_label": "Laodamia",
+      "wikidata_type": ["Q754476"],
+      "description": "Greek mythology character, wife of Protesilaus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q754476"
+    },
+    {
+      "id": 27,
+      "surface_form": "Grai",
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "id": 28,
+      "surface_form": "Pheneum",
+      "qid": "Q12885741",
+      "wikidata_label": "Pheneos",
+      "wikidata_type": ["Q12885741"],
+      "description": "polis of ancient Arcadia",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q12885741"
+    },
+    {
+      "id": 29,
+      "surface_form": "Cylleneum",
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "id": 30,
+      "surface_form": "Amphitryoniades",
+      "qid": "Q19986700",
+      "wikidata_label": "Amphitryoniades (Pauly-Wissowa)",
+      "wikidata_type": ["Q19986700"],
+      "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q19986700"
+    },
+    {
+      "id": 31,
+      "surface_form": "Stymphalia",
+      "qid": "Q236429",
+      "wikidata_label": "Stymphalian birds",
+      "wikidata_type": ["Q236429"],
+      "description": "demonic birds of Greek mythology, killed by Heracles",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q236429"
+    },
+    {
+      "id": 32,
+      "surface_form": "Hebe",
+      "qid": "Q131125",
+      "wikidata_label": "Hebe",
+      "wikidata_type": ["Q131125"],
+      "description": "ancient Greek goddess of youth",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q131125"
+    },
+    {
+      "id": 33,
+      "surface_form": "Catullo",
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": ["Q163079"],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    },
+    {
+      "id": 34,
+      "surface_form": "Cupido",
+      "qid": "Q5011",
+      "wikidata_label": "Cupid",
+      "wikidata_type": ["Q5011"],
+      "description": "Roman deity, counterpart of Eros",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5011"
+    },
+    {
+      "id": 35,
+      "surface_form": "Iuno",
+      "qid": "Q125046",
+      "wikidata_label": "Juno",
+      "wikidata_type": ["Q125046"],
+      "description": "ancient Roman goddess",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q125046"
+    },
+    {
+      "id": 36,
+      "surface_form": "Iovis",
+      "qid": "Q4649",
+      "wikidata_label": "Jupiter",
+      "wikidata_type": ["Q4649"],
+      "description": "chief deity of Roman state religion",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4649"
+    },
+    {
+      "id": 37,
+      "surface_form": "Assyrio",
+      "qid": "Q41137",
+      "wikidata_label": "Assyrian Empire",
+      "wikidata_type": ["Q41137"],
+      "description": "major Mesopotamian East Semitic kingdom",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q41137"
+    },
+    {
+      "id": 38,
+      "surface_form": "Alli",
+      "qid": "Q109779576",
+      "wikidata_label": "Allius",
+      "wikidata_type": ["Q109779576"],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q109779576"
+    },
+    {
+      "id": 39,
+      "surface_form": "Themis",
+      "qid": "Q159168",
+      "wikidata_label": "Themis",
+      "wikidata_type": ["Q159168"],
+      "description": "Greek titaness of divine order and law",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q159168"
+    }
+  ]
+}

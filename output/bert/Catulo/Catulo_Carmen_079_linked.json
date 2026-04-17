@@ -14,7 +14,6 @@
         "Lesbia",
         "Lesbia",
         "Lesbia",
-        "Lesbia",
         "Claudia Pulchra",
         "Claudia Metelli",
         "Claudia Quadrantaria",
@@ -31,14 +30,14 @@
         "Q5"
       ],
       "description": "Metelli uxor",
-      "score": 0.7784605831098862,
+      "score": 0.7716772362780877,
       "wikidata_url": "https://www.wikidata.org/wiki/Q1102155",
       "candidates": [
         {
           "qid": "Q1102155",
           "label": "Clodia",
           "description": "Metelli uxor",
-          "score": 0.7784605831098862,
+          "score": 0.7716772362780877,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -47,7 +46,7 @@
           "qid": "Q1235482",
           "label": "Lesbia",
           "description": "nomen puellae in carminibus Catulli",
-          "score": 0.5959687131337631,
+          "score": 0.6006759225558013,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3658341",
             "http://www.wikidata.org/entity/Q61002"
@@ -57,7 +56,7 @@
           "qid": "Q128087",
           "label": "Lesbos",
           "description": "Greek island located in the northeastern Aegean Sea",
-          "score": 0.37424692881412996,
+          "score": 0.3642010368139316,
           "instance_of": [
             "http://www.wikidata.org/entity/Q23442"
           ]
@@ -66,7 +65,7 @@
           "qid": "Q1039385",
           "label": "Lesbia",
           "description": "genus of birds",
-          "score": 0.3189756283393273,
+          "score": 0.3238666364779839,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -75,63 +74,108 @@
           "qid": "Q1156676",
           "label": "Lesbœufs",
           "description": "commune in Somme, France",
-          "score": 0.3072455338637034,
+          "score": 0.3160443327824275,
           "instance_of": [
             "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q14829454",
+          "label": "Lesbates",
+          "description": "genus of insects",
+          "score": 0.31444418281316755,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q214219",
           "label": "Lesbos",
           "description": "prefecture of Greece",
-          "score": 0.3070999333491692,
+          "score": 0.3053926000228295,
           "instance_of": [
             "http://www.wikidata.org/entity/Q202595"
-          ]
-        },
-        {
-          "qid": "Q1424530",
-          "label": "Lesbury",
-          "description": "village and civil parish in Northumberland, England, UK",
-          "score": 0.30372840606030965,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q1115575",
-            "http://www.wikidata.org/entity/Q532"
           ]
         },
         {
           "qid": "Q764726",
           "label": "Lesbois",
           "description": "commune in Mayenne, France",
-          "score": 0.3023956713222322,
+          "score": 0.3048919429026899,
           "instance_of": [
             "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q18536564",
+          "label": "Lesbiinae",
+          "description": "subfamily of birds",
+          "score": 0.29079028069972995,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q56342559",
+          "label": "Lesbiini",
+          "description": "tribe of birds",
+          "score": 0.28985882699489596,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1424530",
+          "label": "Lesbury",
+          "description": "village and civil parish in Northumberland, England, UK",
+          "score": 0.2864203929191544,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1115575",
+            "http://www.wikidata.org/entity/Q532"
           ]
         },
         {
           "qid": "Q6649",
           "label": "lesbiana",
           "description": "mulier homophylophila",
-          "score": 0.29086008912324907,
+          "score": 0.2809238255023957,
           "instance_of": [
             "http://www.wikidata.org/entity/Q115870510",
             "http://www.wikidata.org/entity/Q17888"
           ]
         },
         {
-          "qid": "Q17422",
-          "label": "matrimonium hominum eiusdem sexus",
-          "description": "matrimonium binorum virorum vel binarum mulierum",
-          "score": 0.2793281897254612,
+          "qid": "Q3294465",
+          "label": "lesbian literature",
+          "description": "subgenre of literature addressing lesbian themes",
+          "score": 0.279405348277092,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q1367590"
+            "http://www.wikidata.org/entity/Q223393"
           ]
         },
         {
           "qid": "Q1270091",
           "label": "Lesbia nuna",
           "description": "species of bird",
-          "score": 0.2790899458527565,
+          "score": 0.2792821794748307,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q17422",
+          "label": "matrimonium hominum eiusdem sexus",
+          "description": "matrimonium binorum virorum vel binarum mulierum",
+          "score": 0.2682015418358471,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1367590"
+          ]
+        },
+        {
+          "qid": "Q14829453",
+          "label": "Lesbates acromii",
+          "description": "species of beetle",
+          "score": 0.2668679333251456,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -140,26 +184,17 @@
           "qid": "Q20442589",
           "label": "LGBTQ-related film",
           "description": "film genre dealing with homosexuality, bisexuality, trans, or related topics",
-          "score": 0.27727616012096407,
+          "score": 0.26673953115940097,
           "instance_of": [
             "http://www.wikidata.org/entity/Q59825918",
             "http://www.wikidata.org/entity/Q201658"
           ]
         },
         {
-          "qid": "Q3294465",
-          "label": "lesbian literature",
-          "description": "subgenre of literature addressing lesbian themes",
-          "score": 0.27012471733093263,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q223393"
-          ]
-        },
-        {
           "qid": "Q931643",
           "label": "Lesbia victoriae",
           "description": "species of bird",
-          "score": 0.2536393321078757,
+          "score": 0.2621789491694907,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -168,16 +203,25 @@
           "qid": "Q85133165",
           "label": "LGBT-related television series",
           "description": "TV series featuring LGBTI+ characters and topics",
-          "score": 0.24660542875528335,
+          "score": 0.2530808311700821,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12343431"
+          ]
+        },
+        {
+          "qid": "Q4612907",
+          "label": "LGBTQ movements",
+          "description": "social identity movements",
+          "score": 0.19572088465094567,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q49773"
           ]
         },
         {
           "qid": "Q664757",
           "label": "Son Bonet Aerodrome",
           "description": "airport",
-          "score": 0.1843534742431207,
+          "score": 0.16605898821218448,
           "instance_of": [
             "http://www.wikidata.org/entity/Q94993988",
             "http://www.wikidata.org/entity/Q1248784"
@@ -194,14 +238,9 @@
       "qid": "Q163079",
       "same_as": [
         "Catullo",
-        "Catullus",
-        "Gaius Valerius Catullus",
-        "Katull",
         "Caius Valerius Catullus",
         "Gaius Valerius Catullus",
         "Cayo Valerio Catulo",
-        "Caius Valerius Catullus",
-        "Catullus",
         "Caio Valerio Catullo",
         "Valerio Catullo",
         "Caius Valerius Catullus",
@@ -212,124 +251,151 @@
         "Q5"
       ],
       "description": "poëta Romanus",
-      "score": 0.8432755923271178,
+      "score": 0.8548965176939964,
       "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
       "candidates": [
         {
           "qid": "Q163079",
           "label": "Gaius Valerius Catullus",
           "description": "poëta Romanus",
-          "score": 0.8432755923271178,
+          "score": 0.8548965176939964,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q67135663",
-          "label": "Catullus",
-          "description": "Ancient Roman poet and mimograph",
-          "score": 0.5535579413175583,
+          "qid": "Q124618721",
+          "label": "Catulle Sarrazin",
+          "description": "fictitious author mentioned in Oscar Wilde's novel \"The Picture of Dorian Gray\"",
+          "score": 0.44046054225468984,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q3658341"
           ]
         },
         {
-          "qid": "Q2004789",
-          "label": "Catullus",
-          "description": "Dutch publishing house",
-          "score": 0.36030420660972595,
+          "qid": "Q21643497",
+          "label": "Catulle",
+          "description": "praenomen masculinum",
+          "score": 0.35177000761032107,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q2085381"
+            "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
-          "qid": "Q45179156",
-          "label": "Catullus",
-          "description": "dictionary entry",
-          "score": 0.35152725428342824,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q1580166"
-          ]
-        },
-        {
-          "qid": "Q62030469",
-          "label": "Catullus",
-          "description": "Catullus-inspired fiction based Hungarian drama of Milán Füst",
-          "score": 0.34334095120429997,
+          "qid": "Q3660201",
+          "label": "Carmina III",
+          "description": "poem by Catullus",
+          "score": 0.32460461795330053,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7725634"
           ]
         },
         {
-          "qid": "Q3663798",
-          "label": "Catullus",
-          "description": "Romanum cognomen",
-          "score": 0.3390622109174728,
+          "qid": "Q5054183",
+          "label": "Ad Fabullum",
+          "description": "poem written by Catullus",
+          "score": 0.32371222145417156,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q777342"
+            "http://www.wikidata.org/entity/Q7725634"
           ]
         },
         {
-          "qid": "Q25908307",
-          "label": "Catullus",
-          "description": "crater on Mercury",
-          "score": 0.33283025920391085,
+          "qid": "Q5054182",
+          "label": "Carmina XII",
+          "description": "Latin poem by Catullus",
+          "score": 0.31787407166817605,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q3240715"
+            "http://www.wikidata.org/entity/Q7725634"
           ]
         },
         {
-          "qid": "Q130323021",
-          "label": "Liber Catulli (ed. Merrill)",
-          "description": "edition of Catullus' poetry",
-          "score": 0.31350804935483373,
+          "qid": "Q19764130",
+          "label": "Carmina VI",
+          "description": "poem by Catullus",
+          "score": 0.31173427939414977,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q3331189"
+            "http://www.wikidata.org/entity/Q7725634"
           ]
         },
         {
-          "qid": "Q35338923",
-          "label": "Catullus 8 (Pauly-Wissowa)",
-          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.3027034513506235,
+          "qid": "Q3660200",
+          "label": "Carmina II",
+          "description": "poem by Catullus",
+          "score": 0.31169959843158723,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q1302249"
+            "http://www.wikidata.org/entity/Q7725634"
           ]
         },
         {
-          "qid": "Q35338901",
-          "label": "Catullus 5 (Pauly-Wissowa)",
-          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2957528553757013,
+          "qid": "Q971215",
+          "label": "Catulle Mendès",
+          "description": "French poet and man of letters (1841–1909)",
+          "score": 0.30379618883132936,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q1302249"
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q136065646",
-          "label": "Catullus",
-          "description": "",
-          "score": 0.2895348191261291,
+          "qid": "Q12723699",
+          "label": "Catul Bogdan",
+          "description": "Romanian painter (born on January 25 1897 in Colmar, France)",
+          "score": 0.2890612957874934,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q3331189"
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3660199",
+          "label": "Carmina I",
+          "description": "poem by Catullus",
+          "score": 0.2887127855420113,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.2868999756083769,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q104018647",
+          "label": "Catulle, J. (Mme)",
+          "description": "encyclopedia article",
+          "score": 0.27368957847356795,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q5054190",
           "label": "Carmina V",
           "description": "Latin poem by Catullus",
-          "score": 0.2859719921151797,
+          "score": 0.27331643049059245,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7725634"
           ]
         },
         {
-          "qid": "Q583961",
-          "label": "11965 Catullus",
-          "description": "asteroides",
-          "score": 0.2517375861108303,
+          "qid": "Q728373",
+          "label": "The Daughters of Catulle Mendès",
+          "description": "painting by Pierre-Auguste Renoir",
+          "score": 0.22044811037870554,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q3863"
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q56723349",
+          "label": "Q56723349",
+          "description": "nomen gentilicium",
+          "score": 0.17831397778044145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
           ]
         }
       ]
@@ -343,14 +409,9 @@
       "qid": "Q163079",
       "same_as": [
         "Catullo",
-        "Catullus",
-        "Gaius Valerius Catullus",
-        "Katull",
         "Caius Valerius Catullus",
         "Gaius Valerius Catullus",
         "Cayo Valerio Catulo",
-        "Caius Valerius Catullus",
-        "Catullus",
         "Caio Valerio Catullo",
         "Valerio Catullo",
         "Caius Valerius Catullus",
@@ -361,14 +422,14 @@
         "Q5"
       ],
       "description": "poëta Romanus",
-      "score": 0.8435972428321838,
+      "score": 0.8557911282777786,
       "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
       "candidates": [
         {
           "qid": "Q163079",
           "label": "Gaius Valerius Catullus",
           "description": "poëta Romanus",
-          "score": 0.8435972428321838,
+          "score": 0.8557911282777786,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -377,7 +438,7 @@
           "qid": "Q67135663",
           "label": "Catullus",
           "description": "Ancient Roman poet and mimograph",
-          "score": 0.552962638437748,
+          "score": 0.541095244884491,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -386,88 +447,151 @@
           "qid": "Q2004789",
           "label": "Catullus",
           "description": "Dutch publishing house",
-          "score": 0.3596107080578804,
+          "score": 0.36478800177574155,
           "instance_of": [
             "http://www.wikidata.org/entity/Q2085381"
           ]
         },
         {
-          "qid": "Q45179156",
+          "qid": "Q87494025",
           "label": "Catullus",
-          "description": "dictionary entry",
-          "score": 0.3513004869222641,
+          "description": "episode of In Our Time",
+          "score": 0.34542636523644127,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q1580166"
-          ]
-        },
-        {
-          "qid": "Q3663798",
-          "label": "Catullus",
-          "description": "Romanum cognomen",
-          "score": 0.34310930222272873,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q777342"
+            "http://www.wikidata.org/entity/Q57608327"
           ]
         },
         {
           "qid": "Q62030469",
           "label": "Catullus",
           "description": "Catullus-inspired fiction based Hungarian drama of Milán Füst",
-          "score": 0.3416362464427948,
+          "score": 0.3415862634778023,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.33581806570291517,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
           ]
         },
         {
           "qid": "Q25908307",
           "label": "Catullus",
           "description": "crater on Mercury",
-          "score": 0.3337797343730926,
+          "score": 0.33504969328641887,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3240715"
+          ]
+        },
+        {
+          "qid": "Q45179156",
+          "label": "Catullus",
+          "description": "dictionary entry",
+          "score": 0.33077132850885393,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1580166"
+          ]
+        },
+        {
+          "qid": "Q2132934",
+          "label": "Catullus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.308094746619463,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q35337880",
+          "label": "Catullus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.3045269779714883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q130323021",
           "label": "Liber Catulli (ed. Merrill)",
           "description": "edition of Catullus' poetry",
-          "score": 0.30964381754398346,
+          "score": 0.3015083557367325,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q35337923",
+          "label": "Catullus 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.29656441135733735,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q35337945",
+          "label": "Catullus 7 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.29353973789542326,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q35338923",
           "label": "Catullus 8 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.30123389585345395,
+          "score": 0.29217454715102326,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
         },
         {
-          "qid": "Q35338901",
-          "label": "Catullus 5 (Pauly-Wissowa)",
-          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2943741462978662,
+          "qid": "Q35337858",
+          "label": "Catullus 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.28959416820138106,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q1302249"
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q136065646",
           "label": "Catullus",
           "description": "",
-          "score": 0.29073645547032356,
+          "score": 0.2863930940628052,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q35338901",
+          "label": "Catullus 5 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.28420101030200134,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.28155498981475835,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
           ]
         },
         {
           "qid": "Q5054190",
           "label": "Carmina V",
           "description": "Latin poem by Catullus",
-          "score": 0.28488586604595184,
+          "score": 0.2723484784960747,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7725634"
           ]
@@ -476,9 +600,19 @@
           "qid": "Q583961",
           "label": "11965 Catullus",
           "description": "asteroides",
-          "score": 0.2561783050000668,
+          "score": 0.24537888661026955,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q138425069",
+          "label": "Laurentianus Plut.33.11",
+          "description": "manuscript of Catullus in the Biblioteca Medicea Laurenziana",
+          "score": 0.21271610427300136,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189",
+            "http://www.wikidata.org/entity/Q87167"
           ]
         }
       ]

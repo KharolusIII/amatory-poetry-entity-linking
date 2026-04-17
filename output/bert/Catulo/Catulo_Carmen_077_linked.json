@@ -8,165 +8,212 @@
       "ner_label": "PERSON",
       "start": 0,
       "end": 4,
-      "qid": "Q123685980",
-      "same_as": [
-        "Rufo e Carponio",
-        "Rufo martire",
-        "San Rufo martire",
-        "Santi Rufo e Carponio"
-      ],
-      "wikidata_label": "Rufus",
+      "qid": "Q110139246",
+      "same_as": [],
+      "wikidata_label": "Rufeng Li",
       "wikidata_type": [
         "Q5"
       ],
-      "description": "martire, cittadino e diacono della chiesa di Capua",
-      "score": 0.5503039121627807,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q123685980",
+      "description": "Ph.D., aeronautics and astronautics, University of Washington",
+      "score": 0.45272552027152135,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q110139246",
       "candidates": [
         {
-          "qid": "Q123685980",
-          "label": "Rufus",
-          "description": "martire, cittadino e diacono della chiesa di Capua",
-          "score": 0.5503039121627807,
+          "qid": "Q110139246",
+          "label": "Rufeng Li",
+          "description": "Ph.D., aeronautics and astronautics, University of Washington",
+          "score": 0.45272552027152135,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q97727424",
-          "label": "Rufus",
-          "description": "Roman catholic bishop (Octodurus)",
-          "score": 0.5345531225204468,
+          "qid": "Q102213212",
+          "label": "Rufeng Liang",
+          "description": "Ph.D. University of North Carolina at Charlotte 1998",
+          "score": 0.3948753133416176,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q715111",
-          "label": "Rufus",
-          "description": "French actor and comedian",
-          "score": 0.5254734963178634,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q27130897",
-          "label": "Rufus",
-          "description": "ancient Roman; Archbishop of Thessaloniki",
-          "score": 0.5014701798558235,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q1251663",
-          "label": "Rufus",
-          "description": "",
-          "score": 0.4683881625533104,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q299217",
-          "label": "Rufus Sewell",
-          "description": "British actor (born 1967)",
-          "score": 0.43946418245049085,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q108474101",
-          "label": "Rufus",
-          "description": "first-century Christian mentioned in Mark 15:21",
-          "score": 0.3281857497493426,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q20643955"
-          ]
-        },
-        {
-          "qid": "Q15043039",
-          "label": "Rufus",
+          "qid": "Q37482558",
+          "label": "Rufe",
           "description": "nomen gentilicium",
-          "score": 0.32676610300938286,
+          "score": 0.3667881081501643,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q3458899",
-          "label": "Rufus",
-          "description": "city in Oregon, USA",
-          "score": 0.30576452712217966,
+          "qid": "Q36960604",
+          "label": "Rufer",
+          "description": "nomen gentilicium",
+          "score": 0.3561778023838997,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q63440326"
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q7377969",
-          "label": "Rufus",
-          "description": "brownish-red color",
-          "score": 0.2967933595180512,
+          "qid": "Q63564962",
+          "label": "Rufet",
+          "description": "nomen gentilicium",
+          "score": 0.34290777444839476,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q1075"
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q114483558",
-          "label": "Rufus",
-          "description": "episode of Lilo & Stitch: The Series (S2 E19)",
-          "score": 0.2899878308176994,
+          "qid": "Q106549384",
+          "label": "Rufel",
+          "description": "nomen gentilicium",
+          "score": 0.338644403219223,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q21192427",
-            "http://www.wikidata.org/entity/Q21191270"
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q16281046",
-          "label": "Rufus",
-          "description": "Romanum cognomen",
-          "score": 0.2860180407762527,
+          "qid": "Q107378025",
+          "label": "Rufera",
+          "description": "nomen gentilicium",
+          "score": 0.3282991043726603,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q777342"
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q605821",
-          "label": "Rufus",
-          "description": "praenomen masculinum",
-          "score": 0.27428548187017443,
+          "qid": "Q7377881",
+          "label": "Rufe",
+          "description": "human settlement in Oklahoma, United States of America",
+          "score": 0.3280077310899893,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q12308941"
+            "http://www.wikidata.org/entity/Q17343829"
           ]
         },
         {
-          "qid": "Q602740",
-          "label": "Rubus",
-          "description": "taxon (Rosales: Rosaceae)",
-          "score": 0.26363039708137515,
+          "qid": "Q12509005",
+          "label": "Rufei",
+          "description": "subdistrict in Sorong City, Southwest Papua, Indonesia",
+          "score": 0.31603702902793884,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q965568"
+          ]
+        },
+        {
+          "qid": "Q36938874",
+          "label": "Rufener",
+          "description": "nomen gentilicium",
+          "score": 0.3018051050377614,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q106121096",
+          "label": "Rufeisen",
+          "description": "nomen gentilicium",
+          "score": 0.29549713532129923,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q3452772",
+          "label": "Rufe Davis",
+          "description": "actor (1908-1974)",
+          "score": 0.2845089993306569,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q28018718",
+          "label": "Rufenacht",
+          "description": "nomen gentilicium",
+          "score": 0.2786647980793929,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q76411254",
+          "label": "Rüfenacht",
+          "description": "nomen gentilicium",
+          "score": 0.25216095065459226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q66728",
+          "label": "Rüfenach",
+          "description": "municipality in the canton of Argau, Switzerland",
+          "score": 0.2387360406915347,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q70208"
+          ]
+        },
+        {
+          "qid": "Q18585758",
+          "label": "Rufeccopsis",
+          "description": "genus of insects",
+          "score": 0.22665130972862246,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q16875193",
-          "label": "Rüfüs Du Sol",
-          "description": "Australian music band",
-          "score": 0.21800112348794937,
+          "qid": "Q127693351",
+          "label": "Ruferii vel Rufertii",
+          "description": "gens attested at Altinum",
+          "score": 0.21930888831615447,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q215380"
+            "http://www.wikidata.org/entity/Q899409"
           ]
         },
         {
-          "qid": "Q25209781",
-          "label": "Q25209781",
-          "description": "programmatura computratralis",
-          "score": 0.05224530461709947,
+          "qid": "Q152357",
+          "label": "red hair",
+          "description": "human hair color",
+          "score": 0.20453005164861682,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q386197",
-            "http://www.wikidata.org/entity/Q341"
+            "http://www.wikidata.org/entity/Q1048314"
+          ]
+        },
+        {
+          "qid": "Q14289909",
+          "label": "Rufeccopsis rufescens",
+          "description": "species of insect",
+          "score": 0.20018965349747583,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3726328",
+          "label": "Prinia rufescens",
+          "description": "species of bird",
+          "score": 0.190976094186306,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14289896",
+          "label": "Rufeccopsis brunneograpta",
+          "description": "species of insect",
+          "score": 0.17870038167156024,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q333239",
+          "label": "Tigrisoma lineatum",
+          "description": "species of bird",
+          "score": 0.14092800050973892,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
           ]
         }
       ]

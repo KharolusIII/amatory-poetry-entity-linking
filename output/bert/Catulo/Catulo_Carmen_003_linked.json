@@ -15,7 +15,93 @@
       "description": null,
       "score": null,
       "wikidata_url": null,
-      "candidates": []
+      "candidates": [
+        {
+          "qid": "Q76417719",
+          "label": "Lugeon",
+          "description": "nomen gentilicium",
+          "score": 0.277334801762393,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1451846",
+          "label": "Lugeon",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.25895439128984105,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q6699773",
+          "label": "Lugeon",
+          "description": "",
+          "score": 0.2537665177475322,
+          "instance_of": []
+        },
+        {
+          "qid": "Q30504891",
+          "label": "Lugeol",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.24307435940612446,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q112332020",
+          "label": "Grave of Lugeol",
+          "description": "sepulchral chapel located in Paris, in France",
+          "score": 0.23026250476638477,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1424583"
+          ]
+        },
+        {
+          "qid": "Q1876019",
+          "label": "Lugeon-Test",
+          "description": "",
+          "score": 0.21775046920075133,
+          "instance_of": []
+        },
+        {
+          "qid": "Q24828362",
+          "label": "Lugeon Bjerg",
+          "description": "Gebirgskamm in Grönland",
+          "score": 0.2152011375070787,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q740445"
+          ]
+        },
+        {
+          "qid": "Q135284927",
+          "label": "Angels of peace, look down from heav'n and mourn",
+          "description": "Latin Christian hymn text by Charles Coffin, as translated into English by Isaac Williams",
+          "score": 0.19385274783923076,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q63141557",
+            "http://www.wikidata.org/entity/Q602446"
+          ]
+        },
+        {
+          "qid": "Q135284921",
+          "label": "Lugete pacis Angeli",
+          "description": "Latin Christian hymn text by Charles Coffin",
+          "score": 0.17394811895489692,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q602446"
+          ]
+        },
+        {
+          "qid": "Q57835593",
+          "label": "Q57835593",
+          "description": "",
+          "score": 0.10078328736126423,
+          "instance_of": []
+        }
+      ]
     },
     {
       "surface_form": "Ueneres",
@@ -25,12 +111,8 @@
       "end": 18,
       "qid": "Q47652",
       "same_as": [
-        "Venus",
         "Biblia",
-        "Frau Venus",
         "Venus (mythology)",
-        "Déesse Vénus",
-        "Vénus mythologique",
         "Dea Venere",
         "Venus (goddess)"
       ],
@@ -41,14 +123,14 @@
         "Q205985"
       ],
       "description": "Roman goddess of love, sexuality, procreation and pleasure",
-      "score": 0.5127459893226624,
+      "score": 0.5209395956993104,
       "wikidata_url": "https://www.wikidata.org/wiki/Q47652",
       "candidates": [
         {
           "qid": "Q47652",
           "label": "Venus",
           "description": "Roman goddess of love, sexuality, procreation and pleasure",
-          "score": 0.5127459893226624,
+          "score": 0.5209395956993104,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11688446",
             "http://www.wikidata.org/entity/Q1470705",
@@ -56,47 +138,47 @@
           ]
         },
         {
-          "qid": "Q313",
-          "label": "Venus",
-          "description": "second planet from the Solar System, tellurian and very similar to Earth",
-          "score": 0.314713719189167,
+          "qid": "Q11578",
+          "label": "Venus Williams",
+          "description": "American tennis player (born 1980)",
+          "score": 0.42785497260721106,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q3901935",
-            "http://www.wikidata.org/entity/Q3504248"
-          ]
-        },
-        {
-          "qid": "Q16872729",
-          "label": "Venus",
-          "description": "nomen gentilicium",
-          "score": 0.3143622390429179,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q101352"
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q16429830",
           "label": "Venus",
           "description": "praenomen femininum",
-          "score": 0.3082974326610565,
+          "score": 0.3285003271698952,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11879590"
           ]
         },
         {
-          "qid": "Q982348",
+          "qid": "Q16872729",
           "label": "Venus",
-          "description": "town in Ellis and Johnson Counties in Texas, United States",
-          "score": 0.29694011802474657,
+          "description": "nomen gentilicium",
+          "score": 0.3210598490635554,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q1093829"
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q313",
+          "label": "Venus",
+          "description": "second planet from the Solar System, tellurian and very similar to Earth",
+          "score": 0.31442418813705447,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3901935",
+            "http://www.wikidata.org/entity/Q3504248"
           ]
         },
         {
           "qid": "Q15068531",
           "label": "Venus",
           "description": "2013 song by Lady Gaga",
-          "score": 0.27464417859911916,
+          "score": 0.30321681916713716,
           "instance_of": [
             "http://www.wikidata.org/entity/Q105543609",
             "http://www.wikidata.org/entity/Q134556",
@@ -104,46 +186,73 @@
           ]
         },
         {
+          "qid": "Q12582123",
+          "label": "Venus",
+          "description": "2012 debut EP by Hello Venus",
+          "score": 0.2941225212812424,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q169930"
+          ]
+        },
+        {
           "qid": "Q749752",
           "label": "Venus",
           "description": "song written and composed by Robbie van Leeuwen; first recorded by Shocking Blue",
-          "score": 0.2729223881661892,
+          "score": 0.289804647564888,
           "instance_of": [
             "http://www.wikidata.org/entity/Q105543609"
+          ]
+        },
+        {
+          "qid": "Q982348",
+          "label": "Venus",
+          "description": "town in Ellis and Johnson Counties in Texas, United States",
+          "score": 0.2889913178483645,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829"
           ]
         },
         {
           "qid": "Q1408724",
           "label": "Venus",
           "description": "genus of molluscs",
-          "score": 0.26905875995755196,
+          "score": 0.27844940170645716,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q93134935",
-          "label": "Venus",
-          "description": "vocal track by Barry Manilow; 2005 studio recording; cover version",
-          "score": 0.25498429059982297,
+          "qid": "Q18638469",
+          "label": "Vénus",
+          "description": "praenomen femininum",
+          "score": 0.27038809448480605,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q55850593"
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q5502088",
+          "label": "Vénus",
+          "description": "French corvette launched in 1794",
+          "score": 0.27012278030316034,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q170013"
           ]
         },
         {
           "qid": "Q93158709",
           "label": "Venus",
           "description": "vocal track by Frankie Avalon; 1959 studio recording",
-          "score": 0.2451998871564865,
+          "score": 0.2629254934191704,
           "instance_of": [
             "http://www.wikidata.org/entity/Q55850593"
           ]
         },
         {
-          "qid": "Q114381993",
+          "qid": "Q93134935",
           "label": "Venus",
-          "description": "vocal track by Shocking Blue; 1969 studio recording",
-          "score": 0.23925981342792513,
+          "description": "vocal track by Barry Manilow; 2005 studio recording; cover version",
+          "score": 0.2610302177071571,
           "instance_of": [
             "http://www.wikidata.org/entity/Q55850593"
           ]
@@ -152,16 +261,44 @@
           "qid": "Q52691",
           "label": "Venusia",
           "description": "Italiae municipium",
-          "score": 0.23620055168867113,
+          "score": 0.2548672512173653,
           "instance_of": [
             "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q130554451",
+          "label": "Venus",
+          "description": "grape",
+          "score": 0.24917079031467437,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1738379",
+            "http://www.wikidata.org/entity/Q1639967"
           ]
         },
         {
           "qid": "Q114380877",
           "label": "Venus",
           "description": "vocal track by Bananarama; 1986 studio recording; cover version",
-          "score": 0.22617862306535244,
+          "score": 0.237177976667881,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q7654972",
+          "label": "Venus",
+          "description": "Swedish frigate",
+          "score": 0.23452764570713042,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q161705"
+          ]
+        },
+        {
+          "qid": "Q114381993",
+          "label": "Venus",
+          "description": "vocal track by Shocking Blue; 1969 studio recording",
+          "score": 0.23390178576111792,
           "instance_of": [
             "http://www.wikidata.org/entity/Q55850593"
           ]
@@ -170,25 +307,16 @@
           "qid": "Q972300",
           "label": "Venus",
           "description": "2006 film by Roger Michell",
-          "score": 0.2142160479724407,
+          "score": 0.21146853387355805,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11424"
-          ]
-        },
-        {
-          "qid": "Q7654972",
-          "label": "Venus",
-          "description": "Swedish frigate",
-          "score": 0.21165070615708828,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q161705"
           ]
         },
         {
           "qid": "Q128537199",
           "label": "Q128537199",
           "description": "",
-          "score": 0.1300394218415022,
+          "score": 0.12195113003253936,
           "instance_of": []
         }
       ]
@@ -203,13 +331,10 @@
       "same_as": [
         "Amor",
         "Cupido",
-        "Amoretten",
         "Cupido",
         "Amor",
-        "Amour",
         "Amore",
-        "Amore",
-        "Cupido"
+        "Amore"
       ],
       "wikidata_label": "Amor",
       "wikidata_type": [
@@ -218,14 +343,14 @@
         "Q1470705"
       ],
       "description": "Roman deity, counterpart of Eros",
-      "score": 0.5269013237953186,
+      "score": 0.5466404509544373,
       "wikidata_url": "https://www.wikidata.org/wiki/Q5011",
       "candidates": [
         {
           "qid": "Q5011",
           "label": "Amor",
           "description": "Roman deity, counterpart of Eros",
-          "score": 0.5269013237953186,
+          "score": 0.5466404509544373,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11688446",
             "http://www.wikidata.org/entity/Q2239243",
@@ -236,7 +361,7 @@
           "qid": "Q21509655",
           "label": "Christopher N. Cupido",
           "description": "botanist",
-          "score": 0.5173475500941277,
+          "score": 0.516461321413517,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -245,7 +370,7 @@
           "qid": "Q37461191",
           "label": "Cupido",
           "description": "nomen gentilicium",
-          "score": 0.38583425978819524,
+          "score": 0.38358115057150527,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
@@ -254,7 +379,7 @@
           "qid": "Q775842",
           "label": "Cupido",
           "description": "emotion of longing or hoping for a person, object, or outcome",
-          "score": 0.3781614020466805,
+          "score": 0.3707485944032669,
           "instance_of": [
             "http://www.wikidata.org/entity/Q9415"
           ]
@@ -263,34 +388,70 @@
           "qid": "Q42330030",
           "label": "Cupido",
           "description": "praenomen masculinum",
-          "score": 0.3537078633904457,
+          "score": 0.3496091395616532,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
-          ]
-        },
-        {
-          "qid": "Q50754405",
-          "label": "Cupido",
-          "description": "taxon subgenus of Cupido",
-          "score": 0.35356074422597883,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q3699549",
           "label": "Cupid",
           "description": "fresco by Piero della Francesca in the Basilica of San Francesco in Arezzo",
-          "score": 0.34847699622313183,
+          "score": 0.34942542533079785,
           "instance_of": [
             "http://www.wikidata.org/entity/Q22669139"
+          ]
+        },
+        {
+          "qid": "Q50754405",
+          "label": "Cupido",
+          "description": "taxon subgenus of Cupido",
+          "score": 0.3450677573680878,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q18889675",
+          "label": "Cupido",
+          "description": "painting by Edvard Munch",
+          "score": 0.33227328509092335,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
           ]
         },
         {
           "qid": "Q286700",
           "label": "Cupido",
           "description": "genus of insects",
-          "score": 0.3325911939144135,
+          "score": 0.326417687535286,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q51576336",
+          "label": "Cupido",
+          "description": "Sfera Ebbasta song",
+          "score": 0.31801309287548063,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q134556"
+          ]
+        },
+        {
+          "qid": "Q243913",
+          "label": "Cupido minimus",
+          "description": "species of insect",
+          "score": 0.2949427585238996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1766175",
+          "label": "Cupidopsis",
+          "description": "genus of insects",
+          "score": 0.2905480280518532,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -299,98 +460,73 @@
           "qid": "Q156988",
           "label": "(763) Cupidon",
           "description": "asteroides",
-          "score": 0.29790952771902085,
+          "score": 0.286433347761631,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3863"
-          ]
-        },
-        {
-          "qid": "Q21078344",
-          "label": "Cupidinimus",
-          "description": "genus of mammals",
-          "score": 0.29728426903486255,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q23038290"
-          ]
-        },
-        {
-          "qid": "Q243913",
-          "label": "Cupido minimus",
-          "description": "species of insect",
-          "score": 0.29207975521035817,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q123903663",
-          "label": "Cupido",
-          "description": "vocal track by Bankzitters; 2023 studio recording",
-          "score": 0.2797083854675293,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q55850593"
           ]
         },
         {
           "qid": "Q1361380",
           "label": "Erotes",
           "description": "Greek love deities",
-          "score": 0.27375995576381684,
+          "score": 0.2844754979014397,
           "instance_of": [
             "http://www.wikidata.org/entity/Q111252729"
+          ]
+        },
+        {
+          "qid": "Q123903663",
+          "label": "Cupido",
+          "description": "vocal track by Bankzitters; 2023 studio recording",
+          "score": 0.2799315921962261,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
           ]
         },
         {
           "qid": "Q286921",
           "label": "Cupido argiades",
           "description": "species of insect",
-          "score": 0.2678443676659039,
+          "score": 0.2750419816800526,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q21118338",
-          "label": "Homer scaffold protein 2",
-          "description": "mammalian protein found in Homo sapiens",
-          "score": 0.26699769030014675,
+          "qid": "Q117462090",
+          "label": "Cupido",
+          "description": "2023 single by Tini",
+          "score": 0.27469038814306257,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q8054"
+            "http://www.wikidata.org/entity/Q105543609"
           ]
         },
         {
-          "qid": "Q21496475",
-          "label": "Homer scaffolding protein 2",
-          "description": "mammalian protein found in Mus musculus",
-          "score": 0.2642819804946582,
+          "qid": "Q116458417",
+          "label": "Cupido",
+          "description": "2023 studio album by Tini",
+          "score": 0.26761585399508475,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q8054"
+            "http://www.wikidata.org/entity/Q482994"
           ]
         },
         {
-          "qid": "Q28561245",
-          "label": "Homer scaffold protein 2",
-          "description": "mammalian protein found in Rattus norvegicus",
-          "score": 0.24929337742427984,
+          "qid": "Q13505634",
+          "label": "Cupidopsis jobates",
+          "description": "species of insect",
+          "score": 0.2509409733944469,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q8054"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q20731854",
-          "label": "Cupidinimus halli",
-          "description": "species of mammal",
-          "score": 0.23766641868994787,
+          "qid": "Q87529818",
+          "label": "⯠",
+          "description": "Unicode character",
+          "score": 0.22587314516305923,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q23038290"
+            "http://www.wikidata.org/entity/Q29654788"
           ]
-        },
-        {
-          "qid": "Q28590952",
-          "label": "Q28590952",
-          "description": "",
-          "score": 0.1485270470380783,
-          "instance_of": []
         }
       ]
     },
@@ -400,137 +536,178 @@
       "ner_label": "PERSON",
       "start": 441,
       "end": 445,
-      "qid": "Q860314",
+      "qid": "Q1185742",
       "same_as": [],
-      "wikidata_label": "Orcus",
+      "wikidata_label": "Orci",
       "wikidata_type": [
-        "Q11688446",
-        "Q2803758"
+        "Q2590631"
       ],
-      "description": "Roman death deity",
-      "score": 0.5013803392648697,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q860314",
+      "description": "village in Hungary",
+      "score": 0.35362343738476437,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1185742",
       "candidates": [
         {
-          "qid": "Q860314",
-          "label": "Orcus",
-          "description": "Roman death deity",
-          "score": 0.5013803392648697,
+          "qid": "Q1185742",
+          "label": "Orci",
+          "description": "village in Hungary",
+          "score": 0.35362343738476437,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q11688446",
-            "http://www.wikidata.org/entity/Q2803758"
+            "http://www.wikidata.org/entity/Q2590631"
           ]
         },
         {
-          "qid": "Q937840",
-          "label": "Orcus",
-          "description": "evil race from J. R. R. Tolkien's legendarium",
-          "score": 0.3446101859211922,
+          "qid": "Q94972791",
+          "label": "Orci",
+          "description": "nomen gentilicium",
+          "score": 0.30649005124966305,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q989255"
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q14957143",
-          "label": "Orcus",
-          "description": "genus of insects",
-          "score": 0.31661037802696224,
+          "qid": "Q26843",
+          "label": "Orca",
+          "description": "species in the oceanic dolphin family",
+          "score": 0.2977907326916854,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q829314",
+          "label": "Orcier",
+          "description": "commune in Haute-Savoie, France",
+          "score": 0.2851387671629588,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q19861084",
+          "label": "ORCID",
+          "description": "non-profit organization that issues ORCID Identifiers",
+          "score": 0.28024327099323276,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q163740",
+            "http://www.wikidata.org/entity/Q8513"
+          ]
+        },
+        {
+          "qid": "Q2123883",
+          "label": "Orcinus",
+          "description": "genus of oceanic mammals",
+          "score": 0.2757121875882149,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1170358",
+          "label": "Orcicasa",
+          "description": "former commune in Loir-et-Cher, France",
+          "score": 0.26085546041528385,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21869758",
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1757612",
+          "label": "Orcininae",
+          "description": "subfamily of marine mammals",
+          "score": 0.2525868910551071,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1020857",
+          "label": "Orcières",
+          "description": "commune in Hautes-Alpes, France",
+          "score": 0.2513083788255851,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q468582",
+          "label": "Orcinas",
+          "description": "commune in Drôme, France",
+          "score": 0.2483677431715257,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1098277",
+          "label": "Orcines",
+          "description": "commune in Puy-de-Dôme, France",
+          "score": 0.24190561098582816,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q50035563",
+          "label": "Ocean Road Cancer Institute",
+          "description": "facility in Dar es Salaam, Tanzania",
+          "score": 0.23992341751853624,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13226383"
+          ]
+        },
+        {
+          "qid": "Q636966",
+          "label": "Orcival",
+          "description": "commune in Puy-de-Dôme, France",
+          "score": 0.23923265559203696,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q51044",
+          "label": "ORCID iD",
+          "description": "nonproprietary alphanumeric code to uniquely identify scientific and other academic authors",
+          "score": 0.21029234379529954,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q36524"
+          ]
+        },
+        {
+          "qid": "Q2881494",
+          "label": "Orcinus citoniensis",
+          "description": "species of mammal",
+          "score": 0.191655682772398,
           "instance_of": [
             "http://www.wikidata.org/entity/Q23038290"
           ]
         },
         {
-          "qid": "Q1248309",
-          "label": "Orgus",
-          "description": "torrent stream",
-          "score": 0.29908556908369066,
+          "qid": "Q416473",
+          "label": "Orciprenalinum",
+          "description": "compositum chemicum",
+          "score": 0.18543877894387525,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q1437299"
+            "http://www.wikidata.org/entity/Q113145171"
           ]
         },
         {
-          "qid": "Q3355400",
-          "label": "Orcus",
-          "description": "fictional deity and demon from the Dungeons & Dragons franchise",
-          "score": 0.2918516308069229,
+          "qid": "Q104707600",
+          "label": "ORCID Public Data File 2020",
+          "description": "2020 release of public data of ORCID data base",
+          "score": 0.1493764307710432,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q34315358",
-            "http://www.wikidata.org/entity/Q17624054",
-            "http://www.wikidata.org/entity/Q5256232"
+            "http://www.wikidata.org/entity/Q3331189"
           ]
         },
         {
-          "qid": "Q15603",
-          "label": "90482 Orcus",
-          "description": "asteroides",
-          "score": 0.29001396268606183,
+          "qid": "Q110411020",
+          "label": "ORCID Public Data File 2021",
+          "description": "2021 release of public data of ORCID data base",
+          "score": 0.1469700266036295,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q6599",
-            "http://www.wikidata.org/entity/Q2199"
-          ]
-        },
-        {
-          "qid": "Q103485895",
-          "label": "Orcus",
-          "description": "Martian canal",
-          "score": 0.2825263276696205,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q875660"
-          ]
-        },
-        {
-          "qid": "Q603083",
-          "label": "Vanth",
-          "description": "natural satellite orbiting 90482 Orcus",
-          "score": 0.2709387846291066,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q657829"
-          ]
-        },
-        {
-          "qid": "Q117428108",
-          "label": "🝿",
-          "description": "Orcus (U+1F77F): alchemical symbol for dwarf planet",
-          "score": 0.270895069539547,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q29654788",
-            "http://www.wikidata.org/entity/Q2451472"
-          ]
-        },
-        {
-          "qid": "Q14930877",
-          "label": "Orcus ovalis",
-          "description": "species of insect",
-          "score": 0.25005075414391126,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q111824690",
-          "label": "Orcus quadrimaculatus",
-          "description": "taxon, (Gadeau de Kerville, 1884) species of coccinellidae",
-          "score": 0.24352302994483557,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q3355401",
-          "label": "Orcus australasiae",
-          "description": "species of insect",
-          "score": 0.23383542960104736,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q270985",
-          "label": "Orcus-Figlinae",
-          "description": "Italiae municipium",
-          "score": 0.19166937113592503,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q747074"
+            "http://www.wikidata.org/entity/Q3331189"
           ]
         }
       ]

@@ -8,86 +8,194 @@
       "ner_label": "PERSON",
       "start": 30,
       "end": 36,
-      "qid": "Q121029094",
-      "same_as": [
-        "Aurelius"
-      ],
-      "wikidata_label": "Aurelius Esculapius",
+      "qid": "Q113578770",
+      "same_as": [],
+      "wikidata_label": "Aurelien Demilly",
       "wikidata_type": [
         "Q5"
       ],
-      "description": "Liber de acutis passionibus (ca. 6./8. Jh.)",
-      "score": 0.5514985851446788,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q121029094",
+      "description": "French particle physicist",
+      "score": 0.46743081713264634,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q113578770",
       "candidates": [
         {
-          "qid": "Q121029094",
-          "label": "Aurelius Esculapius",
-          "description": "Liber de acutis passionibus (ca. 6./8. Jh.)",
-          "score": 0.5514985851446788,
+          "qid": "Q113578770",
+          "label": "Aurelien Demilly",
+          "description": "French particle physicist",
+          "score": 0.46743081713264634,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q129213475",
-          "label": "Aurelius",
-          "description": "Roman moneyer circa 192 BC",
-          "score": 0.5513847351074219,
+          "qid": "Q116035874",
+          "label": "Aurelio F. Grillo",
+          "description": "Italian physicist",
+          "score": 0.4584544234301733,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q36987686",
-          "label": "Aurelius",
+          "qid": "Q346857",
+          "label": "Aurélien Recoing",
+          "description": "French actor",
+          "score": 0.44986284819516265,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37559011",
+          "label": "Aureli",
           "description": "nomen gentilicium",
-          "score": 0.36976704994837445,
+          "score": 0.39898128161827723,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q15635220",
-          "label": "Aurelius",
-          "description": "given name and family name",
-          "score": 0.34960661828517914,
+          "qid": "Q906810",
+          "label": "Aurelii",
+          "description": "gens Romana",
+          "score": 0.3778520491948495,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q82799"
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q11686996",
+          "label": "Aureli",
+          "description": "praenomen masculinum",
+          "score": 0.3760008558630943,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
           "qid": "Q32978882",
           "label": "Aurelius",
           "description": "Romanum nomen",
-          "score": 0.34762195448080696,
+          "score": 0.357350809375445,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
           ]
         },
         {
-          "qid": "Q20679502",
-          "label": "Aureliusz",
+          "qid": "Q2484382",
+          "label": "Aurelio",
           "description": "praenomen masculinum",
-          "score": 0.34514934964039745,
+          "score": 0.35017275145420657,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
-          "qid": "Q21043156",
-          "label": "Aurelius",
+          "qid": "Q6548",
+          "label": "Aurelianum",
+          "description": "large city and commune in Loiret, Centre-Val de Loire, France",
+          "score": 0.3484114508827527,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q15635200",
+          "label": "Aurelianus",
           "description": "praenomen masculinum",
-          "score": 0.3432109713554382,
+          "score": 0.337100084622701,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
-          "qid": "Q598727",
-          "label": "Aurelius Carthaginiensis",
-          "description": "Bishop of Carthage",
-          "score": 0.33020671725273126,
+          "qid": "Q21034949",
+          "label": "Aurelia",
+          "description": "praenomen femininum",
+          "score": 0.33373249998459453,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q46780",
+          "label": "Aurelianus",
+          "description": "imperator Romanus",
+          "score": 0.33222016334533694,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q15635210",
+          "label": "Aurelian",
+          "description": "praenomen masculinum",
+          "score": 0.3321736531598227,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q775244",
+          "label": "Aurélie",
+          "description": "praenomen femininum",
+          "score": 0.33034240099099965,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q15635195",
+          "label": "Aurélien",
+          "description": "praenomen masculinum",
+          "score": 0.32343001425266266,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941",
+            "http://www.wikidata.org/entity/Q202444"
+          ]
+        },
+        {
+          "qid": "Q1403669",
+          "label": "Aureliano de Beruete",
+          "description": "painter, politician and Spanish critic (1845-1912)",
+          "score": 0.303238050711155,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q174234",
+          "label": "Aureliacum",
+          "description": "commune in Cantal, France",
+          "score": 0.3017663796742757,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q347250",
+          "label": "Aurelius Prudentius Clemens",
+          "description": "Roman writer",
+          "score": 0.29575298537810646,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q236058",
+          "label": "Aureliacum",
+          "description": "commune Francicum praefecturae Valle Matronae",
+          "score": 0.29469869534174603,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q275606",
+          "label": "Sextus Aurelius Victor",
+          "description": "4th century Roman historian and politician",
+          "score": 0.27484225590591843,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -96,44 +204,25 @@
           "qid": "Q8018",
           "label": "Augustinus",
           "description": "Christian theologian, philosopher, and saint (354–430)",
-          "score": 0.31235403102177833,
+          "score": 0.27105866056222183,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q3708340",
-          "label": "Aurelius",
-          "description": "human settlement in Cayuga County, New York, United States of America",
-          "score": 0.30152803162733716,
+          "qid": "Q26864",
+          "label": "Aurelia aurita",
+          "description": "species of cnidarian",
+          "score": 0.26959413899616763,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q106071004",
-            "http://www.wikidata.org/entity/Q15127012"
-          ]
-        },
-        {
-          "qid": "Q347250",
-          "label": "Aurelius Prudentius Clemens",
-          "description": "Roman writer",
-          "score": 0.29788066109021505,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q15635120",
-          "label": "Jan ter Gouw",
-          "description": "historian from Netherlands (1814–1894)",
-          "score": 0.28973210275173183,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q313934",
           "label": "Ambrosius Theodosius Macrobius",
           "description": "ancient Roman author (5th century)",
-          "score": 0.2401641856221592,
+          "score": 0.222363423862878,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -146,186 +235,224 @@
       "ner_label": "PERSON",
       "start": 56,
       "end": 60,
-      "qid": "Q11923291",
-      "same_as": [],
-      "wikidata_label": "Furius",
+      "qid": "Q56353715",
+      "same_as": [
+        "Furi"
+      ],
+      "wikidata_label": "Shō Furi",
       "wikidata_type": [
         "Q5"
       ],
-      "description": "juriste romain",
-      "score": 0.5357448413968087,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q11923291",
+      "description": "",
+      "score": 0.46246751852333545,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q56353715",
       "candidates": [
         {
-          "qid": "Q11923291",
-          "label": "Furius",
-          "description": "juriste romain",
-          "score": 0.5357448413968087,
+          "qid": "Q56353715",
+          "label": "Shō Furi",
+          "description": "",
+          "score": 0.46246751852333545,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q718196",
-          "label": "Aulus Furius Antias",
-          "description": "Roman poet",
-          "score": 0.5025141737649315,
+          "qid": "Q99908998",
+          "label": "Furi",
+          "description": "nomen gentilicium",
+          "score": 0.3398458684484164,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q20002010",
-          "label": "Furius Anthianus",
-          "description": "juristconsul before or during the reign of Alexander Severus",
-          "score": 0.4820199913570756,
+          "qid": "Q13174248",
+          "label": "Furi",
+          "description": "historical ethnic group in Central Asia",
+          "score": 0.331591101984183,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q1474972",
-          "label": "Furius Dionysius Filocalus",
-          "description": "4th century Roman scribe and stone engraver",
-          "score": 0.4798545967936516,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q3548127",
-          "label": "Furius Honsell",
-          "description": "Italian mathematician and politician",
-          "score": 0.4605883488059044,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q3754788",
-          "label": "Furius Crassipes",
-          "description": "son-in-law of Cicero",
-          "score": 0.4300922816449945,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q4204501"
           ]
         },
         {
           "qid": "Q30113561",
           "label": "Furius",
           "description": "Romanum nomen",
-          "score": 0.31347699115673705,
+          "score": 0.3259064751366774,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
           ]
         },
         {
-          "qid": "Q250668",
-          "label": "Marcus Furius Bibaculus",
-          "description": "Roman poet, who versified the exploits of Julius Caesar in Gaul",
-          "score": 0.30760558791232834,
+          "qid": "Q27765012",
+          "label": "Furi",
+          "description": "island in Maldives",
+          "score": 0.32188914294044174,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q17376154",
+          "label": "Furia",
+          "description": "genus of fungi",
+          "score": 0.3160358389218648,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q35413343",
+          "label": "Furi",
+          "description": "Wadi in Somalia",
+          "score": 0.3132800164322059,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q187971"
+          ]
+        },
+        {
+          "qid": "Q537566",
+          "label": "Furio",
+          "description": "male given name",
+          "score": 0.3123193030556043,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q37194414",
+          "label": "Furia",
+          "description": "nomen gentilicium",
+          "score": 0.3118452727794647,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1474937",
+          "label": "Furi",
+          "description": "Swiss ski resort",
+          "score": 0.29865230470895765,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q130003"
+          ]
+        },
+        {
+          "qid": "Q637279",
+          "label": "Furiani",
+          "description": "French commune in Haute-Corse, Corsica",
+          "score": 0.2977653495741613,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q22618981",
+          "label": "Furi",
+          "description": "watercourse in Democratic Republic of the Congo",
+          "score": 0.296208111445109,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q355304"
+          ]
+        },
+        {
+          "qid": "Q4493490",
+          "label": "Furi",
+          "description": "mountain",
+          "score": 0.29583874791860576,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q169358",
+            "http://www.wikidata.org/entity/Q8072"
+          ]
+        },
+        {
+          "qid": "Q35454155",
+          "label": "Furi",
+          "description": "spring in Sanaag Region, Somalia",
+          "score": 0.29063647935787834,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q124714"
+          ]
+        },
+        {
+          "qid": "Q25906647",
+          "label": "Furi",
+          "description": "2016 video game by The Game Bakers",
+          "score": 0.28919641822576525,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q210086",
+          "label": "Furina",
+          "description": "genus of reptiles",
+          "score": 0.2882240754365921,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q125910471",
+          "label": "Furi",
+          "description": "",
+          "score": 0.28818175196647644,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5327369"
+          ]
+        },
+        {
+          "qid": "Q76422271",
+          "label": "Füri",
+          "description": "nomen gentilicium",
+          "score": 0.28331786195437114,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q11504398",
+          "label": "Ofuri",
+          "description": "daughter of Oda Nobunaga",
+          "score": 0.27662434175610545,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q109106268",
-          "label": "Furius 2 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.27744640270868937,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q109106266",
-          "label": "Furius 4 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.27684494415918987,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q729701",
           "label": "Furius Colombo",
           "description": "Italian journalist and politician (1931–2025)",
-          "score": 0.2732120984792709,
+          "score": 0.26475879490375515,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q19967120",
-          "label": "Furius 52 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.27259830806844976,
+          "qid": "Q581472",
+          "label": "Furipteridae",
+          "description": "family of mammals",
+          "score": 0.2522050644544994,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q19967118",
-          "label": "Furius 54 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2688551780998066,
+          "qid": "Q301278",
+          "label": "Furipterus horrens",
+          "description": "species of mammal",
+          "score": 0.233663783967495,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q109106267",
-          "label": "Furius 3 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.26253053108851115,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q109106238",
-          "label": "Furius 63 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.26246873114698677,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q19967119",
-          "label": "Furius 53 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2595803407251194,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q12118994",
-          "label": "Lucius Arruntius Furius Scribonianus",
-          "description": "politician, exiled in 53 AD by emperor Claudius",
-          "score": 0.2565270362648309,
+          "qid": "Q5809",
+          "label": "Ernestus Guevara",
+          "description": "Argentine Marxist revolutionary (1928–1967)",
+          "score": 0.21876123130321506,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q109106248",
-          "label": "Furius 62 (Pauly-Wissowa)",
-          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.24294308100336343,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q1302249"
-          ]
-        },
-        {
-          "qid": "Q1230942",
-          "label": "Furio Camillo",
-          "description": "Rome Metro station",
-          "score": 0.23718710109591484,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q22808403",
-            "http://www.wikidata.org/entity/Q928830"
           ]
         }
       ]

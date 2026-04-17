@@ -17,14 +17,14 @@
         "Q5"
       ],
       "description": "friend and possible lover of Julius Caesar",
-      "score": 0.8540083780884742,
+      "score": 0.870045466721058,
       "wikidata_url": "https://www.wikidata.org/wiki/Q730426",
       "candidates": [
         {
           "qid": "Q730426",
           "label": "Mamurra",
           "description": "friend and possible lover of Julius Caesar",
-          "score": 0.8540083780884742,
+          "score": 0.870045466721058,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -33,7 +33,7 @@
           "qid": "Q121483997",
           "label": "Mamurra",
           "description": "ancient Roman cognomen",
-          "score": 0.34108793586492536,
+          "score": 0.3699111014604568,
           "instance_of": [
             "http://www.wikidata.org/entity/Q777342"
           ]
@@ -42,35 +42,44 @@
           "qid": "Q18453804",
           "label": "Mamurrano",
           "description": "human settlement in Italy",
-          "score": 0.31835233072439834,
+          "score": 0.3455030451218288,
           "instance_of": [
             "http://www.wikidata.org/entity/Q486972"
-          ]
-        },
-        {
-          "qid": "Q45190649",
-          "label": "Mamurra",
-          "description": "dictionary entry",
-          "score": 0.2941497407853604,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q1580166"
           ]
         },
         {
           "qid": "Q22009769",
           "label": "Bashkia e Mamurrasit",
           "description": "Municipal unit in Lezhë County, Albania",
-          "score": 0.29386833048860234,
+          "score": 0.3136492397586505,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5154045",
             "http://www.wikidata.org/entity/Q1781058"
           ]
         },
         {
+          "qid": "Q45190649",
+          "label": "Mamurra",
+          "description": "dictionary entry",
+          "score": 0.30566734075546265,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1580166"
+          ]
+        },
+        {
+          "qid": "Q29534792",
+          "label": "Mamurras",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.2956887716054917,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
           "qid": "Q991268",
           "label": "Mamurras",
           "description": "city in Lezhë County, Albania",
-          "score": 0.2822222080330054,
+          "score": 0.2916766528288523,
           "instance_of": [
             "http://www.wikidata.org/entity/Q486972",
             "http://www.wikidata.org/entity/Q515"
@@ -80,7 +89,7 @@
           "qid": "Q136770399",
           "label": "Mamurra 2 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2458370173970858,
+          "score": 0.25999403844277064,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -89,28 +98,51 @@
           "qid": "Q136765032",
           "label": "Mamurra 1 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2296354959408442,
+          "score": 0.2422286349038283,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q16632777",
-          "label": "Mamurras Stadium",
-          "description": "Stadion in Albanien",
-          "score": 0.22152498479986538,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q483110"
           ]
         },
         {
           "qid": "Q134245907",
           "label": "Mamurras railway stop",
           "description": "Railway stop in Albania",
-          "score": 0.2182545299331347,
+          "score": 0.24133809680740037,
           "instance_of": [
             "http://www.wikidata.org/entity/Q55678"
           ]
+        },
+        {
+          "qid": "Q16632777",
+          "label": "Mamurras Stadium",
+          "description": "Stadion in Albanien",
+          "score": 0.23512018363976825,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q483110"
+          ]
+        },
+        {
+          "qid": "Q3106794",
+          "label": "Minairó",
+          "description": "",
+          "score": 0.16013470806181432,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q386905"
+          ]
+        },
+        {
+          "qid": "Q59723209",
+          "label": "Q59723209",
+          "description": "",
+          "score": 0.13596248701214791,
+          "instance_of": []
+        },
+        {
+          "qid": "Q59722090",
+          "label": "Q59722090",
+          "description": "",
+          "score": 0.13025667741894723,
+          "instance_of": []
         }
       ]
     },
@@ -122,7 +154,6 @@
       "end": 63,
       "qid": "Q55365",
       "same_as": [
-        "Cezary Andrzej Pazura",
         "Caesarius Andreas Pazura"
       ],
       "wikidata_label": "Caesarius Pazura",
@@ -130,14 +161,14 @@
         "Q5"
       ],
       "description": "Polish actor",
-      "score": 0.4794406065474386,
+      "score": 0.5072251537571782,
       "wikidata_url": "https://www.wikidata.org/wiki/Q55365",
       "candidates": [
         {
           "qid": "Q55365",
           "label": "Caesarius Pazura",
           "description": "Polish actor",
-          "score": 0.4794406065474386,
+          "score": 0.5072251537571782,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -146,7 +177,7 @@
           "qid": "Q56430",
           "label": "lingua Caesariaca",
           "description": "variety of Norman spoken in Jersey, in the Channel Islands",
-          "score": 0.33972701855734283,
+          "score": 0.33851413705185346,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1288568",
             "http://www.wikidata.org/entity/Q33742",
@@ -157,7 +188,7 @@
           "qid": "Q1025452",
           "label": "Caesarius",
           "description": "praenomen masculinum",
-          "score": 0.32547444403171544,
+          "score": 0.3259365618228912,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
           ]
@@ -166,7 +197,7 @@
           "qid": "Q228036",
           "label": "Partum caesareum",
           "description": "quoddam puerperium chirurgicum, quo uerperae abdomen et uterus inciduntur infantuli extrahendi causa",
-          "score": 0.32258368478218713,
+          "score": 0.32222966001431147,
           "instance_of": [
             "http://www.wikidata.org/entity/Q796194"
           ]
@@ -175,7 +206,7 @@
           "qid": "Q129603",
           "label": "Caesarius Diaconus",
           "description": "diaconus et sanctus romanus",
-          "score": 0.3065239048401515,
+          "score": 0.2984629816214244,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -184,26 +215,71 @@
           "qid": "Q83485",
           "label": "Caesaris Mons",
           "description": "former commune in Haut-Rhin, France",
-          "score": 0.27778704593578973,
+          "score": 0.293015220562617,
           "instance_of": [
             "http://www.wikidata.org/entity/Q21869758",
             "http://www.wikidata.org/entity/Q484170"
           ]
         },
         {
-          "qid": "Q256212",
-          "label": "Caesarius Nazianzenus",
-          "description": "physician and saint",
-          "score": 0.2754755502939224,
+          "qid": "Q96969",
+          "label": "Caesarius Spirensis",
+          "description": "Companion of Saint Francis of Assisi",
+          "score": 0.27847444449479763,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q19994382",
+          "label": "Caesariana 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27793653617302577,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34402442",
+          "label": "Caesariana 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27298031012217205,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q21071612",
           "label": "Caesarius 2 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2693820463676079,
+          "score": 0.27277693172880246,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q256212",
+          "label": "Caesarius Nazianzenus",
+          "description": "physician and saint",
+          "score": 0.26671860724687574,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2585589",
+          "label": "Caesarius Dapontes",
+          "description": "Greek monk and writer",
+          "score": 0.26551577562093737,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q21071611",
+          "label": "Caesarius 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26540104469247894,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -212,7 +288,7 @@
           "qid": "Q18113479",
           "label": "Caesariatoplia",
           "description": "genus of insects",
-          "score": 0.26083283945918084,
+          "score": 0.26421336829662323,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -221,16 +297,25 @@
           "qid": "Q103759",
           "label": "Caesaria Évora",
           "description": "Cape Verdean singer-songwriter (1941–2011)",
-          "score": 0.2601254738867283,
+          "score": 0.2598552547395229,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q20797211",
-          "label": "Caesarius 9 (Pauly-Wissowa)",
+          "qid": "Q21071616",
+          "label": "Caesarius 6 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.25787056853958207,
+          "score": 0.2590414332408531,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q21071615",
+          "label": "Caesarius 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25879322161861495,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -239,7 +324,7 @@
           "qid": "Q21071614",
           "label": "Caesarius 4 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.25625626763292386,
+          "score": 0.25697952529378965,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
@@ -248,16 +333,25 @@
           "qid": "Q21071613",
           "label": "Caesarius 3 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.25430548360534744,
+          "score": 0.2560684191245659,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
-          "qid": "Q21071616",
-          "label": "Caesarius 6 (Pauly-Wissowa)",
+          "qid": "Q1025435",
+          "label": "Dioecesis Caesariensis Philippi",
+          "description": "titular see",
+          "score": 0.25577512741088865,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15217609"
+          ]
+        },
+        {
+          "qid": "Q20797211",
+          "label": "Caesarius 9 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.25419918766208727,
+          "score": 0.2527142094630821,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -266,34 +360,34 @@
           "qid": "Q20000452",
           "label": "Caesarion (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2529474327961604,
+          "score": 0.2525039295355479,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
-          ]
-        },
-        {
-          "qid": "Q1025449",
-          "label": "Caesarine Kupfer-Gomansky",
-          "description": "stage actor (1818-1886)",
-          "score": 0.24964241480697758,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q649722",
           "label": "Caesarius Heisterbachensis",
           "description": "German Cistercian, author",
-          "score": 0.2408270263671875,
+          "score": 0.2508108386397362,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q304832",
-          "label": "Caesarius Arelatensis",
-          "description": "sanctus Francogallicus",
-          "score": 0.22301043502662493,
+          "qid": "Q19994386",
+          "label": "Caesaris horti (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2476394867440602,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q1025449",
+          "label": "Caesarine Kupfer-Gomansky",
+          "description": "stage actor (1818-1886)",
+          "score": 0.23868399858474731,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -302,9 +396,27 @@
           "qid": "Q1247098",
           "label": "Iulium sidus",
           "description": "non-periodic comet",
-          "score": 0.21472719780423427,
+          "score": 0.2361575516245582,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1060455"
+          ]
+        },
+        {
+          "qid": "Q304832",
+          "label": "Caesarius Arelatensis",
+          "description": "sanctus Francogallicus",
+          "score": 0.22678170136783432,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q14869314",
+          "label": "Caesariatoplia humbloti",
+          "description": "species of insect",
+          "score": 0.2156546947360039,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
           ]
         }
       ]

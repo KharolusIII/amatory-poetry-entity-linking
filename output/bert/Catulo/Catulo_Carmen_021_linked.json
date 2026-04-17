@@ -8,105 +8,203 @@
       "ner_label": "PERSON",
       "start": 0,
       "end": 6,
-      "qid": "Q121029094",
-      "same_as": [
-        "Aurelius"
-      ],
-      "wikidata_label": "Aurelius Esculapius",
+      "qid": "Q116035874",
+      "same_as": [],
+      "wikidata_label": "Aurelio F. Grillo",
       "wikidata_type": [
         "Q5"
       ],
-      "description": "Liber de acutis passionibus (ca. 6./8. Jh.)",
-      "score": 0.5815228573481243,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q121029094",
+      "description": "Italian physicist",
+      "score": 0.4585904516603636,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q116035874",
       "candidates": [
         {
-          "qid": "Q121029094",
-          "label": "Aurelius Esculapius",
-          "description": "Liber de acutis passionibus (ca. 6./8. Jh.)",
-          "score": 0.5815228573481243,
+          "qid": "Q116035874",
+          "label": "Aurelio F. Grillo",
+          "description": "Italian physicist",
+          "score": 0.4585904516603636,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q129213475",
-          "label": "Aurelius",
-          "description": "Roman moneyer circa 192 BC",
-          "score": 0.5322237581014634,
+          "qid": "Q346857",
+          "label": "Aurélien Recoing",
+          "description": "French actor",
+          "score": 0.45649178025397386,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q36987686",
-          "label": "Aurelius",
+          "qid": "Q113578770",
+          "label": "Aurelien Demilly",
+          "description": "French particle physicist",
+          "score": 0.4509490584785288,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37559011",
+          "label": "Aureli",
           "description": "nomen gentilicium",
-          "score": 0.39441327850023905,
+          "score": 0.42585230867067975,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q15635220",
-          "label": "Aurelius",
-          "description": "given name and family name",
-          "score": 0.38117852509021755,
+          "qid": "Q11686996",
+          "label": "Aureli",
+          "description": "praenomen masculinum",
+          "score": 0.3966500431299209,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q82799"
+            "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
           "qid": "Q32978882",
           "label": "Aurelius",
           "description": "Romanum nomen",
-          "score": 0.37411949733893074,
+          "score": 0.39169644216696425,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
           ]
         },
         {
-          "qid": "Q21043156",
-          "label": "Aurelius",
+          "qid": "Q906810",
+          "label": "Aurelii",
+          "description": "gens Romana",
+          "score": 0.39135744097141123,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q2484382",
+          "label": "Aurelio",
           "description": "praenomen masculinum",
-          "score": 0.3632536306977272,
+          "score": 0.37514017453560466,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
-          "qid": "Q3708340",
-          "label": "Aurelius",
-          "description": "human settlement in Cayuga County, New York, United States of America",
-          "score": 0.3516485134760539,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q106071004",
-            "http://www.wikidata.org/entity/Q15127012"
-          ]
-        },
-        {
-          "qid": "Q20679502",
-          "label": "Aureliusz",
+          "qid": "Q15635200",
+          "label": "Aurelianus",
           "description": "praenomen masculinum",
-          "score": 0.351129790614633,
+          "score": 0.36855951299269996,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
-          "qid": "Q598727",
-          "label": "Aurelius Carthaginiensis",
-          "description": "Bishop of Carthage",
-          "score": 0.34169156074523926,
+          "qid": "Q15635210",
+          "label": "Aurelian",
+          "description": "praenomen masculinum",
+          "score": 0.36344812980719976,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q46780",
+          "label": "Aurelianus",
+          "description": "imperator Romanus",
+          "score": 0.36278726100921627,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q15635120",
-          "label": "Jan ter Gouw",
-          "description": "historian from Netherlands (1814–1894)",
-          "score": 0.3230669182538986,
+          "qid": "Q6548",
+          "label": "Aurelianum",
+          "description": "large city and commune in Loiret, Centre-Val de Loire, France",
+          "score": 0.3523285086949667,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q21034949",
+          "label": "Aurelia",
+          "description": "praenomen femininum",
+          "score": 0.34494635990032785,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q15635195",
+          "label": "Aurélien",
+          "description": "praenomen masculinum",
+          "score": 0.3395247033238411,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941",
+            "http://www.wikidata.org/entity/Q202444"
+          ]
+        },
+        {
+          "qid": "Q174234",
+          "label": "Aureliacum",
+          "description": "commune in Cantal, France",
+          "score": 0.32409299363692606,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q775244",
+          "label": "Aurélie",
+          "description": "praenomen femininum",
+          "score": 0.3207077989211449,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q236058",
+          "label": "Aureliacum",
+          "description": "commune Francicum praefecturae Valle Matronae",
+          "score": 0.31452017972866697,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q275606",
+          "label": "Sextus Aurelius Victor",
+          "description": "4th century Roman historian and politician",
+          "score": 0.2991832088387531,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1403669",
+          "label": "Aureliano de Beruete",
+          "description": "painter, politician and Spanish critic (1845-1912)",
+          "score": 0.2915888012170792,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q26864",
+          "label": "Aurelia aurita",
+          "description": "species of cnidarian",
+          "score": 0.28501913412050767,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q347250",
+          "label": "Aurelius Prudentius Clemens",
+          "description": "Roman writer",
+          "score": 0.2783665444453557,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -115,16 +213,7 @@
           "qid": "Q8018",
           "label": "Augustinus",
           "description": "Christian theologian, philosopher, and saint (354–430)",
-          "score": 0.2976259006215976,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q347250",
-          "label": "Aurelius Prudentius Clemens",
-          "description": "Roman writer",
-          "score": 0.27726999034484223,
+          "score": 0.26967254858750567,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -133,7 +222,7 @@
           "qid": "Q313934",
           "label": "Ambrosius Theodosius Macrobius",
           "description": "ancient Roman author (5th century)",
-          "score": 0.24601008028668514,
+          "score": 0.23695857034010043,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]

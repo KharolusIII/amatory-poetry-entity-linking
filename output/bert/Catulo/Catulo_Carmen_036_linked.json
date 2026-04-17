@@ -15,14 +15,23 @@
         "Q5"
       ],
       "description": "ancient Roman annalist, mentioned in Catullus",
-      "score": 0.5491936440269153,
+      "score": 0.5505724738041561,
       "wikidata_url": "https://www.wikidata.org/wiki/Q23857947",
       "candidates": [
         {
           "qid": "Q23857947",
           "label": "Volusius",
           "description": "ancient Roman annalist, mentioned in Catullus",
-          "score": 0.5491936440269153,
+          "score": 0.5505724738041561,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q107449664",
+          "label": "Volusia Torquata",
+          "description": "wife of Bassus",
+          "score": 0.47900682890957047,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -31,7 +40,7 @@
           "qid": "Q4016367",
           "label": "Volusius Venustus",
           "description": "4th century Roman aristocrat",
-          "score": 0.4584683499336243,
+          "score": 0.4668298683166504,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -40,16 +49,34 @@
           "qid": "Q4016366",
           "label": "Volusius Proculus",
           "description": "assassin of empress Agrippina",
-          "score": 0.4289490035772323,
+          "score": 0.4605785510540008,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q51989529",
-          "label": "Volusius",
-          "description": "family name",
-          "score": 0.30326118022203447,
+          "qid": "Q127694004",
+          "label": "Volusia Publi liberta Glaphyra",
+          "description": "",
+          "score": 0.4192422419786453,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q100326454",
+          "label": "Volusia",
+          "description": "Romanum nomen",
+          "score": 0.33301847768135556,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q47011583",
+          "label": "Volúsia",
+          "description": "nomen gentilicium",
+          "score": 0.3207270925625777,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
@@ -58,90 +85,190 @@
           "qid": "Q93493263",
           "label": "Volusius",
           "description": "Romanum nomen",
-          "score": 0.29054943720499676,
+          "score": 0.3203097800413767,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q109779538",
+          "label": "Volusianus",
+          "description": "Romanum cognomen",
+          "score": 0.3004672552148501,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2596516",
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q110220219",
+          "label": "Volusienus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.3004334978613199,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110220224",
+          "label": "Volusianus 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2911086728175481,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110220223",
+          "label": "Volusianus 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.288996942838033,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q4124150",
+          "label": "Volusia Saturnina",
+          "description": "mother of empress Lollia Paulina",
+          "score": 0.2880635327100754,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q110230622",
           "label": "Volusius 9 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2866561435016931,
+          "score": 0.28745254500239503,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
-          "qid": "Q130092754",
-          "label": "Volusius 14 (Pauly-Wissowa)",
+          "qid": "Q61728252",
+          "label": "Volusii",
+          "description": "gens Romana",
+          "score": 0.28550314880334415,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q110220225",
+          "label": "Volusianus 5 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2851795739077386,
+          "score": 0.2800260802110036,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
-          "qid": "Q130221869",
-          "label": "Volusius 21 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.27962601990926833,
+          "qid": "Q494541",
+          "label": "Volusia Comitatus",
+          "description": "county in Florida, United States of America",
+          "score": 0.27942076782385505,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q130221868",
-          "label": "Volusius 22 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.27913158149946304,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q130092774",
-          "label": "Volusius 12 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2788079059265909,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q130092734",
-          "label": "Volusius 17 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.27169993133771986,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q130221872",
-          "label": "Volusius 19 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.27165787430036636,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q2532955",
-          "label": "Volusius",
-          "description": "pagina discretiva Vicimediorum",
-          "score": 0.27091891616582875,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q4167410"
+            "http://www.wikidata.org/entity/Q13410422"
           ]
         },
         {
           "qid": "Q4016364",
           "label": "Volusius Saturninus",
           "description": "pagina discretiva Vicimediorum",
-          "score": 0.25592630141311223,
+          "score": 0.27898415260844756,
           "instance_of": [
             "http://www.wikidata.org/entity/Q22808320"
+          ]
+        },
+        {
+          "qid": "Q110220221",
+          "label": "Volusianus 7 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2788639729221662,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108517579",
+          "label": "Volusianus 14 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2786235252210686,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q110220232",
+          "label": "Volusianus 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27753822406133016,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110220220",
+          "label": "Volusianus 8 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2769736190636953,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q2709203",
+          "label": "Volusianus",
+          "description": "episcopus Turonensis",
+          "score": 0.27459899211923283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q108225333",
+          "label": "Volusianus 13 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2684998223373482,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q108225329",
+          "label": "Volusianus 17 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26755160780640336,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q202222",
+          "label": "Volusianus",
+          "description": "imperator Romanus",
+          "score": 0.26462977588176734,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110220227",
+          "label": "Volusianus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2628066336115201,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q106785007",
+          "label": "Volusii Saturnini",
+          "description": "branch of the gens Volusia",
+          "score": 0.26151025074979534,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104258569"
           ]
         }
       ]
@@ -159,14 +286,23 @@
         "Q5"
       ],
       "description": "researcher",
-      "score": 0.40646660050207917,
+      "score": 0.42198291813785377,
       "wikidata_url": "https://www.wikidata.org/wiki/Q42183411",
       "candidates": [
         {
           "qid": "Q42183411",
           "label": "Venerino Poletti",
           "description": "researcher",
-          "score": 0.40646660050207917,
+          "score": 0.42198291813785377,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q114420329",
+          "label": "Venerina Imbesi",
+          "description": "researcher",
+          "score": 0.4169355837362153,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -175,7 +311,7 @@
           "qid": "Q37547929",
           "label": "Veneri",
           "description": "nomen gentilicium",
-          "score": 0.32916922668615983,
+          "score": 0.3396723280350367,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
@@ -184,79 +320,97 @@
           "qid": "Q56450893",
           "label": "Veneri",
           "description": "human settlement in Pescia, Province of Pistoia, Tuscany, Italy",
-          "score": 0.3159331152836482,
+          "score": 0.3032310048739116,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1134686"
-          ]
-        },
-        {
-          "qid": "Q261085",
-          "label": "Veneria",
-          "description": "municipality of Spain",
-          "score": 0.2822669157615075,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q2074737"
           ]
         },
         {
           "qid": "Q25385804",
           "label": "Venerida",
           "description": "order of bivalves",
-          "score": 0.27467264277594433,
+          "score": 0.29971992863076075,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q1233703",
-          "label": "Veneridae",
-          "description": "family of molluscs",
-          "score": 0.26366159796714783,
+          "qid": "Q261085",
+          "label": "Veneria",
+          "description": "municipality of Spain",
+          "score": 0.2867984006038079,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
+            "http://www.wikidata.org/entity/Q2074737"
           ]
         },
         {
           "qid": "Q16620616",
           "label": "Venerio",
           "description": "praenomen masculinum",
-          "score": 0.26342505457309573,
+          "score": 0.264682219349421,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
-          "qid": "Q3345237",
-          "label": "Venericor",
-          "description": "genus of molluscs",
-          "score": 0.25679882392287257,
+          "qid": "Q1233703",
+          "label": "Veneridae",
+          "description": "family of molluscs",
+          "score": 0.2644191741943359,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q23038290"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q1067351",
           "label": "Vénérieu",
           "description": "commune in Isère, France",
-          "score": 0.25312079514066377,
+          "score": 0.25999608139197034,
           "instance_of": [
             "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q33138552",
+          "label": "Venerinae",
+          "description": "subfamily of molluscs",
+          "score": 0.2553223818540573,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q188315",
           "label": "Veneris Portus",
           "description": "Italiae municipium",
-          "score": 0.24529519525170326,
+          "score": 0.24954553765058518,
           "instance_of": [
             "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q3921168",
+          "label": "Veneriserva",
+          "description": "genus of annelids",
+          "score": 0.2483004786512431,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3345237",
+          "label": "Venericor",
+          "description": "genus of molluscs",
+          "score": 0.24758689776062967,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
           ]
         },
         {
           "qid": "Q3013241",
           "label": "Venericardia",
           "description": "genus of molluscs",
-          "score": 0.24089728419979412,
+          "score": 0.2441473034520944,
           "instance_of": [
             "http://www.wikidata.org/entity/Q23038290"
           ]
@@ -265,7 +419,7 @@
           "qid": "Q18594956",
           "label": "Venericythere",
           "description": "genus of crustaceans",
-          "score": 0.23121893198082322,
+          "score": 0.22298635409066553,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -274,7 +428,25 @@
           "qid": "Q21590378",
           "label": "Venericardiinae",
           "description": "subfamily of molluscs",
-          "score": 0.22299101256898468,
+          "score": 0.22082390167883464,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14513289",
+          "label": "Venericythere darwini",
+          "description": "species of crustacean",
+          "score": 0.20241795513365005,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3698593",
+          "label": "Veneriserva pygoclava",
+          "description": "species of annelid",
+          "score": 0.19935273337695333,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -287,14 +459,217 @@
       "ner_label": "PERSON",
       "start": 80,
       "end": 88,
-      "qid": null,
-      "same_as": [],
-      "wikidata_label": null,
-      "wikidata_type": null,
-      "description": null,
-      "score": null,
-      "wikidata_url": null,
-      "candidates": []
+      "qid": "Q5011",
+      "same_as": [
+        "Amor",
+        "Cupido",
+        "Cupido",
+        "Amor",
+        "Amore",
+        "Amore"
+      ],
+      "wikidata_label": "Amor",
+      "wikidata_type": [
+        "Q11688446",
+        "Q2239243",
+        "Q1470705"
+      ],
+      "description": "Roman deity, counterpart of Eros",
+      "score": 0.5241532933712005,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5011",
+      "candidates": [
+        {
+          "qid": "Q5011",
+          "label": "Amor",
+          "description": "Roman deity, counterpart of Eros",
+          "score": 0.5241532933712005,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q2239243",
+            "http://www.wikidata.org/entity/Q1470705"
+          ]
+        },
+        {
+          "qid": "Q21509655",
+          "label": "Christopher N. Cupido",
+          "description": "botanist",
+          "score": 0.50256326764822,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37461191",
+          "label": "Cupido",
+          "description": "nomen gentilicium",
+          "score": 0.37368554274241134,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q51576336",
+          "label": "Cupido",
+          "description": "Sfera Ebbasta song",
+          "score": 0.3410147920250892,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q134556"
+          ]
+        },
+        {
+          "qid": "Q3699549",
+          "label": "Cupid",
+          "description": "fresco by Piero della Francesca in the Basilica of San Francesco in Arezzo",
+          "score": 0.33538689757386847,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22669139"
+          ]
+        },
+        {
+          "qid": "Q42330030",
+          "label": "Cupido",
+          "description": "praenomen masculinum",
+          "score": 0.3274832218885422,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q50754405",
+          "label": "Cupido",
+          "description": "taxon subgenus of Cupido",
+          "score": 0.32338912487030025,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q286700",
+          "label": "Cupido",
+          "description": "genus of insects",
+          "score": 0.3117513954639435,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q18889675",
+          "label": "Cupido",
+          "description": "painting by Edvard Munch",
+          "score": 0.30703082829713824,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q775842",
+          "label": "Cupido",
+          "description": "emotion of longing or hoping for a person, object, or outcome",
+          "score": 0.3038114532828331,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9415"
+          ]
+        },
+        {
+          "qid": "Q117462090",
+          "label": "Cupido",
+          "description": "2023 single by Tini",
+          "score": 0.3027151204645634,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105543609"
+          ]
+        },
+        {
+          "qid": "Q123903663",
+          "label": "Cupido",
+          "description": "vocal track by Bankzitters; 2023 studio recording",
+          "score": 0.2868441745638848,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q21078344",
+          "label": "Cupidinimus",
+          "description": "genus of mammals",
+          "score": 0.2863441808051185,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q1766175",
+          "label": "Cupidopsis",
+          "description": "genus of insects",
+          "score": 0.2819180339574814,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q87529818",
+          "label": "⯠",
+          "description": "Unicode character",
+          "score": 0.2813285407423973,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q29654788"
+          ]
+        },
+        {
+          "qid": "Q116458417",
+          "label": "Cupido",
+          "description": "2023 studio album by Tini",
+          "score": 0.2794835224747658,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
+          ]
+        },
+        {
+          "qid": "Q156988",
+          "label": "(763) Cupidon",
+          "description": "asteroides",
+          "score": 0.2746147972345352,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q243913",
+          "label": "Cupido minimus",
+          "description": "species of insect",
+          "score": 0.2647041966291991,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q20731854",
+          "label": "Cupidinimus halli",
+          "description": "species of mammal",
+          "score": 0.2423208682835102,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q286921",
+          "label": "Cupido argiades",
+          "description": "species of insect",
+          "score": 0.2345006673463753,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13505634",
+          "label": "Cupidopsis jobates",
+          "description": "species of insect",
+          "score": 0.22671426087617874,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
     },
     {
       "surface_form": "Ancona",
@@ -309,14 +684,14 @@
         "Q15661340"
       ],
       "description": "",
-      "score": 0.5448607712984085,
+      "score": 0.5440315932035447,
       "wikidata_url": "https://www.wikidata.org/wiki/Q124515882",
       "candidates": [
         {
           "qid": "Q124515882",
           "label": "Ancona",
           "description": "",
-          "score": 0.5448607712984085,
+          "score": 0.5440315932035447,
           "instance_of": [
             "http://www.wikidata.org/entity/Q15661340"
           ]
@@ -325,7 +700,7 @@
           "qid": "Q3615227",
           "label": "Ancona",
           "description": "town in Victoria, Australia",
-          "score": 0.4074945996205012,
+          "score": 0.4010681206981341,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3957"
           ]
@@ -334,7 +709,7 @@
           "qid": "Q3415",
           "label": "Ancona",
           "description": "Italiae municipium",
-          "score": 0.38215453445911407,
+          "score": 0.38709146201610567,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1549591",
             "http://www.wikidata.org/entity/Q747074",
@@ -342,99 +717,172 @@
           ]
         },
         {
+          "qid": "Q3615226",
+          "label": "Ancona",
+          "description": "unincorporated community in Illinois",
+          "score": 0.3784105221430461,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17343829"
+          ]
+        },
+        {
           "qid": "Q16479626",
           "label": "Ancona",
           "description": "nomen gentilicium",
-          "score": 0.37832257250944773,
+          "score": 0.37518853197495144,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q3615226",
+          "qid": "Q28232225",
           "label": "Ancona",
-          "description": "unincorporated community in Illinois",
-          "score": 0.3694432000319163,
+          "description": "human settlement in Alberta, Canada",
+          "score": 0.36824611673752466,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q17343829"
+            "http://www.wikidata.org/entity/Q3257686"
+          ]
+        },
+        {
+          "qid": "Q127429543",
+          "label": "Ancona",
+          "description": "The mint at the ancient site of Ancona in Picenum",
+          "score": 0.36805537144343053,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q464780"
           ]
         },
         {
           "qid": "Q289029",
           "label": "SSC Ancona",
           "description": "Italian football club based in Ancona, Marche",
-          "score": 0.36833923677603403,
+          "score": 0.36519456128279365,
           "instance_of": [
             "http://www.wikidata.org/entity/Q15944511",
             "http://www.wikidata.org/entity/Q476028"
           ]
         },
         {
-          "qid": "Q760303",
-          "label": "Ancona",
-          "description": "breed of chicken",
-          "score": 0.3605191856622696,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q15304943"
-          ]
-        },
-        {
           "qid": "Q1155932",
           "label": "Ancona/Falconara Airport",
           "description": "airport",
-          "score": 0.35758102059364316,
+          "score": 0.35702022433280944,
           "instance_of": [
             "http://www.wikidata.org/entity/Q644371"
+          ]
+        },
+        {
+          "qid": "Q760303",
+          "label": "Ancona",
+          "description": "breed of chicken",
+          "score": 0.3565712422132492,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15304943"
           ]
         },
         {
           "qid": "Q4753101",
           "label": "Ancona",
           "description": "breed of domestic duck",
-          "score": 0.3559341371059418,
+          "score": 0.3555053055286408,
           "instance_of": [
             "http://www.wikidata.org/entity/Q110536225"
+          ]
+        },
+        {
+          "qid": "Q103890078",
+          "label": "Ancona",
+          "description": "encyclopedia article",
+          "score": 0.3465724095702172,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q117011488",
+          "label": "Ancona",
+          "description": "bulk carrier built in 1995",
+          "score": 0.34476867417494456,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15276"
           ]
         },
         {
           "qid": "Q57166605",
           "label": "Ancona",
           "description": "scultura lignea di Pietro Bussolo",
-          "score": 0.34341844022274015,
+          "score": 0.33477077037096026,
           "instance_of": [
             "http://www.wikidata.org/entity/Q860861"
+          ]
+        },
+        {
+          "qid": "Q110044686",
+          "label": "Ancona",
+          "description": "watercolor by Hercules Brabazon Brabazon",
+          "score": 0.3180640816688538,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q18761202"
+          ]
+        },
+        {
+          "qid": "Q36581297",
+          "label": "Ignacio Ancona",
+          "description": "botanist",
+          "score": 0.3106207576394081,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q4753100",
+          "label": "Ancona Station",
+          "description": "railway station in Ancona, the United States of America",
+          "score": 0.3062519479791323,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808404",
+            "http://www.wikidata.org/entity/Q55488"
           ]
         },
         {
           "qid": "Q46686",
           "label": "Retrotabulum",
           "description": "posticum altaris, seu eius ornamentum, quod sive tabulae pictae erant sive scalpturae",
-          "score": 0.3190347146987915,
+          "score": 0.292202405333519,
           "instance_of": []
-        },
-        {
-          "qid": "Q36581297",
-          "label": "Ignacio Ancona",
-          "description": "botanist",
-          "score": 0.3065674301981926,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
         },
         {
           "qid": "Q16114",
           "label": "Provincia Anconitana",
           "description": "province in Italy",
-          "score": 0.28809171656767524,
+          "score": 0.2902931127945582,
           "instance_of": [
             "http://www.wikidata.org/entity/Q15089"
+          ]
+        },
+        {
+          "qid": "Q1145981",
+          "label": "Rome–Ancona railway",
+          "description": "railway line in Italy",
+          "score": 0.2707541880766551,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q728937"
+          ]
+        },
+        {
+          "qid": "Q4033999",
+          "label": "Anconastes",
+          "description": "genus of amphibians (fossil)",
+          "score": 0.2651837721467018,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
           ]
         },
         {
           "qid": "Q3968877",
           "label": "Ancona railway station",
           "description": "Italian railway station",
-          "score": 0.2695829916157221,
+          "score": 0.2605899431875774,
           "instance_of": [
             "http://www.wikidata.org/entity/Q55488"
           ]
@@ -443,7 +891,7 @@
           "qid": "Q15936725",
           "label": "Ancona (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.23324012493803387,
+          "score": 0.2316152695389021,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -483,14 +931,14 @@
         "Q486972"
       ],
       "description": "ancient place on Cyprus with Aphrodite sanctuary",
-      "score": 0.3330557060241699,
+      "score": 0.3531433862447739,
       "wikidata_url": "https://www.wikidata.org/wiki/Q3561710",
       "candidates": [
         {
           "qid": "Q3561710",
           "label": "Golgi",
           "description": "ancient place on Cyprus with Aphrodite sanctuary",
-          "score": 0.3330557060241699,
+          "score": 0.3531433862447739,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3395377",
             "http://www.wikidata.org/entity/Q3257686",
@@ -502,7 +950,7 @@
           "qid": "Q2280696",
           "label": "Golgos",
           "description": "minor Greek mythological figure",
-          "score": 0.3097886756062508,
+          "score": 0.31686306893825533,
           "instance_of": [
             "http://www.wikidata.org/entity/Q22988604"
           ]
@@ -511,88 +959,133 @@
           "qid": "Q99981364",
           "label": "Golgi",
           "description": "nomen gentilicium",
-          "score": 0.28431662494937576,
+          "score": 0.28855133006970085,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q101420430",
-          "label": "Golgi",
-          "description": "spring in Kåfjord, Troms, Norway",
-          "score": 0.26967542494336766,
+          "qid": "Q14860351",
+          "label": "Golgi stack",
+          "description": "The set of thin, flattened membrane-bounded compartments, called cisternae, that form the central portion of the Golgi complex. The stack usually comprises cis, medial, and trans cisternae; the cis- and trans-Golgi networks are not considered part of",
+          "score": 0.2801186963915825,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q124714"
-          ]
-        },
-        {
-          "qid": "Q710248",
-          "label": "(6875) Golgi",
-          "description": "asteroides",
-          "score": 0.2598563914000988,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q3863"
+            "http://www.wikidata.org/entity/Q5058355"
           ]
         },
         {
           "qid": "Q1536475",
           "label": "Golgi",
           "description": "lunar crater",
-          "score": 0.2573790892958641,
+          "score": 0.26593724712729455,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1348589"
+          ]
+        },
+        {
+          "qid": "Q101420430",
+          "label": "Golgi",
+          "description": "spring in Kåfjord, Troms, Norway",
+          "score": 0.2568522664407889,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q124714"
+          ]
+        },
+        {
+          "qid": "Q14758889",
+          "label": "Golgi lumen",
+          "description": "The volume enclosed by the membranes of any cisterna or subcompartment of the Golgi apparatus, including the cis- and trans-Golgi networks.",
+          "score": 0.25606940016150476,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5058355"
+          ]
+        },
+        {
+          "qid": "Q405246",
+          "label": "Golgi",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.24376287534832955,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
           ]
         },
         {
           "qid": "Q14882495",
           "label": "Golgi organization",
           "description": "process that is carried out at the cellular level which results in the assembly, arrangement of constituent parts, or disassembly of the Golgi apparatus",
-          "score": 0.2346688614288966,
+          "score": 0.23599014441172284,
           "instance_of": [
             "http://www.wikidata.org/entity/Q2996394"
           ]
         },
         {
-          "qid": "Q14839625",
-          "label": "Golgi cisterna membrane",
-          "description": "The lipid bilayer surrounding any of the thin, flattened compartments that form the central portion of the Golgi complex.",
-          "score": 0.21628162983059884,
+          "qid": "Q710248",
+          "label": "(6875) Golgi",
+          "description": "asteroides",
+          "score": 0.21971690801903607,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5058355"
+            "http://www.wikidata.org/entity/Q3863"
           ]
         },
         {
           "qid": "Q83181",
           "label": "apparatus Golgianus",
           "description": "cell organelle that packages proteins for export",
-          "score": 0.21049827113747596,
+          "score": 0.2091008301824331,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5058355"
           ]
         },
         {
-          "qid": "Q21102163",
-          "label": "Golgi vesicle transport",
-          "description": "The directed movement of substances into, out of or within the Golgi apparatus, mediated by vesicles.",
-          "score": 0.20483281561012928,
+          "qid": "Q14839625",
+          "label": "Golgi cisterna membrane",
+          "description": "The lipid bilayer surrounding any of the thin, flattened compartments that form the central portion of the Golgi complex.",
+          "score": 0.20270607817173003,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q2996394"
+            "http://www.wikidata.org/entity/Q5058355"
           ]
         },
         {
           "qid": "Q19996087",
           "label": "Golgos (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.1943853903384436,
+          "score": 0.19562903678133375,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q21096357",
+          "label": "Golgi to plasma membrane transport",
+          "description": "The directed movement of substances from the Golgi to the plasma membrane in transport vesicles that move from the trans-Golgi network to the plasma membrane, where they fuse and release their contents by exocytosis.",
+          "score": 0.19355568806330364,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2996394"
+          ]
+        },
+        {
+          "qid": "Q21102163",
+          "label": "Golgi vesicle transport",
+          "description": "The directed movement of substances into, out of or within the Golgi apparatus, mediated by vesicles.",
+          "score": 0.188946447007615,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2996394"
+          ]
+        },
+        {
+          "qid": "Q18034352",
+          "label": "GOSR1",
+          "description": "protein-coding gene in the species Homo sapiens",
+          "score": 0.1783613236259782,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
           ]
         },
         {
           "qid": "Q14598778",
           "label": "Golgi membrane",
           "description": "lipid bilayer surrounding any of the compartments of the Golgi apparatus",
-          "score": 0.16842180729696626,
+          "score": 0.16764478810915823,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5058355"
           ]
@@ -601,9 +1094,18 @@
           "qid": "Q18055673",
           "label": "GARIN1A",
           "description": "protein-coding gene in the species Homo sapiens",
-          "score": 0.16257946784297625,
+          "score": 0.1623669161895911,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q21105156",
+          "label": "Golgi to plasma membrane protein transport",
+          "description": "The directed movement of proteins from the Golgi to the plasma membrane in transport vesicles that move from the trans-Golgi network to the plasma membrane.",
+          "score": 0.15224706033865612,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2996394"
           ]
         }
       ]
@@ -625,118 +1127,139 @@
         "Q148837"
       ],
       "description": "Italiae municipium",
-      "score": 0.35254787504673,
+      "score": 0.3736645579338074,
       "wikidata_url": "https://www.wikidata.org/wiki/Q34615",
       "candidates": [
         {
           "qid": "Q34615",
           "label": "Hadria",
           "description": "Italiae municipium",
-          "score": 0.35254787504673,
+          "score": 0.3736645579338074,
           "instance_of": [
             "http://www.wikidata.org/entity/Q747074",
             "http://www.wikidata.org/entity/Q148837"
           ]
         },
         {
-          "qid": "Q43387",
-          "label": "Hadrianopolis",
-          "description": "central district and city in Edirne Province, Turkey",
-          "score": 0.33227018872896835,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q1147395",
-            "http://www.wikidata.org/entity/Q15284",
-            "http://www.wikidata.org/entity/Q515",
-            "http://www.wikidata.org/entity/Q1549591"
-          ]
-        },
-        {
           "qid": "Q13924",
           "label": "Hadriaticum mare",
           "description": "body of water between the Italian Peninsula and the Balkan Peninsula",
-          "score": 0.327279823476618,
+          "score": 0.3359841818159277,
           "instance_of": [
             "http://www.wikidata.org/entity/Q166620",
             "http://www.wikidata.org/entity/Q165"
           ]
         },
         {
+          "qid": "Q486382",
+          "label": "Castellum Sancti Angeli",
+          "description": "castle and museum in Rome, formerly the imperial mausoleum of the emperor Hadrian and subsequent Roman emperors",
+          "score": 0.32965093829468184,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3822604",
+            "http://www.wikidata.org/entity/Q162875",
+            "http://www.wikidata.org/entity/Q92107",
+            "http://www.wikidata.org/entity/Q33506"
+          ]
+        },
+        {
           "qid": "Q130360818",
           "label": "Hadria",
           "description": "family name",
-          "score": 0.32217024862766264,
+          "score": 0.3245220229029655,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
-          ]
-        },
-        {
-          "qid": "Q1567539",
-          "label": "Hadrian",
-          "description": "praenomen masculinum",
-          "score": 0.3185375713385068,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q12308941"
-          ]
-        },
-        {
-          "qid": "Q10515525",
-          "label": "Hadria",
-          "description": "genus of insects",
-          "score": 0.3121826075017452,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q25838764",
           "label": "Hadrianus",
           "description": "Romanum cognomen",
-          "score": 0.3120534247159958,
+          "score": 0.31683845877647404,
           "instance_of": [
             "http://www.wikidata.org/entity/Q777342"
           ]
         },
         {
-          "qid": "Q13424497",
-          "label": "Hadrianus",
+          "qid": "Q10515525",
+          "label": "Hadria",
+          "description": "genus of insects",
+          "score": 0.3167410552501678,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1567539",
+          "label": "Hadrian",
           "description": "praenomen masculinum",
-          "score": 0.2934206944704056,
+          "score": 0.30977570643791785,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
-          "qid": "Q83102",
+          "qid": "Q43387",
           "label": "Hadrianopolis",
-          "description": "province in northwestern Turkey",
-          "score": 0.2820484655990935,
+          "description": "central district and city in Edirne Province, Turkey",
+          "score": 0.29878966826095915,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q48336"
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q1147395",
+            "http://www.wikidata.org/entity/Q15284",
+            "http://www.wikidata.org/entity/Q515"
           ]
         },
         {
           "qid": "Q51420",
           "label": "Hadria Picena",
           "description": "Italiae municipium",
-          "score": 0.2720081228017807,
+          "score": 0.29542337834835053,
           "instance_of": [
             "http://www.wikidata.org/entity/Q747074"
           ]
         },
         {
-          "qid": "Q199943",
-          "label": "Hadrianus Celentano",
-          "description": "Italian musician and actor (born 1938)",
-          "score": 0.2607542592048645,
+          "qid": "Q13424497",
+          "label": "Hadrianus",
+          "description": "praenomen masculinum",
+          "score": 0.2872958433628082,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q10764630",
+          "label": "Hadriania",
+          "description": "genus of molluscs",
+          "score": 0.281336075514555,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5638062",
+          "label": "Hadrianus",
+          "description": "genus of Paleogene tortoise",
+          "score": 0.27412894636392593,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q83102",
+          "label": "Hadrianopolis",
+          "description": "province in northwestern Turkey",
+          "score": 0.27193483441022404,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q48336"
           ]
         },
         {
           "qid": "Q260316",
           "label": "Hadrianopolis in Honoriade",
           "description": "titular see in Turkey",
-          "score": 0.2543781033067992,
+          "score": 0.2655700495748809,
           "instance_of": [
             "http://www.wikidata.org/entity/Q15217609"
           ]
@@ -745,7 +1268,7 @@
           "qid": "Q57357",
           "label": "Vallum Aelium",
           "description": "defensive fortification in Roman Britain",
-          "score": 0.23624266627326346,
+          "score": 0.23829327541485168,
           "instance_of": [
             "http://www.wikidata.org/entity/Q21752084",
             "http://www.wikidata.org/entity/Q12413618",
@@ -755,10 +1278,46 @@
           ]
         },
         {
+          "qid": "Q199943",
+          "label": "Hadrianus Celentano",
+          "description": "Italian musician and actor (born 1938)",
+          "score": 0.22268653837442398,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q66033671",
+          "label": "Hadrian Pigott",
+          "description": "",
+          "score": 0.20051005870103836,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q19996136",
+          "label": "Hadrianus 3 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1881484107311928,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
           "qid": "Q1427",
           "label": "Hadrianus",
           "description": "imperator",
-          "score": 0.09115800708532334,
+          "score": 0.09016693085432054,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q57087",
+          "label": "Hadrianus VI",
+          "description": "pope of the Catholic Church from 1522 to 1523 (1459–1523)",
+          "score": 0.06445978984236717,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -767,16 +1326,25 @@
           "qid": "Q367741",
           "label": "Hadrianus van de Velde",
           "description": "Dutch painter and engraver (1636-1672)",
-          "score": 0.06989935576915746,
+          "score": 0.05175202578306198,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q436726",
-          "label": "Hadrianus Scheffer",
-          "description": "Dutch painter (1795-1858)",
-          "score": 0.040153129041194946,
+          "qid": "Q921271",
+          "label": "Hadriaan van Nes",
+          "description": "Dutch rower (1942–2024)",
+          "score": 0.04576016159161275,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q367865",
+          "label": "Hadrianus van de Venne",
+          "description": "pictor Nederlandicus",
+          "score": 0.0401260107755661,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -785,7 +1353,25 @@
           "qid": "Q1547252",
           "label": "Hadrian Maria Netto",
           "description": "German actor (1882–1947)",
-          "score": 0.02067366500313464,
+          "score": 0.02621694614107789,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q368053",
+          "label": "Hadrianus van der Werff",
+          "description": "Dutch painter (1659–1722)",
+          "score": 0.01947507780790328,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q436726",
+          "label": "Hadrianus Scheffer",
+          "description": "Dutch painter (1795-1858)",
+          "score": 0.013356050491333038,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -805,14 +1391,14 @@
         "Q5"
       ],
       "description": "ancient Roman annalist, mentioned in Catullus",
-      "score": 0.51452271292607,
+      "score": 0.5181192333499591,
       "wikidata_url": "https://www.wikidata.org/wiki/Q23857947",
       "candidates": [
         {
           "qid": "Q23857947",
           "label": "Volusius",
           "description": "ancient Roman annalist, mentioned in Catullus",
-          "score": 0.51452271292607,
+          "score": 0.5181192333499591,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -821,7 +1407,16 @@
           "qid": "Q4016367",
           "label": "Volusius Venustus",
           "description": "4th century Roman aristocrat",
-          "score": 0.43195035523176195,
+          "score": 0.4447485960125923,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q107449664",
+          "label": "Volusia Torquata",
+          "description": "wife of Bassus",
+          "score": 0.3935010297054594,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -830,106 +1425,224 @@
           "qid": "Q4016366",
           "label": "Volusius Proculus",
           "description": "assassin of empress Agrippina",
-          "score": 0.3558279658704996,
+          "score": 0.38773922240734104,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q51989529",
-          "label": "Volusius",
-          "description": "family name",
-          "score": 0.2607928864657879,
+          "qid": "Q127694004",
+          "label": "Volusia Publi liberta Glaphyra",
+          "description": "",
+          "score": 0.36500226259231566,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q101352"
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q130221869",
-          "label": "Volusius 21 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.25285556228387923,
+          "qid": "Q100326454",
+          "label": "Volusia",
+          "description": "Romanum nomen",
+          "score": 0.29005485368080625,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q110230622",
-          "label": "Volusius 9 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.24880963785975585,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
+            "http://www.wikidata.org/entity/Q3760158"
           ]
         },
         {
           "qid": "Q93493263",
           "label": "Volusius",
           "description": "Romanum nomen",
-          "score": 0.24536468933025996,
+          "score": 0.287140470246474,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
           ]
         },
         {
-          "qid": "Q130221872",
-          "label": "Volusius 19 (Pauly-Wissowa)",
+          "qid": "Q110220224",
+          "label": "Volusianus 4 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.24465889246690842,
+          "score": 0.2666112532218297,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
-          "qid": "Q130092774",
-          "label": "Volusius 12 (Pauly-Wissowa)",
+          "qid": "Q109779538",
+          "label": "Volusianus",
+          "description": "Romanum cognomen",
+          "score": 0.26514652545253437,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2596516",
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q110220219",
+          "label": "Volusienus (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2363718322061357,
+          "score": 0.26307054086058745,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
-          "qid": "Q130092734",
-          "label": "Volusius 17 (Pauly-Wissowa)",
+          "qid": "Q47011583",
+          "label": "Volúsia",
+          "description": "nomen gentilicium",
+          "score": 0.2601810654386496,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q110230622",
+          "label": "Volusius 9 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.23592613623965353,
+          "score": 0.2575839750322641,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
-          "qid": "Q130221868",
-          "label": "Volusius 22 (Pauly-Wissowa)",
+          "qid": "Q61728252",
+          "label": "Volusii",
+          "description": "gens Romana",
+          "score": 0.2556537365111021,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q110220225",
+          "label": "Volusianus 5 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.23579096631634802,
+          "score": 0.25462306638558707,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
-          "qid": "Q130092754",
-          "label": "Volusius 14 (Pauly-Wissowa)",
+          "qid": "Q110220227",
+          "label": "Volusianus 3 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.23167011426318257,
+          "score": 0.2540867855151494,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
-          "qid": "Q2532955",
-          "label": "Volusius",
-          "description": "pagina discretiva Vicimediorum",
-          "score": 0.2137496426701546,
+          "qid": "Q110220232",
+          "label": "Volusianus 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25035768349965415,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q4167410"
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110220220",
+          "label": "Volusianus 8 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2493492265542348,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q202222",
+          "label": "Volusianus",
+          "description": "imperator Romanus",
+          "score": 0.24812171816825873,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q108225329",
+          "label": "Volusianus 17 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24796816946955413,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q2709203",
+          "label": "Volusianus",
+          "description": "episcopus Turonensis",
+          "score": 0.24778904567162197,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110220223",
+          "label": "Volusianus 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24417989899714787,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110220221",
+          "label": "Volusianus 7 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24267665495475133,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108225333",
+          "label": "Volusianus 13 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.237305101175029,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q108517579",
+          "label": "Volusianus 14 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2361873106846401,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q494541",
+          "label": "Volusia Comitatus",
+          "description": "county in Florida, United States of America",
+          "score": 0.22286208579937616,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13410422"
+          ]
+        },
+        {
+          "qid": "Q4124150",
+          "label": "Volusia Saturnina",
+          "description": "mother of empress Lollia Paulina",
+          "score": 0.22235195994377133,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106785007",
+          "label": "Volusii Saturnini",
+          "description": "branch of the gens Volusia",
+          "score": 0.19089355471989383,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104258569"
           ]
         },
         {
           "qid": "Q4016364",
           "label": "Volusius Saturninus",
           "description": "pagina discretiva Vicimediorum",
-          "score": 0.17124457069569163,
+          "score": 0.1796929457121425,
           "instance_of": [
             "http://www.wikidata.org/entity/Q22808320"
           ]

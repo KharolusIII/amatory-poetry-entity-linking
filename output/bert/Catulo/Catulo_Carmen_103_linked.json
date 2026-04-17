@@ -8,122 +8,192 @@
       "ner_label": "PERSON",
       "start": 38,
       "end": 42,
-      "qid": "Q107263984",
+      "qid": "Q121865098",
       "same_as": [],
-      "wikidata_label": "Silus",
+      "wikidata_label": "Silo",
       "wikidata_type": [
-        "Q23038290"
+        "Q5"
       ],
-      "description": "genus of crustaceans",
-      "score": 0.3110860332846641,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q107263984",
+      "description": "",
+      "score": 0.5013080939650536,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q121865098",
       "candidates": [
         {
-          "qid": "Q107263984",
-          "label": "Silus",
-          "description": "genus of crustaceans",
-          "score": 0.3110860332846641,
+          "qid": "Q121865098",
+          "label": "Silo",
+          "description": "",
+          "score": 0.5013080939650536,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q23038290"
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q14893636",
-          "label": "Silusa",
-          "description": "genus of insects",
-          "score": 0.3099263001572002,
+          "qid": "Q36954318",
+          "label": "Silo",
+          "description": "nomen gentilicium",
+          "score": 0.36251426289478933,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q11949754",
-          "label": "Silus",
+          "qid": "Q108456738",
+          "label": "Silo",
+          "description": "science fiction television series",
+          "score": 0.3315020427107811,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5398426"
+          ]
+        },
+        {
+          "qid": "Q1900374",
+          "label": "Silo",
           "description": "Romanum cognomen",
-          "score": 0.2868147847056389,
+          "score": 0.3203755021095276,
           "instance_of": [
             "http://www.wikidata.org/entity/Q777342"
           ]
         },
         {
-          "qid": "Q18115152",
-          "label": "Silusida",
-          "description": "genus of insects",
-          "score": 0.27652208002714007,
+          "qid": "Q213643",
+          "label": "silo",
+          "description": "structure for storing bulk materials",
+          "score": 0.317697425186634,
+          "instance_of": []
+        },
+        {
+          "qid": "Q853409",
+          "label": "missile launch facility",
+          "description": "underground structure for the storage and launching of ballistic missiles",
+          "score": 0.3161625650525093,
+          "instance_of": []
+        },
+        {
+          "qid": "Q2652800",
+          "label": "Adam Silo",
+          "description": "Dutch painter (1674-1760)",
+          "score": 0.31261978790163997,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q19731706",
+          "label": "Siloam Hospitals Group",
+          "description": "Indonesian company of group network of hospitals",
+          "score": 0.3102586527168751,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q89371670",
+            "http://www.wikidata.org/entity/Q1774587",
+            "http://www.wikidata.org/entity/Q891723"
+          ]
+        },
+        {
+          "qid": "Q19319226",
+          "label": "Silo",
+          "description": "series of novels by Hugh Howey",
+          "score": 0.3030821874737739,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1667921"
+          ]
+        },
+        {
+          "qid": "Q25993189",
+          "label": "Silo",
+          "description": "village in Tolikara Regency, Highland Papua, Indonesia",
+          "score": 0.3016594330469767,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12488913"
+          ]
+        },
+        {
+          "qid": "Q351719",
+          "label": "Silo",
+          "description": "King of Galicia",
+          "score": 0.3006817311048508,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q325510",
+          "label": "Shilo",
+          "description": "Israeli settlement",
+          "score": 0.30048045188188555,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q582706"
+          ]
+        },
+        {
+          "qid": "Q10667837",
+          "label": "Silo",
+          "description": "genus of neuropterans",
+          "score": 0.29754571914672856,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q21350088",
-          "label": "Silusina",
-          "description": "subtribe of insects",
-          "score": 0.27524475174454544,
+          "qid": "Q7777072",
+          "label": "Silo",
+          "description": "district in Jember Regency, East Java Province, Indonesia",
+          "score": 0.28841929833094276,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3700011"
+          ]
+        },
+        {
+          "qid": "Q135076060",
+          "label": "SILO",
+          "description": "video game developed by galaxyfish",
+          "score": 0.28572387620806694,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q12514812",
+          "label": "Silo",
+          "description": "village in Jember Regency, East Java, Indonesia",
+          "score": 0.28422848085562386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26211545"
+          ]
+        },
+        {
+          "qid": "Q2718830",
+          "label": "Silo",
+          "description": "human settlement in Bryan County, Oklahoma, United States of America",
+          "score": 0.28019089127580327,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q4190401",
+          "label": "Silou Kahean",
+          "description": "district in Simalungun Regency, North Sumatra Province, Indonesia",
+          "score": 0.2644519458214442,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3700011"
+          ]
+        },
+        {
+          "qid": "Q576182",
+          "label": "Silometopus",
+          "description": "genus of arachnids",
+          "score": 0.22480925321578982,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q14893626",
-          "label": "Silusa densa",
-          "description": "species of insect",
-          "score": 0.2554826029083308,
+          "qid": "Q122074537",
+          "label": "Q122074537",
+          "description": "book edition published in 2020",
+          "score": 0.09256298734496038,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q14893609",
-          "label": "Silusa rubra",
-          "description": "species of insect",
-          "score": 0.23269621808739271,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q45723396",
-          "label": "Silusa prettyae",
-          "description": "species of beetle",
-          "score": 0.2265270695090294,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q14893603",
-          "label": "Silusa vesperis",
-          "description": "species of insect",
-          "score": 0.2191373355686665,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q108747508",
-          "label": "Silus 2 (Pauly-Wissowa)",
-          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2153721463822183,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q1302249"
-          ]
-        },
-        {
-          "qid": "Q12000482",
-          "label": "Silusa rubiginosa",
-          "description": "species of insect",
-          "score": 0.20968899300152605,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q14893601",
-          "label": "Silusida marginella",
-          "description": "species of insect",
-          "score": 0.18516905531287192,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
+            "http://www.wikidata.org/entity/Q3331189"
           ]
         }
       ]
@@ -134,131 +204,233 @@
       "ner_label": "PERSON",
       "start": 127,
       "end": 131,
-      "qid": "Q130215466",
-      "same_as": [],
-      "wikidata_label": "Lenus Carlson",
-      "wikidata_type": [
-        "Q5"
+      "qid": "Q11679511",
+      "same_as": [
+        "chulo",
+        "sfruttatore",
+        "pimp",
+        "pander",
+        "panderer",
+        "caficho",
+        "lenone"
       ],
-      "description": "American baritone",
-      "score": 0.4126191166539987,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q130215466",
+      "wikidata_label": "leno",
+      "wikidata_type": [
+        "Q12737077"
+      ],
+      "description": "person who engages in procuring, that is, promotes or facilitates prostitution",
+      "score": 0.3807065869371096,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11679511",
       "candidates": [
         {
-          "qid": "Q130215466",
-          "label": "Lenus Carlson",
-          "description": "American baritone",
-          "score": 0.4126191166539987,
+          "qid": "Q11679511",
+          "label": "leno",
+          "description": "person who engages in procuring, that is, promotes or facilitates prostitution",
+          "score": 0.3807065869371096,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q12737077"
           ]
         },
         {
-          "qid": "Q122987513",
-          "label": "Elena Ciubotaru Turcu",
-          "description": "Spanish handball player",
-          "score": 0.3957313439249992,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q37496587",
-          "label": "Lenus",
+          "qid": "Q26056726",
+          "label": "Lenox",
           "description": "nomen gentilicium",
-          "score": 0.34359577099482214,
+          "score": 0.3532565146684647,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q23909",
-          "label": "Lenus",
-          "description": "Celtic healing god",
-          "score": 0.31270390152931216,
+          "qid": "Q3830202",
+          "label": "Leno",
+          "description": "stream in the province of Trento",
+          "score": 0.346152432958285,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q465434"
+            "http://www.wikidata.org/entity/Q1437299"
           ]
         },
         {
-          "qid": "Q17431998",
-          "label": "Lena Stefanova",
-          "description": "Socialist Republic of Macedonia artist (1913–1991)",
-          "score": 0.3085340524261648,
+          "qid": "Q21408075",
+          "label": "Leno",
+          "description": "praenomen masculinum",
+          "score": 0.34429978728294375,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q16872051",
+          "label": "Lenoir",
+          "description": "nomen gentilicium",
+          "score": 0.33150474647680916,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q10289594",
+          "label": "Leno",
+          "description": "Brazilian singer, songwriter, and guitarist",
+          "score": 0.3268118649721146,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q116156362",
-          "label": "Lenusvirus SAC12",
-          "description": "Art der Gattung Lenusvirus",
-          "score": 0.25196366437843865,
+          "qid": "Q30026569",
+          "label": "Leno",
+          "description": "chief town of the homonym municipality",
+          "score": 0.32014353126287465,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15303838"
+          ]
+        },
+        {
+          "qid": "Q3328146",
+          "label": "Leño",
+          "description": "Spanish rock band",
+          "score": 0.304478385001421,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q20898963",
+          "label": "Lenore",
+          "description": "praenomen femininum",
+          "score": 0.3016096529364586,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q3418299",
+          "label": "Ralph Soupault",
+          "description": "French caricaturist and illustrator (1904–1962)",
+          "score": 0.2982015196979046,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2028342",
+          "label": "Lenoir",
+          "description": "city in Caldwell County, North Carolina, United States",
+          "score": 0.283398107389609,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q132680629",
+            "http://www.wikidata.org/entity/Q1093829",
+            "http://www.wikidata.org/entity/Q62049"
+          ]
+        },
+        {
+          "qid": "Q104963",
+          "label": "Lenum",
+          "description": "comune of Italy",
+          "score": 0.27395497158169746,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q14799",
+          "label": "Lenovo",
+          "description": "Chinese multinational technology company established in 1984",
+          "score": 0.2568297273914019,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6881511",
+            "http://www.wikidata.org/entity/Q4830453",
+            "http://www.wikidata.org/entity/Q891723"
+          ]
+        },
+        {
+          "qid": "Q217373",
+          "label": "Lenoncourt",
+          "description": "commune in Meurthe-et-Moselle, France",
+          "score": 0.2555975989926429,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q14674784",
+          "label": "Lenomyia",
+          "description": "genus of insects",
+          "score": 0.25170860141515733,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q92036424",
-          "label": "Lenusvirus",
-          "description": "genus of viruses",
-          "score": 0.2507113292813301,
+          "qid": "Q3229507",
+          "label": "Lenore Ulric",
+          "description": "American actress (1892-1970)",
+          "score": 0.24411802887916567,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q149863",
+          "label": "Lenophyllum",
+          "description": "genus of plants",
+          "score": 0.22187236428260804,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q116156359",
-          "label": "Lenusvirus lenus",
-          "description": "Art der Gattung Lenusvirus",
-          "score": 0.2367432815687997,
+          "qid": "Q4042767",
+          "label": "Lenomyrmex",
+          "description": "genus of insects",
+          "score": 0.22068563465561186,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q125404673",
-          "label": "Lenus (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2335015929853305,
+          "qid": "Q1543734",
+          "label": "Lenothrix canus",
+          "description": "species of mammal",
+          "score": 0.21141847888890064,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q42297240",
+          "label": "Lenormandia",
+          "description": "genus of algae",
+          "score": 0.2079867358505726,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1293135",
+          "label": "Lenomys meyeri",
+          "description": "species of mammal",
+          "score": 0.20241618275642398,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q16872049",
+          "label": "Q16872049",
+          "description": "nomen gentilicium",
+          "score": 0.09249268999944131,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q23867687",
+          "label": "Q23867687",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.06284400081882874,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q116156361",
-          "label": "Lenusvirus nyseid",
-          "description": "Art der Gattung Lenusvirus",
-          "score": 0.20309777950698682,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q49515921",
-          "label": "Lenus Turley Park",
-          "description": "park in the United States of America",
-          "score": 0.20201376796220288,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q22698"
-          ]
-        },
-        {
-          "qid": "Q17064372",
-          "label": "Lenus the Irish Health Repository",
-          "description": "Irish health research repository",
-          "score": 0.17988280959819494,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q327333"
-          ]
-        },
-        {
-          "qid": "Q1306253",
-          "label": "Q1306253",
-          "description": "Austrian painter (1918-1977)",
-          "score": 0.08061035834252833,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
           ]
         }
       ]

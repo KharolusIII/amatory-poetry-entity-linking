@@ -15,14 +15,14 @@
         "Q5"
       ],
       "description": "",
-      "score": 0.47259048670530324,
+      "score": 0.4706847101449967,
       "wikidata_url": "https://www.wikidata.org/wiki/Q30880180",
       "candidates": [
         {
           "qid": "Q30880180",
           "label": "Ameana",
           "description": "",
-          "score": 0.47259048670530324,
+          "score": 0.4706847101449967,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -35,37 +35,37 @@
       "ner_label": "PERSON",
       "start": 98,
       "end": 106,
-      "qid": "Q114197411",
-      "same_as": [
-        "centaur-ant"
+      "qid": "Q5470175",
+      "same_as": [],
+      "wikidata_label": "Formiana",
+      "wikidata_type": [
+        "Q16521"
       ],
-      "wikidata_label": "formian",
-      "wikidata_type": null,
-      "description": "fictional monster from Dungeons & Dragons",
-      "score": 0.3343413093686104,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q114197411",
+      "description": "genus of insects",
+      "score": 0.33555020242929456,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5470175",
       "candidates": [
-        {
-          "qid": "Q114197411",
-          "label": "formian",
-          "description": "fictional monster from Dungeons & Dragons",
-          "score": 0.3343413093686104,
-          "instance_of": []
-        },
         {
           "qid": "Q5470175",
           "label": "Formiana",
           "description": "genus of insects",
-          "score": 0.3334700152277946,
+          "score": 0.33555020242929456,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
+          "qid": "Q114197411",
+          "label": "formian",
+          "description": "fictional monster from Dungeons & Dragons",
+          "score": 0.32926194310188295,
+          "instance_of": []
+        },
+        {
           "qid": "Q18442494",
           "label": "Formiano",
           "description": "human settlement in Italy",
-          "score": 0.3094712684551875,
+          "score": 0.30971968124310173,
           "instance_of": [
             "http://www.wikidata.org/entity/Q486972"
           ]
@@ -74,7 +74,7 @@
           "qid": "Q2689660",
           "label": "formanilide",
           "description": "compositum chemicum",
-          "score": 0.3057365923335678,
+          "score": 0.2944845377614624,
           "instance_of": [
             "http://www.wikidata.org/entity/Q113145171"
           ]
@@ -83,16 +83,7 @@
           "qid": "Q15686183",
           "label": "Formiana meander",
           "description": "species of insect",
-          "score": 0.28150164633989333,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q15686290",
-          "label": "Formiana obscura",
-          "description": "species of insect",
-          "score": 0.28024544632434845,
+          "score": 0.28587874323129653,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -101,7 +92,16 @@
           "qid": "Q13547908",
           "label": "Formiana maenades",
           "description": "species of insect",
-          "score": 0.2783078800027187,
+          "score": 0.28088426246092874,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15686290",
+          "label": "Formiana obscura",
+          "description": "species of insect",
+          "score": 0.2791085920333862,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -110,7 +110,7 @@
           "qid": "Q13547906",
           "label": "Formiana chilenaria",
           "description": "species of insect",
-          "score": 0.27727415727244487,
+          "score": 0.27580107467042075,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -119,7 +119,7 @@
           "qid": "Q15685886",
           "label": "Formiana dentilineata",
           "description": "species of insect",
-          "score": 0.2742333142921842,
+          "score": 0.27429578294014106,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -128,16 +128,7 @@
           "qid": "Q7321225",
           "label": "Formiana ferruginaria",
           "description": "species of insect",
-          "score": 0.2605038935357127,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q13547907",
-          "label": "Formiana cauquenensis",
-          "description": "species of insect",
-          "score": 0.2581578432485975,
+          "score": 0.2718936929517779,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -146,9 +137,18 @@
           "qid": "Q25071",
           "label": "Firmiana",
           "description": "Italiae municipium",
-          "score": 0.25720762014389037,
+          "score": 0.26505218297243116,
           "instance_of": [
             "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q13547907",
+          "label": "Formiana cauquenensis",
+          "description": "species of insect",
+          "score": 0.2502623855039991,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
           ]
         }
       ]

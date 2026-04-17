@@ -15,14 +15,14 @@
         "Q486972"
       ],
       "description": "settlement in Badia Tedalda, Italy",
-      "score": 0.3421038592855135,
+      "score": 0.3544948468605677,
       "wikidata_url": "https://www.wikidata.org/wiki/Q18485715",
       "candidates": [
         {
           "qid": "Q18485715",
           "label": "Ortale",
           "description": "settlement in Badia Tedalda, Italy",
-          "score": 0.3421038592855135,
+          "score": 0.3544948468605677,
           "instance_of": [
             "http://www.wikidata.org/entity/Q486972"
           ]
@@ -31,7 +31,7 @@
           "qid": "Q579925",
           "label": "Ortale",
           "description": "commune in Haute-Corse, France",
-          "score": 0.32030619035164515,
+          "score": 0.3351492265860239,
           "instance_of": [
             "http://www.wikidata.org/entity/Q484170"
           ]
@@ -40,7 +40,7 @@
           "qid": "Q1270466",
           "label": "Ortalis motmot",
           "description": "species of bird",
-          "score": 0.23973634898662566,
+          "score": 0.2537596082687378,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -49,7 +49,7 @@
           "qid": "Q37046758",
           "label": "Q37046758",
           "description": "nomen gentilicium",
-          "score": 0.1385335738460223,
+          "score": 0.12173316205541293,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
@@ -69,14 +69,23 @@
         "Q355304"
       ],
       "description": "ancient watercourse in Crete, Greece",
-      "score": 0.39010532895723976,
+      "score": 0.384915871421496,
       "wikidata_url": "https://www.wikidata.org/wiki/Q3271990",
       "candidates": [
         {
           "qid": "Q3271990",
           "label": "Lethaeus",
           "description": "ancient watercourse in Crete, Greece",
-          "score": 0.39010532895723976,
+          "score": 0.384915871421496,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q355304"
+          ]
+        },
+        {
+          "qid": "Q136447885",
+          "label": "Lethaeus",
+          "description": "ancient river of Caria, the modern Gümüs Çayi",
+          "score": 0.32764623314142227,
           "instance_of": [
             "http://www.wikidata.org/entity/Q355304"
           ]
@@ -85,7 +94,7 @@
           "qid": "Q50696274",
           "label": "Lethaeus",
           "description": "genus of insects",
-          "score": 0.3316704988479614,
+          "score": 0.32402844280004506,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -94,25 +103,25 @@
           "qid": "Q126454816",
           "label": "Lethaeus",
           "description": "music by Silentroom",
-          "score": 0.3249434113502503,
+          "score": 0.3197009935975075,
           "instance_of": [
             "http://www.wikidata.org/entity/Q105543609"
           ]
         },
         {
-          "qid": "Q136447885",
-          "label": "Lethaeus",
-          "description": "ancient river of Caria, the modern Gümüs Çayi",
-          "score": 0.30976335555315015,
+          "qid": "Q118736646",
+          "label": "Lethaeus foreli",
+          "description": "species of insect",
+          "score": 0.27160743280597355,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q355304"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q118736648",
-          "label": "Lethaeus hortensis",
+          "qid": "Q118736662",
+          "label": "Lethaeus snelli",
           "description": "species of insect",
-          "score": 0.26732670171902734,
+          "score": 0.2650937955016675,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -121,7 +130,25 @@
           "qid": "Q118736656",
           "label": "Lethaeus pelamys",
           "description": "species of insect",
-          "score": 0.26336408704519276,
+          "score": 0.2644372656941414,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q50723668",
+          "label": "Lethaeus nitidus",
+          "description": "species of insect",
+          "score": 0.26353828310966493,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q118736648",
+          "label": "Lethaeus hortensis",
+          "description": "species of insect",
+          "score": 0.26236739112780644,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -130,7 +157,25 @@
           "qid": "Q50723662",
           "label": "Lethaeus lethierryi",
           "description": "species of insect",
-          "score": 0.2550136932068401,
+          "score": 0.26119955115848115,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q118736640",
+          "label": "Lethaeus aristarche",
+          "description": "species of insect",
+          "score": 0.2525969558291965,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q80716229",
+          "label": "Lethaeograndellus",
+          "description": "genus of Hemiptera",
+          "score": 0.24602991408109667,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -139,7 +184,7 @@
           "qid": "Q118736647",
           "label": "Lethaeus gigas",
           "description": "species of insect",
-          "score": 0.24123243364420804,
+          "score": 0.2409031120213595,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -148,7 +193,16 @@
           "qid": "Q118736664",
           "label": "Lethaeus taprobanes",
           "description": "species of insect",
-          "score": 0.2361479201250606,
+          "score": 0.23524349936180644,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q118736657",
+          "label": "Lethaeus punctiventris",
+          "description": "species of insect",
+          "score": 0.2259390759468079,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -157,7 +211,16 @@
           "qid": "Q50723645",
           "label": "Lethaeus cribratissimus",
           "description": "species of insect",
-          "score": 0.2248286434238957,
+          "score": 0.211428535056691,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q118736638",
+          "label": "Lethaeograndellus robustus",
+          "description": "species of insect",
+          "score": 0.2062083971851012,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -172,10 +235,7 @@
       "end": 244,
       "qid": "Q22647",
       "same_as": [
-        "Troer",
         "Ilion",
-        "Ilion",
-        "Hisarlık",
         "Ilium",
         "Troia",
         "Ilios",
@@ -183,17 +243,11 @@
         "Ilión",
         "Pérgamo",
         "Hisarlik",
-        "Hisarlik",
-        "Hissarlik",
-        "Hissarlyk",
-        "Truva",
         "Ancient Troy",
         "Teukroi",
         "Wilusa",
         "Wilusha",
         "Wilushiya",
-        "Hissarlık",
-        "site archéologique de Troie",
         "Hissarlik"
       ],
       "wikidata_label": "Ilium",
@@ -204,14 +258,14 @@
         "Q133442"
       ],
       "description": "ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war",
-      "score": 0.5661909885207812,
+      "score": 0.5655293277899425,
       "wikidata_url": "https://www.wikidata.org/wiki/Q22647",
       "candidates": [
         {
           "qid": "Q22647",
           "label": "Ilium",
           "description": "ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war",
-          "score": 0.5661909885207812,
+          "score": 0.5655293277899425,
           "instance_of": [
             "http://www.wikidata.org/entity/Q15661340",
             "http://www.wikidata.org/entity/Q839954",
@@ -223,7 +277,7 @@
           "qid": "Q121887129",
           "label": "Troia",
           "description": "city in Egypt on the Nile",
-          "score": 0.3862974039713542,
+          "score": 0.3925822890798251,
           "instance_of": [
             "http://www.wikidata.org/entity/Q486972"
           ]
@@ -232,7 +286,7 @@
           "qid": "Q30938979",
           "label": "Troia",
           "description": "human settlement in the peninsula of Tróia, Portugal",
-          "score": 0.3854728589455287,
+          "score": 0.3865457157293955,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3257686"
           ]
@@ -241,7 +295,7 @@
           "qid": "Q37186596",
           "label": "Troia",
           "description": "nomen gentilicium",
-          "score": 0.3585513393084208,
+          "score": 0.36790701846281687,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
@@ -250,7 +304,7 @@
           "qid": "Q33721935",
           "label": "Troia",
           "description": "human settlement in the province of Foggia",
-          "score": 0.34262479792038597,
+          "score": 0.3591318229834239,
           "instance_of": [
             "http://www.wikidata.org/entity/Q15303838"
           ]
@@ -259,7 +313,7 @@
           "qid": "Q37497058",
           "label": "Troiano",
           "description": "nomen gentilicium",
-          "score": 0.3426039020220439,
+          "score": 0.3510757396618525,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
@@ -268,34 +322,61 @@
           "qid": "Q21500597",
           "label": "Troiani",
           "description": "nomen gentilicium",
-          "score": 0.33578395644823716,
+          "score": 0.34189464549223586,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
-          ]
-        },
-        {
-          "qid": "Q12725218",
-          "label": "Troianul",
-          "description": "commune in Teleorman County, Romania",
-          "score": 0.3041631926328708,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q659103"
           ]
         },
         {
           "qid": "Q44569507",
           "label": "Troia",
           "description": "board game",
-          "score": 0.30193900987505917,
+          "score": 0.3220116093754768,
           "instance_of": [
             "http://www.wikidata.org/entity/Q131436"
+          ]
+        },
+        {
+          "qid": "Q100275784",
+          "label": "Troianiello",
+          "description": "nomen gentilicium",
+          "score": 0.3110713044802348,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q55697460",
+          "label": "Troiano",
+          "description": "praenomen masculinum",
+          "score": 0.31002386361360557,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q12725218",
+          "label": "Troianul",
+          "description": "commune in Teleorman County, Romania",
+          "score": 0.30559736979313384,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q659103"
+          ]
+        },
+        {
+          "qid": "Q21395093",
+          "label": "Angelo Troìa",
+          "description": "botanist",
+          "score": 0.29546406066417696,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q3713898",
           "label": "Donna Troy",
           "description": "DC Comics superheroine",
-          "score": 0.271927062869072,
+          "score": 0.2867185738682747,
           "instance_of": [
             "http://www.wikidata.org/entity/Q15773317",
             "http://www.wikidata.org/entity/Q15711870",
@@ -307,7 +388,7 @@
           "qid": "Q3999610",
           "label": "Troia",
           "description": "1973 debut studio album by Squallor",
-          "score": 0.2691934287548065,
+          "score": 0.27471435368061065,
           "instance_of": [
             "http://www.wikidata.org/entity/Q482994"
           ]
@@ -316,7 +397,7 @@
           "qid": "Q4461",
           "label": "Troian Bellisario",
           "description": "American actress",
-          "score": 0.22513708397746085,
+          "score": 0.2572307273745537,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -325,16 +406,16 @@
           "qid": "Q51965",
           "label": "Aecae",
           "description": "Italiae municipium",
-          "score": 0.1409653502702713,
+          "score": 0.15561425492167472,
           "instance_of": [
             "http://www.wikidata.org/entity/Q747074"
           ]
         },
         {
-          "qid": "Q2631290",
-          "label": "Troianus Santonensis",
-          "description": "episcopus",
-          "score": 0.08382787601514297,
+          "qid": "Q108431558",
+          "label": "Troiano Spinelli, 1.Principe di Scalea",
+          "description": "- 14 Sep 1566",
+          "score": 0.15071032023014025,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -343,7 +424,25 @@
           "qid": "Q110846062",
           "label": "Troiano Troiani",
           "description": "Italian Argentine sculptor (1885–1963)",
-          "score": 0.056643596291542087,
+          "score": 0.0722386032342911,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2631290",
+          "label": "Troianus Santonensis",
+          "description": "episcopus",
+          "score": 0.03949254959821702,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q101476257",
+          "label": "Troiano Caracciolo",
+          "description": "Italian noble and condottiere",
+          "score": 0.029471073202464892,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -363,14 +462,14 @@
         "Q16521"
       ],
       "description": "genus of molluscs",
-      "score": 0.283120341025866,
+      "score": 0.3000072473516831,
       "wikidata_url": "https://www.wikidata.org/wiki/Q5385630",
       "candidates": [
         {
           "qid": "Q5385630",
           "label": "Erepta",
           "description": "genus of molluscs",
-          "score": 0.283120341025866,
+          "score": 0.3000072473516831,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -379,25 +478,34 @@
           "qid": "Q4144770",
           "label": "Ereptonema",
           "description": "genus of worms",
-          "score": 0.2684282857705565,
+          "score": 0.2827088225413771,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q108451526",
-          "label": "Erepticium (Pauly-Wissowa)",
-          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.24601536451867131,
+          "qid": "Q106258751",
+          "label": "Erepta thiriouxi",
+          "description": "species of mollusc",
+          "score": 0.28188726085683574,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q1302249"
+            "http://www.wikidata.org/entity/Q23038290"
           ]
         },
         {
           "qid": "Q4847611",
           "label": "Erepta stylodon",
           "description": "species of mollusc",
-          "score": 0.24111428314989264,
+          "score": 0.26315378004854373,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4847464",
+          "label": "Erepta odontina",
+          "description": "species of mollusc",
+          "score": 0.26223460083658046,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -406,7 +514,34 @@
           "qid": "Q3056134",
           "label": "Erepta setiliris",
           "description": "species of mollusc",
-          "score": 0.23997541147729623,
+          "score": 0.2599687181737112,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4847480",
+          "label": "Erepta nevilli",
+          "description": "species of mollusc",
+          "score": 0.2574964983122689,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q106258754",
+          "label": "Erepta wendystrahmi",
+          "description": "species of mollusc",
+          "score": 0.2530457210082274,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q4148606",
+          "label": "Ereptonema arcticum",
+          "description": "species of worm",
+          "score": 0.25026094432060536,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -415,61 +550,52 @@
           "qid": "Q136352930",
           "label": "Ereptonema inflatum",
           "description": "species of nematode",
-          "score": 0.23868817870433512,
+          "score": 0.24879281108195966,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q4148606",
-          "label": "Ereptonema arcticum",
-          "description": "species of worm",
-          "score": 0.23522435988371188,
+          "qid": "Q108451526",
+          "label": "Erepticium (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24495943247368843,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q106988750",
+          "label": "Ereptonema agrarum",
+          "description": "species of nematode",
+          "score": 0.24438356471061706,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q106258754",
-          "label": "Erepta wendystrahmi",
+          "qid": "Q106258748",
+          "label": "Erepta pyramidalis",
           "description": "species of mollusc",
-          "score": 0.23257295603935535,
+          "score": 0.24333136093616486,
           "instance_of": [
             "http://www.wikidata.org/entity/Q23038290"
-          ]
-        },
-        {
-          "qid": "Q4847480",
-          "label": "Erepta nevilli",
-          "description": "species of mollusc",
-          "score": 0.23116798826626367,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q23038290"
-          ]
-        },
-        {
-          "qid": "Q4847464",
-          "label": "Erepta odontina",
-          "description": "species of mollusc",
-          "score": 0.23069528287107294,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q106988758",
           "label": "Ereptonema ciliatum",
           "description": "species of nematode",
-          "score": 0.2292861838180285,
+          "score": 0.23684155757610614,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q4126055",
-          "label": "Ereptonema fimbriatum",
-          "description": "species of worm",
-          "score": 0.22053076326847076,
+          "qid": "Q106988754",
+          "label": "Ereptonema cheliferum",
+          "description": "species of nematode",
+          "score": 0.23268422718558995,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -478,7 +604,25 @@
           "qid": "Q106988751",
           "label": "Ereptonema andersoni",
           "description": "species of nematode",
-          "score": 0.21426045099894203,
+          "score": 0.23089722792307538,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q106258745",
+          "label": "Erepta chloritiformis",
+          "description": "species of mollusc",
+          "score": 0.23012197933026723,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q4126055",
+          "label": "Ereptonema fimbriatum",
+          "description": "species of worm",
+          "score": 0.22889732420444492,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -489,8 +633,8 @@
       "surface_form": "Daulias",
       "lemma": "daulias",
       "ner_label": "PERSON",
-      "start": 485,
-      "end": 492,
+      "start": 474,
+      "end": 481,
       "qid": "Q1172941",
       "same_as": [],
       "wikidata_label": "Daulia",
@@ -498,14 +642,14 @@
         "Q15217609"
       ],
       "description": "titular see in Greece",
-      "score": 0.35019019574691085,
+      "score": 0.3642661336140755,
       "wikidata_url": "https://www.wikidata.org/wiki/Q1172941",
       "candidates": [
         {
           "qid": "Q1172941",
           "label": "Daulia",
           "description": "titular see in Greece",
-          "score": 0.35019019574691085,
+          "score": 0.3642661336140755,
           "instance_of": [
             "http://www.wikidata.org/entity/Q15217609"
           ]
@@ -514,7 +658,7 @@
           "qid": "Q5228029",
           "label": "Daulia",
           "description": "genus of insects",
-          "score": 0.34687014749416933,
+          "score": 0.35702728411326046,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -523,7 +667,7 @@
           "qid": "Q20642922",
           "label": "Daulis",
           "description": "genus of insects",
-          "score": 0.3424449049509488,
+          "score": 0.34479586115250216,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -532,34 +676,25 @@
           "qid": "Q28178636",
           "label": "Dauli",
           "description": "village in Maharashtra",
-          "score": 0.33846774796644846,
+          "score": 0.34386293093363446,
           "instance_of": [
             "http://www.wikidata.org/entity/Q56436498"
           ]
         },
         {
-          "qid": "Q61340766",
-          "label": "Daulieus (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.291813438874419,
+          "qid": "Q53517",
+          "label": "Dalgolis",
+          "description": "Italiae municipium",
+          "score": 0.3257362827658653,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q59337138",
-          "label": "Daulios (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.28106124262015025,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
+            "http://www.wikidata.org/entity/Q747074"
           ]
         },
         {
           "qid": "Q13583978",
           "label": "Daulia afralis",
           "description": "species of insect",
-          "score": 0.2804787388869694,
+          "score": 0.2975922784634999,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -568,16 +703,34 @@
           "qid": "Q13571041",
           "label": "Daulia subaurealis",
           "description": "species of insect",
-          "score": 0.27518201434612277,
+          "score": 0.29552195632457734,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q1896021",
-          "label": "Daulis cimicoides",
+          "qid": "Q61340766",
+          "label": "Daulieus (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2913906690894916,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q59337138",
+          "label": "Daulios (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2834002898136775,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q13583983",
+          "label": "Daulia aurantialis",
           "description": "species of insect",
-          "score": 0.2694185554981232,
+          "score": 0.2808814288377762,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -586,7 +739,16 @@
           "qid": "Q13583984",
           "label": "Daulia magdalena",
           "description": "species of insect",
-          "score": 0.26795736927053204,
+          "score": 0.2796997048284697,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3097456",
+          "label": "Daulis monteithi",
+          "description": "species of insect",
+          "score": 0.277531138839929,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -595,16 +757,7 @@
           "qid": "Q61340791",
           "label": "Daulis 1 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2664122891842678,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q61340814",
-          "label": "Daulis 2 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.25947238181226995,
+          "score": 0.2666671526848629,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -613,7 +766,16 @@
           "qid": "Q13583982",
           "label": "Daulia arizonensis",
           "description": "species of insect",
-          "score": 0.252070199072361,
+          "score": 0.2642332659363747,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1896021",
+          "label": "Daulis cimicoides",
+          "description": "species of insect",
+          "score": 0.26163961291313176,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -622,16 +784,43 @@
           "qid": "Q13571040",
           "label": "Daulia auriplumbea",
           "description": "species of insect",
-          "score": 0.249037250995636,
+          "score": 0.2613578439950943,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q18350451",
+          "label": "Daulia argentuosalis",
+          "description": "species of insect",
+          "score": 0.25853866587082547,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q61340814",
+          "label": "Daulis 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2573706296502903,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q13583979",
           "label": "Daulia argyrophoralis",
           "description": "species of insect",
-          "score": 0.2322814398578235,
+          "score": 0.25217235322509496,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13583980",
+          "label": "Daulia argyrostrotalis",
+          "description": "species of insect",
+          "score": 0.2516645739304609,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -642,8 +831,8 @@
       "surface_form": "Ityli",
       "lemma": "Itylus",
       "ner_label": "PERSON",
-      "start": 514,
-      "end": 519,
+      "start": 503,
+      "end": 508,
       "qid": "Q1675357",
       "same_as": [],
       "wikidata_label": "Itylus",
@@ -651,14 +840,14 @@
         "Q22988604"
       ],
       "description": "son of Zethos in Greek mythology",
-      "score": 0.5430185864369075,
+      "score": 0.5230734656254451,
       "wikidata_url": "https://www.wikidata.org/wiki/Q1675357",
       "candidates": [
         {
           "qid": "Q1675357",
           "label": "Itylus",
           "description": "son of Zethos in Greek mythology",
-          "score": 0.5430185864369075,
+          "score": 0.5230734656254451,
           "instance_of": [
             "http://www.wikidata.org/entity/Q22988604"
           ]
@@ -667,7 +856,7 @@
           "qid": "Q17378209",
           "label": "Itylus",
           "description": "genus of leaf beetles",
-          "score": 0.33307169824838634,
+          "score": 0.3447609126567841,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -676,7 +865,7 @@
           "qid": "Q1367026",
           "label": "Itylos",
           "description": "genus of insects",
-          "score": 0.2857501804828644,
+          "score": 0.2965269878506661,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -685,7 +874,16 @@
           "qid": "Q2122132",
           "label": "Itylus bicolor",
           "description": "species of insect",
-          "score": 0.2729119324684143,
+          "score": 0.2785761946439743,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3391644",
+          "label": "Itylus biru",
+          "description": "species of insect",
+          "score": 0.2678906772066565,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -694,25 +892,7 @@
           "qid": "Q2295794",
           "label": "Itylus testaceus",
           "description": "species of insect",
-          "score": 0.26403252536600286,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q42191640",
-          "label": "Itylus",
-          "description": "",
-          "score": 0.26281836107373235,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q17537576"
-          ]
-        },
-        {
-          "qid": "Q3391644",
-          "label": "Itylus biru",
-          "description": "species of insect",
-          "score": 0.26166610827340797,
+          "score": 0.2618670573288744,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -721,16 +901,25 @@
           "qid": "Q2670273",
           "label": "Itylus terminata",
           "description": "species of insect",
-          "score": 0.2459938248450106,
+          "score": 0.2590410282666033,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q21278057",
-          "label": "Itylos titicaca",
+          "qid": "Q42191640",
+          "label": "Itylus",
+          "description": "",
+          "score": 0.25739598721265794,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17537576"
+          ]
+        },
+        {
+          "qid": "Q13372471",
+          "label": "Itylos alticola",
           "description": "species of insect",
-          "score": 0.2369735360145569,
+          "score": 0.25100147553852625,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -739,43 +928,16 @@
           "qid": "Q13372480",
           "label": "Itylos sibylla",
           "description": "species of insect",
-          "score": 0.23191090837905282,
+          "score": 0.24813459829280254,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q46571533",
-          "label": "Itylus mohamedsaidi",
-          "description": "species of beetle",
-          "score": 0.225337761759758,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q13372475",
-          "label": "Itylos moza",
+          "qid": "Q21278057",
+          "label": "Itylos titicaca",
           "description": "species of insect",
-          "score": 0.2180482186815318,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q99439351",
-          "label": "Itylos (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2170136448882875,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q15801851",
-          "label": "Itylos grata",
-          "description": "species of insect",
-          "score": 0.21650449087222418,
+          "score": 0.24460560083389282,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -784,7 +946,43 @@
           "qid": "Q13372482",
           "label": "Itylos splendida",
           "description": "species of insect",
-          "score": 0.21640692033937997,
+          "score": 0.23891868719032833,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13372483",
+          "label": "Itylos vapa",
+          "description": "species of insect",
+          "score": 0.23592119891853897,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q46571533",
+          "label": "Itylus mohamedsaidi",
+          "description": "species of beetle",
+          "score": 0.23588211548328403,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13372475",
+          "label": "Itylos moza",
+          "description": "species of insect",
+          "score": 0.23500353474827373,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q15801851",
+          "label": "Itylos grata",
+          "description": "species of insect",
+          "score": 0.2345497091611226,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -793,16 +991,25 @@
           "qid": "Q13372481",
           "label": "Itylos speciosa",
           "description": "species of insect",
-          "score": 0.21226249188184737,
+          "score": 0.22104944884777072,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q99439351",
+          "label": "Itylos (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22021793918240634,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q13372476",
           "label": "Itylos oreopola",
           "description": "species of insect",
-          "score": 0.19724859872034617,
+          "score": 0.21594098040035792,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -813,8 +1020,8 @@
       "surface_form": "Ortale",
       "lemma": "Ortale",
       "ner_label": "PERSON",
-      "start": 554,
-      "end": 560,
+      "start": 543,
+      "end": 549,
       "qid": "Q18485715",
       "same_as": [],
       "wikidata_label": "Ortale",
@@ -822,14 +1029,14 @@
         "Q486972"
       ],
       "description": "settlement in Badia Tedalda, Italy",
-      "score": 0.3799866686264674,
+      "score": 0.3864373410741488,
       "wikidata_url": "https://www.wikidata.org/wiki/Q18485715",
       "candidates": [
         {
           "qid": "Q18485715",
           "label": "Ortale",
           "description": "settlement in Badia Tedalda, Italy",
-          "score": 0.3799866686264674,
+          "score": 0.3864373410741488,
           "instance_of": [
             "http://www.wikidata.org/entity/Q486972"
           ]
@@ -838,7 +1045,7 @@
           "qid": "Q579925",
           "label": "Ortale",
           "description": "commune in Haute-Corse, France",
-          "score": 0.35201498369375867,
+          "score": 0.3542024860779444,
           "instance_of": [
             "http://www.wikidata.org/entity/Q484170"
           ]
@@ -847,7 +1054,7 @@
           "qid": "Q1270466",
           "label": "Ortalis motmot",
           "description": "species of bird",
-          "score": 0.28314200103282927,
+          "score": 0.29852367848157885,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -856,7 +1063,7 @@
           "qid": "Q37046758",
           "label": "Q37046758",
           "description": "nomen gentilicium",
-          "score": 0.16880395884315175,
+          "score": 0.15813105354706447,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
@@ -867,8 +1074,8 @@
       "surface_form": "Battiadae",
       "lemma": "Battiades",
       "ner_label": "PERSON",
-      "start": 595,
-      "end": 604,
+      "start": 584,
+      "end": 593,
       "qid": "Q731607",
       "same_as": [
         "Battiads",
@@ -879,34 +1086,34 @@
         "Q164950"
       ],
       "description": "dynasty of ancient rulers of Cyrene",
-      "score": 0.3460055381059647,
+      "score": 0.3405347838997841,
       "wikidata_url": "https://www.wikidata.org/wiki/Q731607",
       "candidates": [
         {
           "qid": "Q731607",
           "label": "Battiadae",
           "description": "dynasty of ancient rulers of Cyrene",
-          "score": 0.3460055381059647,
+          "score": 0.3405347838997841,
           "instance_of": [
             "http://www.wikidata.org/entity/Q164950"
-          ]
-        },
-        {
-          "qid": "Q192417",
-          "label": "Callimachus",
-          "description": "3rd-century BC Greek poet, scholar and librarian",
-          "score": 0.2783456628024578,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q19999224",
           "label": "Battiadai (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.27227415217488415,
+          "score": 0.26510864420264374,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q192417",
+          "label": "Callimachus",
+          "description": "3rd-century BC Greek poet, scholar and librarian",
+          "score": 0.24701485976576804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
           ]
         }
       ]

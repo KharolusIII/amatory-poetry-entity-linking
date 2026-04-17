@@ -8,96 +8,185 @@
       "ner_label": "PERSON",
       "start": 33,
       "end": 39,
-      "qid": "Q121029094",
-      "same_as": [
-        "Aurelius"
-      ],
-      "wikidata_label": "Aurelius Esculapius",
+      "qid": "Q113578770",
+      "same_as": [],
+      "wikidata_label": "Aurelien Demilly",
       "wikidata_type": [
         "Q5"
       ],
-      "description": "Liber de acutis passionibus (ca. 6./8. Jh.)",
-      "score": 0.5920816547671954,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q121029094",
+      "description": "French particle physicist",
+      "score": 0.4747965922409838,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q113578770",
       "candidates": [
         {
-          "qid": "Q121029094",
-          "label": "Aurelius Esculapius",
-          "description": "Liber de acutis passionibus (ca. 6./8. Jh.)",
-          "score": 0.5920816547671954,
+          "qid": "Q113578770",
+          "label": "Aurelien Demilly",
+          "description": "French particle physicist",
+          "score": 0.4747965922409838,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q129213475",
-          "label": "Aurelius",
-          "description": "Roman moneyer circa 192 BC",
-          "score": 0.5318096786737442,
+          "qid": "Q116035874",
+          "label": "Aurelio F. Grillo",
+          "description": "Italian physicist",
+          "score": 0.44748817163964977,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q15635220",
-          "label": "Aurelius",
-          "description": "given name and family name",
-          "score": 0.39097224920988083,
+          "qid": "Q346857",
+          "label": "Aurélien Recoing",
+          "description": "French actor",
+          "score": 0.4435333847728643,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q82799"
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q36987686",
-          "label": "Aurelius",
+          "qid": "Q37559011",
+          "label": "Aureli",
           "description": "nomen gentilicium",
-          "score": 0.39070430646340054,
+          "score": 0.4156105349461237,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q906810",
+          "label": "Aurelii",
+          "description": "gens Romana",
+          "score": 0.40331045063642357,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q11686996",
+          "label": "Aureli",
+          "description": "praenomen masculinum",
+          "score": 0.38479909151792524,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
           "qid": "Q32978882",
           "label": "Aurelius",
           "description": "Romanum nomen",
-          "score": 0.369280336300532,
+          "score": 0.3809143374363581,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
           ]
         },
         {
-          "qid": "Q21043156",
-          "label": "Aurelius",
+          "qid": "Q6548",
+          "label": "Aurelianum",
+          "description": "large city and commune in Loiret, Centre-Val de Loire, France",
+          "score": 0.3691548641522726,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q2484382",
+          "label": "Aurelio",
           "description": "praenomen masculinum",
-          "score": 0.36099809408187866,
+          "score": 0.36324469825396166,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
-          "qid": "Q20679502",
-          "label": "Aureliusz",
+          "qid": "Q15635200",
+          "label": "Aurelianus",
           "description": "praenomen masculinum",
-          "score": 0.3519909942851347,
+          "score": 0.3585778598984083,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
-          "qid": "Q3708340",
-          "label": "Aurelius",
-          "description": "human settlement in Cayuga County, New York, United States of America",
-          "score": 0.34664740065733596,
+          "qid": "Q46780",
+          "label": "Aurelianus",
+          "description": "imperator Romanus",
+          "score": 0.35828969269990923,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q106071004",
-            "http://www.wikidata.org/entity/Q15127012"
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q598727",
-          "label": "Aurelius Carthaginiensis",
-          "description": "Bishop of Carthage",
-          "score": 0.32552242696285244,
+          "qid": "Q21034949",
+          "label": "Aurelia",
+          "description": "praenomen femininum",
+          "score": 0.35788201024899113,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q15635210",
+          "label": "Aurelian",
+          "description": "praenomen masculinum",
+          "score": 0.35432304016181404,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q174234",
+          "label": "Aureliacum",
+          "description": "commune in Cantal, France",
+          "score": 0.3398351063330969,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q775244",
+          "label": "Aurélie",
+          "description": "praenomen femininum",
+          "score": 0.33907515051273196,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q236058",
+          "label": "Aureliacum",
+          "description": "commune Francicum praefecturae Valle Matronae",
+          "score": 0.33155372242132825,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q15635195",
+          "label": "Aurélien",
+          "description": "praenomen masculinum",
+          "score": 0.33076434046030045,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941",
+            "http://www.wikidata.org/entity/Q202444"
+          ]
+        },
+        {
+          "qid": "Q1403669",
+          "label": "Aureliano de Beruete",
+          "description": "painter, politician and Spanish critic (1845-1912)",
+          "score": 0.30564466274976737,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q275606",
+          "label": "Sextus Aurelius Victor",
+          "description": "4th century Roman historian and politician",
+          "score": 0.3004209410107654,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -106,25 +195,25 @@
           "qid": "Q347250",
           "label": "Aurelius Prudentius Clemens",
           "description": "Roman writer",
-          "score": 0.3020045708616575,
+          "score": 0.30033610274394357,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q15635120",
-          "label": "Jan ter Gouw",
-          "description": "historian from Netherlands (1814–1894)",
-          "score": 0.3001525652408599,
+          "qid": "Q26864",
+          "label": "Aurelia aurita",
+          "description": "species of cnidarian",
+          "score": 0.2915747614069419,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q8018",
           "label": "Augustinus",
           "description": "Christian theologian, philosopher, and saint (354–430)",
-          "score": 0.2858540741755412,
+          "score": 0.25283303018945913,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -133,7 +222,7 @@
           "qid": "Q313934",
           "label": "Ambrosius Theodosius Macrobius",
           "description": "ancient Roman author (5th century)",
-          "score": 0.2408300373045837,
+          "score": 0.2314153964905178,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -146,136 +235,147 @@
       "ner_label": "PERSON",
       "start": 43,
       "end": 49,
-      "qid": "Q183535",
-      "same_as": [
-        "Veniamin Borisovich Smekhov",
-        "Veniamin Borissovitch Smekhov",
-        "Veniamin Smekhov",
-        "Veniamine Borissovitch Smekhov"
-      ],
-      "wikidata_label": "Veniamin Smekhov",
+      "qid": "Q57016291",
+      "same_as": [],
+      "wikidata_label": "Uenis Tannuri",
       "wikidata_type": [
         "Q5"
       ],
-      "description": "Soviet and Russian theater and film actor, director, screenwriter, writer",
-      "score": 0.4269359422000972,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q183535",
+      "description": "researcher",
+      "score": 0.38701048816243805,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q57016291",
       "candidates": [
         {
-          "qid": "Q183535",
-          "label": "Veniamin Smekhov",
-          "description": "Soviet and Russian theater and film actor, director, screenwriter, writer",
-          "score": 0.4269359422000972,
+          "qid": "Q57016291",
+          "label": "Uenis Tannuri",
+          "description": "researcher",
+          "score": 0.38701048816243805,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q102344382",
-          "label": "Veniamin Krotov",
-          "description": "",
-          "score": 0.41526382991245814,
+          "qid": "Q2680826",
+          "label": "Uênia Fernandes de Souza",
+          "description": "professional racing cyclist from Brazil",
+          "score": 0.38506519414227586,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q467741",
-          "label": "Beniaminus Kaverin",
-          "description": "Russian-Soviet writer and memoirist (1902-1989)",
-          "score": 0.2579471230506896,
+          "qid": "Q64782592",
+          "label": "Teppei Uenishi",
+          "description": "Japanese voice actor",
+          "score": 0.3798128500110225,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q22078084",
-          "label": "Veniam",
-          "description": "American technology company",
-          "score": 0.24474527984857564,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q1589009"
-          ]
-        },
-        {
-          "qid": "Q1045369",
-          "label": "4740 Veniamina",
-          "description": "asteroides",
-          "score": 0.24336347833275798,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q3863"
-          ]
-        },
-        {
-          "qid": "Q652990",
-          "label": "Beniaminus Basner",
-          "description": "Soviet and Russian composer (1925–1996)",
-          "score": 0.23847580105066296,
+          "qid": "Q126945968",
+          "label": "Momo Uenishi",
+          "description": "Japanese tarento",
+          "score": 0.3789807170103578,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q7919957",
-          "label": "Veniamin",
-          "description": "praenomen masculinum",
-          "score": 0.2372746765613556,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q12308941"
-          ]
-        },
-        {
-          "qid": "Q25409975",
-          "label": "Veniaminia",
-          "description": "genus of algae",
-          "score": 0.21991589814424517,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q23038290"
-          ]
-        },
-        {
-          "qid": "Q4418833",
-          "label": "Veniamin Sidorov",
-          "description": "Russian particle physicist (1930-2006)",
-          "score": 0.209399391439828,
+          "qid": "Q87132186",
+          "label": "Uenifer Couto",
+          "description": "researcher",
+          "score": 0.3693065407375494,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q929950",
-          "label": "Veniamin Kagan",
-          "description": "Russian mathematician (1869-1953)",
-          "score": 0.19495296686887736,
+          "qid": "Q4108317",
+          "label": "Verkhnevilyuysk Airport",
+          "description": "airport in Russia",
+          "score": 0.3244686160484949,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q94993988",
+            "http://www.wikidata.org/entity/Q1248784"
+          ]
+        },
+        {
+          "qid": "Q126163118",
+          "label": "UENI",
+          "description": "American online marketing company",
+          "score": 0.30666363735993707,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q783794"
+          ]
+        },
+        {
+          "qid": "Q107253052",
+          "label": "Uenia",
+          "description": "genus of crustaceans",
+          "score": 0.29937499910593035,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q24025424",
+          "label": "Ueni",
+          "description": "mountain in Ethiopia",
+          "score": 0.28926464021205905,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8502"
+          ]
+        },
+        {
+          "qid": "Q26447974",
+          "label": "Uenishi",
+          "description": "nomen gentilicium (上西)",
+          "score": 0.2871968745824063,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q21142351",
+          "label": "discord",
+          "description": "lack of concord or harmony between persons or things",
+          "score": 0.28003227460384367,
+          "instance_of": []
+        },
+        {
+          "qid": "Q1991663",
+          "label": "dissent",
+          "description": "sentiment or philosophy of non-agreement or opposition",
+          "score": 0.2422956090026042,
+          "instance_of": []
+        },
+        {
+          "qid": "Q11360105",
+          "label": "Haruji Uenishi",
+          "description": "Japanese novelist",
+          "score": 0.216108354879053,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q4068088",
-          "label": "Veniamin Apostol",
-          "description": "actor",
-          "score": 0.17934602742845362,
+          "qid": "Q18912752",
+          "label": "disputatum",
+          "description": "should be used with qualifier P1480 to indicate the source explicitly stated that value is disputed among experts. For example, \"the author of this work is disputed, some say it is Plato\"",
+          "score": 0.21370769247412683,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q104637420",
+            "http://www.wikidata.org/entity/Q27949697"
           ]
         },
         {
-          "qid": "Q67896184",
-          "label": "Veniaminia polymorpha",
-          "description": "species of alga",
-          "score": 0.13199104886088106,
+          "qid": "Q122762048",
+          "label": "Uenin Kṣitigarbha",
+          "description": "kṣitigarbha in Sasaoka 1-chōme, Chūō-ku, Fukuoka City, Japan",
+          "score": 0.168045629673835,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q23038290"
-          ]
-        },
-        {
-          "qid": "Q460763",
-          "label": "Beniamin",
-          "description": "Biblical character",
-          "score": 0.006726451271346634,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q20643955"
+            "http://www.wikidata.org/entity/Q111317498"
           ]
         }
       ]

@@ -8,112 +8,6 @@
       "ner_label": "PERSON",
       "start": 44,
       "end": 49,
-      "qid": "Q130394794",
-      "same_as": [],
-      "wikidata_label": "Victus Capital",
-      "wikidata_type": [
-        "Q5"
-      ],
-      "description": "Company Partner",
-      "score": 0.407034195959568,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q130394794",
-      "candidates": [
-        {
-          "qid": "Q130394794",
-          "label": "Victus Capital",
-          "description": "Company Partner",
-          "score": 0.407034195959568,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q540695",
-          "label": "Albert Sánchez Piñol",
-          "description": "Spanish anthropologist and novelist",
-          "score": 0.3729209473729133,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q108432738",
-          "label": "Victus",
-          "description": "article published in Word Ways magazine",
-          "score": 0.30513990620772047,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q30070590"
-          ]
-        },
-        {
-          "qid": "Q26254005",
-          "label": "Victus",
-          "description": "",
-          "score": 0.3026394754648209,
-          "instance_of": []
-        },
-        {
-          "qid": "Q736427",
-          "label": "Victus",
-          "description": "food that is eaten routinely, and considered a dominant portion of a standard diet",
-          "score": 0.29452982842922215,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q19861951"
-          ]
-        },
-        {
-          "qid": "Q11954704",
-          "label": "Victus",
-          "description": "historical novel by the Catalan anthropologist Albert Sánchez Piñol",
-          "score": 0.2846562281250954,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q7725634"
-          ]
-        },
-        {
-          "qid": "Q125610973",
-          "label": "VICTUS. Awards",
-          "description": "",
-          "score": 0.23830066621303558,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q220505"
-          ]
-        },
-        {
-          "qid": "Q122592624",
-          "label": "Victus Nox",
-          "description": "American technology demonstration satellite",
-          "score": 0.20793667659163476,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q95945728"
-          ]
-        },
-        {
-          "qid": "Q61969998",
-          "label": "Victus Versus Conventional",
-          "description": "clinical trial",
-          "score": 0.18338433653116226,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q30612"
-          ]
-        },
-        {
-          "qid": "Q132496518",
-          "label": "Q132496518",
-          "description": "2012 hardcover edition (es)",
-          "score": 0.12351676747202874,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q3331189"
-          ]
-        }
-      ]
-    },
-    {
-      "surface_form": "Uicti",
-      "lemma": "uicti",
-      "ner_label": "PERSON",
-      "start": 209,
-      "end": 214,
       "qid": "Q1851760",
       "same_as": [
         "victima",
@@ -124,21 +18,21 @@
       "wikidata_label": "victima",
       "wikidata_type": null,
       "description": "person who suffers as a result of a crime or other event",
-      "score": 0.30059292197227483,
+      "score": 0.31185334503650664,
       "wikidata_url": "https://www.wikidata.org/wiki/Q1851760",
       "candidates": [
         {
           "qid": "Q1851760",
           "label": "victima",
           "description": "person who suffers as a result of a crime or other event",
-          "score": 0.30059292197227483,
+          "score": 0.31185334503650664,
           "instance_of": []
         },
         {
           "qid": "Q151",
           "label": "Victionarium",
           "description": "cooperandi opus, liberum dictionarium, quod omnibus verbis ex omnibus linguis efficitur",
-          "score": 0.28080785844255896,
+          "score": 0.2987814081065795,
           "instance_of": [
             "http://www.wikidata.org/entity/Q122759350",
             "http://www.wikidata.org/entity/Q15633582",
@@ -146,80 +40,510 @@
           ]
         },
         {
+          "qid": "Q6040089",
+          "label": "Institute of Chemical Technology",
+          "description": "chemical technology research university in Mumbai, India",
+          "score": 0.2834698710838954,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1663017"
+          ]
+        },
+        {
+          "qid": "Q36687",
+          "label": "Victoria",
+          "description": "state of Australia",
+          "score": 0.2678717802350338,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5852411"
+          ]
+        },
+        {
+          "qid": "Q116728",
+          "label": "Victoria",
+          "description": "British princess (1840-1901), Empress of Germany and Queen consort of Prussia from March to June 1888",
+          "score": 0.26680880739138674,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q9439",
+          "label": "Victoria",
+          "description": "Queen of the United Kingdom from 1837 to 1901, Empress of India from 1876 to 1901 (1819–1901)",
+          "score": 0.2664946271135257,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5505",
+          "label": "Lacus Victoria",
+          "description": "lake in east-central Africa",
+          "score": 0.26242952163805044,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3505788",
+            "http://www.wikidata.org/entity/Q23397"
+          ]
+        },
+        {
           "qid": "Q373752",
           "label": "victimizatio",
           "description": "process of being victimised or becoming a victim",
-          "score": 0.24830387208391635,
+          "score": 0.24934327501584502,
+          "instance_of": []
+        },
+        {
+          "qid": "Q73153647",
+          "label": "murder victim",
+          "description": "person who has been killed by the act of murder",
+          "score": 0.24864599307378132,
           "instance_of": []
         },
         {
           "qid": "Q5883980",
           "label": "Holocaust victim",
           "description": "person killed by Axis powers in a systematic campaign to exterminate European Jews",
-          "score": 0.22957310472633324,
+          "score": 0.24129650388862572,
           "instance_of": []
         },
         {
-          "qid": "Q2026714",
-          "label": "victim of the Nazi regime",
-          "description": "person that suffered physically or mentally from German national socialism during Third Reich",
-          "score": 0.2284630259871483,
-          "instance_of": []
+          "qid": "Q47154746",
+          "label": "Victionarium:Lingua Italica",
+          "description": "wiktionary page",
+          "score": 0.23991985321044926,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4663903"
+          ]
+        },
+        {
+          "qid": "Q21078359",
+          "label": "Victivallis",
+          "description": "genus of bacteria",
+          "score": 0.23787977397441867,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q963152",
+          "label": "Victoria",
+          "description": "historical city in Hong Kong",
+          "score": 0.23274252319183106,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515"
+          ]
         },
         {
           "qid": "Q30427338",
           "label": "Victionarium:Nomina linguarum",
           "description": "wiktionary page listing all supported languages, automatically generated",
-          "score": 0.21993850285516067,
+          "score": 0.232459738499978,
           "instance_of": [
             "http://www.wikidata.org/entity/Q35243371",
             "http://www.wikidata.org/entity/Q14204246"
           ]
         },
         {
+          "qid": "Q168691",
+          "label": "Victorius Emmanuel II",
+          "description": "King of Sardinia (1849–1861) and King of Italy (1861–1878)",
+          "score": 0.23190462351991575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q15614500",
+          "label": "Victionarium:Lingua Ruthenica",
+          "description": "Wikimedia portal",
+          "score": 0.22938096488223356,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4663903"
+          ]
+        },
+        {
+          "qid": "Q2026714",
+          "label": "victim of the Nazi regime",
+          "description": "person that suffered physically or mentally from German national socialism during Third Reich",
+          "score": 0.22856680065393448,
+          "instance_of": []
+        },
+        {
+          "qid": "Q234542",
+          "label": "Princess Victoria of the United Kingdom",
+          "description": "fourth child and second daughter of Edward VII and Alexandra of Denmark (1868-1935)",
+          "score": 0.22652992802858352,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q63886906",
+          "label": "Victionarium:Lingua Sinica",
+          "description": "wiktionary (non-lemma) page about Chinese language (overview and language-specific recommendations)",
+          "score": 0.22608130540578597,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4663903"
+          ]
+        },
+        {
           "qid": "Q14615815",
           "label": "Victionarium:Lingua Francogallica",
           "description": "wiktionary (non-lemma) page about French language (overview and language-specific recommendations)",
-          "score": 0.208914808693685,
+          "score": 0.2189526138337035,
           "instance_of": [
             "http://www.wikidata.org/entity/Q4663903"
+          ]
+        },
+        {
+          "qid": "Q150642",
+          "label": "Victorius Emmanuel III",
+          "description": "King of Italy from 1900 to 1946",
+          "score": 0.2168229375779629,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3393799",
+          "label": "victims of the Spanish Civil War in Navarre",
+          "description": "",
+          "score": 0.21190215688805247,
+          "instance_of": []
+        },
+        {
+          "qid": "Q10436169",
+          "label": "crime victim",
+          "description": "victim of a crime",
+          "score": 0.2112687197678229,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q813912"
           ]
         },
         {
           "qid": "Q9095226",
           "label": "victims of the Spanish Civil War",
           "description": "Répression pendant la guerre d'Espagne",
-          "score": 0.18697351229990403,
+          "score": 0.2058425107380239,
           "instance_of": []
         },
         {
-          "qid": "Q3393799",
-          "label": "victims of the Spanish Civil War in Navarre",
-          "description": "",
-          "score": 0.1852017585621324,
+          "qid": "Q109562028",
+          "label": "victim of right-wing extremism",
+          "description": "Person, die durch rechtswidrige, politisch Motivierte Handlungen geschädigt wurde",
+          "score": 0.19804279338036265,
           "instance_of": []
+        },
+        {
+          "qid": "Q30453429",
+          "label": "Victionarium:Dictiones in Project Gutenberg per frequentiam",
+          "description": "Wikimedia project page",
+          "score": 0.19665723608090327,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14204246"
+          ]
+        },
+        {
+          "qid": "Q98539351",
+          "label": "Victims",
+          "description": "vocal track by Culture Club; 1983 studio recording",
+          "score": 0.19354625679552556,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
         },
         {
           "qid": "Q207469",
           "label": "mobbing",
           "description": "bullying of an individual by a group of coworkers",
-          "score": 0.18490523388752572,
+          "score": 0.18747355630764595,
+          "instance_of": []
+        },
+        {
+          "qid": "Q42855660",
+          "label": "Victi: Blood Bitterness",
+          "description": "2006 video game",
+          "score": 0.18322194474084036,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q4375196",
+          "label": "Victionarium:Ius auctorum",
+          "description": "Wikimedia project's policy on copyrights",
+          "score": 0.1827210749108945,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14204246",
+            "http://www.wikidata.org/entity/Q4656150"
+          ]
+        },
+        {
+          "qid": "Q30461118",
+          "label": "Victionarium:Petitiones recitationum",
+          "description": "Wikimedia project page",
+          "score": 0.18220761375767844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14204246"
+          ]
+        },
+        {
+          "qid": "Q57658",
+          "label": "Princess Victoria of Hesse and by Rhine",
+          "description": "Member of the House of Hesse-Darmstadt (1863–1950)",
+          "score": 0.17323039147257802,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q57648",
+          "label": "Victoria of Baden",
+          "description": "Queen consort of Sweden (1907-1930)",
+          "score": 0.170939099587824,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q15726229",
+          "label": "Victionarium:Nuntii technici",
+          "description": "spatium Vicimediae",
+          "score": 0.1659013935804367,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14204246",
+            "http://www.wikidata.org/entity/Q298971"
+          ]
+        },
+        {
+          "qid": "Q73822303",
+          "label": "Victim of Love",
+          "description": "vocal track by Eagles; 1976 studio recording",
+          "score": 0.1617803226176061,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q60692985",
+          "label": "Victionarium:Systema Periodicum",
+          "description": "",
+          "score": 0.15859209740081348,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q35243371"
+          ]
+        },
+        {
+          "qid": "Q68916700",
+          "label": "Q68916700",
+          "description": "",
+          "score": 0.1453888088464737,
+          "instance_of": []
+        },
+        {
+          "qid": "Q1558898",
+          "label": "Victimae paschali laudes",
+          "description": "liturgical sequence for Easter Sunday",
+          "score": 0.14109893274204485,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105543609"
+          ]
+        },
+        {
+          "qid": "Q4011242",
+          "label": "Victims of Circumstance",
+          "description": "1984 album by Barclay James Harvest",
+          "score": 0.13579644656607082,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
+          ]
+        },
+        {
+          "qid": "Q20019052",
+          "label": "Q20019052",
+          "description": "",
+          "score": 0.10811591222882272,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5706159"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Uicti",
+      "lemma": "uicti",
+      "ner_label": "PERSON",
+      "start": 209,
+      "end": 214,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q151",
+          "label": "Victionarium",
+          "description": "cooperandi opus, liberum dictionarium, quod omnibus verbis ex omnibus linguis efficitur",
+          "score": 0.2831064445130965,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q122759350",
+            "http://www.wikidata.org/entity/Q15633582",
+            "http://www.wikidata.org/entity/Q14827288"
+          ]
+        },
+        {
+          "qid": "Q1851760",
+          "label": "victima",
+          "description": "person who suffers as a result of a crime or other event",
+          "score": 0.2809142585098744,
+          "instance_of": []
+        },
+        {
+          "qid": "Q5883980",
+          "label": "Holocaust victim",
+          "description": "person killed by Axis powers in a systematic campaign to exterminate European Jews",
+          "score": 0.24693344776536902,
+          "instance_of": []
+        },
+        {
+          "qid": "Q373752",
+          "label": "victimizatio",
+          "description": "process of being victimised or becoming a victim",
+          "score": 0.22929415825535265,
+          "instance_of": []
+        },
+        {
+          "qid": "Q30427338",
+          "label": "Victionarium:Nomina linguarum",
+          "description": "wiktionary page listing all supported languages, automatically generated",
+          "score": 0.22469632590518276,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q35243371",
+            "http://www.wikidata.org/entity/Q14204246"
+          ]
+        },
+        {
+          "qid": "Q73153647",
+          "label": "murder victim",
+          "description": "person who has been killed by the act of murder",
+          "score": 0.22241003935535747,
+          "instance_of": []
+        },
+        {
+          "qid": "Q21078359",
+          "label": "Victivallis",
+          "description": "genus of bacteria",
+          "score": 0.2213041178882122,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q47154746",
+          "label": "Victionarium:Lingua Italica",
+          "description": "wiktionary page",
+          "score": 0.21719017028808593,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4663903"
+          ]
+        },
+        {
+          "qid": "Q2026714",
+          "label": "victim of the Nazi regime",
+          "description": "person that suffered physically or mentally from German national socialism during Third Reich",
+          "score": 0.21304128974676134,
+          "instance_of": []
+        },
+        {
+          "qid": "Q63886906",
+          "label": "Victionarium:Lingua Sinica",
+          "description": "wiktionary (non-lemma) page about Chinese language (overview and language-specific recommendations)",
+          "score": 0.20967948999135724,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4663903"
+          ]
+        },
+        {
+          "qid": "Q15614500",
+          "label": "Victionarium:Lingua Ruthenica",
+          "description": "Wikimedia portal",
+          "score": 0.20228789786205573,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4663903"
+          ]
+        },
+        {
+          "qid": "Q14615815",
+          "label": "Victionarium:Lingua Francogallica",
+          "description": "wiktionary (non-lemma) page about French language (overview and language-specific recommendations)",
+          "score": 0.20110094374731968,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4663903"
+          ]
+        },
+        {
+          "qid": "Q3393799",
+          "label": "victims of the Spanish Civil War in Navarre",
+          "description": "",
+          "score": 0.1880021121786084,
+          "instance_of": []
+        },
+        {
+          "qid": "Q10436169",
+          "label": "crime victim",
+          "description": "victim of a crime",
+          "score": 0.18569743755985707,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q813912"
+          ]
+        },
+        {
+          "qid": "Q9095226",
+          "label": "victims of the Spanish Civil War",
+          "description": "Répression pendant la guerre d'Espagne",
+          "score": 0.183210064597973,
           "instance_of": []
         },
         {
           "qid": "Q98539351",
           "label": "Victims",
           "description": "vocal track by Culture Club; 1983 studio recording",
-          "score": 0.18408453315496445,
+          "score": 0.17835631705820562,
           "instance_of": [
             "http://www.wikidata.org/entity/Q55850593"
           ]
         },
         {
+          "qid": "Q42855660",
+          "label": "Victi: Blood Bitterness",
+          "description": "2006 video game",
+          "score": 0.17776311295373098,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q109562028",
+          "label": "victim of right-wing extremism",
+          "description": "Person, die durch rechtswidrige, politisch Motivierte Handlungen geschädigt wurde",
+          "score": 0.1728776646724769,
+          "instance_of": []
+        },
+        {
+          "qid": "Q207469",
+          "label": "mobbing",
+          "description": "bullying of an individual by a group of coworkers",
+          "score": 0.1623549404568397,
+          "instance_of": []
+        },
+        {
           "qid": "Q30453429",
           "label": "Victionarium:Dictiones in Project Gutenberg per frequentiam",
           "description": "Wikimedia project page",
-          "score": 0.1562837615609169,
+          "score": 0.15838003531098366,
           "instance_of": [
             "http://www.wikidata.org/entity/Q14204246"
           ]
@@ -228,45 +552,54 @@
           "qid": "Q73822303",
           "label": "Victim of Love",
           "description": "vocal track by Eagles; 1976 studio recording",
-          "score": 0.14820554209382908,
+          "score": 0.15293475603194612,
           "instance_of": [
             "http://www.wikidata.org/entity/Q55850593"
-          ]
-        },
-        {
-          "qid": "Q15726229",
-          "label": "Victionarium:Nuntii technici",
-          "description": "spatium Vicimediae",
-          "score": 0.14573272405862808,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q14204246",
-            "http://www.wikidata.org/entity/Q298971"
-          ]
-        },
-        {
-          "qid": "Q30461118",
-          "label": "Victionarium:Petitiones recitationum",
-          "description": "Wikimedia project page",
-          "score": 0.14265746586024763,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q14204246"
           ]
         },
         {
           "qid": "Q4375196",
           "label": "Victionarium:Ius auctorum",
           "description": "Wikimedia project's policy on copyrights",
-          "score": 0.13158794976770877,
+          "score": 0.15086840242147448,
           "instance_of": [
             "http://www.wikidata.org/entity/Q14204246",
             "http://www.wikidata.org/entity/Q4656150"
           ]
         },
         {
+          "qid": "Q30461118",
+          "label": "Victionarium:Petitiones recitationum",
+          "description": "Wikimedia project page",
+          "score": 0.15049105510115623,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14204246"
+          ]
+        },
+        {
+          "qid": "Q15726229",
+          "label": "Victionarium:Nuntii technici",
+          "description": "spatium Vicimediae",
+          "score": 0.14295274181962014,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14204246",
+            "http://www.wikidata.org/entity/Q298971"
+          ]
+        },
+        {
+          "qid": "Q60692985",
+          "label": "Victionarium:Systema Periodicum",
+          "description": "",
+          "score": 0.13771804297963777,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q35243371"
+          ]
+        },
+        {
           "qid": "Q4011242",
           "label": "Victims of Circumstance",
           "description": "1984 album by Barclay James Harvest",
-          "score": 0.1219967058194535,
+          "score": 0.12945337931492498,
           "instance_of": [
             "http://www.wikidata.org/entity/Q482994"
           ]
@@ -275,7 +608,7 @@
           "qid": "Q1558898",
           "label": "Victimae paschali laudes",
           "description": "liturgical sequence for Easter Sunday",
-          "score": 0.11981550362603419,
+          "score": 0.12290696409241908,
           "instance_of": [
             "http://www.wikidata.org/entity/Q105543609"
           ]

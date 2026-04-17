@@ -8,21 +8,19 @@
       "ner_label": "PERSON",
       "start": 28,
       "end": 35,
-      "qid": "Q117837748",
+      "qid": null,
       "same_as": [],
-      "wikidata_label": "Vibennius (Pauly-Wissowa)",
-      "wikidata_type": [
-        "Q13433827"
-      ],
-      "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-      "score": 0.2652306315945644,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q117837748",
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
       "candidates": [
         {
           "qid": "Q117837748",
           "label": "Vibennius (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2652306315945644,
+          "score": 0.2900670019434948,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -31,25 +29,16 @@
           "qid": "Q129675270",
           "label": "Vibennius 2 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2513441110650698,
+          "score": 0.2739187891284625,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q123770295",
-          "label": "Vibenna",
-          "description": "",
-          "score": 0.23498360035674914,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
           "qid": "Q108530020",
           "label": "Vibenna (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2324184366563956,
+          "score": 0.255160115758578,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
@@ -58,7 +47,7 @@
           "qid": "Q129788793",
           "label": "Vibenna 1 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.22161761323610943,
+          "score": 0.25069640676180527,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -67,9 +56,18 @@
           "qid": "Q129788800",
           "label": "Vibenna 2 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.21769745076696076,
+          "score": 0.24478055338064827,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q123770295",
+          "label": "Vibenna",
+          "description": "",
+          "score": 0.2434759904231344,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
           ]
         }
       ]

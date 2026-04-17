@@ -8,21 +8,19 @@
       "ner_label": "LOC",
       "start": 52,
       "end": 61,
-      "qid": "Q108529822",
+      "qid": null,
       "same_as": [],
-      "wikidata_label": "Vatinianus (Pauly-Wissowa)",
-      "wikidata_type": [
-        "Q1302249"
-      ],
-      "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-      "score": 0.3029063656926155,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q108529822",
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
       "candidates": [
         {
           "qid": "Q108529822",
           "label": "Vatinianus (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.3029063656926155,
+          "score": 0.29773676991462705,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
@@ -35,21 +33,30 @@
       "ner_label": "PERSON",
       "start": 75,
       "end": 81,
-      "qid": "Q111586930",
+      "qid": "Q18285141",
       "same_as": [],
-      "wikidata_label": "Calum MacNeil",
+      "wikidata_label": "Calum Menzies",
       "wikidata_type": [
         "Q5"
       ],
-      "description": "",
-      "score": 0.44476271969707387,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q111586930",
+      "description": "badminton player",
+      "score": 0.41304149419853564,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18285141",
       "candidates": [
+        {
+          "qid": "Q18285141",
+          "label": "Calum Menzies",
+          "description": "badminton player",
+          "score": 0.41304149419853564,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
         {
           "qid": "Q111586930",
           "label": "Calum MacNeil",
           "description": "",
-          "score": 0.44476271969707387,
+          "score": 0.4120047065380372,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -58,7 +65,7 @@
           "qid": "Q113091813",
           "label": "Calum Michael Macdonald",
           "description": "particle physicist in the UK",
-          "score": 0.3967394308249156,
+          "score": 0.3626977593700091,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -67,43 +74,25 @@
           "qid": "Q622720",
           "label": "Caluca",
           "description": "commune in Haute-Vienne, France",
-          "score": 0.2780261966089408,
+          "score": 0.2837665463487308,
           "instance_of": [
             "http://www.wikidata.org/entity/Q484170"
           ]
         },
         {
-          "qid": "Q17855597",
-          "label": "CALU",
-          "description": "protein-coding gene in the species Homo sapiens",
-          "score": 0.27103251362840336,
+          "qid": "Q29761956",
+          "label": "calua",
+          "description": "protein-coding gene in the species Danio rerio",
+          "score": 0.27211367086569466,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7187"
-          ]
-        },
-        {
-          "qid": "Q494926",
-          "label": "Calumet Comitatus",
-          "description": "county in Wisconsin, United States",
-          "score": 0.26923506287992865,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q12178928"
-          ]
-        },
-        {
-          "qid": "Q5024022",
-          "label": "Calum",
-          "description": "praenomen masculinum",
-          "score": 0.2674864051016894,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
           "qid": "Q2934408",
           "label": "Calu",
           "description": "Etruscan underworld deity",
-          "score": 0.26593549048358744,
+          "score": 0.2692107225006277,
           "instance_of": [
             "http://www.wikidata.org/entity/Q108553252",
             "http://www.wikidata.org/entity/Q42593818",
@@ -112,10 +101,28 @@
           ]
         },
         {
-          "qid": "Q29761956",
-          "label": "calua",
-          "description": "protein-coding gene in the species Danio rerio",
-          "score": 0.2606133510271708,
+          "qid": "Q24397381",
+          "label": "Calu",
+          "description": "protein-coding gene in the species Rattus norvegicus",
+          "score": 0.26748879919449486,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q18248080",
+          "label": "Calu",
+          "description": "protein-coding gene in the species Mus musculus",
+          "score": 0.2632198623816172,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q17855597",
+          "label": "CALU",
+          "description": "protein-coding gene in the species Homo sapiens",
+          "score": 0.259823609093825,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7187"
           ]
@@ -124,7 +131,7 @@
           "qid": "Q2837",
           "label": "Caluga",
           "description": "urbs in Russia",
-          "score": 0.2582634908457597,
+          "score": 0.2587552001078924,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7930989",
             "http://www.wikidata.org/entity/Q1549591",
@@ -132,55 +139,136 @@
           ]
         },
         {
-          "qid": "Q2645447",
-          "label": "Calumet",
-          "description": "village in Houghton County, Michigan, United States",
-          "score": 0.2581589882954573,
+          "qid": "Q21494927",
+          "label": "Calumenin",
+          "description": "mammalian protein found in Mus musculus",
+          "score": 0.2583880697290103,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q751708"
+            "http://www.wikidata.org/entity/Q8054"
           ]
         },
         {
           "qid": "Q9131",
           "label": "Calusium",
           "description": "Italiae municipium",
-          "score": 0.25804912937538965,
+          "score": 0.2557539631213461,
           "instance_of": [
             "http://www.wikidata.org/entity/Q747074"
           ]
         },
         {
-          "qid": "Q244717",
-          "label": "Caluire-et-Cuire",
-          "description": "commune in the metropolis of Lyon, France",
-          "score": 0.25728609046874906,
+          "qid": "Q29767480",
+          "label": "calub",
+          "description": "protein-coding gene in the species Danio rerio",
+          "score": 0.2547117602924506,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q484170"
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q21155041",
+          "label": "Calumenin",
+          "description": "mammalian protein found in Homo sapiens",
+          "score": 0.254653837988774,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8054"
           ]
         },
         {
           "qid": "Q100128",
           "label": "Caluscum",
           "description": "Italiae municipium",
-          "score": 0.2525403950895582,
+          "score": 0.24821573538439617,
           "instance_of": [
             "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q494926",
+          "label": "Calumet Comitatus",
+          "description": "county in Wisconsin, United States",
+          "score": 0.2470272372490254,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12178928"
+          ]
+        },
+        {
+          "qid": "Q5024022",
+          "label": "Calum",
+          "description": "praenomen masculinum",
+          "score": 0.24136927994814783,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
           "qid": "Q54564",
           "label": "Calumpit",
           "description": "municipality of the Philippines in the province of Bulacan",
-          "score": 0.2484270618784995,
+          "score": 0.2342073307860465,
           "instance_of": [
             "http://www.wikidata.org/entity/Q24764"
+          ]
+        },
+        {
+          "qid": "Q212951",
+          "label": "Calubian",
+          "description": "municipality of the Philippines in the province of Leyte",
+          "score": 0.2327338793802829,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q24764"
+          ]
+        },
+        {
+          "qid": "Q1478025",
+          "label": "Caluromys",
+          "description": "genus of mammals",
+          "score": 0.22901834696531295,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q244717",
+          "label": "Caluire-et-Cuire",
+          "description": "commune in the metropolis of Lyon, France",
+          "score": 0.22812980336673333,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
           ]
         },
         {
           "qid": "Q135860",
           "label": "Calumma",
           "description": "genus of reptiles",
-          "score": 0.23171945838974073,
+          "score": 0.22329268856690482,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q194243",
+          "label": "Caluromys derbianus",
+          "description": "species of mammal",
+          "score": 0.22229509679079057,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2645447",
+          "label": "Calumet",
+          "description": "village in Houghton County, Michigan, United States",
+          "score": 0.2220773493632292,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q751708"
+          ]
+        },
+        {
+          "qid": "Q194666",
+          "label": "Caluromys lanatus",
+          "description": "species of mammal",
+          "score": 0.22185134522292926,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -189,7 +277,7 @@
           "qid": "Q726",
           "label": "Equus ferus caballus",
           "description": "domesticated four-footed mammal from the equine family",
-          "score": 0.22745365291833877,
+          "score": 0.21353285402059555,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -198,7 +286,7 @@
           "qid": "Q194440",
           "label": "Caluromys philander",
           "description": "species of mammal",
-          "score": 0.1842275356054306,
+          "score": 0.1885821019411087,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -207,7 +295,7 @@
           "qid": "Q107198575",
           "label": "Q107198575",
           "description": "nomen gentilicium",
-          "score": 0.1710307354728381,
+          "score": 0.1408960501352946,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]

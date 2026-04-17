@@ -8,153 +8,250 @@
       "ner_label": "PERSON",
       "start": 18,
       "end": 23,
-      "qid": "Q294800",
+      "qid": "Q5530466",
       "same_as": [
-        "Gellio",
-        "Gellius",
-        "Gellius",
-        "Agellius",
-        "Agellius",
-        "Aulus Gellus",
-        "Aulus Gellius",
-        "Aulu Gelle",
-        "Aulus Gellius",
-        "Aulus-Gellius",
-        "Augellio",
-        "Gellius"
+        "Anna Gianelli Yap de Belen-Rivera"
       ],
-      "wikidata_label": "Aulus Gellius",
+      "wikidata_label": "Gelli de Belen",
       "wikidata_type": [
         "Q5"
       ],
-      "description": "2nd century Roman author and grammarian",
-      "score": 0.3445237186551094,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q294800",
+      "description": "Filipino actress",
+      "score": 0.4472101883668649,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5530466",
       "candidates": [
         {
-          "qid": "Q294800",
-          "label": "Aulus Gellius",
-          "description": "2nd century Roman author and grammarian",
-          "score": 0.3445237186551094,
+          "qid": "Q5530466",
+          "label": "Gelli de Belen",
+          "description": "Filipino actress",
+          "score": 0.4472101883668649,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q21449892",
+          "label": "Gelli",
+          "description": "nomen gentilicium",
+          "score": 0.3632066080967585,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
           "qid": "Q41153778",
           "label": "Gellius",
           "description": "genus of sponges",
-          "score": 0.34285816699266436,
+          "score": 0.3397829875349998,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q92987735",
-          "label": "Gellius",
-          "description": "praenomen masculinum",
-          "score": 0.3300188079476356,
+          "qid": "Q37297223",
+          "label": "Gellis",
+          "description": "nomen gentilicium",
+          "score": 0.3389160934167031,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q12308941"
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q29504165",
+          "label": "Gelli",
+          "description": "Grade II listed building in Anglesey. A walled enclosure set well back from the NE side of the A5025 between the junctions to Marianglas and Llanallgo.",
+          "score": 0.33413592825333277,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q37056751",
+          "label": "Gelling",
+          "description": "nomen gentilicium",
+          "score": 0.3338212231794993,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q294800",
+          "label": "Aulus Gellius",
+          "description": "2nd century Roman author and grammarian",
+          "score": 0.33208221167325974,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q32979209",
           "label": "Gellius",
           "description": "Romanum nomen",
-          "score": 0.3291567961374919,
+          "score": 0.32904624218742057,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q123519811",
+          "label": "Gelli",
+          "description": "house in Welshpool, Powys",
+          "score": 0.32666179190079375,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3947"
+          ]
+        },
+        {
+          "qid": "Q105460492",
+          "label": "Gelli Vries",
+          "description": "Holocaust victim (born 1864)",
+          "score": 0.3262331888079643,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q29500486",
+          "label": "Gelli",
+          "description": "Grade II listed building in Llandygai. Located opposite churchyard of Eglwys y Santes Fawr at junction of Lon-y-Wern (minor road to Bryn-twrw) and B 4409; low rubblestone wall with decorated iron gates and cobbled paths in front of cottage.",
+          "score": 0.32614808181921645,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q19904042",
+          "label": "Gelli",
+          "description": "village in Pembrokeshire, Wales, United Kingdom",
+          "score": 0.3229117485384146,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5084"
+          ]
+        },
+        {
+          "qid": "Q20596973",
+          "label": "Gelli",
+          "description": "hamlet in Powys, Wales, United Kingdom",
+          "score": 0.3229046205679576,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5084"
           ]
         },
         {
           "qid": "Q61480358",
           "label": "Gellius",
           "description": "subgenus of sponges",
-          "score": 0.3285903573036194,
+          "score": 0.3195859000086785,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q674741",
-          "label": "Gnaeus Gellius",
-          "description": "2nd century BC Roman historian",
-          "score": 0.3075652021169662,
+          "qid": "Q29503796",
+          "label": "Gelli",
+          "description": "Grade II listed building in Llanycrwys. Approximately 1.1km WNW of Ffaldybrenin, reached by a short farm road on the W side of minor road from Ffaldybrenin",
+          "score": 0.31761211256186167,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q489357"
           ]
         },
         {
-          "qid": "Q488449",
-          "label": "Gellius Egnatius",
-          "description": "Samnite leader of the Varriani (died 295 BC)",
-          "score": 0.2892201551924581,
+          "qid": "Q29507028",
+          "label": "Gelli",
+          "description": "Grade II listed building in Gwynedd. A terraced house fronting the street to the W of Market Square.",
+          "score": 0.3162853377560774,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q811979"
           ]
         },
         {
-          "qid": "Q109146375",
-          "label": "Gellius (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.28360733012358347,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q108275749",
-          "label": "Gellius 10 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2799996501117042,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q259083",
-          "label": "Gellius Maximus",
-          "description": "Roman usurper of the imperial throne (died 219)",
-          "score": 0.27928497357801957,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q108275750",
-          "label": "Gellius 9 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2760656068722407,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q106981931",
-          "label": "Gellius toxius",
-          "description": "species of sponges",
-          "score": 0.27271526008844377,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q116767024",
-          "label": "Gellius Flieringa",
-          "description": "Dutch management consultant",
-          "score": 0.2321354620158672,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q113379034",
-          "label": "Q113379034",
+          "qid": "Q37179586",
+          "label": "Gellings",
           "description": "nomen gentilicium",
-          "score": 0.13244951913754147,
+          "score": 0.31538338283697764,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q132579902",
+          "label": "Gelli",
+          "description": "house in Llanfrothen",
+          "score": 0.3034114184478918,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3947"
+          ]
+        },
+        {
+          "qid": "Q5530463",
+          "label": "Gelli",
+          "description": "village in Rhondda Cynon Taf, Wales",
+          "score": 0.3025560016433398,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q20586616",
+          "label": "Y Gaer, Pencarreg",
+          "description": "hillfort in Carmarthenshire",
+          "score": 0.2966128438214461,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28045079"
+          ]
+        },
+        {
+          "qid": "Q29493757",
+          "label": "Gelli",
+          "description": "Grade II listed building in Brithdir and Llanfachreth.",
+          "score": 0.2927290650705497,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q16425050",
+          "label": "Gellir",
+          "description": "praenomen masculinum",
+          "score": 0.29246697689999235,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q17744077",
+          "label": "Gelli",
+          "description": "building in Nantcwnlle, United Kingdom",
+          "score": 0.2869736614326636,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41176"
+          ]
+        },
+        {
+          "qid": "Q947213",
+          "label": "Gellin",
+          "description": "commune in Doubs, France",
+          "score": 0.27859074613361645,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q4118440",
+          "label": "Gelliodes",
+          "description": "genus of sponges",
+          "score": 0.27746932208538055,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2287323",
+          "label": "Gelliodes callista",
+          "description": "species of sponge",
+          "score": 0.21122318667173384,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
           ]
         }
       ]

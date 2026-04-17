@@ -1,0 +1,66 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_058.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Lesbia",
+      "lemma": "Lesbia",
+      "ner_label": "PERSON",
+      "start": 7,
+      "end": 13,
+      "qid": "Q1235482",
+      "wikidata_label": "Lesbia",
+      "wikidata_type": ["Q1235482"],
+      "description": "lover of Catullus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1235482"
+    },
+    {
+      "surface_form": "Lesbia",
+      "lemma": "Lesbia",
+      "ner_label": "PERSON",
+      "start": 21,
+      "end": 27,
+      "qid": "Q1235482",
+      "wikidata_label": "Lesbia",
+      "wikidata_type": ["Q1235482"],
+      "description": "lover of Catullus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1235482"
+    },
+    {
+      "surface_form": "Lesbia",
+      "lemma": "Lesbia",
+      "ner_label": "PERSON",
+      "start": 34,
+      "end": 40,
+      "qid": "Q1235482",
+      "wikidata_label": "Lesbia",
+      "wikidata_type": ["Q1235482"],
+      "description": "lover of Catullus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1235482"
+    },
+    {
+      "surface_form": "Catullus",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 48,
+      "end": 56,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": ["Q163079"],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    },
+    {
+      "surface_form": "Remi",
+      "lemma": "Remus",
+      "ner_label": "PERSON",
+      "start": 120,
+      "end": 124,
+      "qid": "Q1242632",
+      "wikidata_label": "Remus",
+      "wikidata_type": ["Q1242632"],
+      "description": "one of the twin brothers of Rome's foundation myth",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1242632"
+    }
+  ]
+}

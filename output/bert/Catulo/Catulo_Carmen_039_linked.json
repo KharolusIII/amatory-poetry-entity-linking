@@ -15,14 +15,14 @@
         "Q5"
       ],
       "description": "ancient Roman poet",
-      "score": 0.4753133110702038,
+      "score": 0.4691383361816406,
       "wikidata_url": "https://www.wikidata.org/wiki/Q987887",
       "candidates": [
         {
           "qid": "Q987887",
           "label": "Egnatius",
           "description": "ancient Roman poet",
-          "score": 0.4753133110702038,
+          "score": 0.4691383361816406,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -31,7 +31,7 @@
           "qid": "Q11918149",
           "label": "Egnatius",
           "description": "militaire romain",
-          "score": 0.46737494468688967,
+          "score": 0.46193567961454396,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -40,7 +40,7 @@
           "qid": "Q1223531",
           "label": "Egnatius Lucillus",
           "description": "Roman senator and consul (died 268)",
-          "score": 0.4643609745979309,
+          "score": 0.42584335422515873,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -49,7 +49,7 @@
           "qid": "Q84702867",
           "label": "Egnatius Verecundus",
           "description": "prefect of Cavalry Regiment Augusta",
-          "score": 0.41561890923314626,
+          "score": 0.4151634164982372,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -58,7 +58,7 @@
           "qid": "Q651728",
           "label": "Egnatius Victor Marinianus",
           "description": "3rd century Roman military officer and senator",
-          "score": 0.39326295698390284,
+          "score": 0.37735618012354655,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -67,7 +67,7 @@
           "qid": "Q58178312",
           "label": "Egnatius",
           "description": "praenomen masculinum",
-          "score": 0.2934267982840538,
+          "score": 0.2948170006275177,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
           ]
@@ -76,7 +76,7 @@
           "qid": "Q14627073",
           "label": "Egnatius",
           "description": "genus of insects",
-          "score": 0.28214821666479106,
+          "score": 0.2698620565235615,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -85,16 +85,34 @@
           "qid": "Q32979099",
           "label": "Egnatius",
           "description": "Romanum nomen",
-          "score": 0.2542748915652434,
+          "score": 0.2594965490202109,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q15807422",
+          "label": "Egnatius",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.24460020065307617,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q10480306",
+          "label": "Egnatius apicalis",
+          "description": "species of insect",
+          "score": 0.23963464266061782,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q639822",
           "label": "Egnatius Lucilianus",
           "description": "Roman governor of Britain",
-          "score": 0.23153759174876737,
+          "score": 0.23652815007501177,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -103,16 +121,25 @@
           "qid": "Q1216340",
           "label": "Egnatius Dexter Maximus",
           "description": "politician",
-          "score": 0.22758783854303816,
+          "score": 0.21745295755324823,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q108387520",
-          "label": "Egnatius 35 (Pauly-Wissowa)",
+          "qid": "Q108275824",
+          "label": "Egnatius 1 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.21924952180612656,
+          "score": 0.20644264443247923,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109565661",
+          "label": "Egnatius 10 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2042002639316377,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -121,16 +148,52 @@
           "qid": "Q108275807",
           "label": "Egnatius 5 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.20278537197440277,
+          "score": 0.20171130149095665,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
-          "qid": "Q108275824",
-          "label": "Egnatius 1 (Pauly-Wissowa)",
+          "qid": "Q110940586",
+          "label": "Egnatius 9 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.20142594797938476,
+          "score": 0.19675355328648697,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109565656",
+          "label": "Egnatius 17 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.188316024332529,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109352797",
+          "label": "Egnatius 29 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.18491446362364858,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108387520",
+          "label": "Egnatius 35 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1831994893543777,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108332853",
+          "label": "Egnatius 37 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.17982840859819024,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -139,7 +202,7 @@
           "qid": "Q34620445",
           "label": "Egnatius 19 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.1958436137579736,
+          "score": 0.17334591509330838,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
@@ -159,14 +222,14 @@
         "Q5"
       ],
       "description": "ancient Roman poet",
-      "score": 0.4757511883974075,
+      "score": 0.4744480505585671,
       "wikidata_url": "https://www.wikidata.org/wiki/Q987887",
       "candidates": [
         {
           "qid": "Q987887",
           "label": "Egnatius",
           "description": "ancient Roman poet",
-          "score": 0.4757511883974075,
+          "score": 0.4744480505585671,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -175,16 +238,7 @@
           "qid": "Q11918149",
           "label": "Egnatius",
           "description": "militaire romain",
-          "score": 0.4678092479705811,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q1223531",
-          "label": "Egnatius Lucillus",
-          "description": "Roman senator and consul (died 268)",
-          "score": 0.4604188180148602,
+          "score": 0.4672767154872417,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -193,7 +247,25 @@
           "qid": "Q84702867",
           "label": "Egnatius Verecundus",
           "description": "prefect of Cavalry Regiment Augusta",
-          "score": 0.42315404572420645,
+          "score": 0.4300254293613963,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1223531",
+          "label": "Egnatius Lucillus",
+          "description": "Roman senator and consul (died 268)",
+          "score": 0.421309830904007,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1248608",
+          "label": "Egnatia Mariniana",
+          "description": "wife of Roman Emperor Valerian and mother of emperor Gallienus",
+          "score": 0.3925668933210166,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -202,7 +274,7 @@
           "qid": "Q651728",
           "label": "Egnatius Victor Marinianus",
           "description": "3rd century Roman military officer and senator",
-          "score": 0.39623809004531185,
+          "score": 0.38569242203936854,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -211,61 +283,99 @@
           "qid": "Q58178312",
           "label": "Egnatius",
           "description": "praenomen masculinum",
-          "score": 0.2930516108870507,
+          "score": 0.2996994122862816,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
-          "qid": "Q14627073",
-          "label": "Egnatius",
-          "description": "genus of insects",
-          "score": 0.2805536836385727,
+          "qid": "Q732732",
+          "label": "Egnatia",
+          "description": "archaeological site in Italy",
+          "score": 0.2879844851524402,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
+            "http://www.wikidata.org/entity/Q15661340",
+            "http://www.wikidata.org/entity/Q2974842",
+            "http://www.wikidata.org/entity/Q839954"
           ]
         },
         {
           "qid": "Q32979099",
           "label": "Egnatius",
           "description": "Romanum nomen",
-          "score": 0.2538446048895518,
+          "score": 0.2637107520053784,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
           ]
         },
         {
-          "qid": "Q1216340",
-          "label": "Egnatius Dexter Maximus",
-          "description": "politician",
-          "score": 0.22683852992711523,
+          "qid": "Q5348131",
+          "label": "Egnatii",
+          "description": "gens Romana",
+          "score": 0.23750213655141683,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q899409"
           ]
         },
         {
           "qid": "Q639822",
           "label": "Egnatius Lucilianus",
           "description": "Roman governor of Britain",
-          "score": 0.2257184588246875,
+          "score": 0.2329943128758007,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q108387520",
-          "label": "Egnatius 35 (Pauly-Wissowa)",
+          "qid": "Q3049215",
+          "label": "Egnatiinae",
+          "description": "subfamily of grasshoppers",
+          "score": 0.2281150870025158,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q10480285",
+          "label": "Egnatiella",
+          "description": "genus of insects",
+          "score": 0.2243325151503086,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q10480291",
+          "label": "Egnatioides",
+          "description": "genus of insects",
+          "score": 0.22384156949425998,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1216340",
+          "label": "Egnatius Dexter Maximus",
+          "description": "politician",
+          "score": 0.22165171436725123,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q108275834",
+          "label": "Egnatianus (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.21518946202028366,
+          "score": 0.20520775540202268,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
-          "qid": "Q108275807",
-          "label": "Egnatius 5 (Pauly-Wissowa)",
+          "qid": "Q109565661",
+          "label": "Egnatius 10 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.1979233719262422,
+          "score": 0.20103510977256867,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -274,7 +384,61 @@
           "qid": "Q108275824",
           "label": "Egnatius 1 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.19640501363604673,
+          "score": 0.20079660786717546,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108275807",
+          "label": "Egnatius 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.19603964982956062,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q110940586",
+          "label": "Egnatius 9 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.19352985991566787,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109352797",
+          "label": "Egnatius 29 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1811834706507978,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q20001962",
+          "label": "Egnatia (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.18085145625746113,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q108332853",
+          "label": "Egnatius 37 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.17591143795776934,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108387520",
+          "label": "Egnatius 35 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.17563435570824712,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -283,9 +447,18 @@
           "qid": "Q34620445",
           "label": "Egnatius 19 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.19299041391838162,
+          "score": 0.16966335946250527,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q112845939",
+          "label": "Egnatia via (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.16821786102020378,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         }
       ]
@@ -300,9 +473,6 @@
       "same_as": [
         "Aulus Sabinus",
         "Aulus Sabinus",
-        "Aulus Sabinus",
-        "Aulus Masurius Sabinus",
-        "Aulus Sabinus",
         "Aulo Sabino",
         "Aulus Masurius Sabinus",
         "Sabinus Poeta"
@@ -312,23 +482,14 @@
         "Q5"
       ],
       "description": "Latin poet",
-      "score": 0.8032269829511642,
+      "score": 0.8016566434502602,
       "wikidata_url": "https://www.wikidata.org/wiki/Q546629",
       "candidates": [
         {
           "qid": "Q546629",
           "label": "Sabinus",
           "description": "Latin poet",
-          "score": 0.8032269829511642,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q123886834",
-          "label": "Sabinus",
-          "description": "Indonesian politician (born 1970 in Mempawah)",
-          "score": 0.5732296208540599,
+          "score": 0.8016566434502602,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -337,7 +498,25 @@
           "qid": "Q109916203",
           "label": "Sabinus",
           "description": "toreuticien antique",
-          "score": 0.560249462723732,
+          "score": 0.5573824226856232,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q123886834",
+          "label": "Sabinus",
+          "description": "Indonesian politician (born 1970 in Mempawah)",
+          "score": 0.5423156330982845,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q120355710",
+          "label": "Sabinus",
+          "description": "Greek church historian",
+          "score": 0.5363165140151978,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -346,25 +525,7 @@
           "qid": "Q107615165",
           "label": "Sabinus",
           "description": "corinthiarius during the reign of Augustus",
-          "score": 0.5499915152788163,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q11946577",
-          "label": "Sabinus",
-          "description": "sophist",
-          "score": 0.5285549119114876,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q64780977",
-          "label": "Sabinus",
-          "description": "episcopus catholicus",
-          "score": 0.5277653634548187,
+          "score": 0.5355451911687851,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -373,7 +534,25 @@
           "qid": "Q97137582",
           "label": "Sabinus",
           "description": "gladiator and lover of empress Messalina",
-          "score": 0.5255616337060929,
+          "score": 0.5285086840391159,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11946577",
+          "label": "Sabinus",
+          "description": "sophist",
+          "score": 0.5262196734547615,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q64780977",
+          "label": "Sabinus",
+          "description": "episcopus catholicus",
+          "score": 0.5051793865859509,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -382,16 +561,25 @@
           "qid": "Q3460530",
           "label": "Sabinus",
           "description": "episcopus Canusinus",
-          "score": 0.3540014177560807,
+          "score": 0.33803166598081585,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q61042185",
+          "label": "Sabinus",
+          "description": "Romanum cognomen",
+          "score": 0.3377636998891831,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
           ]
         },
         {
           "qid": "Q11946568",
           "label": "Sabinus",
           "description": "ancient Roman doctor",
-          "score": 0.34027676880359653,
+          "score": 0.33556471765041357,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -400,34 +588,79 @@
           "qid": "Q7396201",
           "label": "Sabinus",
           "description": "praenomen masculinum",
-          "score": 0.334918063879013,
+          "score": 0.3287694752216339,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
-          ]
-        },
-        {
-          "qid": "Q61042185",
-          "label": "Sabinus",
-          "description": "Romanum cognomen",
-          "score": 0.3330430924892426,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q777342"
           ]
         },
         {
           "qid": "Q45263506",
           "label": "Sabinus",
           "description": "dictionary entry",
-          "score": 0.33120368719100957,
+          "score": 0.3139962166547775,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1580166"
+          ]
+        },
+        {
+          "qid": "Q3460596",
+          "label": "Sabinus Valière",
+          "description": "French journalist and politician (1880–1964)",
+          "score": 0.27012240461327813,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1242472",
+          "label": "Sabinus Baring-Gould",
+          "description": "English hagiographer, antiquarian, novelist, eclectic scholar, folk song collector (1834-1924)",
+          "score": 0.22186118082867728,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109937373",
+          "label": "Sabinus 28 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21914590655854252,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109937366",
+          "label": "Sabinus 35 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20782956614187267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109937364",
+          "label": "Sabinus 36 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20296547397068052,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q204261",
+          "label": "Sabinus Berthelot",
+          "description": "botanicus",
+          "score": 0.19117089174687857,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q59769232",
           "label": "Q59769232",
           "description": "nomen gentilicium",
-          "score": 0.19232651660839714,
+          "score": 0.178567986326913,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
@@ -440,23 +673,19 @@
       "ner_label": "PERSON",
       "start": 402,
       "end": 408,
-      "qid": "Q2330524",
-      "same_as": [
-        "San Tiburzio"
-      ],
-      "wikidata_label": "Saint Tiburtius",
-      "wikidata_type": [
-        "Q5"
-      ],
-      "description": "Christian martyr",
-      "score": 0.2980095833539963,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q2330524",
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
       "candidates": [
         {
           "qid": "Q2330524",
           "label": "Saint Tiburtius",
           "description": "Christian martyr",
-          "score": 0.2980095833539963,
+          "score": 0.2799821078777313,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -465,7 +694,7 @@
           "qid": "Q7402441",
           "label": "Saints Tiburtius, Valerian and Maximus",
           "description": "three Christian martyrs who were buried on 14 April of some unspecified year in the Catacombs of Praetextatus",
-          "score": 0.27089372105670695,
+          "score": 0.27247155733180767,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16334295"
           ]
@@ -480,7 +709,6 @@
       "end": 425,
       "qid": "Q21339549",
       "same_as": [
-        "Umber",
         "Umber"
       ],
       "wikidata_label": "Ray E. Umber",
@@ -488,14 +716,14 @@
         "Q5"
       ],
       "description": "botanist",
-      "score": 0.4779891368746757,
+      "score": 0.49457357719540596,
       "wikidata_url": "https://www.wikidata.org/wiki/Q21339549",
       "candidates": [
         {
           "qid": "Q21339549",
           "label": "Ray E. Umber",
           "description": "botanist",
-          "score": 0.4779891368746757,
+          "score": 0.49457357719540596,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -504,7 +732,16 @@
           "qid": "Q943378",
           "label": "Umberto Orsini",
           "description": "Italian actor (b. 1934)",
-          "score": 0.4677503840703714,
+          "score": 0.4737591357607591,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q21388256",
+          "label": "Umberto Parenti",
+          "description": "Italian entomologist",
+          "score": 0.4336618259549141,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -513,7 +750,7 @@
           "qid": "Q365060",
           "label": "Humbertus Tozzi",
           "description": "Italian singer-songwriter (1952-)",
-          "score": 0.44433673620224,
+          "score": 0.42208686023950576,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -522,16 +759,35 @@
           "qid": "Q113546713",
           "label": "Umberto Berzano",
           "description": "researcher in particle physics",
-          "score": 0.4109168509642283,
+          "score": 0.4134539927045504,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q901731",
+          "label": "umber",
+          "description": "brown or reddish-brown earth pigment",
+          "score": 0.32376073151826856,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q376431",
+            "http://www.wikidata.org/entity/Q1075"
           ]
         },
         {
           "qid": "Q37217822",
           "label": "Umber",
           "description": "nomen gentilicium",
-          "score": 0.3227208087841669,
+          "score": 0.3230507204929987,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q55346404",
+          "label": "Umbers",
+          "description": "nomen gentilicium",
+          "score": 0.32034891834764767,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
@@ -540,26 +796,25 @@
           "qid": "Q2478120",
           "label": "Umberto",
           "description": "praenomen masculinum",
-          "score": 0.3206088095903397,
+          "score": 0.31905326247215277,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
-          "qid": "Q901731",
-          "label": "umber",
-          "description": "brown or reddish-brown earth pigment",
-          "score": 0.32018793523311617,
+          "qid": "Q110856617",
+          "label": "Umberg",
+          "description": "nomen gentilicium",
+          "score": 0.3135313264122515,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q376431",
-            "http://www.wikidata.org/entity/Q1075"
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
           "qid": "Q7881249",
           "label": "Umberger",
           "description": "nomen gentilicium",
-          "score": 0.29857183289833555,
+          "score": 0.30012900275297655,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
@@ -568,63 +823,61 @@
           "qid": "Q119575421",
           "label": "Umber",
           "description": "painting by Emma Francis (b.1975), Southampton Solent University",
-          "score": 0.28642448261380193,
+          "score": 0.2826371230185032,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3305213"
           ]
         },
         {
-          "qid": "Q12807",
-          "label": "Humbertus Eco",
-          "description": "Italian semiotician, essayist, philosopher, literary critic, and novelist (1932–2016)",
-          "score": 0.2737272342046102,
+          "qid": "Q104621289",
+          "label": "Umbertina",
+          "description": "praenomen femininum",
+          "score": 0.2552427541996752,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q31879568",
-          "label": "Amberg",
-          "description": "German municipality seat",
-          "score": 0.25981419281526047,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q15303838",
-            "http://www.wikidata.org/entity/Q1493533",
-            "http://www.wikidata.org/entity/Q253019"
-          ]
-        },
-        {
-          "qid": "Q7881244",
-          "label": "Umber",
-          "description": "album by Bitch Magnet",
-          "score": 0.25750125050544737,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q482994"
-          ]
-        },
-        {
-          "qid": "Q152797",
-          "label": "Humbertus Boccioni",
-          "description": "Italian painter and sculptor (1882-1916)",
-          "score": 0.2512109193362688,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q11879590"
           ]
         },
         {
           "qid": "Q100323205",
           "label": "Umber",
           "description": "painting collection of National Gallery of Modern Art, Bangalore",
-          "score": 0.24963782504200935,
+          "score": 0.25467298179864883,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q1123779",
+          "label": "Umberto Bindi",
+          "description": "Italian recording artist and singer-songwriter",
+          "score": 0.25404091974099474,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q12807",
+          "label": "Humbertus Eco",
+          "description": "Italian semiotician, essayist, philosopher, literary critic, and novelist (1932–2016)",
+          "score": 0.25150081415971115,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q7881244",
+          "label": "Umber",
+          "description": "album by Bitch Magnet",
+          "score": 0.2509779639542103,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
           ]
         },
         {
           "qid": "Q1056178",
           "label": "Umberto Spadaro",
           "description": "Italian actor (1904–1981)",
-          "score": 0.2456148758530617,
+          "score": 0.24494459182024003,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -633,16 +886,34 @@
           "qid": "Q651982",
           "label": "Umberto D.",
           "description": "1952 Italian film by Vittorio De Sica",
-          "score": 0.2432145247856776,
+          "score": 0.24182953263322512,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q104621332",
+          "label": "Umberta",
+          "description": "praenomen femininum",
+          "score": 0.23948450237512592,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q152797",
+          "label": "Humbertus Boccioni",
+          "description": "Italian painter and sculptor (1882-1916)",
+          "score": 0.23341090859551183,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q780378",
           "label": "Humbertus Veronesi",
           "description": "Italian oncologist and politician (1925-2016)",
-          "score": 0.23712730472502502,
+          "score": 0.22784513150868207,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -651,16 +922,25 @@
           "qid": "Q98507970",
           "label": "Umber",
           "description": "1967 nuclear weapons test",
-          "score": 0.22097670342773199,
+          "score": 0.21970042120665312,
           "instance_of": [
             "http://www.wikidata.org/entity/Q210112"
+          ]
+        },
+        {
+          "qid": "Q291200",
+          "label": "Humbertus Nobile",
+          "description": "Italian aeronautical engineer and Arctic explorer (1885-1978)",
+          "score": 0.21422892638615193,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q47832",
           "label": "Humbertus Bossi",
           "description": "Italian politician (1941-2026)",
-          "score": 0.21934951841831207,
+          "score": 0.2076157659292221,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -669,7 +949,7 @@
           "qid": "Q294826",
           "label": "Humbertus Giordano",
           "description": "Italian opera composer (1867–1948)",
-          "score": 0.20886375429955395,
+          "score": 0.20113638388839633,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -712,40 +992,40 @@
         "Q4204501"
       ],
       "description": "ancient Celtic peoples of the Iberian Peninsula",
-      "score": 0.5254984809896525,
+      "score": 0.5404631419918117,
       "wikidata_url": "https://www.wikidata.org/wiki/Q5011445",
       "candidates": [
         {
           "qid": "Q5011445",
           "label": "Celtiberi",
           "description": "ancient Celtic peoples of the Iberian Peninsula",
-          "score": 0.5254984809896525,
+          "score": 0.5404631419918117,
           "instance_of": [
             "http://www.wikidata.org/entity/Q4204501"
           ]
         },
         {
-          "qid": "Q116798230",
-          "label": "celtiberian oppidum",
-          "description": "celtiberian city in historical records",
-          "score": 0.34197542051474256,
-          "instance_of": []
-        },
-        {
           "qid": "Q37012",
           "label": "Celtiberian",
           "description": "language",
-          "score": 0.34131358022752556,
+          "score": 0.3612130632525996,
           "instance_of": [
             "http://www.wikidata.org/entity/Q436240",
             "http://www.wikidata.org/entity/Q45762"
           ]
         },
         {
+          "qid": "Q116798230",
+          "label": "celtiberian oppidum",
+          "description": "celtiberian city in historical records",
+          "score": 0.35112988034884135,
+          "instance_of": []
+        },
+        {
           "qid": "Q11913408",
           "label": "Celtiberia",
           "description": "in quibus habitabat in Italiam ad conventus Hiberico peninsula participes tribuum celtíberas",
-          "score": 0.33322078883647915,
+          "score": 0.3473891690373421,
           "instance_of": [
             "http://www.wikidata.org/entity/Q4835091",
             "http://www.wikidata.org/entity/Q1620908"
@@ -755,17 +1035,26 @@
           "qid": "Q28662813",
           "label": "Celtiberian Range",
           "description": "geographical region of Spain traversed by the Iberian System with low population density and scarce infrastructure",
-          "score": 0.3032228687405586,
+          "score": 0.30960187256336213,
           "instance_of": [
             "http://www.wikidata.org/entity/Q618123",
             "http://www.wikidata.org/entity/Q82794"
           ]
         },
         {
+          "qid": "Q60717989",
+          "label": "celtiberian art",
+          "description": "",
+          "score": 0.30773375734038977,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1792644"
+          ]
+        },
+        {
           "qid": "Q779471",
           "label": "Celtiberian",
           "description": "ancient writing system from the Iberian peninsula",
-          "score": 0.2887757440930918,
+          "score": 0.30455904210868634,
           "instance_of": [
             "http://www.wikidata.org/entity/Q29517555",
             "http://www.wikidata.org/entity/Q4004706",
@@ -774,19 +1063,33 @@
           ]
         },
         {
+          "qid": "Q17576774",
+          "label": "Celtiberian hillfort",
+          "description": "",
+          "score": 0.2971365592309407,
+          "instance_of": []
+        },
+        {
           "qid": "Q5794485",
           "label": "Celtiberian culture",
           "description": "",
-          "score": 0.2670450743039449,
+          "score": 0.28411707987387974,
           "instance_of": [
             "http://www.wikidata.org/entity/Q465299"
           ]
         },
         {
+          "qid": "Q18207659",
+          "label": "Celtiberian confederacy",
+          "description": "",
+          "score": 0.27698022953925594,
+          "instance_of": []
+        },
+        {
           "qid": "Q2880833",
           "label": "Celtiberian necropolis of Navafría",
           "description": "archäologische Stätte in Spanien",
-          "score": 0.24859181503454844,
+          "score": 0.2618872166673342,
           "instance_of": [
             "http://www.wikidata.org/entity/Q125856613"
           ]
@@ -795,16 +1098,25 @@
           "qid": "Q2446231",
           "label": "Bella celtiberica",
           "description": "second century BCE insurections against Roman rule by Iberian Celts",
-          "score": 0.2417552660405636,
+          "score": 0.25300309613347055,
           "instance_of": [
             "http://www.wikidata.org/entity/Q104212151"
+          ]
+        },
+        {
+          "qid": "Q6355705",
+          "label": "Celtiberian necropolises",
+          "description": "Wikimedia list article",
+          "score": 0.25065301656723027,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13406463"
           ]
         },
         {
           "qid": "Q37600142",
           "label": "Celtiberi (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.23936886819023076,
+          "score": 0.24548437850493374,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -813,7 +1125,7 @@
           "qid": "Q52152264",
           "label": "Celtíberos: tras las huellas de Numancia",
           "description": "coordinated work",
-          "score": 0.1746193394064903,
+          "score": 0.18204822689294814,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7725634"
           ]
@@ -830,18 +1142,12 @@
       "same_as": [
         "Celtiberia",
         "Celtiberia",
-        "Lappland des Mittelmeers",
-        "Spanisch Lappland",
-        "Südlappland",
         "Lapland of the Mediterranean",
         "South Lapland",
         "Spanish Lapland",
         "Laponia del Mediterráneo",
         "Laponia del Sur",
         "Laponia española",
-        "Laponie de la Méditerranée",
-        "Laponie du Sud",
-        "Laponie espagnole",
         "Lapponia del Mediterraneo",
         "Lapponia meridionale",
         "Lapponia spagnola"
@@ -852,60 +1158,70 @@
         "Q82794"
       ],
       "description": "geographical region of Spain traversed by the Iberian System with low population density and scarce infrastructure",
-      "score": 0.5254112628102302,
+      "score": 0.5296684515476227,
       "wikidata_url": "https://www.wikidata.org/wiki/Q28662813",
       "candidates": [
         {
           "qid": "Q28662813",
           "label": "Celtiberian Range",
           "description": "geographical region of Spain traversed by the Iberian System with low population density and scarce infrastructure",
-          "score": 0.5254112628102302,
+          "score": 0.5296684515476227,
           "instance_of": [
             "http://www.wikidata.org/entity/Q618123",
             "http://www.wikidata.org/entity/Q82794"
           ]
         },
         {
-          "qid": "Q116798230",
-          "label": "celtiberian oppidum",
-          "description": "celtiberian city in historical records",
-          "score": 0.36746572779539305,
-          "instance_of": []
-        },
-        {
-          "qid": "Q11913408",
-          "label": "Celtiberia",
-          "description": "in quibus habitabat in Italiam ad conventus Hiberico peninsula participes tribuum celtíberas",
-          "score": 0.3618478546539942,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q4835091",
-            "http://www.wikidata.org/entity/Q1620908"
-          ]
-        },
-        {
           "qid": "Q37012",
           "label": "Celtiberian",
           "description": "language",
-          "score": 0.35869933324200765,
+          "score": 0.3750408660088267,
           "instance_of": [
             "http://www.wikidata.org/entity/Q436240",
             "http://www.wikidata.org/entity/Q45762"
           ]
         },
         {
+          "qid": "Q11913408",
+          "label": "Celtiberia",
+          "description": "in quibus habitabat in Italiam ad conventus Hiberico peninsula participes tribuum celtíberas",
+          "score": 0.37061808804670965,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4835091",
+            "http://www.wikidata.org/entity/Q1620908"
+          ]
+        },
+        {
+          "qid": "Q116798230",
+          "label": "celtiberian oppidum",
+          "description": "celtiberian city in historical records",
+          "score": 0.36748876797083097,
+          "instance_of": []
+        },
+        {
           "qid": "Q5011445",
           "label": "Celtiberi",
           "description": "ancient Celtic peoples of the Iberian Peninsula",
-          "score": 0.33514856722794084,
+          "score": 0.3434081214352658,
           "instance_of": [
             "http://www.wikidata.org/entity/Q4204501"
+          ]
+        },
+        {
+          "qid": "Q104056865",
+          "label": "Celtiberia",
+          "description": "",
+          "score": 0.3325791776180267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421",
+            "http://www.wikidata.org/entity/Q737498"
           ]
         },
         {
           "qid": "Q779471",
           "label": "Celtiberian",
           "description": "ancient writing system from the Iberian peninsula",
-          "score": 0.31733503001076835,
+          "score": 0.32794088678700584,
           "instance_of": [
             "http://www.wikidata.org/entity/Q29517555",
             "http://www.wikidata.org/entity/Q4004706",
@@ -917,25 +1233,48 @@
           "qid": "Q60717989",
           "label": "celtiberian art",
           "description": "",
-          "score": 0.30170027136802674,
+          "score": 0.319112018942833,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1792644"
           ]
         },
         {
+          "qid": "Q11301223",
+          "label": "Celtiberian War",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.304785133600235,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q17576774",
+          "label": "Celtiberian hillfort",
+          "description": "",
+          "score": 0.301682086288929,
+          "instance_of": []
+        },
+        {
           "qid": "Q5794485",
           "label": "Celtiberian culture",
           "description": "",
-          "score": 0.2885896487482663,
+          "score": 0.2988541944273587,
           "instance_of": [
             "http://www.wikidata.org/entity/Q465299"
           ]
         },
         {
+          "qid": "Q18207659",
+          "label": "Celtiberian confederacy",
+          "description": "",
+          "score": 0.29234794107350437,
+          "instance_of": []
+        },
+        {
           "qid": "Q2880833",
           "label": "Celtiberian necropolis of Navafría",
           "description": "archäologische Stätte in Spanien",
-          "score": 0.268946654326988,
+          "score": 0.2753799058271177,
           "instance_of": [
             "http://www.wikidata.org/entity/Q125856613"
           ]
@@ -944,7 +1283,7 @@
           "qid": "Q2446231",
           "label": "Bella celtiberica",
           "description": "second century BCE insurections against Roman rule by Iberian Celts",
-          "score": 0.26085056877798507,
+          "score": 0.26916111848420565,
           "instance_of": [
             "http://www.wikidata.org/entity/Q104212151"
           ]
@@ -953,7 +1292,7 @@
           "qid": "Q6355705",
           "label": "Celtiberian necropolises",
           "description": "Wikimedia list article",
-          "score": 0.25505496491404145,
+          "score": 0.26074210633249845,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13406463"
           ]

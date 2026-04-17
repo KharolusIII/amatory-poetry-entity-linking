@@ -11,7 +11,6 @@
       "qid": "Q4649",
       "same_as": [
         "Juppiter",
-        "Iovis",
         "Diespiter",
         "Giove adventus",
         "Giove Feretrio",
@@ -26,21 +25,8 @@
         "Juppiter",
         "Jove",
         "Iuppiter",
-        "Iuppiter",
         "Iupiter",
-        "Jupin",
         "Jove",
-        "Iovialis",
-        "Iovis",
-        "Iupiter",
-        "Iupiter Optimus Maximus",
-        "Iuppiter Elicius",
-        "Iuppiter Feretrius",
-        "Iuppiter Fulgur",
-        "Iuppiter Optimus Maximus",
-        "Iuppiter Tonans",
-        "Jupiter Optimus Maximus",
-        "Juppiter",
         "Diespiter",
         "Dju Pater",
         "Ioue",
@@ -53,14 +39,14 @@
         "Q1589492"
       ],
       "description": "Maximus deus Romanorum",
-      "score": 0.4624362204968929,
+      "score": 0.46987646043300624,
       "wikidata_url": "https://www.wikidata.org/wiki/Q4649",
       "candidates": [
         {
           "qid": "Q4649",
           "label": "Iuppiter",
           "description": "Maximus deus Romanorum",
-          "score": 0.4624362204968929,
+          "score": 0.46987646043300624,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11688446",
             "http://www.wikidata.org/entity/Q6058157",
@@ -71,7 +57,7 @@
           "qid": "Q3768510",
           "label": "Iuppiter Latiaris",
           "description": "aspect of the Roman god Jupiter",
-          "score": 0.4083933776795864,
+          "score": 0.42636830868124964,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16685255",
             "http://www.wikidata.org/entity/Q11688446"
@@ -81,7 +67,7 @@
           "qid": "Q890208",
           "label": "Jupiter Dolichenus",
           "description": "roman deity",
-          "score": 0.3839976537724336,
+          "score": 0.3915459666152795,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16685255",
             "http://www.wikidata.org/entity/Q11688446"
@@ -91,7 +77,7 @@
           "qid": "Q319",
           "label": "Iuppiter",
           "description": "fifth planet in the Solar System and largest among all; gaseous giant mainly composed of hydrogen and helium",
-          "score": 0.3272202546397845,
+          "score": 0.33195444742838537,
           "instance_of": [
             "http://www.wikidata.org/entity/Q844911",
             "http://www.wikidata.org/entity/Q121750",
@@ -102,7 +88,7 @@
           "qid": "Q986329",
           "label": "Iupiter",
           "description": "town located in Palm Beach County, Florida, United States",
-          "score": 0.32048337752620376,
+          "score": 0.32370739276210464,
           "instance_of": [
             "http://www.wikidata.org/entity/Q15127012"
           ]
@@ -111,7 +97,7 @@
           "qid": "Q15615462",
           "label": "Iuppiter",
           "description": "Wikimedia disambiguation page",
-          "score": 0.2890123315155506,
+          "score": 0.3020280659198761,
           "instance_of": [
             "http://www.wikidata.org/entity/Q4167410"
           ]
@@ -120,7 +106,7 @@
           "qid": "Q937369",
           "label": "Iuppiter Hammon",
           "description": "American writer and first known published African-American author",
-          "score": 0.2550424183840337,
+          "score": 0.25392434626169824,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -129,7 +115,7 @@
           "qid": "Q107372650",
           "label": "Iuppiter Arborator",
           "description": "a shrine of the god Iuppiter located in Regio XI of ancient Rome",
-          "score": 0.24325784870829337,
+          "score": 0.2357300949975466,
           "instance_of": [
             "http://www.wikidata.org/entity/Q27916659",
             "http://www.wikidata.org/entity/Q697295"
@@ -139,7 +125,7 @@
           "qid": "Q98821818",
           "label": "Iuppiter (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.22498818884293237,
+          "score": 0.22692688951889672,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -148,7 +134,7 @@
           "qid": "Q2579576",
           "label": "Temple of Jupiter Stator",
           "description": "an ancient Rome temple supposedly vowed by Romulus during the battle between the Romans and the Sabines",
-          "score": 0.21386247837543487,
+          "score": 0.21228303277492527,
           "instance_of": [
             "http://www.wikidata.org/entity/Q867143",
             "http://www.wikidata.org/entity/Q44539"
@@ -158,7 +144,7 @@
           "qid": "Q104843770",
           "label": "Iuppiter Victor, Templum",
           "description": "temple on the Palatine Hill of ancient Rome",
-          "score": 0.2010539829730988,
+          "score": 0.19408121183514596,
           "instance_of": [
             "http://www.wikidata.org/entity/Q867143",
             "http://www.wikidata.org/entity/Q44539"
@@ -168,7 +154,7 @@
           "qid": "Q11345762",
           "label": "Iuppiter et Callisto (Boucher)",
           "description": "painting by François Boucher",
-          "score": 0.19199186665447132,
+          "score": 0.18234471184642692,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3305213"
           ]
@@ -177,16 +163,23 @@
           "qid": "Q11903183",
           "label": "Iuppiter tragoedus",
           "description": "opera di Luciano",
-          "score": 0.1695282497514899,
+          "score": 0.17417022987053946,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7725634"
           ]
         },
         {
+          "qid": "Q19946846",
+          "label": "Iuppiter iratus ergo nefas",
+          "description": "",
+          "score": 0.17215534459580392,
+          "instance_of": []
+        },
+        {
           "qid": "Q11903181",
           "label": "Iuppiter confutatus",
           "description": "opera di Luciano",
-          "score": 0.16341249690287643,
+          "score": 0.16671880231135422,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7725634"
           ]
@@ -195,17 +188,22 @@
           "qid": "Q108189051",
           "label": "Iuppitersäulen (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.15725172940772353,
+          "score": 0.1528527741892296,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
         },
         {
-          "qid": "Q19946846",
-          "label": "Iuppiter iratus ergo nefas",
-          "description": "",
-          "score": 0.14912337965112835,
-          "instance_of": []
+          "qid": "Q586468",
+          "label": "Aedes Capitolina",
+          "description": "The poliadic temple of the ancient city of Rome",
+          "score": 0.10666522225508324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14752696",
+            "http://www.wikidata.org/entity/Q867143",
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q44539"
+          ]
         }
       ]
     }

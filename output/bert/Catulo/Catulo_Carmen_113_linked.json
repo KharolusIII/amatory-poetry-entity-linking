@@ -12,14 +12,8 @@
       "same_as": [
         "Pompeo",
         "Pompeius",
-        "Pompeius",
-        "Gnaeus Pompeius",
         "Cneo Pompeyo",
         "Gnaeus Pompeius",
-        "Cnaeus Pompeius Magnus",
-        "Magnus Pompeius",
-        "Pompejus",
-        "Pompejus der Große",
         "Cn. Pompeius Magnus",
         "Gnaeus Pompeius Magnus",
         "Pompey Magnus",
@@ -28,10 +22,6 @@
         "Gneo Pompeyo",
         "Gneo Pompeyo Magno",
         "Pompeyo el Grande",
-        "Cnaeus Pompeius Magnus",
-        "Gnaeus Pompeius Magnus",
-        "Pompee",
-        "Pompée le Grand",
         "Pompeiani",
         "Pompeo il Grande",
         "Pompeo Magno",
@@ -44,41 +34,23 @@
         "Q5"
       ],
       "description": "vir publicus Romanus",
-      "score": 0.8478345301747321,
+      "score": 0.8641711276769637,
       "wikidata_url": "https://www.wikidata.org/wiki/Q125414",
       "candidates": [
         {
           "qid": "Q125414",
           "label": "Gnaeus Pompeius Magnus",
           "description": "vir publicus Romanus",
-          "score": 0.8478345301747321,
+          "score": 0.8641711276769637,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q109463221",
-          "label": "Pompeius",
-          "description": "1st century metalworker",
-          "score": 0.5767586469650269,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q3396074",
-          "label": "Pompeius Grammaticus",
-          "description": "Latin grammarian",
-          "score": 0.563920086324215,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q55832253",
-          "label": "Pompeia",
-          "description": "Julius Caesar's grandchild from his daughter's marriage with Pompey the Great",
-          "score": 0.38403531283140185,
+          "qid": "Q130336577",
+          "label": "Pompeius de la Sale",
+          "description": "General on the Dutch Gold Coast",
+          "score": 0.503951267235809,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -87,88 +59,148 @@
           "qid": "Q32979356",
           "label": "Pompeius",
           "description": "Romanum nomen",
-          "score": 0.37708085099856065,
+          "score": 0.38038216749827064,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
           ]
         },
         {
-          "qid": "Q960953",
-          "label": "Flavius Pompeius",
-          "description": "5th century Roman consul",
-          "score": 0.3406348822208551,
+          "qid": "Q127431054",
+          "label": "Pompeiopolis",
+          "description": "The mint at the ancient site of Pompeiopolis in Paphlagonia",
+          "score": 0.36557411046927435,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q464780"
           ]
         },
         {
-          "qid": "Q1767378",
-          "label": "Pompeius",
-          "description": "genus of insects",
-          "score": 0.3354427710175514,
+          "qid": "Q43332",
+          "label": "Pompeii",
+          "description": "ancient Roman city near modern Naples, Italy",
+          "score": 0.36437920602468343,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q310890"
+            "http://www.wikidata.org/entity/Q15661340",
+            "http://www.wikidata.org/entity/Q839954"
           ]
         },
         {
-          "qid": "Q87210373",
-          "label": "Vita Pompeii",
-          "description": "biography by Plutarch",
-          "score": 0.3107079093158245,
+          "qid": "Q2372311",
+          "label": "Pompeion",
+          "description": "ancient structure in Athens, Greece",
+          "score": 0.34625404069821036,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q7725634"
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q44539",
+            "http://www.wikidata.org/entity/Q41176"
+          ]
+        },
+        {
+          "qid": "Q10282",
+          "label": "Pompaelo",
+          "description": "municipality in Spain, capital of Navarre and main municipality of the historical Kingdom of Navarre",
+          "score": 0.33839663461844127,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2074737"
+          ]
+        },
+        {
+          "qid": "Q1899754",
+          "label": "Pompeiopolis in Paphlagonia",
+          "description": "Roman city, today in Kastamonu Province, Turkey",
+          "score": 0.33094069544474286,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q486972",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q1500062",
+          "label": "Pompeiopolis in Cilicia",
+          "description": "titular see",
+          "score": 0.3026607137918472,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15217609"
+          ]
+        },
+        {
+          "qid": "Q656954",
+          "label": "Soli",
+          "description": "ancient city of Cilicia in modern-day Turkey",
+          "score": 0.3017730211636476,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q148837"
           ]
         },
         {
           "qid": "Q316119",
           "label": "Gnaeus Pompeius Trogus",
           "description": "Gallo-Roman historian who flourished during the reign of the emperor Augustus",
-          "score": 0.3005682479298633,
+          "score": 0.2976152699149173,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q531893",
-          "label": "Pompeius Aldrovandus",
-          "description": "Italian cardinal (1668–1752)",
-          "score": 0.29552810404981883,
+          "qid": "Q138797547",
+          "label": "Pompeiopolis 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2931708028456112,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q259067",
+          "label": "Pompeo Cesura",
+          "description": "Italian painter and engraver (c.)",
+          "score": 0.2918087186502374,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q34399582",
-          "label": "Pompeius 37 (Pauly-Wissowa)",
+          "qid": "Q138797548",
+          "label": "Pompeiopolis 1 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.289745981111413,
+          "score": 0.28538011218513454,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
-          "qid": "Q59337395",
-          "label": "Pompeius 70 (Pauly-Wissowa)",
+          "qid": "Q2103445",
+          "label": "Pompeiopolis in Paphlagonia",
+          "description": "titular see",
+          "score": 0.27898665140656864,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15217609"
+          ]
+        },
+        {
+          "qid": "Q138782859",
+          "label": "Pompeion (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2745058840655145,
+          "score": 0.2785680830799123,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
-          "qid": "Q59337389",
-          "label": "Pompeius 69 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2701340979479608,
+          "qid": "Q3396079",
+          "label": "Pompeo Arrigoni",
+          "description": "17th-century Catholic cardinal",
+          "score": 0.2759509356902993,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q109578897",
-          "label": "Pompeius 140 (Pauly-Wissowa)",
+          "qid": "Q125507136",
+          "label": "Pompeiopolis 3 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.26390804251035055,
+          "score": 0.2595687320372006,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -181,32 +213,51 @@
       "ner_label": "PERSON",
       "start": 28,
       "end": 33,
-      "qid": "Q11913876",
-      "same_as": [
-        "Cina"
-      ],
+      "qid": "Q57519954",
+      "same_as": [],
       "wikidata_label": "Cinna",
       "wikidata_type": [
-        "Q5"
+        "Q22988604"
       ],
-      "description": "late Roman Republican jurist and disciple of Servius Sulpicius",
-      "score": 0.5222476840019226,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q11913876",
+      "description": "mythical spouse of Phoroneus",
+      "score": 0.5421148866415024,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q57519954",
       "candidates": [
+        {
+          "qid": "Q57519954",
+          "label": "Cinna",
+          "description": "mythical spouse of Phoroneus",
+          "score": 0.5421148866415024,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
         {
           "qid": "Q11913876",
           "label": "Cinna",
           "description": "late Roman Republican jurist and disciple of Servius Sulpicius",
-          "score": 0.5222476840019226,
+          "score": 0.5298919394612313,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q14329531",
+          "label": "Cinna",
+          "description": "fictional character",
+          "score": 0.4820954710245132,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15773347",
+            "http://www.wikidata.org/entity/Q15632617",
+            "http://www.wikidata.org/entity/Q3658341",
+            "http://www.wikidata.org/entity/Q95074"
           ]
         },
         {
           "qid": "Q124547216",
           "label": "Cinna",
           "description": "Twitch streamer",
-          "score": 0.45534175708889957,
+          "score": 0.4305825371295213,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -215,16 +266,25 @@
           "qid": "Q2972822",
           "label": "Cinna",
           "description": "tragedy by Pierre Corneille written for the Théâtre du Marais in 1639",
-          "score": 0.3521919692556063,
+          "score": 0.34724377642075216,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q1092524",
+          "label": "Cinna",
+          "description": "ancient city of Galatia, in modern-day Turkey",
+          "score": 0.33651777009169265,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15217609"
           ]
         },
         {
           "qid": "Q97739293",
           "label": "Cinna",
           "description": "Romanum cognomen",
-          "score": 0.29886812195181844,
+          "score": 0.3061049364507198,
           "instance_of": [
             "http://www.wikidata.org/entity/Q777342"
           ]
@@ -233,7 +293,7 @@
           "qid": "Q56244994",
           "label": "Cinna",
           "description": "opera by Bonifacio Asioli",
-          "score": 0.2958334639668465,
+          "score": 0.3005303002893924,
           "instance_of": [
             "http://www.wikidata.org/entity/Q58483083"
           ]
@@ -242,7 +302,7 @@
           "qid": "Q28165",
           "label": "Cinnamum",
           "description": "spice obtained from the inner bark of several tree species from the genus Cinnamomum",
-          "score": 0.29522930773404926,
+          "score": 0.26048201414254996,
           "instance_of": [
             "http://www.wikidata.org/entity/Q95997873",
             "http://www.wikidata.org/entity/Q25403900",
@@ -253,7 +313,7 @@
           "qid": "Q2115594",
           "label": "Cinna",
           "description": "genus of woodreed grasses",
-          "score": 0.2769203096628189,
+          "score": 0.2596972219645977,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -262,52 +322,61 @@
           "qid": "Q27282",
           "label": "Cinnamomum",
           "description": "genus of plants",
-          "score": 0.2592079915106297,
+          "score": 0.24162262454628944,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3442586",
+          "label": "Ligne Roset",
+          "description": "French modern furniture company",
+          "score": 0.23994118727743627,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q43229"
           ]
         },
         {
           "qid": "Q28917",
           "label": "styrene",
           "description": "compositum chemicum",
-          "score": 0.24826287604295294,
+          "score": 0.23511787928067723,
           "instance_of": [
             "http://www.wikidata.org/entity/Q113145171"
-          ]
-        },
-        {
-          "qid": "Q370239",
-          "label": "Cinnamomum verum",
-          "description": "species of flowering plant",
-          "score": 0.24425688236951826,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q13127112",
           "label": "Cinnamon Press",
           "description": "UK publisher",
-          "score": 0.23397041574904798,
+          "score": 0.23362905100772258,
           "instance_of": [
             "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q370239",
+          "label": "Cinnamomum verum",
+          "description": "species of flowering plant",
+          "score": 0.2274259001016617,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1661611",
+          "label": "Cinnamomum tamala",
+          "description": "species of plant",
+          "score": 0.20200078904628754,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q204148",
           "label": "Cinnamomum cassia",
           "description": "species of plant",
-          "score": 0.21476058065891265,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q21156956",
-          "label": "Cinnamomum aromaticum",
-          "description": "species of plant",
-          "score": 0.20922962126406758,
+          "score": 0.2000677615404129,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -316,7 +385,43 @@
           "qid": "Q158722",
           "label": "Cinnamomum camphora",
           "description": "species",
-          "score": 0.20071751773357394,
+          "score": 0.19379672259092331,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11324437",
+          "label": "Cinnamomum sieboldii",
+          "description": "species of plant",
+          "score": 0.18893098741769793,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q21156956",
+          "label": "Cinnamomum aromaticum",
+          "description": "species of plant",
+          "score": 0.18821908009323207,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q12892282",
+          "label": "Cinnamomum zeylanicum",
+          "description": "species of plant",
+          "score": 0.17680062324954912,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5121028",
+          "label": "Cinnamomum subavenium",
+          "description": "species of plant",
+          "score": 0.1663800668831055,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -336,14 +441,14 @@
         "Q5"
       ],
       "description": "governor of Britannia Inferior some time between 238 and 244",
-      "score": 0.4932326093316078,
+      "score": 0.47442706525325773,
       "wikidata_url": "https://www.wikidata.org/wiki/Q6729085",
       "candidates": [
         {
           "qid": "Q6729085",
           "label": "Maecilius Fuscus",
           "description": "governor of Britannia Inferior some time between 238 and 244",
-          "score": 0.4932326093316078,
+          "score": 0.47442706525325773,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -352,7 +457,7 @@
           "qid": "Q1225215",
           "label": "Mecilius Hilarianus",
           "description": "Roman consul 332 AD",
-          "score": 0.47028931140899655,
+          "score": 0.4639329051971436,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -361,7 +466,7 @@
           "qid": "Q32979286",
           "label": "Maecilia",
           "description": "Romanum nomen",
-          "score": 0.35262750635544454,
+          "score": 0.3610904524723689,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
           ]
@@ -370,7 +475,7 @@
           "qid": "Q32979287",
           "label": "Maecilius",
           "description": "Romanum nomen",
-          "score": 0.3339043636719386,
+          "score": 0.3371381287376086,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
           ]
@@ -379,7 +484,7 @@
           "qid": "Q11924003",
           "label": "Maecilii",
           "description": "gens Romana",
-          "score": 0.31273920118808746,
+          "score": 0.33395280569791796,
           "instance_of": [
             "http://www.wikidata.org/entity/Q899409"
           ]
@@ -388,7 +493,7 @@
           "qid": "Q224211",
           "label": "Mecilianum",
           "description": "Italiae municipium",
-          "score": 0.3111614471203402,
+          "score": 0.3113969450718478,
           "instance_of": [
             "http://www.wikidata.org/entity/Q747074"
           ]
@@ -397,7 +502,7 @@
           "qid": "Q11936299",
           "label": "Maecilius",
           "description": "Wikimedia disambiguation page",
-          "score": 0.29792813351925684,
+          "score": 0.298936925740803,
           "instance_of": [
             "http://www.wikidata.org/entity/Q22808320"
           ]
@@ -406,16 +511,34 @@
           "qid": "Q108616795",
           "label": "Maecilius 2 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.29032272259394326,
+          "score": 0.2865733028451602,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q136749511",
+          "label": "Maecilius 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2745912985006968,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q109718994",
           "label": "Maecilius (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.27027801035931615,
+          "score": 0.26719412713339835,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q136749509",
+          "label": "Maecilius 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2567947880427043,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -424,16 +547,34 @@
           "qid": "Q108616794",
           "label": "Maecilius 5 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.26258886913458507,
+          "score": 0.2550060496727626,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q136749508",
+          "label": "Maecilius 7 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25195031623045605,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q136749510",
+          "label": "Maecilius 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24857735792795815,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q109718991",
           "label": "Maecilius 4 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.24845089177290597,
+          "score": 0.24473579088846842,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -442,7 +583,7 @@
           "qid": "Q125419250",
           "label": "Maecilius 4a (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.23981666415929795,
+          "score": 0.23988907039165494,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]

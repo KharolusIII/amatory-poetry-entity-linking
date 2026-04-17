@@ -19,14 +19,14 @@
         "Q5"
       ],
       "description": "ancient Roman jurist and writer",
-      "score": 0.6944487348198891,
+      "score": 0.7140835374593735,
       "wikidata_url": "https://www.wikidata.org/wiki/Q1241376",
       "candidates": [
         {
           "qid": "Q1241376",
           "label": "Publius Alfenus Varus",
           "description": "ancient Roman jurist and writer",
-          "score": 0.6944487348198891,
+          "score": 0.7140835374593735,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -35,7 +35,7 @@
           "qid": "Q32978541",
           "label": "Alfenus",
           "description": "Romanum nomen",
-          "score": 0.3213326851526896,
+          "score": 0.3328047076861063,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
           ]
@@ -44,34 +44,43 @@
           "qid": "Q1540641",
           "label": "Alfenus",
           "description": "genus of arachnids",
-          "score": 0.30841462686657906,
+          "score": 0.3123574808239937,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q19985320",
-          "label": "Alfenus 8 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.24145310769478479,
+          "qid": "Q3655720",
+          "label": "Alfeni",
+          "description": "gens Romana",
+          "score": 0.3120386591553688,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
+            "http://www.wikidata.org/entity/Q899409"
           ]
         },
         {
-          "qid": "Q2406095",
-          "label": "Alfenus calamistratus",
-          "description": "species of arachnid",
-          "score": 0.24079954624176025,
+          "qid": "Q18936378",
+          "label": "Alfenerhof",
+          "description": "street in Sittard, the Netherlands",
+          "score": 0.2785603942970435,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
+            "http://www.wikidata.org/entity/Q79007"
           ]
         },
         {
-          "qid": "Q19985314",
-          "label": "Alfenus 5 (Pauly-Wissowa)",
+          "qid": "Q66311403",
+          "label": "Dark Elf",
+          "description": "fictional species in the Marvel Cinematic Universe",
+          "score": 0.270747501651446,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q24286894"
+          ]
+        },
+        {
+          "qid": "Q19985310",
+          "label": "Alfenus 2 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.23914531494180363,
+          "score": 0.25300154636303585,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -80,7 +89,61 @@
           "qid": "Q19985308",
           "label": "Alfenus 1 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.23735765616099042,
+          "score": 0.2449180657664935,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19985314",
+          "label": "Alfenus 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24397336492935817,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19985323",
+          "label": "Alfenus 9 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24089292834202447,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19985320",
+          "label": "Alfenus 8 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23962799857060113,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19985313",
+          "label": "Alfenus 4 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23760472784439723,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q2406095",
+          "label": "Alfenus calamistratus",
+          "description": "species of arachnid",
+          "score": 0.23547097593545913,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q19985316",
+          "label": "Alfenus 7 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23285651380817096,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -89,25 +152,25 @@
           "qid": "Q19985311",
           "label": "Alfenus 3 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.23141495386759442,
+          "score": 0.23013985181848207,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
         },
         {
-          "qid": "Q19985313",
-          "label": "Alfenus 4 (Pauly-Wissowa)",
+          "qid": "Q46949496",
+          "label": "Alfenus 10 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.23097592989603677,
+          "score": 0.22741567327669174,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
-          "qid": "Q19985316",
-          "label": "Alfenus 7 (Pauly-Wissowa)",
+          "qid": "Q19985315",
+          "label": "Alfenus 6 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.22885230431954068,
+          "score": 0.22396941656867664,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -116,18 +179,36 @@
           "qid": "Q4159339",
           "label": "Alfenus chrysophaeus",
           "description": "species of arachnid",
-          "score": 0.22022210301624406,
+          "score": 0.2217226112054454,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q19985315",
-          "label": "Alfenus 6 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.21975464026133218,
+          "qid": "Q1848856",
+          "label": "Ligustrum vulgare",
+          "description": "species of plant",
+          "score": 0.14821517392992975,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q16488252",
+          "label": "Q16488252",
+          "description": "club brésilien de football",
+          "score": 0.12844078342119852,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q476028"
+          ]
+        },
+        {
+          "qid": "Q15290636",
+          "label": "Ligustrum lucidum var. japonicum",
+          "description": "variety of plants",
+          "score": 0.11763639484460538,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
           ]
         }
       ]
@@ -147,23 +228,14 @@
         "Q5"
       ],
       "description": "christian saint",
-      "score": 0.5124451152980327,
+      "score": 0.5197495281696319,
       "wikidata_url": "https://www.wikidata.org/wiki/Q50313974",
       "candidates": [
         {
           "qid": "Q50313974",
           "label": "Fides",
           "description": "christian saint",
-          "score": 0.5124451152980327,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q101403734",
-          "label": "Foy",
-          "description": "wife of Bernard, Viscount of Narbonne",
-          "score": 0.4825526942312718,
+          "score": 0.5197495281696319,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -172,26 +244,44 @@
           "qid": "Q605139",
           "label": "Fides",
           "description": "Roman goddess of trust",
-          "score": 0.4658550642430782,
+          "score": 0.49986074715852735,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11688446",
             "http://www.wikidata.org/entity/Q207174"
           ]
         },
         {
+          "qid": "Q101403734",
+          "label": "Foy",
+          "description": "wife of Bernard, Viscount of Narbonne",
+          "score": 0.4993308436870575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
           "qid": "Q1577278",
           "label": "fides",
           "description": "faith in Christianity",
-          "score": 0.36776409695545836,
+          "score": 0.37539205799500147,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1147007"
+          ]
+        },
+        {
+          "qid": "Q83630933",
+          "label": "Fides",
+          "description": "ship built in 1993",
+          "score": 0.3672125677267711,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
           ]
         },
         {
           "qid": "Q5410500",
           "label": "fides",
           "description": "basic attitude of trust, especially in the context of religious convictions",
-          "score": 0.34816677192846934,
+          "score": 0.3515223691860834,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3968640"
           ]
@@ -200,7 +290,7 @@
           "qid": "Q25999849",
           "label": "Fides",
           "description": "praenomen femininum (Вера)",
-          "score": 0.33328065574169163,
+          "score": 0.34709468930959697,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11879590"
           ]
@@ -209,79 +299,109 @@
           "qid": "Q131361011",
           "label": "Fides",
           "description": "engraving by Philip Galle after Pieter Bruegel (I) from the series 'The Seven Virtues'",
-          "score": 0.3321332406997681,
+          "score": 0.3207451444864273,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11060274"
-          ]
-        },
-        {
-          "qid": "Q206982",
-          "label": "37 Fides",
-          "description": "asteroides",
-          "score": 0.31611052200198175,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q3863"
-          ]
-        },
-        {
-          "qid": "Q130213525",
-          "label": "Fides",
-          "description": "drawing by Pieter Bruegel the Elder",
-          "score": 0.3102813173830509,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q93184"
-          ]
-        },
-        {
-          "qid": "Q21675932",
-          "label": "Fides",
-          "description": "painting by Erasmus (II) Quellinus",
-          "score": 0.29882147163152695,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q3305213"
-          ]
-        },
-        {
-          "qid": "Q1301730",
-          "label": "FIDeS",
-          "description": "German early warning system",
-          "score": 0.28832764402031896,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5326904"
           ]
         },
         {
           "qid": "Q43382382",
           "label": "Fides",
           "description": "praenomen femininum",
-          "score": 0.28115272819995885,
+          "score": 0.3102493986487389,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11879590"
           ]
         },
         {
-          "qid": "Q16115025",
+          "qid": "Q130213525",
           "label": "Fides",
-          "description": "Croatian musical group",
-          "score": 0.2772019416093826,
+          "description": "drawing by Pieter Bruegel the Elder",
+          "score": 0.3087033268809318,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q215380"
+            "http://www.wikidata.org/entity/Q93184"
+          ]
+        },
+        {
+          "qid": "Q112063629",
+          "label": "Fides",
+          "description": "Italian credit services company",
+          "score": 0.3027062825858593,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4830453",
+            "http://www.wikidata.org/entity/Q134161"
           ]
         },
         {
           "qid": "Q11859530",
           "label": "Fides",
           "description": "Finnish catholic magazine",
-          "score": 0.277173000574112,
+          "score": 0.3023631207644939,
           "instance_of": [
             "http://www.wikidata.org/entity/Q41298"
+          ]
+        },
+        {
+          "qid": "Q206982",
+          "label": "37 Fides",
+          "description": "asteroides",
+          "score": 0.300539433658123,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q1301730",
+          "label": "FIDeS",
+          "description": "German early warning system",
+          "score": 0.2981403782963753,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5326904"
+          ]
+        },
+        {
+          "qid": "Q21675932",
+          "label": "Fides",
+          "description": "painting by Erasmus (II) Quellinus",
+          "score": 0.29371978938579557,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q16115025",
+          "label": "Fides",
+          "description": "Croatian musical group",
+          "score": 0.2918255060911179,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q9258320",
+          "label": "Federation of the Polish Church Libraries",
+          "description": "",
+          "score": 0.2856246215105057,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q895526",
+            "http://www.wikidata.org/entity/Q856564"
+          ]
+        },
+        {
+          "qid": "Q28772178",
+          "label": "FIDES",
+          "description": "Slovenian medical trade union",
+          "score": 0.2841452084481716,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q178790",
+            "http://www.wikidata.org/entity/Q43229"
           ]
         },
         {
           "qid": "Q387006",
           "label": "Fidesz",
           "description": "Hungarian political party",
-          "score": 0.2673344705592502,
+          "score": 0.28089443858374247,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7278"
           ]
@@ -290,16 +410,25 @@
           "qid": "Q131282841",
           "label": "Fides",
           "description": "tapestry from the series 'Los Honores'",
-          "score": 0.24786705076694487,
+          "score": 0.2652463838458061,
           "instance_of": [
             "http://www.wikidata.org/entity/Q184296"
+          ]
+        },
+        {
+          "qid": "Q3744559",
+          "label": "Fides Stagni",
+          "description": "Italian painter and actor (1904-2002)",
+          "score": 0.25834030885906784,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q28541632",
           "label": "Fidès Devriès",
           "description": "American opera singer",
-          "score": 0.16832240037620066,
+          "score": 0.20803296416997913,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]

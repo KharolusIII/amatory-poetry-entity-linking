@@ -1,0 +1,102 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_068a.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Venus",
+      "lemma": "Venus",
+      "ner_label": "PERSON",
+      "start": 153,
+      "end": 158,
+      "qid": "Q47652",
+      "wikidata_label": "Venus",
+      "wikidata_type": ["Q5"],
+      "description": "Roman goddess of love, sexuality, procreation and pleasure",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q47652"
+    },
+    {
+      "surface_form": "Musarum",
+      "lemma": "Musae",
+      "ner_label": "PERSON",
+      "start": 282,
+      "end": 289,
+      "qid": "Q66016",
+      "wikidata_label": "Muse",
+      "wikidata_type": ["Q5"],
+      "description": "goddess of the inspiration of literature, science and the arts",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q66016"
+    },
+    {
+      "surface_form": "Veneris",
+      "lemma": "Venus",
+      "ner_label": "PERSON",
+      "start": 294,
+      "end": 301,
+      "qid": "Q47652",
+      "wikidata_label": "Venus",
+      "wikidata_type": ["Q5"],
+      "description": "Roman goddess of love, sexuality, procreation and pleasure",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q47652"
+    },
+    {
+      "surface_form": "Manli",
+      "lemma": "Manlius",
+      "ner_label": "PERSON",
+      "start": 340,
+      "end": 345,
+      "qid": "Q409825",
+      "wikidata_label": "Manlia gens",
+      "wikidata_type": ["Q5"],
+      "description": "Roman gens",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q409825"
+    },
+    {
+      "surface_form": "Veronae",
+      "lemma": "Verona",
+      "ner_label": "LOC",
+      "start": 600,
+      "end": 607,
+      "qid": "Q2028",
+      "wikidata_label": "Verona",
+      "wikidata_type": ["Q515"],
+      "description": "city in Veneto, northern Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2028"
+    },
+    {
+      "surface_form": "Catullo",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 615,
+      "end": 622,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": ["Q5"],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    },
+    {
+      "surface_form": "Manli",
+      "lemma": "Manlius",
+      "ner_label": "PERSON",
+      "start": 701,
+      "end": 706,
+      "qid": "Q409825",
+      "wikidata_label": "Manlia gens",
+      "wikidata_type": ["Q5"],
+      "description": "Roman gens",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q409825"
+    },
+    {
+      "surface_form": "Romae",
+      "lemma": "Roma",
+      "ner_label": "LOC",
+      "start": 819,
+      "end": 824,
+      "qid": "Q1747689",
+      "wikidata_label": "Ancient Rome",
+      "wikidata_type": ["Q6256"],
+      "description": "country that began growing on the Italian Peninsula from the 8th century BC",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1747689"
+    }
+  ]
+}

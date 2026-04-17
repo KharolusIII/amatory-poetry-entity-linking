@@ -1,0 +1,156 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_036.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Volusi",
+      "lemma": "Volusius",
+      "ner_label": "PERSON",
+      "start": 8,
+      "end": 14,
+      "qid": "Q23857947",
+      "wikidata_label": "Volusius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Roman annalist, mentioned in Catullus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q23857947"
+    },
+    {
+      "surface_form": "Veneri",
+      "lemma": "Venus",
+      "ner_label": "PERSON",
+      "start": 54,
+      "end": 60,
+      "qid": "Q47652",
+      "wikidata_label": "Venus",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "Roman goddess of love, sexuality, procreation and pleasure",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q47652"
+    },
+    {
+      "surface_form": "Cupidinique",
+      "lemma": "Cupido",
+      "ner_label": "PERSON",
+      "start": 61,
+      "end": 72,
+      "qid": "Q5011",
+      "wikidata_label": "Cupid",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "Roman deity, counterpart of Eros",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5011"
+    },
+    {
+      "surface_form": "Idalium",
+      "lemma": "Idalium",
+      "ner_label": "LOC",
+      "start": 246,
+      "end": 254,
+      "qid": "Q1656624",
+      "wikidata_label": "Idalion",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "ancient city in Cyprus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1656624"
+    },
+    {
+      "surface_form": "Urios",
+      "lemma": "Urios",
+      "ner_label": "LOC",
+      "start": 255,
+      "end": 260,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Ancona",
+      "lemma": "Ancona",
+      "ner_label": "LOC",
+      "start": 279,
+      "end": 285,
+      "qid": "Q3415",
+      "wikidata_label": "Ancona",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "Italian city in the Marches region",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3415"
+    },
+    {
+      "surface_form": "Cnidum",
+      "lemma": "Cnidus",
+      "ner_label": "LOC",
+      "start": 286,
+      "end": 292,
+      "qid": "Q690575",
+      "wikidata_label": "Knidos",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "ancient city of Caria in modern-day Turkey",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q690575"
+    },
+    {
+      "surface_form": "Amathunta",
+      "lemma": "Amathus",
+      "ner_label": "LOC",
+      "start": 316,
+      "end": 325,
+      "qid": "Q2343313",
+      "wikidata_label": "Amathus",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "ancient city and one of the ancient royal cities of Cyprus until about 300 BC.",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2343313"
+    },
+    {
+      "surface_form": "Golgos",
+      "lemma": "Golgos",
+      "ner_label": "LOC",
+      "start": 336,
+      "end": 342,
+      "qid": "Q2280696",
+      "wikidata_label": "Golgos",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "minor Greek mythological figure",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2280696"
+    },
+    {
+      "surface_form": "Durrachium",
+      "lemma": "Durrachium",
+      "ner_label": "LOC",
+      "start": 353,
+      "end": 363,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Hadriae",
+      "lemma": "Hadriaticum",
+      "ner_label": "LOC",
+      "start": 364,
+      "end": 371,
+      "qid": "Q13924",
+      "wikidata_label": "Adriatic Sea",
+      "wikidata_type": [
+        "Q165"
+      ],
+      "description": "body of water between the Italian Peninsula and the Balkan Peninsula",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q13924"
+    }
+  ]
+}

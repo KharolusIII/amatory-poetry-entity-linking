@@ -11,7 +11,6 @@
       "qid": "Q4649",
       "same_as": [
         "Juppiter",
-        "Iovis",
         "Diespiter",
         "Giove adventus",
         "Giove Feretrio",
@@ -26,21 +25,8 @@
         "Juppiter",
         "Jove",
         "Iuppiter",
-        "Iuppiter",
         "Iupiter",
-        "Jupin",
         "Jove",
-        "Iovialis",
-        "Iovis",
-        "Iupiter",
-        "Iupiter Optimus Maximus",
-        "Iuppiter Elicius",
-        "Iuppiter Feretrius",
-        "Iuppiter Fulgur",
-        "Iuppiter Optimus Maximus",
-        "Iuppiter Tonans",
-        "Jupiter Optimus Maximus",
-        "Juppiter",
         "Diespiter",
         "Dju Pater",
         "Ioue",
@@ -53,14 +39,14 @@
         "Q1589492"
       ],
       "description": "Maximus deus Romanorum",
-      "score": 0.47606400817632677,
+      "score": 0.48401484012603757,
       "wikidata_url": "https://www.wikidata.org/wiki/Q4649",
       "candidates": [
         {
           "qid": "Q4649",
           "label": "Iuppiter",
           "description": "Maximus deus Romanorum",
-          "score": 0.47606400817632677,
+          "score": 0.48401484012603757,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11688446",
             "http://www.wikidata.org/entity/Q6058157",
@@ -71,7 +57,7 @@
           "qid": "Q3768510",
           "label": "Iuppiter Latiaris",
           "description": "aspect of the Roman god Jupiter",
-          "score": 0.4097377611875534,
+          "score": 0.41821409823298455,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16685255",
             "http://www.wikidata.org/entity/Q11688446"
@@ -81,7 +67,7 @@
           "qid": "Q890208",
           "label": "Jupiter Dolichenus",
           "description": "roman deity",
-          "score": 0.3805523227651914,
+          "score": 0.38603915681441625,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16685255",
             "http://www.wikidata.org/entity/Q11688446"
@@ -91,7 +77,7 @@
           "qid": "Q319",
           "label": "Iuppiter",
           "description": "fifth planet in the Solar System and largest among all; gaseous giant mainly composed of hydrogen and helium",
-          "score": 0.33412518600622815,
+          "score": 0.33271469275156657,
           "instance_of": [
             "http://www.wikidata.org/entity/Q844911",
             "http://www.wikidata.org/entity/Q121750",
@@ -102,7 +88,7 @@
           "qid": "Q986329",
           "label": "Iupiter",
           "description": "town located in Palm Beach County, Florida, United States",
-          "score": 0.2990540228287379,
+          "score": 0.2949692733089129,
           "instance_of": [
             "http://www.wikidata.org/entity/Q15127012"
           ]
@@ -111,7 +97,7 @@
           "qid": "Q107372650",
           "label": "Iuppiter Arborator",
           "description": "a shrine of the god Iuppiter located in Regio XI of ancient Rome",
-          "score": 0.28264718109216447,
+          "score": 0.2700982248171782,
           "instance_of": [
             "http://www.wikidata.org/entity/Q27916659",
             "http://www.wikidata.org/entity/Q697295"
@@ -121,7 +107,7 @@
           "qid": "Q15615462",
           "label": "Iuppiter",
           "description": "Wikimedia disambiguation page",
-          "score": 0.26477104276418684,
+          "score": 0.2689530223608017,
           "instance_of": [
             "http://www.wikidata.org/entity/Q4167410"
           ]
@@ -130,7 +116,7 @@
           "qid": "Q2579576",
           "label": "Temple of Jupiter Stator",
           "description": "an ancient Rome temple supposedly vowed by Romulus during the battle between the Romans and the Sabines",
-          "score": 0.2415926974415779,
+          "score": 0.24512356409430508,
           "instance_of": [
             "http://www.wikidata.org/entity/Q867143",
             "http://www.wikidata.org/entity/Q44539"
@@ -140,35 +126,35 @@
           "qid": "Q104843770",
           "label": "Iuppiter Victor, Templum",
           "description": "temple on the Palatine Hill of ancient Rome",
-          "score": 0.23676275461912155,
+          "score": 0.23338775783777238,
           "instance_of": [
             "http://www.wikidata.org/entity/Q867143",
             "http://www.wikidata.org/entity/Q44539"
           ]
         },
         {
-          "qid": "Q98821818",
-          "label": "Iuppiter (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.1946122086296479,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
           "qid": "Q11903183",
           "label": "Iuppiter tragoedus",
           "description": "opera di Luciano",
-          "score": 0.18841081513808325,
+          "score": 0.1948432150368507,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q98821818",
+          "label": "Iuppiter (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1902036293099324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q11903181",
           "label": "Iuppiter confutatus",
           "description": "opera di Luciano",
-          "score": 0.18755141244166426,
+          "score": 0.18892684251897865,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7725634"
           ]
@@ -177,23 +163,35 @@
           "qid": "Q108189051",
           "label": "Iuppitersäulen (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.18583593197297632,
+          "score": 0.18285186045002516,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q586468",
+          "label": "Aedes Capitolina",
+          "description": "The poliadic temple of the ancient city of Rome",
+          "score": 0.1812630674816095,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14752696",
+            "http://www.wikidata.org/entity/Q867143",
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q44539"
           ]
         },
         {
           "qid": "Q19946846",
           "label": "Iuppiter iratus ergo nefas",
           "description": "",
-          "score": 0.16525051381219835,
+          "score": 0.16847390543450325,
           "instance_of": []
         },
         {
           "qid": "Q11345762",
           "label": "Iuppiter et Callisto (Boucher)",
           "description": "painting by François Boucher",
-          "score": 0.16507108797760384,
+          "score": 0.15662140538425823,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3305213"
           ]
@@ -202,7 +200,7 @@
           "qid": "Q937369",
           "label": "Iuppiter Hammon",
           "description": "American writer and first known published African-American author",
-          "score": 0.1633437581481817,
+          "score": 0.15155627682157186,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -215,158 +213,266 @@
       "ner_label": "PERSON",
       "start": 405,
       "end": 412,
-      "qid": "Q240679",
+      "qid": "Q5736566",
       "same_as": [],
-      "wikidata_label": "Hercules",
+      "wikidata_label": "Herculia",
       "wikidata_type": [
-        "Q11688446"
+        "Q16521"
       ],
-      "description": "Roman adaptation of the Greek divine hero Heracles",
-      "score": 0.5072674192488194,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q240679",
+      "description": "genus of insects",
+      "score": 0.34994190722703933,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5736566",
       "candidates": [
         {
-          "qid": "Q240679",
-          "label": "Hercules",
-          "description": "Roman adaptation of the Greek divine hero Heracles",
-          "score": 0.5072674192488194,
+          "qid": "Q5736566",
+          "label": "Herculia",
+          "description": "genus of insects",
+          "score": 0.34994190722703933,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q11688446"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q948140",
-          "label": "Hercules",
-          "description": "city in western Contra Costa County, California, United States",
-          "score": 0.35357529173294705,
+          "qid": "Q713958",
+          "label": "Herculian",
+          "description": "village in Covasna County, Romania",
+          "score": 0.3488464186588924,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q13218357"
-          ]
-        },
-        {
-          "qid": "Q37536565",
-          "label": "Hercules",
-          "description": "nomen gentilicium",
-          "score": 0.3427014420429865,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q101352"
+            "http://www.wikidata.org/entity/Q532"
           ]
         },
         {
           "qid": "Q10448",
           "label": "Hercules",
           "description": "constellation in the northern celestial hemisphere",
-          "score": 0.33731586853663126,
+          "score": 0.3286776467661063,
           "instance_of": [
             "http://www.wikidata.org/entity/Q8928"
           ]
         },
         {
-          "qid": "Q122248",
-          "label": "Hercules",
-          "description": "divine hero in Greek mythology, son of Zeus and Alcmene",
-          "score": 0.3340329452852408,
+          "qid": "Q5961943",
+          "label": "Herculia medialis",
+          "description": "species of insect",
+          "score": 0.30254285024404526,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q23015925"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q3785162",
-          "label": "Hercules furens",
-          "description": "tragoedia a Seneca Minore",
-          "score": 0.32744068920612335,
+          "qid": "Q5961990",
+          "label": "Herculia pelasgalis",
+          "description": "species of insect",
+          "score": 0.3002496685584386,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q116476516"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q18180935",
-          "label": "Hércules",
-          "description": "praenomen masculinum",
-          "score": 0.3151456107199192,
+          "qid": "Q5962066",
+          "label": "Herculia vulgaris",
+          "description": "species of insect",
+          "score": 0.2937844288349152,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q12308941"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q18819898",
-          "label": "Hercules",
-          "description": "praenomen masculinum",
-          "score": 0.31410523504018784,
+          "qid": "Q13227000",
+          "label": "Herculia marthalis",
+          "description": "species of insect",
+          "score": 0.2926772282242775,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q12308941"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q380642",
-          "label": "Hercules",
-          "description": "oratorio in three acts by George Frideric Handel",
-          "score": 0.3030838876465956,
+          "qid": "Q730500",
+          "label": "Herculis insula",
+          "description": "island in Sardinia, Italy",
+          "score": 0.2891119133793947,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q105543609"
+            "http://www.wikidata.org/entity/Q23442"
           ]
         },
         {
-          "qid": "Q1233835",
-          "label": "Hercules",
-          "description": "tragoedia quam Euripides docuit",
-          "score": 0.3018563982844353,
+          "qid": "Q5962060",
+          "label": "Herculia tristalis",
+          "description": "species of insect",
+          "score": 0.28716315634250644,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q116476516"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q182027",
-          "label": "Lockheed C-130 Hercules",
-          "description": "1954 airlifter family by Lockheed",
-          "score": 0.2771030020713806,
+          "qid": "Q5961876",
+          "label": "Herculia decoloralis",
+          "description": "species of insect",
+          "score": 0.28220956365267436,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q15056993"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q271189",
-          "label": "Hercules",
-          "description": "pellicula animata Americana anno 1997 confecta",
-          "score": 0.27603278055787084,
+          "qid": "Q5961887",
+          "label": "Herculia flammealis",
+          "description": "species of insect",
+          "score": 0.28141171171115,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q202866"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q17512980",
-          "label": "Hercules",
-          "description": "Disney franchise",
-          "score": 0.27434416189789773,
+          "qid": "Q5961811",
+          "label": "Herculia albilunalis",
+          "description": "species of insect",
+          "score": 0.2784698400894801,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q196600"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q18161811",
-          "label": "HMS Merlin",
-          "description": "1801 sloop-of-war",
-          "score": 0.27283220782876016,
+          "qid": "Q13724961",
+          "label": "Herculia ecrhodalis",
+          "description": "species of insect",
+          "score": 0.2782615039211053,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q928235"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q5736415",
-          "label": "Hercules",
-          "description": "1984 platforming video game",
-          "score": 0.2673318684101105,
+          "qid": "Q5961880",
+          "label": "Herculia drabicilialis",
+          "description": "species of insect",
+          "score": 0.2765529179984126,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q7889"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q14522493",
-          "label": "Hercules",
-          "description": "2014 film directed by Brett Ratner",
-          "score": 0.26526302739977836,
+          "qid": "Q5961987",
+          "label": "Herculia orthogramma",
+          "description": "species of insect",
+          "score": 0.27242211590210597,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q11424"
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13724997",
+          "label": "Herculia moramangalis",
+          "description": "species of insect",
+          "score": 0.27109335362911224,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5961965",
+          "label": "Herculia nigrivitta",
+          "description": "species of insect",
+          "score": 0.2677330288749475,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q13226984",
+          "label": "Herculia aurocilialis",
+          "description": "species of insect",
+          "score": 0.2618451005220413,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14028533",
+          "label": "Herculia flavirufalis",
+          "description": "species of insect",
+          "score": 0.2617555111646652,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2517546",
+          "label": "Herculine Barbin",
+          "description": "French intersex person, writer (1838–1868)",
+          "score": 0.24870746673449223,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q68345188",
+          "label": "Herculia 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24174334316542653,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q46768",
+          "label": "Maximianus",
+          "description": "Roman emperor",
+          "score": 0.23956635661423203,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q131195",
+          "label": "Constantius Chlorus",
+          "description": "Roman emperor (250-306)",
+          "score": 0.21078695125877855,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109350036",
+          "label": "Herculis insulae 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.206778971027068,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109350040",
+          "label": "Herculis promunturium 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20515961642714514,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108480686",
+          "label": "Herculis insulae 2 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2029578021871365,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q109350041",
+          "label": "Herculis promunturium 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.19252144988032355,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q907467",
+          "label": "Herculis promunturium",
+          "description": "promunturium Devoniae",
+          "score": 0.19158008903265,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q185113"
           ]
         }
       ]
@@ -379,12 +485,8 @@
       "end": 660,
       "qid": "Q47652",
       "same_as": [
-        "Venus",
         "Biblia",
-        "Frau Venus",
         "Venus (mythology)",
-        "Déesse Vénus",
-        "Vénus mythologique",
         "Dea Venere",
         "Venus (goddess)"
       ],
@@ -395,14 +497,14 @@
         "Q205985"
       ],
       "description": "Roman goddess of love, sexuality, procreation and pleasure",
-      "score": 0.49379819428920746,
+      "score": 0.4973308455944061,
       "wikidata_url": "https://www.wikidata.org/wiki/Q47652",
       "candidates": [
         {
           "qid": "Q47652",
           "label": "Venus",
           "description": "Roman goddess of love, sexuality, procreation and pleasure",
-          "score": 0.49379819428920746,
+          "score": 0.4973308455944061,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11688446",
             "http://www.wikidata.org/entity/Q1470705",
@@ -410,10 +512,19 @@
           ]
         },
         {
+          "qid": "Q11578",
+          "label": "Venus Williams",
+          "description": "American tennis player (born 1980)",
+          "score": 0.3906866970423021,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
           "qid": "Q16872729",
           "label": "Venus",
           "description": "nomen gentilicium",
-          "score": 0.3115162007013957,
+          "score": 0.3186904929081599,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
@@ -422,62 +533,25 @@
           "qid": "Q16429830",
           "label": "Venus",
           "description": "praenomen femininum",
-          "score": 0.2996533972024918,
+          "score": 0.31734475165605547,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11879590"
-          ]
-        },
-        {
-          "qid": "Q982348",
-          "label": "Venus",
-          "description": "town in Ellis and Johnson Counties in Texas, United States",
-          "score": 0.2828290901581446,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q1093829"
-          ]
-        },
-        {
-          "qid": "Q313",
-          "label": "Venus",
-          "description": "second planet from the Solar System, tellurian and very similar to Earth",
-          "score": 0.27472894310951235,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q3901935",
-            "http://www.wikidata.org/entity/Q3504248"
-          ]
-        },
-        {
-          "qid": "Q1408724",
-          "label": "Venus",
-          "description": "genus of molluscs",
-          "score": 0.2742031094431877,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q7654972",
           "label": "Venus",
           "description": "Swedish frigate",
-          "score": 0.26847821593284604,
+          "score": 0.2952501487731934,
           "instance_of": [
             "http://www.wikidata.org/entity/Q161705"
-          ]
-        },
-        {
-          "qid": "Q93158709",
-          "label": "Venus",
-          "description": "vocal track by Frankie Avalon; 1959 studio recording",
-          "score": 0.2607872296869755,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q55850593"
           ]
         },
         {
           "qid": "Q15068531",
           "label": "Venus",
           "description": "2013 song by Lady Gaga",
-          "score": 0.2570286367833614,
+          "score": 0.2837206733226776,
           "instance_of": [
             "http://www.wikidata.org/entity/Q105543609",
             "http://www.wikidata.org/entity/Q134556",
@@ -485,46 +559,120 @@
           ]
         },
         {
-          "qid": "Q93134935",
+          "qid": "Q1408724",
           "label": "Venus",
-          "description": "vocal track by Barry Manilow; 2005 studio recording; cover version",
-          "score": 0.2540563267469406,
+          "description": "genus of molluscs",
+          "score": 0.28268772780895235,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q130554451",
+          "label": "Venus",
+          "description": "grape",
+          "score": 0.2814295169711113,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1738379",
+            "http://www.wikidata.org/entity/Q1639967"
+          ]
+        },
+        {
+          "qid": "Q18638469",
+          "label": "Vénus",
+          "description": "praenomen femininum",
+          "score": 0.27725110292434696,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q93158709",
+          "label": "Venus",
+          "description": "vocal track by Frankie Avalon; 1959 studio recording",
+          "score": 0.2758868929743767,
           "instance_of": [
             "http://www.wikidata.org/entity/Q55850593"
           ]
         },
         {
-          "qid": "Q114380877",
+          "qid": "Q12582123",
           "label": "Venus",
-          "description": "vocal track by Bananarama; 1986 studio recording; cover version",
-          "score": 0.24979578524827956,
+          "description": "2012 debut EP by Hello Venus",
+          "score": 0.2744370450079441,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q55850593"
+            "http://www.wikidata.org/entity/Q169930"
+          ]
+        },
+        {
+          "qid": "Q982348",
+          "label": "Venus",
+          "description": "town in Ellis and Johnson Counties in Texas, United States",
+          "score": 0.27240504691998163,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829"
           ]
         },
         {
           "qid": "Q52691",
           "label": "Venusia",
           "description": "Italiae municipium",
-          "score": 0.24750967025756837,
+          "score": 0.2666448041796684,
           "instance_of": [
             "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q313",
+          "label": "Venus",
+          "description": "second planet from the Solar System, tellurian and very similar to Earth",
+          "score": 0.2664432306587696,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3901935",
+            "http://www.wikidata.org/entity/Q3504248"
           ]
         },
         {
           "qid": "Q749752",
           "label": "Venus",
           "description": "song written and composed by Robbie van Leeuwen; first recorded by Shocking Blue",
-          "score": 0.24725723534822464,
+          "score": 0.25984404429793356,
           "instance_of": [
             "http://www.wikidata.org/entity/Q105543609"
+          ]
+        },
+        {
+          "qid": "Q114380877",
+          "label": "Venus",
+          "description": "vocal track by Bananarama; 1986 studio recording; cover version",
+          "score": 0.2579113048315048,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q93134935",
+          "label": "Venus",
+          "description": "vocal track by Barry Manilow; 2005 studio recording; cover version",
+          "score": 0.25557882905006407,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q5502088",
+          "label": "Vénus",
+          "description": "French corvette launched in 1794",
+          "score": 0.25153780097762746,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q170013"
           ]
         },
         {
           "qid": "Q114381993",
           "label": "Venus",
           "description": "vocal track by Shocking Blue; 1969 studio recording",
-          "score": 0.23440803259611132,
+          "score": 0.2250444945693016,
           "instance_of": [
             "http://www.wikidata.org/entity/Q55850593"
           ]
@@ -533,7 +681,7 @@
           "qid": "Q972300",
           "label": "Venus",
           "description": "2006 film by Roger Michell",
-          "score": 0.23046942323446273,
+          "score": 0.22460917875170708,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11424"
           ]

@@ -8,116 +8,187 @@
       "ner_label": "PERSON",
       "start": 73,
       "end": 80,
-      "qid": "Q8069334",
-      "same_as": [],
-      "wikidata_label": "Zephyrus",
+      "qid": "Q101306",
+      "same_as": [
+        "Pope Zephyrinus",
+        "san Ceferino",
+        "Geferino",
+        "Severino",
+        "Zefferino",
+        "Zefirino",
+        "Papa Zephyrinus",
+        "Sanctus Zephyrinus PP."
+      ],
+      "wikidata_label": "Zephyrinus",
       "wikidata_type": [
         "Q5"
       ],
-      "description": "soldier who brought Alexander the Great a helmet full of water when his army was in the Gedrosian desert",
-      "score": 0.579378906885783,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q8069334",
+      "description": "Pope and Bishop of Rome from 199 to 217",
+      "score": 0.4719981913765271,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q101306",
       "candidates": [
         {
-          "qid": "Q8069334",
-          "label": "Zephyrus",
-          "description": "soldier who brought Alexander the Great a helmet full of water when his army was in the Gedrosian desert",
-          "score": 0.579378906885783,
+          "qid": "Q101306",
+          "label": "Zephyrinus",
+          "description": "Pope and Bishop of Rome from 199 to 217",
+          "score": 0.4719981913765271,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q115794345",
-          "label": "Zephyrus",
-          "description": "one of the dogs of Actaeon",
-          "score": 0.3777815073728561,
+          "qid": "Q102342782",
+          "label": "Zephyrin Victor Elliot",
+          "description": "Ph.D. Faculté des Sciences, Paris 1876",
+          "score": 0.45916139175151954,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q30307328"
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q467515",
-          "label": "Zephyrus",
-          "description": "Greek god of the wind from the west, spring, fertility, procreation, luck, rebirth, vegetation, flowers, bees and honey",
-          "score": 0.37412359833717346,
+          "qid": "Q12898488",
+          "label": "Zephyrinus Okonkwo",
+          "description": "Ph.D. University of Texas at Arlington 1994",
+          "score": 0.4384456138198192,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q476682"
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q27634979",
-          "label": "Zephyrus",
-          "description": "genus of butterflies",
-          "score": 0.354852294921875,
+          "qid": "Q191383",
+          "label": "Zephyrium",
+          "description": "titular see in Turkey",
+          "score": 0.3426775793234507,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15217609"
+          ]
+        },
+        {
+          "qid": "Q191374",
+          "label": "Zephyrin",
+          "description": "praenomen masculinum",
+          "score": 0.3288834953308105,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q191379",
+          "label": "Zephyrine",
+          "description": "praenomen femininum",
+          "score": 0.32625426948070524,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q4024197",
+          "label": "Zephyrina",
+          "description": "genus of molluscs",
+          "score": 0.30113823860883715,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q55003544",
-          "label": "Zephyrus",
-          "description": "operatic character in the opera Apollo et Hyacinthus by Wolfgang Amadeus Mozart; Hyacinthus's confidant",
-          "score": 0.3500084867080052,
+          "qid": "Q3576515",
+          "label": "Zéphyrin",
+          "description": "praenomen masculinum",
+          "score": 0.2954234999418259,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q50386450",
-            "http://www.wikidata.org/entity/Q15632617"
+            "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
-          "qid": "Q104379859",
-          "label": "Zephyrus",
-          "description": "ship built in 2019",
-          "score": 0.3394611592094104,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q11446"
-          ]
-        },
-        {
-          "qid": "Q109318197",
-          "label": "Zephyrus",
-          "description": "scientific journal",
-          "score": 0.32469573616981506,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5633421"
-          ]
-        },
-        {
-          "qid": "Q15765193",
-          "label": "Zephyrus",
-          "description": "academic journal",
-          "score": 0.31806062161922455,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5633421",
-            "http://www.wikidata.org/entity/Q773668",
-            "http://www.wikidata.org/entity/Q737498"
-          ]
-        },
-        {
-          "qid": "Q127603198",
-          "label": "Zephyrus",
-          "description": "painting by Antonio Balestra",
-          "score": 0.3081644907593727,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q3305213"
-          ]
-        },
-        {
-          "qid": "Q27500922",
-          "label": "Zephyrus ataxus",
-          "description": "species of butterfly",
-          "score": 0.306218041026074,
+          "qid": "Q2046832",
+          "label": "Zephyrichthys",
+          "description": "genus of fishes",
+          "score": 0.2892746824026108,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q115713748",
-          "label": "Zephyrus",
-          "description": "shipwreck, 1.60 km from Rhosneigr",
-          "score": 0.28926186412572863,
+          "qid": "Q3802884",
+          "label": "Zephyrinidae",
+          "description": "family of molluscs",
+          "score": 0.2892503946235306,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q852190"
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3576519",
+          "label": "Zéphyrin Silvestre",
+          "description": "French politician (1838–1896)",
+          "score": 0.2746938750863075,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q247584",
+          "label": "Zéphyrin Toé",
+          "description": "Burkinabé Roman Catholic bishop",
+          "score": 0.2558660115223182,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110391919",
+          "label": "Zephyria 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2553040018587402,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q3576518",
+          "label": "Zéphyrin Camélinat",
+          "description": "French politician (1840–1932)",
+          "score": 0.24479635066986083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q16196648",
+          "label": "Zéphirin Belliard",
+          "description": "French painter and lithographer",
+          "score": 0.23883547544479367,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q134291",
+          "label": "Mersin",
+          "description": "city in Turkey",
+          "score": 0.23782697076598802,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2716259",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q109274637",
+          "label": "Zephyria 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2365984907656005,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q1945925",
+          "label": "Zephyrichthys barryi",
+          "description": "species of fish",
+          "score": 0.23590426834093203,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
           ]
         }
       ]
@@ -131,14 +202,9 @@
       "qid": "Q163079",
       "same_as": [
         "Catullo",
-        "Catullus",
-        "Gaius Valerius Catullus",
-        "Katull",
         "Caius Valerius Catullus",
         "Gaius Valerius Catullus",
         "Cayo Valerio Catulo",
-        "Caius Valerius Catullus",
-        "Catullus",
         "Caio Valerio Catullo",
         "Valerio Catullo",
         "Caius Valerius Catullus",
@@ -149,124 +215,151 @@
         "Q5"
       ],
       "description": "poëta Romanus",
-      "score": 0.821497664451599,
+      "score": 0.8276667451858519,
       "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
       "candidates": [
         {
           "qid": "Q163079",
           "label": "Gaius Valerius Catullus",
           "description": "poëta Romanus",
-          "score": 0.821497664451599,
+          "score": 0.8276667451858519,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q67135663",
-          "label": "Catullus",
-          "description": "Ancient Roman poet and mimograph",
-          "score": 0.5324990332126618,
+          "qid": "Q124618721",
+          "label": "Catulle Sarrazin",
+          "description": "fictitious author mentioned in Oscar Wilde's novel \"The Picture of Dorian Gray\"",
+          "score": 0.4430933986237084,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q3658341"
           ]
         },
         {
-          "qid": "Q45179156",
-          "label": "Catullus",
-          "description": "dictionary entry",
-          "score": 0.32657164633274083,
+          "qid": "Q21643497",
+          "label": "Catulle",
+          "description": "praenomen masculinum",
+          "score": 0.2876288816332817,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q1580166"
+            "http://www.wikidata.org/entity/Q12308941"
           ]
         },
         {
-          "qid": "Q62030469",
-          "label": "Catullus",
-          "description": "Catullus-inspired fiction based Hungarian drama of Milán Füst",
-          "score": 0.30356808304786687,
+          "qid": "Q5054183",
+          "label": "Ad Fabullum",
+          "description": "poem written by Catullus",
+          "score": 0.2781527555690092,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7725634"
           ]
         },
         {
-          "qid": "Q2004789",
-          "label": "Catullus",
-          "description": "Dutch publishing house",
-          "score": 0.2993238560855389,
+          "qid": "Q104018647",
+          "label": "Catulle, J. (Mme)",
+          "description": "encyclopedia article",
+          "score": 0.2644466996192932,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q2085381"
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
-          "qid": "Q25908307",
-          "label": "Catullus",
-          "description": "crater on Mercury",
-          "score": 0.2975348092615604,
+          "qid": "Q3660200",
+          "label": "Carmina II",
+          "description": "poem by Catullus",
+          "score": 0.257385496199131,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q3240715"
+            "http://www.wikidata.org/entity/Q7725634"
           ]
         },
         {
-          "qid": "Q3663798",
-          "label": "Catullus",
-          "description": "Romanum cognomen",
-          "score": 0.28799915388226505,
+          "qid": "Q19764130",
+          "label": "Carmina VI",
+          "description": "poem by Catullus",
+          "score": 0.25264611333608633,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q777342"
+            "http://www.wikidata.org/entity/Q7725634"
           ]
         },
         {
-          "qid": "Q35338901",
-          "label": "Catullus 5 (Pauly-Wissowa)",
-          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.26438362969487317,
+          "qid": "Q3660199",
+          "label": "Carmina I",
+          "description": "poem by Catullus",
+          "score": 0.2499029175937176,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q1302249"
+            "http://www.wikidata.org/entity/Q7725634"
           ]
         },
         {
-          "qid": "Q35338923",
-          "label": "Catullus 8 (Pauly-Wissowa)",
-          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.26341547293990264,
+          "qid": "Q971215",
+          "label": "Catulle Mendès",
+          "description": "French poet and man of letters (1841–1909)",
+          "score": 0.24688369661569592,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q1302249"
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3660201",
+          "label": "Carmina III",
+          "description": "poem by Catullus",
+          "score": 0.2458483362197876,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q5054182",
+          "label": "Carmina XII",
+          "description": "Latin poem by Catullus",
+          "score": 0.24077387965777342,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.23978633053162518,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
           ]
         },
         {
           "qid": "Q5054190",
           "label": "Carmina V",
           "description": "Latin poem by Catullus",
-          "score": 0.24775952587525052,
+          "score": 0.22507837657270763,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7725634"
           ]
         },
         {
-          "qid": "Q583961",
-          "label": "11965 Catullus",
-          "description": "asteroides",
-          "score": 0.24410744577646257,
+          "qid": "Q56723349",
+          "label": "Q56723349",
+          "description": "nomen gentilicium",
+          "score": 0.21999261746803916,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q3863"
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
-          "qid": "Q136065646",
-          "label": "Catullus",
-          "description": "",
-          "score": 0.24215312413871287,
+          "qid": "Q12723699",
+          "label": "Catul Bogdan",
+          "description": "Romanian painter (born on January 25 1897 in Colmar, France)",
+          "score": 0.1972674045587579,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q3331189"
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q130323021",
-          "label": "Liber Catulli (ed. Merrill)",
-          "description": "edition of Catullus' poetry",
-          "score": 0.22828728179721272,
+          "qid": "Q728373",
+          "label": "The Daughters of Catulle Mendès",
+          "description": "painting by Pierre-Auguste Renoir",
+          "score": 0.1941569903263679,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q3331189"
+            "http://www.wikidata.org/entity/Q3305213"
           ]
         }
       ]
@@ -281,30 +374,22 @@
       "same_as": [
         "Nikaia",
         "Nicaea",
-        "Nicaea",
-        "Nikaia",
-        "Nikäa",
-        "Nizäa",
-        "Iznik",
         "Nicæa",
-        "Iznik",
-        "Ancore",
-        "Helicore",
-        "Nicee"
+        "Iznik"
       ],
       "wikidata_label": "Nicaea",
       "wikidata_type": [
         "Q15661340"
       ],
       "description": "ancient city of Bithynia in modern-day Turkey",
-      "score": 0.599775785903136,
+      "score": 0.5881257585684458,
       "wikidata_url": "https://www.wikidata.org/wiki/Q739037",
       "candidates": [
         {
           "qid": "Q739037",
           "label": "Nicaea",
           "description": "ancient city of Bithynia in modern-day Turkey",
-          "score": 0.599775785903136,
+          "score": 0.5881257585684458,
           "instance_of": [
             "http://www.wikidata.org/entity/Q15661340"
           ]
@@ -313,7 +398,7 @@
           "qid": "Q7024349",
           "label": "Nicaea, Locris",
           "description": "ancient city of Locris, Greece",
-          "score": 0.5545121711492539,
+          "score": 0.5603069362044334,
           "instance_of": [
             "http://www.wikidata.org/entity/Q15661340",
             "http://www.wikidata.org/entity/Q148837"
@@ -323,7 +408,7 @@
           "qid": "Q10265962",
           "label": "Nicaea",
           "description": "human settlement in Pakistan",
-          "score": 0.5359415779511134,
+          "score": 0.5393305624524752,
           "instance_of": [
             "http://www.wikidata.org/entity/Q15661340"
           ]
@@ -332,7 +417,7 @@
           "qid": "Q33959",
           "label": "Nicaea",
           "description": "urbs et commune Franciae",
-          "score": 0.40735050161679587,
+          "score": 0.41059360702832537,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1549591",
             "http://www.wikidata.org/entity/Q484170"
@@ -342,16 +427,25 @@
           "qid": "Q844313",
           "label": "Nicaea",
           "description": "daughter of Sangarius in Greek mythology",
-          "score": 0.3780508182446162,
+          "score": 0.38409700016180676,
           "instance_of": [
             "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q127430835",
+          "label": "Nicaea",
+          "description": "The mint at the ancient site of Nicaea in Bithynia",
+          "score": 0.3767724970976512,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q464780"
           ]
         },
         {
           "qid": "Q985462",
           "label": "Nicaea",
           "description": "suburb of Athens, Greece",
-          "score": 0.3775169879198075,
+          "score": 0.37251439988613133,
           "instance_of": [
             "http://www.wikidata.org/entity/Q188509",
             "http://www.wikidata.org/entity/Q515"
@@ -361,7 +455,7 @@
           "qid": "Q217125",
           "label": "Nicaea",
           "description": "urbs",
-          "score": 0.3670129979650179,
+          "score": 0.3694341743985812,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3957",
             "http://www.wikidata.org/entity/Q515"
@@ -371,7 +465,7 @@
           "qid": "Q494802",
           "label": "Nicaea",
           "description": "Italiae municipium",
-          "score": 0.3576374471187591,
+          "score": 0.36745677292346957,
           "instance_of": [
             "http://www.wikidata.org/entity/Q747074"
           ]
@@ -380,7 +474,7 @@
           "qid": "Q1984687",
           "label": "Nicaea",
           "description": "titular see",
-          "score": 0.3333582118153572,
+          "score": 0.34044644534587865,
           "instance_of": [
             "http://www.wikidata.org/entity/Q15217609"
           ]
@@ -389,34 +483,34 @@
           "qid": "Q21849722",
           "label": "Nicaea",
           "description": "impact crater on Lutetia",
-          "score": 0.331081110239029,
+          "score": 0.3397980079054832,
           "instance_of": [
             "http://www.wikidata.org/entity/Q55818"
-          ]
-        },
-        {
-          "qid": "Q63226198",
-          "label": "Nicaea",
-          "description": "hymn tune composed by John Bacchus Dykes",
-          "score": 0.3238246083259583,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q105543609"
           ]
         },
         {
           "qid": "Q115687000",
           "label": "Nicaea",
           "description": "",
-          "score": 0.32148877978324886,
+          "score": 0.32648396492004395,
           "instance_of": [
             "http://www.wikidata.org/entity/Q839954"
+          ]
+        },
+        {
+          "qid": "Q63226198",
+          "label": "Nicaea",
+          "description": "hymn tune composed by John Bacchus Dykes",
+          "score": 0.3234734803438186,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105543609"
           ]
         },
         {
           "qid": "Q14926008",
           "label": "Nicaeana",
           "description": "genus of insects",
-          "score": 0.3161252456051963,
+          "score": 0.3187200682503837,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -425,9 +519,45 @@
           "qid": "Q19588005",
           "label": "Nicaeas (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.25959143686568603,
+          "score": 0.2601572488573776,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q19588006",
+          "label": "Nicaea 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25114661912123365,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q42320984",
+          "label": "Nicaean–Latin wars",
+          "description": "conflicts following the Fourth Crusade",
+          "score": 0.2481671988964081,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104212151"
+          ]
+        },
+        {
+          "qid": "Q124583627",
+          "label": "Nicaeana modesta",
+          "description": "species of insect",
+          "score": 0.23756300488656218,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q441885",
+          "label": "Nicaea of Macedon",
+          "description": "queen of Macedonia",
+          "score": 0.03588032204171884,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
           ]
         }
       ]
@@ -438,21 +568,225 @@
       "ner_label": "LOC",
       "start": 174,
       "end": 179,
-      "qid": "Q4806523",
-      "same_as": [],
-      "wikidata_label": "Asiaephorus",
-      "wikidata_type": [
-        "Q16521"
+      "qid": "Q11708",
+      "same_as": [
+        "Asia, Southeastern",
+        "SE Asia",
+        "South East Asia",
+        "Southeastern Asia",
+        "Asia Sudoriental",
+        "Asia Suroriental",
+        "Sudeste Asiatico",
+        "Sudeste de Asia",
+        "Sureste Asiatico",
+        "Sureste Asiático",
+        "Sureste de Asia",
+        "sud-est asiatico",
+        "SEA",
+        "South-east Asia"
       ],
-      "description": "genus of insects",
-      "score": 0.2603249728679657,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q4806523",
+      "wikidata_label": "Asia Meridiorientalis",
+      "wikidata_type": [
+        "Q82794"
+      ],
+      "description": "south-eastern region of Asia",
+      "score": 0.5098527625203133,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11708",
       "candidates": [
+        {
+          "qid": "Q11708",
+          "label": "Asia Meridiorientalis",
+          "description": "south-eastern region of Asia",
+          "score": 0.5098527625203133,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794"
+          ]
+        },
+        {
+          "qid": "Q48",
+          "label": "Asia",
+          "description": "continens",
+          "score": 0.5071525134146213,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2418896",
+            "http://www.wikidata.org/entity/Q82794",
+            "http://www.wikidata.org/entity/Q5107"
+          ]
+        },
+        {
+          "qid": "Q210718",
+          "label": "Asia",
+          "description": "Roman province",
+          "score": 0.4789336025714874,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q37020313",
+          "label": "Asia",
+          "description": "nomen gentilicium",
+          "score": 0.37399344692627584,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q51846366",
+          "label": "Asia",
+          "description": "Nereid of Greek mythology",
+          "score": 0.34652640968561177,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q106630257",
+          "label": "Asia",
+          "description": "set of mythological Greek characters",
+          "score": 0.33956756591796877,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26214208"
+          ]
+        },
+        {
+          "qid": "Q3625042",
+          "label": "Asia",
+          "description": "praenomen femininum",
+          "score": 0.33708810508251186,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q108528009",
+          "label": "Asia",
+          "description": "daughter of Themistocles",
+          "score": 0.3256862357258796,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q25796166",
+          "label": "Asia",
+          "description": "village in Yahukimo Regency, Highland Papua, Indonesia",
+          "score": 0.3241148735086123,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26211545",
+            "http://www.wikidata.org/entity/Q12488913"
+          ]
+        },
+        {
+          "qid": "Q98210107",
+          "label": "Asia",
+          "description": "print by Philip Galle, S.I 1741, Prints Department, Royal Library of Belgium",
+          "score": 0.312423811852932,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11835431",
+            "http://www.wikidata.org/entity/Q11060274",
+            "http://www.wikidata.org/entity/Q838948"
+          ]
+        },
+        {
+          "qid": "Q98208947",
+          "label": "Asia",
+          "description": "print by Philip Galle, S.IV 2906, Prints Department, Royal Library of Belgium",
+          "score": 0.30661800950765605,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11835431",
+            "http://www.wikidata.org/entity/Q11060274",
+            "http://www.wikidata.org/entity/Q838948"
+          ]
+        },
+        {
+          "qid": "Q540597",
+          "label": "Asia Carrera",
+          "description": "American pornographic actress",
+          "score": 0.30552449345588684,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q107746",
+          "label": "67 Asia",
+          "description": "asteroides",
+          "score": 0.2965349291265011,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q47066",
+          "label": "Asiagum",
+          "description": "Italiae municipium",
+          "score": 0.2963068214329806,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q54974383",
+          "label": "Asia",
+          "description": "American pornographic actress (born 1986)",
+          "score": 0.2889713138341904,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q51614",
+          "label": "Asia Minor",
+          "description": "peninsula in Western Asia",
+          "score": 0.28048651422940046,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q34763"
+          ]
+        },
+        {
+          "qid": "Q726891",
+          "label": "Asia",
+          "description": "British rock band",
+          "score": 0.2799578845500946,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
         {
           "qid": "Q4806523",
           "label": "Asiaephorus",
           "description": "genus of insects",
-          "score": 0.2603249728679657,
+          "score": 0.2678676664829254,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q25053390",
+          "label": "HMS Sir Francis Drake",
+          "description": "1797 fifth-rate frigate",
+          "score": 0.25424436524510385,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q852190",
+            "http://www.wikidata.org/entity/Q848944",
+            "http://www.wikidata.org/entity/Q161705"
+          ]
+        },
+        {
+          "qid": "Q243032",
+          "label": "Asiacus Ridelli",
+          "description": "commune in Indre-et-Loire, France",
+          "score": 0.22935832540194195,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q49445785",
+          "label": "Asiaephorus meyricki",
+          "description": "species of moth",
+          "score": 0.22495977342128753,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -461,16 +795,7 @@
           "qid": "Q49445789",
           "label": "Asiaephorus ratri",
           "description": "species of moth",
-          "score": 0.2162198836153204,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q49445785",
-          "label": "Asiaephorus meyricki",
-          "description": "species of moth",
-          "score": 0.21482048019766808,
+          "score": 0.22464697530323807,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -479,34 +804,7 @@
           "qid": "Q4806529",
           "label": "Asiaephorus sythoffi",
           "description": "species of insect",
-          "score": 0.2087093150615692,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q4806524",
-          "label": "Asiaephorus narada",
-          "description": "species of insect",
-          "score": 0.197743839673374,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q4806525",
-          "label": "Asiaephorus extremus",
-          "description": "species of insect",
-          "score": 0.1964588350057602,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q10735616",
-          "label": "Asiaephorus longicucullus",
-          "description": "species of insect",
-          "score": 0.19301581680774688,
+          "score": 0.21595955401659012,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -515,7 +813,52 @@
           "qid": "Q49445794",
           "label": "Asiaephorus papuana",
           "description": "species of moth",
-          "score": 0.1907599925994873,
+          "score": 0.2077090457081795,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1322118",
+          "label": "Tempus Omiense",
+          "description": "time zone",
+          "score": 0.20367569607037767,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12143"
+          ]
+        },
+        {
+          "qid": "Q4806524",
+          "label": "Asiaephorus narada",
+          "description": "species of insect",
+          "score": 0.20358848040518557,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q6923",
+          "label": "UTC+6:30",
+          "description": "Identifier for a time offset from UTC of +6:30",
+          "score": 0.20141643846035007,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17272482"
+          ]
+        },
+        {
+          "qid": "Q4806525",
+          "label": "Asiaephorus extremus",
+          "description": "species of insect",
+          "score": 0.2008668041229248,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q10735616",
+          "label": "Asiaephorus longicucullus",
+          "description": "species of insect",
+          "score": 0.19303465262055397,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -524,19 +867,67 @@
           "qid": "Q49445781",
           "label": "Asiaephorus ganesha",
           "description": "species of moth",
-          "score": 0.18330758213996887,
+          "score": 0.1890975594520569,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q909085",
+          "label": "Japan Standard Time",
+          "description": "time zone",
+          "score": 0.18743515476584435,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12143"
           ]
         },
         {
           "qid": "Q49445777",
           "label": "Asiaephorus bharata",
           "description": "species of moth",
-          "score": 0.17126200944185258,
+          "score": 0.1823224738240242,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
+        },
+        {
+          "qid": "Q87210495",
+          "label": "Asiae. Novus atlas sinensis a Martino Martinio descriptus ... - Atlas Van der Hagen (4)",
+          "description": "Volume 4 of Atlas Van der Hagen - Asia, Africa, America, South Pole",
+          "score": 0.18126363844975185,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q162827"
+          ]
+        },
+        {
+          "qid": "Q27727058",
+          "label": "Asia-Pacific journal of oncology nursing",
+          "description": "journal",
+          "score": 0.17884271808862687,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421",
+            "http://www.wikidata.org/entity/Q773668",
+            "http://www.wikidata.org/entity/Q737498"
+          ]
+        },
+        {
+          "qid": "Q188822",
+          "label": "Asian Development Bank",
+          "description": "regional development bank",
+          "score": 0.1775314225256443,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105758271",
+            "http://www.wikidata.org/entity/Q2085381",
+            "http://www.wikidata.org/entity/Q1345691",
+            "http://www.wikidata.org/entity/Q891723"
+          ]
+        },
+        {
+          "qid": "Q104094142",
+          "label": "Q104094142",
+          "description": "",
+          "score": 0.07683618497103452,
+          "instance_of": []
         }
       ]
     }

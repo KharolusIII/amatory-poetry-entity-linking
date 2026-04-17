@@ -14,7 +14,6 @@
         "Lesbia",
         "Lesbia",
         "Lesbia",
-        "Lesbia",
         "Claudia Pulchra",
         "Claudia Metelli",
         "Claudia Quadrantaria",
@@ -31,14 +30,14 @@
         "Q5"
       ],
       "description": "Metelli uxor",
-      "score": 0.7953614323834578,
+      "score": 0.7894947640101114,
       "wikidata_url": "https://www.wikidata.org/wiki/Q1102155",
       "candidates": [
         {
           "qid": "Q1102155",
           "label": "Clodia",
           "description": "Metelli uxor",
-          "score": 0.7953614323834578,
+          "score": 0.7894947640101114,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -47,7 +46,7 @@
           "qid": "Q1235482",
           "label": "Lesbia",
           "description": "nomen puellae in carminibus Catulli",
-          "score": 0.5880790372689565,
+          "score": 0.6045034502943357,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3658341",
             "http://www.wikidata.org/entity/Q61002"
@@ -57,7 +56,7 @@
           "qid": "Q29472581",
           "label": "Lesbia",
           "description": "praenomen femininum (Λεσβία)",
-          "score": 0.36911099851131435,
+          "score": 0.3833609983325005,
           "instance_of": [
             "http://www.wikidata.org/entity/Q11879590"
           ]
@@ -66,7 +65,7 @@
           "qid": "Q1039385",
           "label": "Lesbia",
           "description": "genus of birds",
-          "score": 0.3596597522497177,
+          "score": 0.3817582845687866,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -75,7 +74,7 @@
           "qid": "Q60776258",
           "label": "Lesbia",
           "description": "1888 play",
-          "score": 0.3447001874446869,
+          "score": 0.35833508968353267,
           "instance_of": [
             "http://www.wikidata.org/entity/Q7725634"
           ]
@@ -84,7 +83,7 @@
           "qid": "Q20487222",
           "label": "Lesbia",
           "description": "painting by James Sant",
-          "score": 0.34150181412696834,
+          "score": 0.354381138086319,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3305213"
           ]
@@ -93,45 +92,99 @@
           "qid": "Q122554778",
           "label": "Lesbia",
           "description": "hamlet in Quay County, New Mexico, United States",
-          "score": 0.3361539418498675,
+          "score": 0.33481960992018384,
           "instance_of": [
             "http://www.wikidata.org/entity/Q486972",
             "http://www.wikidata.org/entity/Q5084"
           ]
         },
         {
-          "qid": "Q1270091",
-          "label": "Lesbia nuna",
-          "description": "species of bird",
-          "score": 0.3004186711416525,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
           "qid": "Q6649",
           "label": "lesbiana",
           "description": "mulier homophylophila",
-          "score": 0.29496859780379703,
+          "score": 0.32861982009240565,
           "instance_of": [
             "http://www.wikidata.org/entity/Q115870510",
             "http://www.wikidata.org/entity/Q17888"
           ]
         },
         {
+          "qid": "Q1270091",
+          "label": "Lesbia nuna",
+          "description": "species of bird",
+          "score": 0.318303613715312,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q931643",
+          "label": "Lesbia victoriae",
+          "description": "species of bird",
+          "score": 0.3090857511216944,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
           "qid": "Q107539673",
           "label": "The Escaped Bird",
           "description": "painting by Willem van Mieris",
-          "score": 0.28280384287238125,
+          "score": 0.27550222620368003,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q3294465",
+          "label": "lesbian literature",
+          "description": "subgenre of literature addressing lesbian themes",
+          "score": 0.2676988071203232,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q27612243",
+          "label": "Lesbia nuna gracilis",
+          "description": "subspecies of bird",
+          "score": 0.26217968876545245,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q27612241",
+          "label": "Lesbia nuna gouldii",
+          "description": "subspecies of bird",
+          "score": 0.2620173455476761,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q27612245",
+          "label": "Lesbia nuna aureliae",
+          "description": "subspecies of bird",
+          "score": 0.2617245983618956,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q17625913",
+          "label": "LGBTQ rights",
+          "description": "civil rights of LGBTQ people",
+          "score": 0.25555427592992785,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q780687"
           ]
         },
         {
           "qid": "Q20442589",
           "label": "LGBTQ-related film",
           "description": "film genre dealing with homosexuality, bisexuality, trans, or related topics",
-          "score": 0.25639553189277653,
+          "score": 0.24615799605846406,
           "instance_of": [
             "http://www.wikidata.org/entity/Q59825918",
             "http://www.wikidata.org/entity/Q201658"
@@ -141,27 +194,27 @@
           "qid": "Q17422",
           "label": "matrimonium hominum eiusdem sexus",
           "description": "matrimonium binorum virorum vel binarum mulierum",
-          "score": 0.25088919547471134,
+          "score": 0.2403309344974431,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1367590"
-          ]
-        },
-        {
-          "qid": "Q3294465",
-          "label": "lesbian literature",
-          "description": "subgenre of literature addressing lesbian themes",
-          "score": 0.24593045473098757,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q223393"
           ]
         },
         {
           "qid": "Q85133165",
           "label": "LGBT-related television series",
           "description": "TV series featuring LGBTI+ characters and topics",
-          "score": 0.21370895177125931,
+          "score": 0.21238293532062977,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12343431"
+          ]
+        },
+        {
+          "qid": "Q4612907",
+          "label": "LGBTQ movements",
+          "description": "social identity movements",
+          "score": 0.19634000117364137,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q49773"
           ]
         }
       ]

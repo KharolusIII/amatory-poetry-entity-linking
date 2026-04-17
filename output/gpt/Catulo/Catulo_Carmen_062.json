@@ -1,0 +1,101 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_062.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Olympo",
+      "lemma": "Olympus",
+      "ner_label": "LOC",
+      "start": 38,
+      "end": 45,
+      "qid": "Q80344",
+      "wikidata_label": "Mount Olympus",
+      "wikidata_type": [
+        "Q8502"
+      ],
+      "description": "mountain in Elassona municipality, Greece",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q80344"
+    },
+    {
+      "surface_form": "Oetaeos",
+      "lemma": "Oetaeus",
+      "ner_label": "NORP",
+      "start": 210,
+      "end": 217,
+      "country": "Oeta (Mount Oeta, region in Greece)",
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Noctifer",
+      "lemma": "Noctifer",
+      "ner_label": "PERSON",
+      "start": 228,
+      "end": 237,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Hymen",
+      "lemma": "Hymen",
+      "ner_label": "PERSON",
+      "start": 120,
+      "end": 125,
+      "qid": "Q506770",
+      "wikidata_label": "Hymen",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "Greek god of marriage ceremonies",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q506770"
+    },
+    {
+      "surface_form": "Hymenaee",
+      "lemma": "Hymenaeus",
+      "ner_label": "PERSON",
+      "start": 127,
+      "end": 136,
+      "qid": "Q3796611",
+      "wikidata_label": "hymenaeus",
+      "wikidata_type": [
+        "Q13442814"
+      ],
+      "description": "marriage song in Greek antiquity",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3796611"
+    },
+    {
+      "surface_form": "Hespere",
+      "lemma": "Hesperus",
+      "ner_label": "PERSON",
+      "start": 627,
+      "end": 634,
+      "qid": "Q59697",
+      "wikidata_label": "Hesperus",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "personification of the planet Venus or its manifestation in the evening",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q59697"
+    },
+    {
+      "surface_form": "Hesperus",
+      "lemma": "Hesperus",
+      "ner_label": "PERSON",
+      "start": 1012,
+      "end": 1020,
+      "qid": "Q59697",
+      "wikidata_label": "Hesperus",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "personification of the planet Venus or its manifestation in the evening",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q59697"
+    }
+  ]
+}

@@ -11,18 +11,12 @@
       "qid": "Q1048",
       "same_as": [
         "Cesare",
-        "Cäsar",
         "Giulio Cesare",
-        "Gaius Julius Cäsar",
-        "Julius Cäsar",
         "Divine Julius",
         "Cayo Julio César",
         "Gayo Julio Cesar",
         "Gayo Julio César",
         "Julio Cesar",
-        "Caius Julius Caesar",
-        "César",
-        "Jules Caesar",
         "Caio Giulio Cesare",
         "C.Iulius C.f.C.n. Caesar",
         "CAIVS•IVLIVS•CAESAR",
@@ -33,14 +27,14 @@
         "Q5"
       ],
       "description": "vir publicus Romanus",
-      "score": 0.8411401137709618,
+      "score": 0.8586666196584702,
       "wikidata_url": "https://www.wikidata.org/wiki/Q1048",
       "candidates": [
         {
           "qid": "Q1048",
           "label": "Gaius Iulius Caesar",
           "description": "vir publicus Romanus",
-          "score": 0.8411401137709618,
+          "score": 0.8586666196584702,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -49,7 +43,7 @@
           "qid": "Q14873084",
           "label": "Caesar",
           "description": "nomen gentilicium",
-          "score": 0.39171591500441233,
+          "score": 0.3920484552780787,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
@@ -58,7 +52,7 @@
           "qid": "Q123651",
           "label": "Caesar",
           "description": "praenomen masculinum",
-          "score": 0.3863276824355125,
+          "score": 0.39187355190515516,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
           ]
@@ -67,7 +61,7 @@
           "qid": "Q44356",
           "label": "tzar",
           "description": "Slavic title given to a male or female monarch",
-          "score": 0.38519428193569183,
+          "score": 0.3826029193401337,
           "instance_of": [
             "http://www.wikidata.org/entity/Q107120393",
             "http://www.wikidata.org/entity/Q4164871"
@@ -77,7 +71,7 @@
           "qid": "Q3010400",
           "label": "Caesar",
           "description": "fictional character from the Planet of the Apes film series",
-          "score": 0.3614892539381981,
+          "score": 0.37774492919445035,
           "instance_of": [
             "http://www.wikidata.org/entity/Q28647546",
             "http://www.wikidata.org/entity/Q15773347"
@@ -87,17 +81,26 @@
           "qid": "Q188751",
           "label": "Caesar",
           "description": "imperial title of the Roman Empire",
-          "score": 0.34174842357635504,
+          "score": 0.35197002708911895,
           "instance_of": [
             "http://www.wikidata.org/entity/Q4164871",
             "http://www.wikidata.org/entity/Q355567"
           ]
         },
         {
+          "qid": "Q123587291",
+          "label": "Caesar",
+          "description": "Romanus praenomen",
+          "score": 0.34922573119401934,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1240901"
+          ]
+        },
+        {
           "qid": "Q1025414",
           "label": "Caesar",
           "description": "Romanum cognomen",
-          "score": 0.32650578469038005,
+          "score": 0.3313023924827576,
           "instance_of": [
             "http://www.wikidata.org/entity/Q777342"
           ]
@@ -106,65 +109,146 @@
           "qid": "Q228036",
           "label": "Partum caesareum",
           "description": "quoddam puerperium chirurgicum, quo uerperae abdomen et uterus inciduntur infantuli extrahendi causa",
-          "score": 0.31119886862161833,
+          "score": 0.3040591769111462,
           "instance_of": [
             "http://www.wikidata.org/entity/Q796194"
-          ]
-        },
-        {
-          "qid": "Q10995150",
-          "label": "Cæsar",
-          "description": "Danish singer and actor (1938-2000)",
-          "score": 0.3105591413649646,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q30135424",
           "label": "Cæsar",
           "description": "praenomen masculinum",
-          "score": 0.3022203412922946,
+          "score": 0.3033485320481387,
           "instance_of": [
             "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q23856707",
+          "label": "Caesar (titul)",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.29146545271078744,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q48338",
+          "label": "Caesarea Cappadociae",
+          "description": "city in Turkey",
+          "score": 0.2902823732296626,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2716259",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q327977",
+          "label": "Caesaropolis",
+          "description": "town in Slovakia",
+          "score": 0.2870967114965121,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6784672",
+            "http://www.wikidata.org/entity/Q3957"
+          ]
+        },
+        {
+          "qid": "Q10995150",
+          "label": "Cæsar",
+          "description": "Danish singer and actor (1938-2000)",
+          "score": 0.28208422037688163,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q785",
           "label": "Caesarea Insula",
           "description": "British Crown dependency in the Channel Islands",
-          "score": 0.2667974577773185,
+          "score": 0.2700374187458129,
           "instance_of": [
             "http://www.wikidata.org/entity/Q185086"
+          ]
+        },
+        {
+          "qid": "Q5449",
+          "label": "Caesarocoxaga",
+          "description": "Mari El rei publicae caput",
+          "score": 0.2696523316596684,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7930989",
+            "http://www.wikidata.org/entity/Q1549591"
           ]
         },
         {
           "qid": "Q10305",
           "label": "Caesaraugusta",
           "description": "municipality in the autonomous community of Aragon, Spain",
-          "score": 0.26566962330487737,
+          "score": 0.2615232299163676,
           "instance_of": [
             "http://www.wikidata.org/entity/Q2074737"
           ]
         },
         {
-          "qid": "Q262670",
-          "label": "CAESAR (semovente)",
-          "description": "self-propelled artillery",
-          "score": 0.2395572274923325,
+          "qid": "Q210985",
+          "label": "Caesaromagus",
+          "description": "city in Essex, United Kingdom",
+          "score": 0.24581959346930185,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q124056273"
+            "http://www.wikidata.org/entity/Q110390579",
+            "http://www.wikidata.org/entity/Q18511725",
+            "http://www.wikidata.org/entity/Q7897276",
+            "http://www.wikidata.org/entity/Q1357964",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q735663",
+          "label": "Caesar van Everdingen",
+          "description": "painter from the Northern Netherlands (1616–1678)",
+          "score": 0.24199991510464597,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q3758",
           "label": "Caesarea Lutra",
           "description": "city in Rhineland-Palatinate, Germany",
-          "score": 0.21803339610497158,
+          "score": 0.23709855789939563,
           "instance_of": [
             "http://www.wikidata.org/entity/Q85632032",
             "http://www.wikidata.org/entity/Q42744322",
             "http://www.wikidata.org/entity/Q134626"
+          ]
+        },
+        {
+          "qid": "Q2484244",
+          "label": "Caesarea Philippi",
+          "description": "Ancient Roman city",
+          "score": 0.2279566369679841,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15661340",
+            "http://www.wikidata.org/entity/Q839954"
+          ]
+        },
+        {
+          "qid": "Q262670",
+          "label": "CAESAR (semovente)",
+          "description": "self-propelled artillery",
+          "score": 0.2161553964018822,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q124056273"
+          ]
+        },
+        {
+          "qid": "Q1025416",
+          "label": "Q1025416",
+          "description": "1992 city-building video game",
+          "score": 0.08196529299020767,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
           ]
         }
       ]

@@ -8,23 +8,55 @@
       "ner_label": "PERSON",
       "start": 0,
       "end": 6,
-      "qid": "Q6991225",
+      "qid": "Q1046049",
       "same_as": [
-        "Nemone Metaxas"
+        "Nemo",
+        "Nowan",
+        "Prince Dakkar",
+        "Capitan Nemo",
+        "Nemo",
+        "capitan Nemo",
+        "Dakkar"
       ],
-      "wikidata_label": "Nemone",
+      "wikidata_label": "Captain Nemo",
       "wikidata_type": [
-        "Q5"
+        "Q80447738",
+        "Q15773347",
+        "Q15773317",
+        "Q15632617",
+        "Q3658341"
       ],
-      "description": "British DJ",
-      "score": 0.4438941091299057,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q6991225",
+      "description": "fictional character created by Jules Verne",
+      "score": 0.5129174259305,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1046049",
       "candidates": [
+        {
+          "qid": "Q1046049",
+          "label": "Captain Nemo",
+          "description": "fictional character created by Jules Verne",
+          "score": 0.5129174259305,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q80447738",
+            "http://www.wikidata.org/entity/Q15773347",
+            "http://www.wikidata.org/entity/Q15773317",
+            "http://www.wikidata.org/entity/Q15632617",
+            "http://www.wikidata.org/entity/Q3658341"
+          ]
+        },
+        {
+          "qid": "Q28113670",
+          "label": "Nemo",
+          "description": "Swiss musician, singer and rapper",
+          "score": 0.5052453018724918,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
         {
           "qid": "Q6991225",
           "label": "Nemone",
           "description": "British DJ",
-          "score": 0.4438941091299057,
+          "score": 0.4533702194690704,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -33,7 +65,7 @@
           "qid": "Q100979650",
           "label": "Nemone Lethbridge",
           "description": "British barrister and playwright",
-          "score": 0.4217647612418817,
+          "score": 0.41744071844479314,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -42,7 +74,62 @@
           "qid": "Q80572832",
           "label": "Nemone Mercer",
           "description": "cinematographer",
-          "score": 0.41704326946484416,
+          "score": 0.4129890837167438,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18324365",
+          "label": "Nemo",
+          "description": "nomen gentilicium",
+          "score": 0.36443456361691157,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q3874602",
+          "label": "Nemo",
+          "description": "praenomen masculinum",
+          "score": 0.3531575679779053,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q4346140",
+          "label": "Nemo",
+          "description": "Blizzard/Winter Storm/Nor'easter that impacted the northeastern United States and southeastern Canada in February 2013",
+          "score": 0.32891477371255556,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q205418"
+          ]
+        },
+        {
+          "qid": "Q1422000",
+          "label": "NEMO Science Center",
+          "description": "museum and science center in Amsterdam, Netherlands",
+          "score": 0.2971308521429698,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q588140",
+            "http://www.wikidata.org/entity/Q33506"
+          ]
+        },
+        {
+          "qid": "Q1977192",
+          "label": "Nemo",
+          "description": "French painter (1947–2021)",
+          "score": 0.2956369251012802,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q264193",
+          "label": "Émile Bernard",
+          "description": "French painter (1868-1941)",
+          "score": 0.2926991355419159,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -51,7 +138,7 @@
           "qid": "Q87273631",
           "label": "Nemone",
           "description": "fictional character from Granblue Fantasy",
-          "score": 0.28867071866989136,
+          "score": 0.2875790193676948,
           "instance_of": [
             "http://www.wikidata.org/entity/Q110267822",
             "http://www.wikidata.org/entity/Q87576284",
@@ -59,10 +146,100 @@
           ]
         },
         {
+          "qid": "Q14908209",
+          "label": "IKBKG",
+          "description": "protein-coding gene in the species Homo sapiens",
+          "score": 0.27659978600839774,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q321067",
+          "label": "Nemours",
+          "description": "commune in Seine-et-Marne, France",
+          "score": 0.276308817393852,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q132863",
+          "label": "Finding Nemo",
+          "description": "2003 American animated film",
+          "score": 0.27194436311721804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202866"
+          ]
+        },
+        {
+          "qid": "Q2011746",
+          "label": "Nemo",
+          "description": "2004 song by Nightwish",
+          "score": 0.27000092789530755,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q134556"
+          ]
+        },
+        {
+          "qid": "Q6991197",
+          "label": "Nemo",
+          "description": "file manager for Cinnamon",
+          "score": 0.2686276167631149,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q732970"
+          ]
+        },
+        {
+          "qid": "Q90845",
+          "label": "Iohannes Ferrarius",
+          "description": "German theologian",
+          "score": 0.2661116313934326,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q24915",
+          "label": "Nemo",
+          "description": "Belgian musical group; rock band",
+          "score": 0.26483322978019713,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q14699024",
+          "label": "Nemo",
+          "description": "genus of insects",
+          "score": 0.26157535165548323,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q12370955",
+          "label": "Nemo",
+          "description": "Estonian musical group",
+          "score": 0.2540972389280796,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2088357"
+          ]
+        },
+        {
+          "qid": "Q756932",
+          "label": "(1640) Nemo",
+          "description": "asteroides",
+          "score": 0.2524841320514679,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
           "qid": "Q14683963",
           "label": "Nemoneura",
           "description": "genus of insects",
-          "score": 0.23228256970643996,
+          "score": 0.22503386631608008,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -71,25 +248,43 @@
           "qid": "Q134029185",
           "label": "NEMONEMO",
           "description": "single by YENA",
-          "score": 0.2230731183929103,
+          "score": 0.22417802757450514,
           "instance_of": [
             "http://www.wikidata.org/entity/Q134556"
           ]
         },
         {
-          "qid": "Q14683960",
-          "label": "Nemoneura punctata",
-          "description": "species of insect",
-          "score": 0.18026421442627905,
+          "qid": "Q4353043",
+          "label": "Nemoria",
+          "description": "genus of insects",
+          "score": 0.21568230065432462,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q14683962",
-          "label": "Nemoneura dealbata",
-          "description": "species of insect",
-          "score": 0.16445646807551384,
+          "qid": "Q146297",
+          "label": "Nemouridae",
+          "description": "family of insects",
+          "score": 0.21513099551200868,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1326065",
+          "label": "Nemoura",
+          "description": "genus of insects",
+          "score": 0.21223304356363687,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1766278",
+          "label": "Nemophora",
+          "description": "genus of moths",
+          "score": 0.19756742073939398,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -98,7 +293,25 @@
           "qid": "Q14683957",
           "label": "Nemoneura liparotes",
           "description": "species of insect",
-          "score": 0.16294734713435172,
+          "score": 0.17521786999702454,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14683960",
+          "label": "Nemoneura punctata",
+          "description": "species of insect",
+          "score": 0.1612582724541426,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q14683962",
+          "label": "Nemoneura dealbata",
+          "description": "species of insect",
+          "score": 0.15929539166390894,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -107,7 +320,7 @@
           "qid": "Q14683959",
           "label": "Nemoneura confraga",
           "description": "species of insect",
-          "score": 0.16023638769984244,
+          "score": 0.1537900436669588,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -137,22 +350,21 @@
       "end": 131,
       "qid": "Q13134",
       "same_as": [
-        "Pesaro",
-        "Pisaurum"
+        "Pesaro"
       ],
       "wikidata_label": "Pisaurum",
       "wikidata_type": [
         "Q747074"
       ],
       "description": "town and comune in the Italian region of the Marche",
-      "score": 0.3699559248487155,
+      "score": 0.36403062293926874,
       "wikidata_url": "https://www.wikidata.org/wiki/Q13134",
       "candidates": [
         {
           "qid": "Q13134",
           "label": "Pisaurum",
           "description": "town and comune in the Italian region of the Marche",
-          "score": 0.3699559248487155,
+          "score": 0.36403062293926874,
           "instance_of": [
             "http://www.wikidata.org/entity/Q747074"
           ]
@@ -161,16 +373,25 @@
           "qid": "Q110678402",
           "label": "Pisauri",
           "description": "nomen gentilicium",
-          "score": 0.34834306637446083,
+          "score": 0.35327071348826095,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q664362",
+          "label": "Pisaurus",
+          "description": "river in Italy",
+          "score": 0.3437273556987445,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
           ]
         },
         {
           "qid": "Q23865879",
           "label": "Pisaurum",
           "description": "article in Otto's encyclopedia",
-          "score": 0.30172900954882304,
+          "score": 0.305842565993468,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -179,7 +400,7 @@
           "qid": "Q11681",
           "label": "Pisauridae",
           "description": "family of spider",
-          "score": 0.2943484406173229,
+          "score": 0.3042435723543167,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -188,16 +409,34 @@
           "qid": "Q139217356",
           "label": "Q139217356",
           "description": "",
-          "score": 0.2928449295461178,
+          "score": 0.29912803433835505,
           "instance_of": [
             "http://www.wikidata.org/entity/Q15661340"
+          ]
+        },
+        {
+          "qid": "Q87227155",
+          "label": "Pisaura",
+          "description": "genus of plants",
+          "score": 0.29818111977406914,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q5407773",
           "label": "Pisaurina",
           "description": "genus of arachnids",
-          "score": 0.27658683285117147,
+          "score": 0.2838613994419575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q140633",
+          "label": "Pisaura",
+          "description": "genus of arachnids",
+          "score": 0.2744591804487365,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -206,16 +445,25 @@
           "qid": "Q125507218",
           "label": "Pisaurum (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2612520972887675,
+          "score": 0.2652373100320498,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q4150597",
+          "label": "Pisaura putiana",
+          "description": "species of arachnid",
+          "score": 0.24511257125572727,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q2680862",
           "label": "Pisaurina dubia",
           "description": "species of arachnid",
-          "score": 0.2262276606126265,
+          "score": 0.24026520265774293,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -224,25 +472,25 @@
           "qid": "Q2453348",
           "label": "Pisaurina brevipes",
           "description": "species of arachnid",
-          "score": 0.2247635994255543,
+          "score": 0.23775501289963724,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q12901519",
-          "label": "Pisaurum (discretiva)",
-          "description": "pagina discretiva Vicimediorum",
-          "score": 0.2214530903203734,
+          "qid": "Q727154",
+          "label": "Pisaura swamii",
+          "description": "species of arachnid",
+          "score": 0.2369357652962208,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q4167410"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q4157806",
           "label": "Pisaurina mira",
           "description": "species of arachnid",
-          "score": 0.21885042786598208,
+          "score": 0.2329218864440918,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -251,7 +499,97 @@
           "qid": "Q2016055",
           "label": "Pisaurina undulata",
           "description": "species of arachnid",
-          "score": 0.21470357218384745,
+          "score": 0.23275973388552668,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q971561",
+          "label": "Pisaura gitae",
+          "description": "species of arachnid",
+          "score": 0.23019587635993957,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2242779",
+          "label": "Pisaura sublama",
+          "description": "species of arachnid",
+          "score": 0.2299280504817548,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2186148",
+          "label": "Pisaura lama",
+          "description": "species of arachnid",
+          "score": 0.22099699307429163,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1548200",
+          "label": "Pisaura mirabilis",
+          "description": "species of arachnid",
+          "score": 0.21963133811950686,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2215323",
+          "label": "Pisaura podilensis",
+          "description": "species of arachnid",
+          "score": 0.21705711001157763,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1939259",
+          "label": "Pisaura bicornis",
+          "description": "species of arachnid",
+          "score": 0.20972661155721417,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2166228",
+          "label": "Pisaura ancora",
+          "description": "species of arachnid",
+          "score": 0.20690957446183478,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q12901519",
+          "label": "Pisaurum (discretiva)",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.20624248416259372,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q1826303",
+          "label": "Pisaura bobbiliensis",
+          "description": "species of arachnid",
+          "score": 0.20575910905996958,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2304137",
+          "label": "Pisaura parangbusta",
+          "description": "species of arachnid",
+          "score": 0.19241144920770936,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -260,7 +598,7 @@
           "qid": "Q44976369",
           "label": "Q44976369",
           "description": "",
-          "score": 0.1273500882089138,
+          "score": 0.13686054423451424,
           "instance_of": []
         }
       ]

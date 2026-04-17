@@ -48,7 +48,7 @@ Catulo_Carmen_011,Arabasve,24,25,NORP,Q35323,Arabs,129,137
 Catulo_Carmen_011,Sacas,28,29,NORP,Q131802,Scythians,150,155
 Catulo_Carmen_011,Parthos,30,31,NORP,Q28045596,Parthians,171,178
 Catulo_Carmen_011,Nilus,37,38,LOC,Q3392,Nile,220,225
-Catulo_Carmen_011,Alpes,43,44,LOC,Q1286,Alps,254,259
+Catulo_Carmen_011,Alpes,43,44,LOC,Q360922,Alpes Graiae,254,259
 Catulo_Carmen_011,Caesaris,44,45,PERSON,Q1048,Julius Caesar,260,268
 Catulo_Carmen_011,Gallicum,49,50,NORP,,,293,301
 Catulo_Carmen_011,Rhenum,50,51,LOC,Q584,Rhine,302,308
@@ -395,6 +395,7 @@ Catulo_Carmen_063,Veneris,124,125,PERSON,Q47652,Venus,725,732
 Catulo_Carmen_063,Phrygiam,144,145,LOC,Q32579,Phrygia,830,838
 Catulo_Carmen_063,Cybelles,147,148,PERSON,Q188236,Cybele,848,856
 Catulo_Carmen_063,Phrygia,149,150,LOC,Q32579,Phrygia,858,865
+Catulo_Carmen_063,Attis,204,205,PERSON,Q262016,Attis,1167,1172
 Catulo_Carmen_063,Phryx,166,167,PERSON,Q149386,Phrygians,945,950
 Catulo_Carmen_063,Idam,226,227,LOC,Q1127771,Mount Ida,1307,1311
 Catulo_Carmen_063,Attis,240,241,PERSON,Q262016,Attis,1402,1407

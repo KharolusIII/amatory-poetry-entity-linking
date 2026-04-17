@@ -50,14 +50,14 @@
         "Q5"
       ],
       "description": "Roman poet",
-      "score": 0.4069692299962044,
+      "score": 0.4101682403385639,
       "wikidata_url": "https://www.wikidata.org/wiki/Q8797",
       "candidates": [
         {
           "qid": "Q8797",
           "label": "Aemilius Macer",
           "description": "Roman poet",
-          "score": 0.4069692299962044,
+          "score": 0.4101682403385639,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -66,7 +66,7 @@
           "qid": "Q113766293",
           "label": "Bartholomaeus Parthenius",
           "description": "",
-          "score": 0.38330175573334974,
+          "score": 0.34616647625670716,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -75,16 +75,7 @@
           "qid": "Q539577",
           "label": "Guarinus Veronensis",
           "description": "Italian humanist",
-          "score": 0.27880081790274586,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q132885287",
-          "label": "Q132885287",
-          "description": "",
-          "score": 0.2738868499174714,
+          "score": 0.2954367096979042,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -93,7 +84,25 @@
           "qid": "Q132884434",
           "label": "Q132884434",
           "description": "",
-          "score": 0.2710813950747252,
+          "score": 0.2646662015467882,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q132885287",
+          "label": "Q132885287",
+          "description": "",
+          "score": 0.2575883506797254,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q19515261",
+          "label": "Gaspare da Verona",
+          "description": "Veronese humanist, monk and university professor",
+          "score": 0.24463661650816598,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -102,25 +111,16 @@
           "qid": "Q3682090",
           "label": "Codex Veronensis",
           "description": "handwritten copy of the Bible in Latin",
-          "score": 0.24891989761438127,
+          "score": 0.2397913479193663,
           "instance_of": [
             "http://www.wikidata.org/entity/Q87167"
-          ]
-        },
-        {
-          "qid": "Q19515261",
-          "label": "Gaspare da Verona",
-          "description": "Veronese humanist, monk and university professor",
-          "score": 0.23707795033852258,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q136632733",
           "label": "Q136632733",
           "description": "",
-          "score": 0.05775091433897611,
+          "score": 0.06007677428424357,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -140,23 +140,41 @@
         "Q5"
       ],
       "description": "governor of Cappadocia during the reign of Commodus as well as possibly the father of Roman emperor Balbinus",
-      "score": 0.5117030078302259,
+      "score": 0.5254091629515524,
       "wikidata_url": "https://www.wikidata.org/wiki/Q100234015",
       "candidates": [
         {
           "qid": "Q100234015",
           "label": "Caelius Calvinus",
           "description": "governor of Cappadocia during the reign of Commodus as well as possibly the father of Roman emperor Balbinus",
-          "score": 0.5117030078302259,
+          "score": 0.5254091629515524,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5105",
+          "label": "Caelina Dion",
+          "description": "Canadian singer (born 1968)",
+          "score": 0.4659166507861194,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q10488",
+          "label": "Caelum",
+          "description": "constellation in the southern celestial hemisphere",
+          "score": 0.35224304566780723,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8928"
           ]
         },
         {
           "qid": "Q216104",
           "label": "Caelius",
           "description": "one of the seven hills of Rome, Italy",
-          "score": 0.33833047121763227,
+          "score": 0.3414212074875832,
           "instance_of": [
             "http://www.wikidata.org/entity/Q54050"
           ]
@@ -165,70 +183,165 @@
           "qid": "Q32978983",
           "label": "Caelius",
           "description": "Romanum nomen",
-          "score": 0.32405288765827817,
+          "score": 0.3321831862131755,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
-          ]
-        },
-        {
-          "qid": "Q295509",
-          "label": "Laurentius",
-          "description": "archpriest, antipope elected in 498",
-          "score": 0.31190651128689456,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q14946687",
           "label": "Caelius",
           "description": "genus of insects",
-          "score": 0.3116047322750092,
+          "score": 0.30927497223019595,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q1236729",
-          "label": "Ludovicus Caelius Rhodiginus",
-          "description": "15th/16th century Venetian writer and professor in Greek and Latin",
-          "score": 0.30494773904482525,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q2514828",
           "label": "Caelius Aurelianus",
           "description": "5th-century Greco-Roman physician and writer",
-          "score": 0.30129588243636224,
+          "score": 0.30560582840442657,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q21441192",
-          "label": "Caelius",
-          "description": "subgenus of insects",
-          "score": 0.29898373857140537,
+          "qid": "Q34484673",
+          "label": "Caelius (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.29734261403481166,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34484730",
+          "label": "Caelius 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.28869155595699947,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q538564",
           "label": "Coelius Sedulius",
           "description": "presbyter et poeta",
-          "score": 0.29470431486765547,
+          "score": 0.2845867140094439,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
+          "qid": "Q51861",
+          "label": "Caelia",
+          "description": "Italiae municipium",
+          "score": 0.2838145528327335,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q191778",
+          "label": "Caelibatus",
+          "description": "state of voluntarily being unmarried, sexually abstinent, or both",
+          "score": 0.2822973876315005,
+          "instance_of": []
+        },
+        {
+          "qid": "Q5016806",
+          "label": "Caelii",
+          "description": "gens Romana",
+          "score": 0.2814424941485578,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q34484806",
+          "label": "Caelius 12 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27620881705573114,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34485279",
+          "label": "Caelius mons 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27444037403072324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q51862",
+          "label": "Caelinum",
+          "description": "Italiae municipium",
+          "score": 0.27252708420157434,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q34484853",
+          "label": "Caelius 17 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2722345611362746,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34484740",
+          "label": "Caelius 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27188777128855385,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34484880",
+          "label": "Caelius 18 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2700589141159347,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q11303",
+          "label": "Caeliscalpium",
+          "description": "very tall building",
+          "score": 0.2603367121517658,
+          "instance_of": []
+        },
+        {
           "qid": "Q84321651",
           "label": "Caelius 38 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.29135547935059575,
+          "score": 0.2599334543853095,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q1107869",
+          "label": "Caelius Calcagninus",
+          "description": "Italian humanist",
+          "score": 0.2595167590563114,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q34621962",
+          "label": "Caelius 37 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2593134215383819,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
@@ -237,7 +350,7 @@
           "qid": "Q34485038",
           "label": "Caelius 35 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2794475844412139,
+          "score": 0.2539888343124679,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
@@ -246,36 +359,37 @@
           "qid": "Q34621969",
           "label": "Caelius 39 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2790606087355903,
+          "score": 0.25262031762888937,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
         },
         {
-          "qid": "Q34484880",
-          "label": "Caelius 18 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2770624568968108,
+          "qid": "Q83902",
+          "label": "Caelifera",
+          "description": "taxon",
+          "score": 0.23667654395103455,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
-          ]
-        },
-        {
-          "qid": "Q1107869",
-          "label": "Caelius Calcagninus",
-          "description": "Italian humanist",
-          "score": 0.2454909114424999,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q7661708",
           "label": "Symphosius",
           "description": "Roman writer and poet",
-          "score": 0.20701507506370542,
+          "score": 0.20140557018518446,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1630038",
+          "label": "Psalmus 19",
+          "description": "Book of Psalms, chapter 19(total: 14)",
+          "score": 0.1596822832875392,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q29154515",
+            "http://www.wikidata.org/entity/Q6559906"
           ]
         }
       ]
@@ -293,23 +407,41 @@
         "Q5"
       ],
       "description": "governor of Cappadocia during the reign of Commodus as well as possibly the father of Roman emperor Balbinus",
-      "score": 0.4768325337897177,
+      "score": 0.4734452793131704,
       "wikidata_url": "https://www.wikidata.org/wiki/Q100234015",
       "candidates": [
         {
           "qid": "Q100234015",
           "label": "Caelius Calvinus",
           "description": "governor of Cappadocia during the reign of Commodus as well as possibly the father of Roman emperor Balbinus",
-          "score": 0.4768325337897177,
+          "score": 0.4734452793131704,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5105",
+          "label": "Caelina Dion",
+          "description": "Canadian singer (born 1968)",
+          "score": 0.4439058937570628,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q10488",
+          "label": "Caelum",
+          "description": "constellation in the southern celestial hemisphere",
+          "score": 0.3657533458868663,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8928"
           ]
         },
         {
           "qid": "Q216104",
           "label": "Caelius",
           "description": "one of the seven hills of Rome, Italy",
-          "score": 0.3420116153359414,
+          "score": 0.33358153969049453,
           "instance_of": [
             "http://www.wikidata.org/entity/Q54050"
           ]
@@ -318,70 +450,129 @@
           "qid": "Q14946687",
           "label": "Caelius",
           "description": "genus of insects",
-          "score": 0.3333920747041702,
+          "score": 0.32480873763561247,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q21441192",
-          "label": "Caelius",
-          "description": "subgenus of insects",
-          "score": 0.31805520355701444,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q295509",
-          "label": "Laurentius",
-          "description": "archpriest, antipope elected in 498",
-          "score": 0.31535926530758546,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q32978983",
           "label": "Caelius",
           "description": "Romanum nomen",
-          "score": 0.3059508266548316,
+          "score": 0.3054684783021609,
           "instance_of": [
             "http://www.wikidata.org/entity/Q3760158"
           ]
         },
         {
-          "qid": "Q1236729",
-          "label": "Ludovicus Caelius Rhodiginus",
-          "description": "15th/16th century Venetian writer and professor in Greek and Latin",
-          "score": 0.27422126452128087,
+          "qid": "Q191778",
+          "label": "Caelibatus",
+          "description": "state of voluntarily being unmarried, sexually abstinent, or both",
+          "score": 0.27864065161522694,
+          "instance_of": []
+        },
+        {
+          "qid": "Q5016806",
+          "label": "Caelii",
+          "description": "gens Romana",
+          "score": 0.27313335260207006,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q34484673",
+          "label": "Caelius (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.27172903339068094,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q83902",
+          "label": "Caelifera",
+          "description": "taxon",
+          "score": 0.2659809045493603,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q51861",
+          "label": "Caelia",
+          "description": "Italiae municipium",
+          "score": 0.2622157965194095,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q34485279",
+          "label": "Caelius mons 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2583017503758809,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34484730",
+          "label": "Caelius 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25717167059580487,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q11303",
+          "label": "Caeliscalpium",
+          "description": "very tall building",
+          "score": 0.25182073205709454,
+          "instance_of": []
+        },
+        {
+          "qid": "Q538564",
+          "label": "Coelius Sedulius",
+          "description": "presbyter et poeta",
+          "score": 0.250755864183108,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q34484806",
+          "label": "Caelius 12 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2480669727831176,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34484740",
+          "label": "Caelius 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24677569667498273,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q84321651",
           "label": "Caelius 38 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2740117660074523,
+          "score": 0.24165455534151106,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
         },
         {
-          "qid": "Q538564",
-          "label": "Coelius Sedulius",
-          "description": "presbyter et poeta",
-          "score": 0.2674693791071574,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q34621969",
-          "label": "Caelius 39 (Pauly-Wissowa)",
+          "qid": "Q34621962",
+          "label": "Caelius 37 (Pauly-Wissowa)",
           "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2613520076780608,
+          "score": 0.24070762156537084,
           "instance_of": [
             "http://www.wikidata.org/entity/Q1302249"
           ]
@@ -390,45 +581,82 @@
           "qid": "Q34484880",
           "label": "Caelius 18 (Pauly-Wissowa)",
           "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.2548169395237258,
+          "score": 0.24031274675419836,
           "instance_of": [
             "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
-          "qid": "Q34485038",
-          "label": "Caelius 35 (Pauly-Wissowa)",
-          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
-          "score": 0.24559695332339315,
+          "qid": "Q51862",
+          "label": "Caelinum",
+          "description": "Italiae municipium",
+          "score": 0.23857961863279342,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
+            "http://www.wikidata.org/entity/Q747074"
           ]
         },
         {
           "qid": "Q2514828",
           "label": "Caelius Aurelianus",
           "description": "5th-century Greco-Roman physician and writer",
-          "score": 0.24558302161368456,
+          "score": 0.2379917178452015,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q34484853",
+          "label": "Caelius 17 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23533036916544944,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34621969",
+          "label": "Caelius 39 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23482038735440283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
           ]
         },
         {
           "qid": "Q1107869",
           "label": "Caelius Calcagninus",
           "description": "Italian humanist",
-          "score": 0.22319483442948412,
+          "score": 0.22519906147168234,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q34485038",
+          "label": "Caelius 35 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2159349939136794,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
           ]
         },
         {
           "qid": "Q7661708",
           "label": "Symphosius",
           "description": "Roman writer and poet",
-          "score": 0.21402277526855468,
+          "score": 0.20906106410026548,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1630038",
+          "label": "Psalmus 19",
+          "description": "Book of Psalms, chapter 19(total: 14)",
+          "score": 0.1449636680238387,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q29154515",
+            "http://www.wikidata.org/entity/Q6559906"
           ]
         }
       ]

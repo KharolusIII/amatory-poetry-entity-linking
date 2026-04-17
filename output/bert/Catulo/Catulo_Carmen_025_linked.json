@@ -17,14 +17,14 @@
         "Q5"
       ],
       "description": "9th-century Irish monarch",
-      "score": 0.4522545936465263,
+      "score": 0.43332358924150466,
       "wikidata_url": "https://www.wikidata.org/wiki/Q2973039",
       "candidates": [
         {
           "qid": "Q2973039",
           "label": "Cináed mac Conaing",
           "description": "9th-century Irish monarch",
-          "score": 0.4522545936465263,
+          "score": 0.43332358924150466,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -33,7 +33,25 @@
           "qid": "Q1114311",
           "label": "Ciniod II",
           "description": "King of the Picts",
-          "score": 0.4499120576335834,
+          "score": 0.4324593996657775,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5121147",
+          "label": "Cináedh mac Coscrach",
+          "description": "Irish abbot and bard",
+          "score": 0.42596253514289856,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2554120",
+          "label": "Ciniod I",
+          "description": "King of the Picts",
+          "score": 0.4053783747553826,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -42,7 +60,7 @@
           "qid": "Q5121143",
           "label": "Cináed Ciarrge mac Cathussaig",
           "description": "King in Ulaid",
-          "score": 0.42852118651072185,
+          "score": 0.4045242805282275,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -51,7 +69,7 @@
           "qid": "Q5121144",
           "label": "Cináed mac Flainn",
           "description": "King of the Uí Failge",
-          "score": 0.41700188502669333,
+          "score": 0.4018692171573639,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -60,7 +78,16 @@
           "qid": "Q5121141",
           "label": "Cináed mac Artgail",
           "description": "Irish king",
-          "score": 0.40026840744018555,
+          "score": 0.3982989351212978,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2305787",
+          "label": "Cinioch",
+          "description": "King of the Picts",
+          "score": 0.38790189112935747,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -69,7 +96,7 @@
           "qid": "Q5121146",
           "label": "Cináed mac Mugróin",
           "description": "King of the Uí Failge",
-          "score": 0.3976332484071071,
+          "score": 0.3799368111674602,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -78,7 +105,7 @@
           "qid": "Q5121149",
           "label": "Cináed ua hArtacáin",
           "description": "Irish poet",
-          "score": 0.3582971532146136,
+          "score": 0.3665053900579611,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -87,25 +114,16 @@
           "qid": "Q58927752",
           "label": "Cinaedium",
           "description": "genus of birds",
-          "score": 0.3127832396942027,
+          "score": 0.3048086836057551,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q1562008",
-          "label": "Cináed mac Írgalaig",
-          "description": "8th-century Irish monarch",
-          "score": 0.2918395069470772,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q1742320",
           "label": "Cinaedus",
           "description": "pagina discretiva Vicimediorum",
-          "score": 0.28932875841856,
+          "score": 0.2818639695644378,
           "instance_of": [
             "http://www.wikidata.org/entity/Q4167410"
           ]
@@ -114,34 +132,43 @@
           "qid": "Q96385960",
           "label": "Kinaidokolpitai",
           "description": "people inhabiting the Hejaz in western Arabia in the 2nd and 3rd centuries AD,",
-          "score": 0.28563405843395173,
+          "score": 0.27508638547676983,
           "instance_of": [
             "http://www.wikidata.org/entity/Q4204501"
-          ]
-        },
-        {
-          "qid": "Q352800",
-          "label": "Kenneth II of Scotland",
-          "description": "10th century King of Alba (Scotland)",
-          "score": 0.25490627443790437,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q5121145",
           "label": "Cináed",
           "description": "Wikimedia disambiguation page",
-          "score": 0.25146364467648363,
+          "score": 0.24537767889407966,
           "instance_of": [
             "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q352800",
+          "label": "Kenneth II of Scotland",
+          "description": "10th century King of Alba (Scotland)",
+          "score": 0.21982218927145003,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1562008",
+          "label": "Cináed mac Írgalaig",
+          "description": "8th-century Irish monarch",
+          "score": 0.21606965945317197,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
           "qid": "Q298263",
           "label": "Kenneth MacAlpin",
           "description": "King of the Picts",
-          "score": 0.2111219061911106,
+          "score": 0.1827292954921722,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -154,23 +181,61 @@
       "ner_label": "PERSON",
       "start": 8,
       "end": 14,
-      "qid": "Q109268735",
+      "qid": "Q16086357",
       "same_as": [
-        "Thallusa"
+        "Thalelaeus",
+        "Saint Thalelæus",
+        "Thalilaeus Epiklautos"
       ],
-      "wikidata_label": "Thallousa",
+      "wikidata_label": "Thallelaeus",
       "wikidata_type": [
         "Q5"
       ],
-      "description": "courtesan in ancient Athens",
-      "score": 0.5810627412001292,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q109268735",
+      "description": "asceta in Syria",
+      "score": 0.5724882973058552,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16086357",
       "candidates": [
         {
-          "qid": "Q109268735",
-          "label": "Thallousa",
-          "description": "courtesan in ancient Athens",
-          "score": 0.5810627412001292,
+          "qid": "Q16086357",
+          "label": "Thallelaeus",
+          "description": "asceta in Syria",
+          "score": 0.5724882973058552,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109786508",
+          "label": "Thalles",
+          "description": "person identified in the Museu da Pessoa collection",
+          "score": 0.5423423069791916,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q81812919",
+          "label": "Talles Macedo Toledo Costa",
+          "description": "Brazilian footballer",
+          "score": 0.5007638667753109,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109794052",
+          "label": "Thalles Santos Alpino",
+          "description": "person identified in the Museu da Pessoa collection",
+          "score": 0.4526451115806897,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q10381088",
+          "label": "Thalles Roberto",
+          "description": "Brazilian singer",
+          "score": 0.4343465073832444,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -179,82 +244,126 @@
           "qid": "Q207495",
           "label": "Thallus",
           "description": "in botany, a whole plant in the gametophytic phase that has a flat growth form and no distinct organs",
-          "score": 0.40986507038275405,
+          "score": 0.4338191548983256,
           "instance_of": []
         },
         {
-          "qid": "Q1177360",
-          "label": "Thallus Milesius",
-          "description": "ancient Greek epigrammatist",
-          "score": 0.37150926262140277,
+          "qid": "Q87784922",
+          "label": "Thalles Barbosa Grangeiro",
+          "description": "researcher",
+          "score": 0.42206362956954585,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q3502838",
-          "label": "Thallus",
-          "description": "Greek historian",
-          "score": 0.3442400947213173,
+          "qid": "Q36944113",
+          "label": "Thaller",
+          "description": "nomen gentilicium",
+          "score": 0.40787295133639606,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q119823486",
+          "label": "Thalley",
+          "description": "family name",
+          "score": 0.3732005350864851,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q34973033",
+          "label": "Thalle",
+          "description": "river in Pakistan",
+          "score": 0.3540605033437411,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q107309939",
+          "label": "Thallepus",
+          "description": "genus of molluscs",
+          "score": 0.3432926267385483,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q7709696",
+          "label": "Thalleulia",
+          "description": "genus of insects",
+          "score": 0.3163061931729317,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q105061699",
+          "label": "Thalleiten",
+          "description": "Ortsteil der Gemeinde Halsbach im oberbayerischen Landkreis Altötting in Oberbayern",
+          "score": 0.3133681113521258,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1138414",
+            "http://www.wikidata.org/entity/Q253019",
+            "http://www.wikidata.org/entity/Q123705"
+          ]
+        },
+        {
+          "qid": "Q119156954",
+          "label": "Thalleulia bisexta",
+          "description": "Art der Gattung Thalleulia",
+          "score": 0.2964822590351105,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q136408042",
+          "label": "Thalleinerbach",
+          "description": "Creek and tributary stream of the Kainach between Krems and Gaisfeld in Styria",
+          "score": 0.2889138806859652,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q47521"
+          ]
+        },
+        {
+          "qid": "Q15628628",
+          "label": "Thalles Lima de Conceição Penha",
+          "description": "Brazilian association football player",
+          "score": 0.2844218176832566,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q7709731",
-          "label": "Thallus",
-          "description": "pagina discretiva Vicimediorum",
-          "score": 0.3281849682331085,
+          "qid": "Q15638721",
+          "label": "Thalleulia pondoana",
+          "description": "species of insect",
+          "score": 0.2751253144145012,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q4167410"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q104937682",
-          "label": "Thallusin",
-          "description": "compositum chemicum",
-          "score": 0.31397657841444016,
+          "qid": "Q15638708",
+          "label": "Thalleulia gracilescens",
+          "description": "species of insect",
+          "score": 0.2698738897668905,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q113145171"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q3985481",
-          "label": "Thallusa",
-          "description": "Latin poem by Giovanni Pascoli (1912)",
-          "score": 0.30662601530551914,
+          "qid": "Q15638712",
+          "label": "Thalleulia ochreorufa",
+          "description": "species of insect",
+          "score": 0.257260217765967,
           "instance_of": [
-            "http://www.wikidata.org/entity/Q7725634"
-          ]
-        },
-        {
-          "qid": "Q9262027",
-          "label": "thallus fragmentation",
-          "description": "",
-          "score": 0.2383492559194565,
-          "instance_of": []
-        },
-        {
-          "qid": "Q55968005",
-          "label": "Q55968005",
-          "description": "",
-          "score": 0.11876850798726082,
-          "instance_of": []
-        },
-        {
-          "qid": "Q112950954",
-          "label": "Q112950954",
-          "description": "",
-          "score": 0.1077592134475708,
-          "instance_of": []
-        },
-        {
-          "qid": "Q119267644",
-          "label": "Q119267644",
-          "description": "",
-          "score": 0.027601281553506853,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q13433827"
+            "http://www.wikidata.org/entity/Q16521"
           ]
         }
       ]
@@ -265,30 +374,52 @@
       "ner_label": "PERSON",
       "start": 133,
       "end": 139,
-      "qid": "Q109786508",
-      "same_as": [],
-      "wikidata_label": "Thalles",
+      "qid": "Q16086357",
+      "same_as": [
+        "Thalelaeus",
+        "Saint Thalelæus",
+        "Thalilaeus Epiklautos"
+      ],
+      "wikidata_label": "Thallelaeus",
       "wikidata_type": [
         "Q5"
       ],
-      "description": "person identified in the Museu da Pessoa collection",
-      "score": 0.5489533889370087,
-      "wikidata_url": "https://www.wikidata.org/wiki/Q109786508",
+      "description": "asceta in Syria",
+      "score": 0.5582632617155712,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16086357",
       "candidates": [
         {
-          "qid": "Q109786508",
-          "label": "Thalles",
-          "description": "person identified in the Museu da Pessoa collection",
-          "score": 0.5489533889370087,
+          "qid": "Q16086357",
+          "label": "Thallelaeus",
+          "description": "asceta in Syria",
+          "score": 0.5582632617155712,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
         },
         {
-          "qid": "Q16086357",
-          "label": "Thallelaeus",
-          "description": "asceta in Syria",
-          "score": 0.5387670354048412,
+          "qid": "Q109786508",
+          "label": "Thalles",
+          "description": "person identified in the Museu da Pessoa collection",
+          "score": 0.5519448164181832,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q81812919",
+          "label": "Talles Macedo Toledo Costa",
+          "description": "Brazilian footballer",
+          "score": 0.4970521253576646,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109794052",
+          "label": "Thalles Santos Alpino",
+          "description": "person identified in the Museu da Pessoa collection",
+          "score": 0.4603992705543836,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -297,7 +428,7 @@
           "qid": "Q10381088",
           "label": "Thalles Roberto",
           "description": "Brazilian singer",
-          "score": 0.4418384737202099,
+          "score": 0.4453870362469128,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -306,7 +437,7 @@
           "qid": "Q87784922",
           "label": "Thalles Barbosa Grangeiro",
           "description": "researcher",
-          "score": 0.40071191811753853,
+          "score": 0.42342116260720836,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
           ]
@@ -315,7 +446,23 @@
           "qid": "Q36944113",
           "label": "Thaller",
           "description": "nomen gentilicium",
-          "score": 0.3956905591564301,
+          "score": 0.39839751154948505,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q207495",
+          "label": "Thallus",
+          "description": "in botany, a whole plant in the gametophytic phase that has a flat growth form and no distinct organs",
+          "score": 0.39207706193129216,
+          "instance_of": []
+        },
+        {
+          "qid": "Q119823486",
+          "label": "Thalley",
+          "description": "family name",
+          "score": 0.36966318419346444,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
@@ -324,7 +471,7 @@
           "qid": "Q34973033",
           "label": "Thalle",
           "description": "river in Pakistan",
-          "score": 0.3567426184813181,
+          "score": 0.3616674760977427,
           "instance_of": [
             "http://www.wikidata.org/entity/Q4022"
           ]
@@ -333,7 +480,7 @@
           "qid": "Q107309939",
           "label": "Thallepus",
           "description": "genus of molluscs",
-          "score": 0.3248357190805323,
+          "score": 0.3246839731055148,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -342,16 +489,27 @@
           "qid": "Q7709696",
           "label": "Thalleulia",
           "description": "genus of insects",
-          "score": 0.3133817672729492,
+          "score": 0.32289458364248275,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q105061699",
+          "label": "Thalleiten",
+          "description": "Ortsteil der Gemeinde Halsbach im oberbayerischen Landkreis Altötting in Oberbayern",
+          "score": 0.3179208392898242,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1138414",
+            "http://www.wikidata.org/entity/Q253019",
+            "http://www.wikidata.org/entity/Q123705"
           ]
         },
         {
           "qid": "Q119156954",
           "label": "Thalleulia bisexta",
           "description": "Art der Gattung Thalleulia",
-          "score": 0.2927296206355095,
+          "score": 0.2976386398077011,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -360,25 +518,34 @@
           "qid": "Q15628628",
           "label": "Thalles Lima de Conceição Penha",
           "description": "Brazilian association football player",
-          "score": 0.29226739975122307,
+          "score": 0.2897805360188851,
           "instance_of": [
             "http://www.wikidata.org/entity/Q5"
-          ]
-        },
-        {
-          "qid": "Q15638708",
-          "label": "Thalleulia gracilescens",
-          "description": "species of insect",
-          "score": 0.2571356365906781,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
           "qid": "Q15638721",
           "label": "Thalleulia pondoana",
           "description": "species of insect",
-          "score": 0.25672439497709276,
+          "score": 0.27273100030422215,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q136408042",
+          "label": "Thalleinerbach",
+          "description": "Creek and tributary stream of the Kainach between Krems and Gaisfeld in Styria",
+          "score": 0.26822819525996844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q47521"
+          ]
+        },
+        {
+          "qid": "Q15638708",
+          "label": "Thalleulia gracilescens",
+          "description": "species of insect",
+          "score": 0.267932828746993,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -387,7 +554,7 @@
           "qid": "Q15638712",
           "label": "Thalleulia ochreorufa",
           "description": "species of insect",
-          "score": 0.2350730250279109,
+          "score": 0.2545646111170451,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -407,14 +574,32 @@
         "Q16521"
       ],
       "description": "genus of hymenopterans",
-      "score": 0.3232362114466154,
+      "score": 0.31106528571018804,
       "wikidata_url": "https://www.wikidata.org/wiki/Q64746541",
       "candidates": [
         {
           "qid": "Q64746541",
           "label": "Thynnus",
           "description": "genus of hymenopterans",
-          "score": 0.3232362114466154,
+          "score": 0.31106528571018804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q30829597",
+          "label": "Thyness",
+          "description": "nomen gentilicium",
+          "score": 0.26962784719772825,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q5269980",
+          "label": "Thynnascaris",
+          "description": "genus of worms",
+          "score": 0.2656177227695783,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -423,7 +608,16 @@
           "qid": "Q7799658",
           "label": "Thynne",
           "description": "nomen gentilicium",
-          "score": 0.28280119399229686,
+          "score": 0.2626020545760791,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q102434012",
+          "label": "Thynn",
+          "description": "nomen gentilicium",
+          "score": 0.2616329230142362,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
@@ -432,7 +626,7 @@
           "qid": "Q7799654",
           "label": "Thyne",
           "description": "nomen gentilicium",
-          "score": 0.2810649506521947,
+          "score": 0.26087987942226004,
           "instance_of": [
             "http://www.wikidata.org/entity/Q101352"
           ]
@@ -441,7 +635,7 @@
           "qid": "Q2666932",
           "label": "Thynes",
           "description": "section of Dinant, Wallonia, Belgium",
-          "score": 0.2802205719053745,
+          "score": 0.25997837632894516,
           "instance_of": [
             "http://www.wikidata.org/entity/Q486972"
           ]
@@ -450,16 +644,7 @@
           "qid": "Q21447838",
           "label": "Thynnidae",
           "description": "family of insects",
-          "score": 0.27589778900146483,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q5269980",
-          "label": "Thynnascaris",
-          "description": "genus of worms",
-          "score": 0.27098318686087924,
+          "score": 0.25701708942651746,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -468,16 +653,25 @@
           "qid": "Q110584007",
           "label": "Thynnoides",
           "description": "genus of insects",
-          "score": 0.26950680911540986,
+          "score": 0.2544318825006485,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q37570286",
+          "label": "Thyng",
+          "description": "nomen gentilicium",
+          "score": 0.25103261841065955,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
           ]
         },
         {
           "qid": "Q3768364",
           "label": "Thynnichthys",
           "description": "genus of fishes",
-          "score": 0.262102942665418,
+          "score": 0.24099653263886767,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -486,25 +680,16 @@
           "qid": "Q4051472",
           "label": "Thynninae",
           "description": "subfamily of insects",
-          "score": 0.24497775763273238,
+          "score": 0.23418668761849404,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
         },
         {
-          "qid": "Q3766067",
-          "label": "Thynnichthys sandkhol",
-          "description": "species of fish",
-          "score": 0.22959014061424468,
-          "instance_of": [
-            "http://www.wikidata.org/entity/Q16521"
-          ]
-        },
-        {
-          "qid": "Q2919230",
-          "label": "Thynnichthys thynnoides",
-          "description": "species of fish",
-          "score": 0.2251425827371663,
+          "qid": "Q21225372",
+          "label": "Thynnoidea",
+          "description": "superfamily of insects",
+          "score": 0.22765914723277092,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -513,7 +698,25 @@
           "qid": "Q3766152",
           "label": "Thynnichthys vaillanti",
           "description": "species of fish",
-          "score": 0.21745536795684267,
+          "score": 0.21192968881555962,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2919230",
+          "label": "Thynnichthys thynnoides",
+          "description": "species of fish",
+          "score": 0.2087316545176095,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3766067",
+          "label": "Thynnichthys sandkhol",
+          "description": "species of fish",
+          "score": 0.19643017831775877,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
@@ -522,7 +725,7 @@
           "qid": "Q3765088",
           "label": "Thynnichthys polylepis",
           "description": "species of fish",
-          "score": 0.20377722180315427,
+          "score": 0.19189745656081608,
           "instance_of": [
             "http://www.wikidata.org/entity/Q16521"
           ]
