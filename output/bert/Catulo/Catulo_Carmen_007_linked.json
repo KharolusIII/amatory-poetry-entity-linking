@@ -1,0 +1,1097 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_007.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Lesbia",
+      "lemma": "Lesbia",
+      "ner_label": "PERSON",
+      "start": 36,
+      "end": 42,
+      "qid": "Q1102155",
+      "same_as": [
+        "Lesbia",
+        "Lesbia",
+        "Lesbia",
+        "Lesbia",
+        "Claudia Pulchra",
+        "Claudia Metelli",
+        "Claudia Quadrantaria",
+        "Claudia Quarta",
+        "Clodia Metelli",
+        "Clodia Pulchra",
+        "Clodia Quadrantaria",
+        "Clodia Quarta",
+        "Quadrantaria",
+        "Clodia Pulcra"
+      ],
+      "wikidata_label": "Clodia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Metelli uxor",
+      "score": 0.7775480038921038,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1102155",
+      "candidates": [
+        {
+          "qid": "Q1102155",
+          "label": "Clodia",
+          "description": "Metelli uxor",
+          "score": 0.7775480038921038,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1235482",
+          "label": "Lesbia",
+          "description": "nomen puellae in carminibus Catulli",
+          "score": 0.5969734435280164,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3658341",
+            "http://www.wikidata.org/entity/Q61002"
+          ]
+        },
+        {
+          "qid": "Q29472581",
+          "label": "Lesbia",
+          "description": "praenomen femininum (Λεσβία)",
+          "score": 0.36250302791595457,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q1039385",
+          "label": "Lesbia",
+          "description": "genus of birds",
+          "score": 0.35306149125099184,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q122554778",
+          "label": "Lesbia",
+          "description": "hamlet in Quay County, New Mexico, United States",
+          "score": 0.34753633836905157,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972",
+            "http://www.wikidata.org/entity/Q5084"
+          ]
+        },
+        {
+          "qid": "Q20487222",
+          "label": "Lesbia",
+          "description": "painting by James Sant",
+          "score": 0.3408406227827072,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q60776258",
+          "label": "Lesbia",
+          "description": "1888 play",
+          "score": 0.31065103262662885,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q6649",
+          "label": "lesbiana",
+          "description": "mulier homophylophila",
+          "score": 0.283622947548117,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q115870510",
+            "http://www.wikidata.org/entity/Q17888"
+          ]
+        },
+        {
+          "qid": "Q931643",
+          "label": "Lesbia victoriae",
+          "description": "species of bird",
+          "score": 0.2766307538205927,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1270091",
+          "label": "Lesbia nuna",
+          "description": "species of bird",
+          "score": 0.2723021466065856,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3294465",
+          "label": "lesbian literature",
+          "description": "subgenre of literature addressing lesbian themes",
+          "score": 0.2367409652471542,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q27612243",
+          "label": "Lesbia nuna gracilis",
+          "description": "subspecies of bird",
+          "score": 0.2307361793059569,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q107539673",
+          "label": "The Escaped Bird",
+          "description": "painting by Willem van Mieris",
+          "score": 0.22987105313688516,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q17625913",
+          "label": "LGBTQ rights",
+          "description": "civil rights of LGBTQ people",
+          "score": 0.22982829731702806,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q780687"
+          ]
+        },
+        {
+          "qid": "Q27612245",
+          "label": "Lesbia nuna aureliae",
+          "description": "subspecies of bird",
+          "score": 0.22325559224073704,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q27612241",
+          "label": "Lesbia nuna gouldii",
+          "description": "subspecies of bird",
+          "score": 0.22161356818675998,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q17422",
+          "label": "matrimonium hominum eiusdem sexus",
+          "description": "matrimonium binorum virorum vel binarum mulierum",
+          "score": 0.21225920316847888,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1367590"
+          ]
+        },
+        {
+          "qid": "Q20442589",
+          "label": "LGBTQ-related film",
+          "description": "film genre dealing with homosexuality, bisexuality, trans, or related topics",
+          "score": 0.19040211260318757,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q59825918",
+            "http://www.wikidata.org/entity/Q201658"
+          ]
+        },
+        {
+          "qid": "Q4612907",
+          "label": "LGBTQ movements",
+          "description": "social identity movements",
+          "score": 0.17157981897177904,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q49773"
+          ]
+        },
+        {
+          "qid": "Q85133165",
+          "label": "LGBT-related television series",
+          "description": "TV series featuring LGBTI+ characters and topics",
+          "score": 0.16723961416412803,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12343431"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Libyssae",
+      "lemma": "libyssus",
+      "ner_label": "LOC",
+      "start": 85,
+      "end": 93,
+      "qid": "Q65088659",
+      "same_as": [],
+      "wikidata_label": "Libyssa",
+      "wikidata_type": [
+        "Q15661340"
+      ],
+      "description": "ancient city of Bithynia in modern-day Turkey",
+      "score": 0.5937560294071834,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q65088659",
+      "candidates": [
+        {
+          "qid": "Q65088659",
+          "label": "Libyssa",
+          "description": "ancient city of Bithynia in modern-day Turkey",
+          "score": 0.5937560294071834,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15661340"
+          ]
+        },
+        {
+          "qid": "Q206116",
+          "label": "Libyssa",
+          "description": "district and town of Kocaeli Province, Turkey",
+          "score": 0.29418796837329864,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q149621",
+            "http://www.wikidata.org/entity/Q15284",
+            "http://www.wikidata.org/entity/Q3957"
+          ]
+        },
+        {
+          "qid": "Q34404165",
+          "label": "Libyssos (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25937051872412364,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34404157",
+          "label": "Libyssa (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2583897710166952,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cyrenis",
+      "lemma": "Cyrenae",
+      "ner_label": "LOC",
+      "start": 123,
+      "end": 130,
+      "qid": "Q44112",
+      "same_as": [
+        "Cyrene, Libya",
+        "Cirenaico",
+        "Kyrene",
+        "Cyraenae",
+        "Cyrenae"
+      ],
+      "wikidata_label": "Cyrene",
+      "wikidata_type": [
+        "Q69391739",
+        "Q16124843",
+        "Q839954",
+        "Q655593",
+        "Q148837"
+      ],
+      "description": "ancient Greek and Roman city near present-day Shahhat, Libya",
+      "score": 0.3693679612874985,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q44112",
+      "candidates": [
+        {
+          "qid": "Q44112",
+          "label": "Cyrene",
+          "description": "ancient Greek and Roman city near present-day Shahhat, Libya",
+          "score": 0.3693679612874985,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q69391739",
+            "http://www.wikidata.org/entity/Q16124843",
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q655593",
+            "http://www.wikidata.org/entity/Q148837"
+          ]
+        },
+        {
+          "qid": "Q165198",
+          "label": "Cyrenaica",
+          "description": "eastern coastal region of Libya",
+          "score": 0.29842179208993913,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3622002",
+            "http://www.wikidata.org/entity/Q1620908"
+          ]
+        },
+        {
+          "qid": "Q393261",
+          "label": "Cyrene",
+          "description": "nymph, mother of Aristaeus by Apollo",
+          "score": 0.2848958641863786,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q10464927",
+          "label": "Cyrenidae",
+          "description": "family of bivalves",
+          "score": 0.2756335288286209,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q67780594",
+          "label": "Cyrena",
+          "description": "genus of molluscs",
+          "score": 0.2562068358636819,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q107269060",
+          "label": "Cyrene",
+          "description": "genus of fishes",
+          "score": 0.2558065362847768,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1759092",
+          "label": "Cyrenia",
+          "description": "genus of insects",
+          "score": 0.2523243176085609,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q106956849",
+          "label": "Cyrenaean Treasury (VI)",
+          "description": "sacred building at the sanctuary of Zeus at Olympia",
+          "score": 0.2511205118894577,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1239455"
+          ]
+        },
+        {
+          "qid": "Q18045925",
+          "label": "CYREN",
+          "description": "protein-coding gene in the species Homo sapiens",
+          "score": 0.23514023895064992,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q16628227",
+          "label": "Cyrenoidea",
+          "description": "superfamily of bivalves",
+          "score": 0.23335471486344056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q130283960",
+          "label": "Cyren",
+          "description": "family name",
+          "score": 0.22902709245681765,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q110823314",
+          "label": "Cyren",
+          "description": "given name",
+          "score": 0.21431387178599837,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q202444"
+          ]
+        },
+        {
+          "qid": "Q3008931",
+          "label": "Cyrenoididae",
+          "description": "family of molluscs",
+          "score": 0.2136026187946922,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q18519626",
+          "label": "Cyrenoida",
+          "description": "genus of molluscs",
+          "score": 0.20751702934503555,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q21438637",
+          "label": "Cell cycle regulator of NHEJ",
+          "description": "mammalian protein found in Homo sapiens",
+          "score": 0.20457746085400386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8054"
+          ]
+        },
+        {
+          "qid": "Q24370219",
+          "label": "Cyren",
+          "description": "protein-coding gene in the species Rattus norvegicus",
+          "score": 0.20430205545077723,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q18269318",
+          "label": "Cyren",
+          "description": "protein-coding gene in the species Mus musculus",
+          "score": 0.20373685533801716,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q21987715",
+          "label": "Cell cycle regulator of NHEJ",
+          "description": "mammalian protein found in Mus musculus",
+          "score": 0.1980628768137346,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8054"
+          ]
+        },
+        {
+          "qid": "Q28556117",
+          "label": "Cell cycle regulator of NHEJ",
+          "description": "mammalian protein found in Rattus norvegicus",
+          "score": 0.19673723649854463,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8054"
+          ]
+        },
+        {
+          "qid": "Q5200590",
+          "label": "Cyrenella",
+          "description": "genus of fungi",
+          "score": 0.19476198889315127,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q55204443",
+          "label": "Cell cycle regulator of NHEJ",
+          "description": "mammalian protein found in Macaca nemestrina",
+          "score": 0.19224972144390148,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8054"
+          ]
+        },
+        {
+          "qid": "Q313398",
+          "label": "Publius Sulpicius Quirinius",
+          "description": "Roman legate, consul and governor of Syria (c.51 BC-AD 21)",
+          "score": 0.09520132479071614,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1148489",
+          "label": "Cyrenus Cole",
+          "description": "American politician (1863-1939)",
+          "score": -0.01433041203570995,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Iouis",
+      "lemma": "Iuppiter",
+      "ner_label": "PERSON",
+      "start": 144,
+      "end": 149,
+      "qid": "Q4649",
+      "same_as": [
+        "Juppiter",
+        "Diespiter",
+        "Giove adventus",
+        "Giove Feretrio",
+        "Giove Ottimo Massimo",
+        "Giove Tonante",
+        "Iovius",
+        "Iupiter",
+        "Iurarius",
+        "Juppiter",
+        "Iovis",
+        "Diespiter",
+        "Juppiter",
+        "Jove",
+        "Iuppiter",
+        "Iupiter",
+        "Jove",
+        "Diespiter",
+        "Dju Pater",
+        "Ioue",
+        "Jupiter (mythology)"
+      ],
+      "wikidata_label": "Iuppiter",
+      "wikidata_type": [
+        "Q11688446",
+        "Q6058157",
+        "Q1589492"
+      ],
+      "description": "Maximus deus Romanorum",
+      "score": 0.5283577632904053,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4649",
+      "candidates": [
+        {
+          "qid": "Q4649",
+          "label": "Iuppiter",
+          "description": "Maximus deus Romanorum",
+          "score": 0.5283577632904053,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q6058157",
+            "http://www.wikidata.org/entity/Q1589492"
+          ]
+        },
+        {
+          "qid": "Q3768510",
+          "label": "Iuppiter Latiaris",
+          "description": "aspect of the Roman god Jupiter",
+          "score": 0.4715256242632866,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16685255",
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q890208",
+          "label": "Jupiter Dolichenus",
+          "description": "roman deity",
+          "score": 0.4056847821672757,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16685255",
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q319",
+          "label": "Iuppiter",
+          "description": "fifth planet in the Solar System and largest among all; gaseous giant mainly composed of hydrogen and helium",
+          "score": 0.3451687792936961,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q844911",
+            "http://www.wikidata.org/entity/Q121750",
+            "http://www.wikidata.org/entity/Q30014"
+          ]
+        },
+        {
+          "qid": "Q15615462",
+          "label": "Iuppiter",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.2708255797624588,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q986329",
+          "label": "Iupiter",
+          "description": "town located in Palm Beach County, Florida, United States",
+          "score": 0.26902811783055464,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q2579576",
+          "label": "Temple of Jupiter Stator",
+          "description": "an ancient Rome temple supposedly vowed by Romulus during the battle between the Romans and the Sabines",
+          "score": 0.2544284355044365,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q867143",
+            "http://www.wikidata.org/entity/Q44539"
+          ]
+        },
+        {
+          "qid": "Q11903181",
+          "label": "Iuppiter confutatus",
+          "description": "opera di Luciano",
+          "score": 0.25126414605312875,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q11903183",
+          "label": "Iuppiter tragoedus",
+          "description": "opera di Luciano",
+          "score": 0.2496357563023384,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q107372650",
+          "label": "Iuppiter Arborator",
+          "description": "a shrine of the god Iuppiter located in Regio XI of ancient Rome",
+          "score": 0.24837066212143655,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q27916659",
+            "http://www.wikidata.org/entity/Q697295"
+          ]
+        },
+        {
+          "qid": "Q98821818",
+          "label": "Iuppiter (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21810539911190668,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108189051",
+          "label": "Iuppitersäulen (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20700847856831128,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q104843770",
+          "label": "Iuppiter Victor, Templum",
+          "description": "temple on the Palatine Hill of ancient Rome",
+          "score": 0.2057334452867508,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q867143",
+            "http://www.wikidata.org/entity/Q44539"
+          ]
+        },
+        {
+          "qid": "Q937369",
+          "label": "Iuppiter Hammon",
+          "description": "American writer and first known published African-American author",
+          "score": 0.1778145565772834,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11345762",
+          "label": "Iuppiter et Callisto (Boucher)",
+          "description": "painting by François Boucher",
+          "score": 0.17621972662837881,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q586468",
+          "label": "Aedes Capitolina",
+          "description": "The poliadic temple of the ancient city of Rome",
+          "score": 0.17602436458835238,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14752696",
+            "http://www.wikidata.org/entity/Q867143",
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q44539"
+          ]
+        },
+        {
+          "qid": "Q19946846",
+          "label": "Iuppiter iratus ergo nefas",
+          "description": "",
+          "score": 0.14543137132902353,
+          "instance_of": []
+        }
+      ]
+    },
+    {
+      "surface_form": "Batti",
+      "lemma": "Battus",
+      "ner_label": "PERSON",
+      "start": 164,
+      "end": 169,
+      "qid": "Q810967",
+      "same_as": [],
+      "wikidata_label": "Battista Lena",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Italian musician",
+      "score": 0.4399883439143499,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q810967",
+      "candidates": [
+        {
+          "qid": "Q810967",
+          "label": "Battista Lena",
+          "description": "Italian musician",
+          "score": 0.4399883439143499,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37325528",
+          "label": "Battie",
+          "description": "nomen gentilicium",
+          "score": 0.29220979651718426,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q47530122",
+          "label": "Battin",
+          "description": "nomen gentilicium",
+          "score": 0.28514196118622115,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q48815877",
+          "label": "Battisti",
+          "description": "nomen gentilicium",
+          "score": 0.2786280531913806,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q37272712",
+          "label": "Batti",
+          "description": "nomen gentilicium",
+          "score": 0.27623296330372493,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q37318636",
+          "label": "Battig",
+          "description": "nomen gentilicium",
+          "score": 0.27419321751504233,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q99906317",
+          "label": "Battini",
+          "description": "nomen gentilicium",
+          "score": 0.2730294721821944,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q56537660",
+          "label": "Battista",
+          "description": "nomen gentilicium",
+          "score": 0.2685310651094485,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q21493388",
+          "label": "Battistini",
+          "description": "nomen gentilicium",
+          "score": 0.2650930354992549,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q338742",
+          "label": "Battigny",
+          "description": "commune in Meurthe-et-Moselle, France",
+          "score": 0.26387968552418245,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q648499",
+          "label": "Battistini",
+          "description": "Rome Metro station",
+          "score": 0.2576799497008324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808403",
+            "http://www.wikidata.org/entity/Q20202390",
+            "http://www.wikidata.org/entity/Q928830"
+          ]
+        },
+        {
+          "qid": "Q3636773",
+          "label": "Battista",
+          "description": "praenomen masculinum",
+          "score": 0.2514034272959599,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q37217517",
+          "label": "Battiston",
+          "description": "nomen gentilicium",
+          "score": 0.24890110336598897,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q21508612",
+          "label": "Battistelli",
+          "description": "nomen gentilicium",
+          "score": 0.24613184581200281,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q37026718",
+          "label": "Battilana",
+          "description": "nomen gentilicium",
+          "score": 0.24044593565520786,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q2891179",
+          "label": "Battisford",
+          "description": "village in Suffolk, England, UK",
+          "score": 0.22755403841535252,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1115575",
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q20995708",
+          "label": "Battistella",
+          "description": "nomen gentilicium",
+          "score": 0.2260770762960116,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q2519261",
+          "label": "Battistello Caracciolo",
+          "description": "Neapolitan artist and follower of Caravaggio (1578-1635)",
+          "score": 0.21539529412984848,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18358",
+          "label": "Battifolum",
+          "description": "Italian comune",
+          "score": 0.21158608049154282,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q16479862",
+          "label": "Q16479862",
+          "description": "nomen gentilicium",
+          "score": 0.15076592171169592,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catullo",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 315,
+      "end": 322,
+      "qid": "Q163079",
+      "same_as": [
+        "Catullo",
+        "Caius Valerius Catullus",
+        "Gaius Valerius Catullus",
+        "Cayo Valerio Catulo",
+        "Caio Valerio Catullo",
+        "Valerio Catullo",
+        "Caius Valerius Catullus",
+        "Catullus"
+      ],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8524341022968291,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8524341022968291,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3663797",
+          "label": "Catullo Gadda",
+          "description": "Italian association football player",
+          "score": 0.45976403981447217,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37131171",
+          "label": "Catullo",
+          "description": "nomen gentilicium",
+          "score": 0.3742841715614001,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941",
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q104412852",
+          "label": "Catullo",
+          "description": "praenomen masculinum",
+          "score": 0.34969458132982256,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.325214596092701,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q28872078",
+          "label": "Catullo",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.30673317015171053,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q60440034",
+          "label": "Catullo Ciacci",
+          "description": "italien cyclist",
+          "score": 0.2790885508060455,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q23842064",
+          "label": "Catulloceras",
+          "description": "genus of molluscs (fossil)",
+          "score": 0.27849472306276624,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q52802350",
+          "label": "Catullo Serale",
+          "description": "professional institute in Belluno, Belluno, Veneto, Italy",
+          "score": 0.26122535715500517,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3803808"
+          ]
+        },
+        {
+          "qid": "Q16538636",
+          "label": "Catullo Maffioli",
+          "description": "Italian entrepreneur and politician",
+          "score": 0.25469309778317156,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q133042264",
+          "label": "Catullo Branco",
+          "description": "brazilian engineer, researcher, politician and university professor",
+          "score": 0.2454418882727623,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q16337108",
+          "label": "Catulo da Paixão Cearense",
+          "description": "Brazilian writer, poet and composer (1863-1946)",
+          "score": 0.23717962915247137,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q137004789",
+          "label": "Catullo Urmacher",
+          "description": "",
+          "score": 0.22944905848606773,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q138709298",
+          "label": "Catullocalvos-Satura",
+          "description": "work by Giovanni Pascoli",
+          "score": 0.22589794562922583,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q23855583",
+          "label": "Catulloceras dumortieri",
+          "description": "species of mollusc (fossil)",
+          "score": 0.22172777920961378,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q52800871",
+          "label": "Catullo- Corso Serale Artistico",
+          "description": "artistic lyceum in Belluno, Belluno, Veneto, Italy",
+          "score": 0.22032798996620012,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3831895"
+          ]
+        }
+      ]
+    }
+  ]
+}

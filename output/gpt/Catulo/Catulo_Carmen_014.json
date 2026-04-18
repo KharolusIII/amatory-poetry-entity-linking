@@ -1,0 +1,102 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_014.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Calve",
+      "lemma": "Calvus",
+      "ner_label": "PERSON",
+      "start": 32,
+      "end": 37,
+      "qid": "Q2064443",
+      "wikidata_label": "Calvus",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2064443"
+    },
+    {
+      "surface_form": "Vatiniano",
+      "lemma": "Vatinius",
+      "ner_label": "PERSON",
+      "start": 62,
+      "end": 72,
+      "qid": "Q53858314",
+      "wikidata_label": "Vatinius",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q53858314"
+    },
+    {
+      "surface_form": "Sulla",
+      "lemma": "Sulla",
+      "ner_label": "PERSON",
+      "start": 196,
+      "end": 201,
+      "qid": "Q483783",
+      "wikidata_label": "Sulla",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman dictator and general",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q483783"
+    },
+    {
+      "surface_form": "Catullum",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 308,
+      "end": 316,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    },
+    {
+      "surface_form": "Caesios",
+      "lemma": "Caesius",
+      "ner_label": "PERSON",
+      "start": 420,
+      "end": 427,
+      "qid": "Q32978997",
+      "wikidata_label": "Caesius",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32978997"
+    },
+    {
+      "surface_form": "Aquinos",
+      "lemma": "Aquinus",
+      "ner_label": "PERSON",
+      "start": 429,
+      "end": 436,
+      "qid": "Q93974255",
+      "wikidata_label": "Aquinius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Ancient Roman poet",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q93974255"
+    },
+    {
+      "surface_form": "Suffenum",
+      "lemma": "Suffenus",
+      "ner_label": "PERSON",
+      "start": 438,
+      "end": 446,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "wikidata_url": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_032.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Ipsithilla",
+      "lemma": "Ipsithilla",
+      "ner_label": "PERSON",
+      "start": 20,
+      "end": 30,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "wikidata_url": null
+    }
+  ]
+}

@@ -1,0 +1,1240 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_058b.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Cretum",
+      "lemma": "Cretum",
+      "ner_label": "PERSON",
+      "start": 26,
+      "end": 32,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q116008756",
+          "label": "Cret",
+          "description": "railway stop in Croatia",
+          "score": 0.2773638009528319,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55678"
+          ]
+        },
+        {
+          "qid": "Q81825247",
+          "label": "Cret",
+          "description": "nomen gentilicium",
+          "score": 0.27025913218657177,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q5191483",
+          "label": "Crêt",
+          "description": "human settlement in France",
+          "score": 0.2697308164934317,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q183670",
+          "label": "creta",
+          "description": "soft, white, porous sedimentary rock",
+          "score": 0.2628649038211866,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82480"
+          ]
+        },
+        {
+          "qid": "Q34374",
+          "label": "Creta",
+          "description": "island of Greece",
+          "score": 0.26001527952876957,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1048163",
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q74433911",
+          "label": "CRET",
+          "description": "academic publisher",
+          "score": 0.25724433332681657,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q45400320"
+          ]
+        },
+        {
+          "qid": "Q56538071",
+          "label": "Crețu",
+          "description": "nomen gentilicium",
+          "score": 0.25579804552323887,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q101009932",
+          "label": "Capital Normal University College of Resources Environment and Tourism",
+          "description": "faculty of the Capital Normal University, Beijing, China",
+          "score": 0.25460041856765747,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q180958"
+          ]
+        },
+        {
+          "qid": "Q29744461",
+          "label": "ret",
+          "description": "protein-coding gene in the species Danio rerio",
+          "score": 0.25259842769304913,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7187"
+          ]
+        },
+        {
+          "qid": "Q338199",
+          "label": "Cretaceum superius",
+          "description": "second geologic series and epoch of the Cretaceous system and period",
+          "score": 0.25199473798274996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q754897",
+            "http://www.wikidata.org/entity/Q312468"
+          ]
+        },
+        {
+          "qid": "Q44626",
+          "label": "Aevum Cretaceum",
+          "description": "third and final period of the Mesozoic Era",
+          "score": 0.2439218538105488,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q403523",
+            "http://www.wikidata.org/entity/Q392928"
+          ]
+        },
+        {
+          "qid": "Q15900805",
+          "label": "Cretiscalpellum",
+          "description": "genus of crustaceans",
+          "score": 0.2337325028010777,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q958049",
+          "label": "Crete",
+          "description": "city in Saline County, Nebraska, United States",
+          "score": 0.23193684590585303,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829"
+          ]
+        },
+        {
+          "qid": "Q752187",
+          "label": "Cretaceum inferius",
+          "description": "first geologic series and epoch of the Cretaceous system and period",
+          "score": 0.22926788836717604,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q754897",
+            "http://www.wikidata.org/entity/Q312468"
+          ]
+        },
+        {
+          "qid": "Q5184739",
+          "label": "Cretolamna",
+          "description": "genus of fossil sharks",
+          "score": 0.22473620101809505,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q1681353",
+          "label": "Palus turfacea",
+          "description": "wetland that accumulates peat due to incomplete decomposition of plant leftovers",
+          "score": 0.22303159135580064,
+          "instance_of": []
+        },
+        {
+          "qid": "Q206990",
+          "label": "Cretaria",
+          "description": "Italiae municipium",
+          "score": 0.2192379123398236,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q12724681",
+          "label": "Crețești",
+          "description": "commune in Vaslui County, Romania",
+          "score": 0.21828593923932027,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q659103"
+          ]
+        },
+        {
+          "qid": "Q193149",
+          "label": "Creticum mare",
+          "description": "Aegaei maris pars meridiana",
+          "score": 0.21171688515889017,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        },
+        {
+          "qid": "Q46135",
+          "label": "Cristolium",
+          "description": "French commune and city in Val-de-Marne, Île-de-France",
+          "score": 0.20245754725275894,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q2782723",
+          "label": "Cretingham",
+          "description": "village and civil parish in Suffolk, United Kingdom",
+          "score": 0.20113657924036185,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1115575",
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q1142525",
+          "label": "Créteil - L'Échat",
+          "description": "Paris Métro station",
+          "score": 0.18851086847160173,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808404",
+            "http://www.wikidata.org/entity/Q928830"
+          ]
+        },
+        {
+          "qid": "Q692775",
+          "label": "Creta et Cyrene",
+          "description": "Province of the Roman Empire (67 BC - c. 297 AD)",
+          "score": 0.18499735414981844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182547"
+          ]
+        },
+        {
+          "qid": "Q531012",
+          "label": "congenital hypothyroidism",
+          "description": "hypothyroidism that is present at birth",
+          "score": 0.18463063120841983,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112193867"
+          ]
+        },
+        {
+          "qid": "Q869677",
+          "label": "Cretoxyrhinidae",
+          "description": "family of fossil sharks",
+          "score": 0.18241857034819467,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q5184698",
+          "label": "Cretaceous Research",
+          "description": "scientific journal",
+          "score": 0.17307052224874497,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q588585",
+          "label": "Cretteville",
+          "description": "former commune in Manche, France",
+          "score": 0.16673485672503124,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21869758",
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q21619423",
+          "label": "Crêts en Belledonne",
+          "description": "commune in Isère, France",
+          "score": 0.15861048008898893,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Pegaseo",
+      "lemma": "pegaseus",
+      "ner_label": "PERSON",
+      "start": 41,
+      "end": 48,
+      "qid": "Q162797",
+      "same_as": [
+        "Pégaso"
+      ],
+      "wikidata_label": "Pegasus",
+      "wikidata_type": [
+        "Q24296329",
+        "Q2537829"
+      ],
+      "description": "mythological creature in Greek mythology",
+      "score": 0.37743111292521153,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q162797",
+      "candidates": [
+        {
+          "qid": "Q162797",
+          "label": "Pegasus",
+          "description": "mythological creature in Greek mythology",
+          "score": 0.37743111292521153,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q24296329",
+            "http://www.wikidata.org/entity/Q2537829"
+          ]
+        },
+        {
+          "qid": "Q25397684",
+          "label": "Pegase",
+          "description": "groupe de pop électronique français",
+          "score": 0.37140231163073806,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q8864",
+          "label": "Pegasus",
+          "description": "constellation in the northern celestial hemisphere",
+          "score": 0.3657708372871081,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8928"
+          ]
+        },
+        {
+          "qid": "Q3411691",
+          "label": "French ship Pégase",
+          "description": "1781 Pégase-class third-rate ship of the line",
+          "score": 0.33689978691247796,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q892492"
+          ]
+        },
+        {
+          "qid": "Q122926983",
+          "label": "Pégase",
+          "description": "groupe de musique",
+          "score": 0.3253768641979266,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9212979",
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q1071927",
+          "label": "PEGASE",
+          "description": "design for a space observatory",
+          "score": 0.3176580750025235,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12826253"
+          ]
+        },
+        {
+          "qid": "Q2731972",
+          "label": "Pegasus Dwarf Irregular Galaxy",
+          "description": "dwarf irregular galaxy in the direction of the constellation Pegasus",
+          "score": 0.3150039700667064,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q190397"
+          ]
+        },
+        {
+          "qid": "Q64485080",
+          "label": "Pégase",
+          "description": "video game award from France",
+          "score": 0.2910885730981827,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q107655869"
+          ]
+        },
+        {
+          "qid": "Q98425634",
+          "label": "Pégase",
+          "description": "French nuclear test, #37",
+          "score": 0.2902988577118287,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q98607365"
+          ]
+        },
+        {
+          "qid": "Q65367237",
+          "label": "Pégase",
+          "description": "print in the National Gallery of Art (NGA 41977)",
+          "score": 0.28280619722910416,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11060274"
+          ]
+        },
+        {
+          "qid": "Q30262152",
+          "label": "Physiology, Environment, and Genetics for the Animal and Livestock Systems",
+          "description": "facility in Saint-Gilles, France",
+          "score": 0.2680641546577979,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13226383"
+          ]
+        },
+        {
+          "qid": "Q3411693",
+          "label": "Pégase",
+          "description": "1930 Redoutable-class submarine",
+          "score": 0.24249975400475354,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5458453",
+            "http://www.wikidata.org/entity/Q4818021"
+          ]
+        },
+        {
+          "qid": "Q3411697",
+          "label": "Pégase",
+          "description": "1983 Tripartite-class minehunter",
+          "score": 0.22636461051610798,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2074370"
+          ]
+        },
+        {
+          "qid": "Q110700835",
+          "label": "Pégases 2022",
+          "description": "annual video game award ceremony",
+          "score": 0.21000075355172157,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4504495"
+          ]
+        },
+        {
+          "qid": "Q84950595",
+          "label": "Pégases 2020",
+          "description": "award ceremony",
+          "score": 0.20867110207676887,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4504495"
+          ]
+        },
+        {
+          "qid": "Q84950418",
+          "label": "Pégase Award for best game as a service",
+          "description": "video game award in France",
+          "score": 0.19519750361218519,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q38033430",
+            "http://www.wikidata.org/entity/Q18328126"
+          ]
+        },
+        {
+          "qid": "Q106016685",
+          "label": "Pégases 2021",
+          "description": "annual video game award ceremony",
+          "score": 0.19271866396069526,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4504495"
+          ]
+        },
+        {
+          "qid": "Q84951088",
+          "label": "Pégases 2020 du jeu vidéo: \"A Plague Tale: innocence\" et \"Life is Strange 2\" en tête des nominations",
+          "description": "2020 news article published in Rtbf.be",
+          "score": 0.13952508488107138,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5707594"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ladas",
+      "lemma": "Ladas",
+      "ner_label": "PERSON",
+      "start": 67,
+      "end": 72,
+      "qid": "Q78136937",
+      "same_as": [
+        "Ladas S",
+        "S Ladas"
+      ],
+      "wikidata_label": "Spyros Ladas",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "researcher",
+      "score": 0.47101925760507585,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q78136937",
+      "candidates": [
+        {
+          "qid": "Q78136937",
+          "label": "Spyros Ladas",
+          "description": "researcher",
+          "score": 0.47101925760507585,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11931075",
+          "label": "Ladas of Argos",
+          "description": "ancient Olympic running victor",
+          "score": 0.44637866333911297,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q98566663",
+          "label": "Ladaslav Sodek",
+          "description": "researcher",
+          "score": 0.3844310646582591,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q6469265",
+          "label": "Ladas",
+          "description": "English car built in 1906",
+          "score": 0.3589970434705416,
+          "instance_of": []
+        },
+        {
+          "qid": "Q6469263",
+          "label": "Ladas",
+          "description": "village in Messenia, Greece",
+          "score": 0.33682161072889966,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q6469266",
+          "label": "Ladas",
+          "description": "British Thoroughbred racehorse and sire",
+          "score": 0.3365275233983993,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q726"
+          ]
+        },
+        {
+          "qid": "Q28071025",
+          "label": "Ladas",
+          "description": "praenomen masculinum (Λάδας)",
+          "score": 0.3309582382440567,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q104626057",
+          "label": "Ladas",
+          "description": "praenomen masculinum (Λάδας)",
+          "score": 0.3309582382440567,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q37546881",
+          "label": "Ladas",
+          "description": "nomen gentilicium",
+          "score": 0.3195383543769518,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q91058938",
+          "label": "Ladas",
+          "description": "nomen gentilicium",
+          "score": 0.3195383543769518,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q107282429",
+          "label": "Ladas",
+          "description": "genus of molluscs",
+          "score": 0.3094832994043827,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1799865",
+          "label": "Ladas",
+          "description": "praenomen masculinum",
+          "score": 0.30165719687938686,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q16561418",
+          "label": "Ladasna",
+          "description": "village in Belarus",
+          "score": 0.29194929848114654,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q65661087"
+          ]
+        },
+        {
+          "qid": "Q6469262",
+          "label": "Ladas",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.27848056405782695,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q35833",
+          "label": "lingua Ladakhi",
+          "description": "lingua",
+          "score": 0.23307073593139652,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1288568",
+            "http://www.wikidata.org/entity/Q33742"
+          ]
+        },
+        {
+          "qid": "Q390383",
+          "label": "pocket knife",
+          "description": "knife that can be carried in a pocket",
+          "score": 0.22999204332629838,
+          "instance_of": []
+        },
+        {
+          "qid": "Q1799867",
+          "label": "Ladas Natkevičius",
+          "description": "Lithuanian jurist (1893–1945)",
+          "score": 0.21004163643175905,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q9644",
+          "label": "Juncturae",
+          "description": "anatomical site where two or more bones or exoskeleton segments are abutted",
+          "score": 0.1373185906915561,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q103914748"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Perseus",
+      "lemma": "Perseus",
+      "ner_label": "PERSON",
+      "start": 88,
+      "end": 95,
+      "qid": "Q1505361",
+      "same_as": [],
+      "wikidata_label": "Perseus",
+      "wikidata_type": [
+        "Q22988604"
+      ],
+      "description": "supposed founder of the Persian realm in Greek legend",
+      "score": 0.5655812750260036,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1505361",
+      "candidates": [
+        {
+          "qid": "Q1505361",
+          "label": "Perseus",
+          "description": "supposed founder of the Persian realm in Greek legend",
+          "score": 0.5655812750260036,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q1760397",
+          "label": "Perseus",
+          "description": "mythical son of Nestor",
+          "score": 0.542464405298233,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22988604"
+          ]
+        },
+        {
+          "qid": "Q7170139",
+          "label": "Perseus",
+          "description": "Alleged Soviet spy",
+          "score": 0.5357628524303436,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21070568",
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q10511",
+          "label": "Perseus",
+          "description": "constellation in the northern celestial hemisphere",
+          "score": 0.3570711694161098,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8928"
+          ]
+        },
+        {
+          "qid": "Q5361338",
+          "label": "Perseus",
+          "description": "stealth cruise missile",
+          "score": 0.3562478214502335,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q18487055"
+          ]
+        },
+        {
+          "qid": "Q23864458",
+          "label": "Perseus",
+          "description": "article in Otto's encyclopedia",
+          "score": 0.35555877188841506,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q3900144",
+          "label": "Perseus",
+          "description": "ancient Greek geometer",
+          "score": 0.3552157610654831,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q83578211",
+          "label": "Perseus",
+          "description": "container ship built in 2008",
+          "score": 0.3532231981555621,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17210"
+          ]
+        },
+        {
+          "qid": "Q83487911",
+          "label": "Perseus",
+          "description": "ship built in 1996",
+          "score": 0.3526040772596995,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q353699"
+          ]
+        },
+        {
+          "qid": "Q130832",
+          "label": "Perseus",
+          "description": "legendary Greek hero and founder of Mycenae, demigod son of Zeus and Danae; famous for beheading the Gorgon Medusa",
+          "score": 0.3513697549700737,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23015925",
+            "http://www.wikidata.org/entity/Q12502038"
+          ]
+        },
+        {
+          "qid": "Q115641168",
+          "label": "Perseus",
+          "description": "praenomen masculinum",
+          "score": 0.3413513019680977,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q105199906",
+          "label": "Perseus",
+          "description": "chapter of 1907 book",
+          "score": 0.32666190266609196,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1980247"
+          ]
+        },
+        {
+          "qid": "Q639661",
+          "label": "Perseus",
+          "description": "digital library",
+          "score": 0.31804464951157574,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q212805"
+          ]
+        },
+        {
+          "qid": "Q207363",
+          "label": "Perses",
+          "description": "King of Macedonia from 179 to 168 BC",
+          "score": 0.3102194779194318,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q105199915",
+          "label": "Perseus",
+          "description": "1911 version of chapter",
+          "score": 0.30709581822156906,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q599034",
+          "label": "Perseus with the Head of Medusa",
+          "description": "sculpture by Benvenuto Cellini",
+          "score": 0.2991466027498245,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q179700"
+          ]
+        },
+        {
+          "qid": "Q135029706",
+          "label": "Perseus",
+          "description": "video game developed by Oddly Interactive",
+          "score": 0.2952478036284447,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q88300044",
+          "label": "Perseus",
+          "description": "triptych by Max Beckmann in the Museum Folkwang, Essen",
+          "score": 0.29474009821812314,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q79218"
+          ]
+        },
+        {
+          "qid": "Q7170141",
+          "label": "Perseus and Andromeda",
+          "description": "1983 video game",
+          "score": 0.24159440547227862,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q83638852",
+          "label": "Q83638852",
+          "description": "feeder ship built in 2010",
+          "score": 0.12907381827632586,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q353699"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Rhesi",
+      "lemma": "Rhesus",
+      "ner_label": "PERSON",
+      "start": 101,
+      "end": 106,
+      "qid": "Q1484555",
+      "same_as": [],
+      "wikidata_label": "rhesis",
+      "wikidata_type": null,
+      "description": "Sprechteil in griechischen Tragödien",
+      "score": 0.4100018232157736,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1484555",
+      "candidates": [
+        {
+          "qid": "Q1484555",
+          "label": "rhesis",
+          "description": "Sprechteil in griechischen Tragödien",
+          "score": 0.4100018232157736,
+          "instance_of": []
+        },
+        {
+          "qid": "Q122940176",
+          "label": "Rhesi Kristiana",
+          "description": "Indonesian bryozoologist",
+          "score": 0.39913564026355747,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q65051611",
+          "label": "Rhesion",
+          "description": "ancient city of Thrace, in modern-day Turkey",
+          "score": 0.30214940408865615,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15661340"
+          ]
+        },
+        {
+          "qid": "Q29489188",
+          "label": "Range attached to Left of The Porth Hotel, Church Street",
+          "description": "Grade II listed building in Ceredigion. Situated on street line N of lane to parish church.",
+          "score": 0.17112776324804366,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q29496399",
+          "label": "N and E ranges of outbuidings at Nant-y-Dderwen",
+          "description": "Grade II listed building in Llanddewi Brefi. Situated some 1.5 km N of Llanddewi Brefi on Tregaron road, the W range facing over the road. These ranges enclose two sides of the farmyard behind.",
+          "score": 0.16374060279168423,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q125485199",
+          "label": "Craig-y-Fan Ddu, Stone Rows",
+          "description": "standing stones in Tal-y-bont on Usk, Powys",
+          "score": 0.15570925268711464,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q72022866"
+          ]
+        },
+        {
+          "qid": "Q29480801",
+          "label": "Agricultural Range at Hendre House.",
+          "description": "Grade II listed building in Conwy County Borough. Located immediately S of the stable block behind Hendre House.",
+          "score": 0.15323667724624399,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10480682"
+          ]
+        },
+        {
+          "qid": "Q29497448",
+          "label": "Agricultural Range at Coed Coch",
+          "description": "Grade II listed building in Conwy County Borough. Located immediately N of the stable and coach-house complex at Coed Coch.",
+          "score": 0.15136260787645975,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q29496239",
+          "label": "Agricultural Range at Cilcennus",
+          "description": "Grade II listed building in Conwy County Borough. Located immediately to the SE of Cilcennus farmhouse and raised up very slightly above it.",
+          "score": 0.14831474779492562,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q29496246",
+          "label": "Agricultural Range at Rhyd-y-Creuau",
+          "description": "Grade II listed building in Conwy County Borough. Located 100m SW of Rhyd-y-Creuau farmhouse, and representing the southern-most range of buildings within the farmyard.",
+          "score": 0.14630074262376722,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q122221550",
+          "label": "Pant Serthfa stone row",
+          "description": "stone row in the UK",
+          "score": 0.14117873460054398,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1193753"
+          ]
+        },
+        {
+          "qid": "Q29497304",
+          "label": "Agricultural Range and adjoining Garden Walls at Plas-yn-Cefn",
+          "description": "Grade II listed building in Denbighshire. Located to the W of Plas-yn-Cefn, adjacent to the former laundry.",
+          "score": 0.13348585135715815,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10480682",
+            "http://www.wikidata.org/entity/Q42948"
+          ]
+        },
+        {
+          "qid": "Q29496244",
+          "label": "Agricultural Range at Hafod",
+          "description": "Grade II listed building in Conwy County Borough. Located immediately NW of Hafod farmhouse.",
+          "score": 0.1298684964577357,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q29493397",
+          "label": "Agricultural Range at Gwyndy Uchaf",
+          "description": "Grade II listed building in Conwy County Borough. Almost opposite front of Gwyndy Uchaf Farmhouse.",
+          "score": 0.124812587449948,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q29492620",
+          "label": "Outbuilding Range attached to Nw of Treforgan, B 4570 (N Side), Treforgan",
+          "description": "Grade II listed building in Llangoedmor.",
+          "score": 0.11794948135622035,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3044808"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Cameri",
+      "lemma": "cameri",
+      "ner_label": "PERSON",
+      "start": 212,
+      "end": 218,
+      "qid": "Q106405574",
+      "same_as": [],
+      "wikidata_label": "Camerinus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "martyr chrétien",
+      "score": 0.49864992916584017,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q106405574",
+      "candidates": [
+        {
+          "qid": "Q106405574",
+          "label": "Camerinus",
+          "description": "martyr chrétien",
+          "score": 0.49864992916584017,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106405545",
+          "label": "Camerinus",
+          "description": "Roman poet mentioned by Ovid to have written a sequel to the Iliad",
+          "score": 0.4933482748270035,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1028637",
+          "label": "Camerinus Antistius Vetus",
+          "description": "1st century AD Roman senator and consul",
+          "score": 0.41022759103967293,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11144344",
+          "label": "Cameria Happy Pramita",
+          "description": "Indonesian musisian",
+          "score": 0.38911187822620075,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q111521084",
+          "label": "Camerino Eleazar Márquez Madrid",
+          "description": "Mexican politician",
+          "score": 0.35677380108752765,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q58428669",
+          "label": "Camerin",
+          "description": "nomen gentilicium",
+          "score": 0.33055254996587063,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q11911000",
+          "label": "Camerinus",
+          "description": "Romanum cognomen",
+          "score": 0.32421635746955874,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q42968319",
+          "label": "Camerini",
+          "description": "nomen gentilicium",
+          "score": 0.3200341326140222,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q37544230",
+          "label": "Camerino",
+          "description": "nomen gentilicium",
+          "score": 0.318193426444417,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q30023442",
+          "label": "Cameri",
+          "description": "chief town of the homonym municipality",
+          "score": 0.31436854749917986,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15303838"
+          ]
+        },
+        {
+          "qid": "Q106405426",
+          "label": "Camerinus",
+          "description": "Romanus praenomen",
+          "score": 0.31221195667982105,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1240901"
+          ]
+        },
+        {
+          "qid": "Q110188476",
+          "label": "Cameriere",
+          "description": "nomen gentilicium",
+          "score": 0.30985492090384165,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q106236240",
+          "label": "Camerina",
+          "description": "Romanum cognomen",
+          "score": 0.2951849850160735,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q1102780",
+          "label": "Chameria",
+          "description": "Designation of a historical region located in Epirus which was mostly inhabited by Cham Albanians.",
+          "score": 0.2876953692237536,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794"
+          ]
+        },
+        {
+          "qid": "Q110618545",
+          "label": "CAMERI",
+          "description": "Israeli research institute",
+          "score": 0.28638633489608767,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q31855"
+          ]
+        },
+        {
+          "qid": "Q73489",
+          "label": "Camerinum",
+          "description": "Italiae municipium",
+          "score": 0.2817292739450932,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q11911001",
+          "label": "Camerinus",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.2789993149042129,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        },
+        {
+          "qid": "Q22129",
+          "label": "Camerium",
+          "description": "Italiae municipium",
+          "score": 0.26516800171562604,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q34622899",
+          "label": "Camerinus 2 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23332037117445106,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q34490665",
+          "label": "Camerinus 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2267741986747944,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34487663",
+          "label": "Cameria (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22446424860036238,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34490654",
+          "label": "Camerinum (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2232983139573887,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34490674",
+          "label": "Camerinus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2135659151908123,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19632160",
+          "label": "Camerina Pavón y Oviedo",
+          "description": "Mexican poet (1862-1893)",
+          "score": 0.2035282411246464,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q10744062",
+          "label": "Camerino Z. Mendoza",
+          "description": "Mexican military general",
+          "score": 0.19868800354003907,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,869 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_049.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Romuli",
+      "lemma": "Romulus",
+      "ner_label": "PERSON",
+      "start": 13,
+      "end": 19,
+      "qid": "Q3940932",
+      "same_as": [],
+      "wikidata_label": "Romulianus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman praetorian prefect",
+      "score": 0.480493225069607,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3940932",
+      "candidates": [
+        {
+          "qid": "Q3940932",
+          "label": "Romulianus",
+          "description": "Roman praetorian prefect",
+          "score": 0.480493225069607,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q221069",
+          "label": "Romuli",
+          "description": "village in Bistrița-Năsăud County, Romania",
+          "score": 0.3168747800091903,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q34841063",
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q5059064",
+          "label": "Romuli",
+          "description": "commune in Bistrița-Năsăud County, Romania",
+          "score": 0.31302710423866903,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q659103"
+          ]
+        },
+        {
+          "qid": "Q3538807",
+          "label": "Romilia",
+          "description": "tribus romana",
+          "score": 0.30631611990240903,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q938560"
+          ]
+        },
+        {
+          "qid": "Q268082",
+          "label": "Romulan",
+          "description": "fictional extraterrestrial humanoid species in the Star Trek franchise",
+          "score": 0.2829431232909361,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q73756872",
+            "http://www.wikidata.org/entity/Q24286894"
+          ]
+        },
+        {
+          "qid": "Q108437172",
+          "label": "Romulius (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2796422139130613,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q60808698",
+          "label": "Romuli railway station",
+          "description": "railway station in Romania",
+          "score": 0.2730479959221113,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55488"
+          ]
+        },
+        {
+          "qid": "Q20848333",
+          "label": "Romuli",
+          "description": "pagina discretiva",
+          "score": 0.26805995404720306,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q117217630",
+          "label": "Romulia (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26747131097590787,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q117217629",
+          "label": "Romulianus 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26559492806593576,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q117229554",
+          "label": "Romulianus 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25539770583311716,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q125492455",
+          "label": "Romulianus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2514320061604182,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q904128",
+          "label": "Felix Romuliana",
+          "description": "Аrchaeological site and UNESCO World Heritage Site in Serbia",
+          "score": 0.2464011226097743,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q60840436",
+          "label": "Romuli Remique: primum quod Rex",
+          "description": "2019 film directed by Matteo Rovere",
+          "score": 0.24373064854660553,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q14552369",
+          "label": "Felix Romuliana",
+          "description": "archaeological site at Gamzigrad",
+          "score": 0.22678119710087777,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q839954"
+          ]
+        },
+        {
+          "qid": "Q2186",
+          "label": "Romulus",
+          "description": "primus rex Regni Romani",
+          "score": 0.1583370111385981,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q124710051"
+          ]
+        },
+        {
+          "qid": "Q64909479",
+          "label": "Q64909479",
+          "description": "Dorf in Lettland",
+          "score": 0.12113352070252101,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22580836",
+            "http://www.wikidata.org/entity/Q16352482"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Marce",
+      "lemma": "Marcus",
+      "ner_label": "PERSON",
+      "start": 54,
+      "end": 59,
+      "qid": "Q462839",
+      "same_as": [
+        "Marcel Kittel"
+      ],
+      "wikidata_label": "Marcellus Kittel",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "German road cyclist",
+      "score": 0.47338033318519596,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q462839",
+      "candidates": [
+        {
+          "qid": "Q462839",
+          "label": "Marcellus Kittel",
+          "description": "German road cyclist",
+          "score": 0.47338033318519596,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q60043898",
+          "label": "Marcel Tanner",
+          "description": "president of the Swiss Academies of Arts and Sciences",
+          "score": 0.4665948112805684,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q28360280",
+          "label": "Marcello Tonelli",
+          "description": "physician and researcher",
+          "score": 0.4606631947415215,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q112819085",
+          "label": "Marcello Fanti",
+          "description": "Italian particle physicist",
+          "score": 0.45949978844115613,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1163360",
+          "label": "Marcé",
+          "description": "commune in Maine-et-Loire, France",
+          "score": 0.360859159330527,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q101776",
+          "label": "Marcellus II",
+          "description": "pope of the Catholic Church and bishop of Rome from 9 April to 1 May 1555",
+          "score": 0.3450329661369324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q4927589",
+          "label": "Marcel",
+          "description": "praenomen masculinum",
+          "score": 0.3383949984203685,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q17426555",
+          "label": "Marcello",
+          "description": "praenomen masculinum",
+          "score": 0.3257743844619164,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q6756306",
+          "label": "Marceline the Vampire Queen",
+          "description": "fictional character from Adventure Time",
+          "score": 0.3176395353674889,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q89049176",
+            "http://www.wikidata.org/entity/Q58797186",
+            "http://www.wikidata.org/entity/Q15773317",
+            "http://www.wikidata.org/entity/Q15711870"
+          ]
+        },
+        {
+          "qid": "Q102131",
+          "label": "Marcellus I",
+          "description": "pope",
+          "score": 0.3172019431591034,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q366217",
+          "label": "Marcellus Janco",
+          "description": "Romanian-born Israel painter and architect (1895-1984)",
+          "score": 0.3149975165724754,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3289530",
+          "label": "Marcelle",
+          "description": "female given name",
+          "score": 0.3116292724242577,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590",
+            "http://www.wikidata.org/entity/Q202444"
+          ]
+        },
+        {
+          "qid": "Q1170835",
+          "label": "Marcé-sur-Esves",
+          "description": "commune in Indre-et-Loire, France",
+          "score": 0.31074260369936624,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q2372965",
+          "label": "Marcelo",
+          "description": "praenomen masculinum",
+          "score": 0.3095643341541291,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q236630",
+          "label": "Marcellus Pagnol",
+          "description": "novelist, playwright and filmmaker from France (1895-1974)",
+          "score": 0.3050513064319437,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q7199",
+          "label": "Marcellus Proust",
+          "description": "scriptor Francogallicus",
+          "score": 0.29177099222486663,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5912",
+          "label": "Marcellus Duchamp",
+          "description": "French painter, sculptor, and chess player (1887–1968)",
+          "score": 0.290004215421884,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q519479",
+          "label": "Marcel Bon",
+          "description": "French botanist (1925-2014)",
+          "score": 0.2887343108654022,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1068231",
+          "label": "Marcella",
+          "description": "praenomen femininum",
+          "score": 0.2870018327465424,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q19798827",
+          "label": "Marcela",
+          "description": "praenomen femininum",
+          "score": 0.28623322620987895,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q55469",
+          "label": "Marcellus Mastroianni",
+          "description": "Italian actor (1924–1996)",
+          "score": 0.2812913487354914,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q58706",
+          "label": "Marcenisium",
+          "description": "Italiae municipium",
+          "score": 0.27188384532928467,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q102736",
+          "label": "Marcellopolis",
+          "description": "Italiae municipium",
+          "score": 0.26478120883305867,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3685476"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Tulli",
+      "lemma": "Tullius",
+      "ner_label": "PERSON",
+      "start": 60,
+      "end": 65,
+      "qid": "Q256316",
+      "same_as": [
+        "Little Tullia",
+        "Tulliola",
+        "Tùllia",
+        "Tulliola"
+      ],
+      "wikidata_label": "Tullia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "daughter of Cicero and Terentia",
+      "score": 0.7809110579978336,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q256316",
+      "candidates": [
+        {
+          "qid": "Q256316",
+          "label": "Tullia",
+          "description": "daughter of Cicero and Terentia",
+          "score": 0.7809110579978336,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q446260",
+          "label": "Tullia Minor",
+          "description": "Semi-legendary last queen of Rome",
+          "score": 0.5690549204295332,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21070568",
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q4000353",
+          "label": "Tullio Solenghi",
+          "description": "Italian actor, comedian and voice actor (born 1948)",
+          "score": 0.5140234500169754,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37037405",
+          "label": "Tulli",
+          "description": "nomen gentilicium",
+          "score": 0.3843871141473452,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q32979446",
+          "label": "Tullius",
+          "description": "Romanum nomen",
+          "score": 0.36577231536308924,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q31268105",
+          "label": "Tulli",
+          "description": "Hügel in Somalia",
+          "score": 0.3492176140348116,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q54050"
+          ]
+        },
+        {
+          "qid": "Q11898541",
+          "label": "Tulli",
+          "description": "city district in Tampere, Finland",
+          "score": 0.34867000083128613,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26844382"
+          ]
+        },
+        {
+          "qid": "Q598017",
+          "label": "Tullii",
+          "description": "gens Romana",
+          "score": 0.3471463153308088,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q112485865",
+          "label": "Tulli",
+          "description": "station du tramway de Tampere, en Finlande",
+          "score": 0.3394455085198084,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2175765"
+          ]
+        },
+        {
+          "qid": "Q1461216",
+          "label": "Tullio",
+          "description": "praenomen masculinum",
+          "score": 0.33444899957288393,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q138758292",
+          "label": "Tulli family",
+          "description": "",
+          "score": 0.3262524974346161,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8436"
+          ]
+        },
+        {
+          "qid": "Q52215",
+          "label": "Tulliae",
+          "description": "Italiae municipium",
+          "score": 0.3221609935164452,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q545378",
+          "label": "Tullio Pinelli",
+          "description": "Italian screenwriter (1908–2009)",
+          "score": 0.32071568385550847,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q470740",
+          "label": "Tullins",
+          "description": "commune in Isère, France",
+          "score": 0.30489239217269987,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1350301",
+          "label": "Tullio Lombardo",
+          "description": "Italian sculptor (1455-1532)",
+          "score": 0.3044627100229263,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q43381380",
+          "label": "Tullia",
+          "description": "praenomen femininum",
+          "score": 0.30105088393796575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q3541976",
+          "label": "Tullio De Mauro",
+          "description": "Italian linguist (1932-2017)",
+          "score": 0.2989353573322296,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q353438",
+          "label": "Tullius Levi Civita",
+          "description": "Italian mathematician and physicist (1873–1941)",
+          "score": 0.28941888992603004,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1035634",
+          "label": "Tullianum",
+          "description": "prison",
+          "score": 0.27599414736032485,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q40357"
+          ]
+        },
+        {
+          "qid": "Q1394712",
+          "label": "Tullius Regge",
+          "description": "physicus",
+          "score": 0.26547863364219665,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q551414",
+          "label": "Tullio Serafin",
+          "description": "Italian conductor (1878–1968)",
+          "score": 0.2529647605199563,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11895136",
+          "label": "Finnish Customs",
+          "description": "customs agency of Finland",
+          "score": 0.25099479526281354,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q182290"
+          ]
+        },
+        {
+          "qid": "Q134944",
+          "label": "Tullimonstrum",
+          "description": "taxon (Animalia)",
+          "score": 0.16646260540932417,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q134738193",
+          "label": "Q134738193",
+          "description": "sculpture in Tornio, Finland",
+          "score": 0.14320965657631557,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q860861"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catullus",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 123,
+      "end": 131,
+      "qid": "Q163079",
+      "same_as": [
+        "Catullo",
+        "Caius Valerius Catullus",
+        "Gaius Valerius Catullus",
+        "Cayo Valerio Catulo",
+        "Caio Valerio Catullo",
+        "Valerio Catullo",
+        "Caius Valerius Catullus",
+        "Catullus"
+      ],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8448423779010772,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8448423779010772,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q67135663",
+          "label": "Catullus",
+          "description": "Ancient Roman poet and mimograph",
+          "score": 0.5774761378765106,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2004789",
+          "label": "Catullus",
+          "description": "Dutch publishing house",
+          "score": 0.34649882316589353,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q87494025",
+          "label": "Catullus",
+          "description": "episode of In Our Time",
+          "score": 0.34368559817473093,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q57608327"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.3382039844989777,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q62030469",
+          "label": "Catullus",
+          "description": "Catullus-inspired fiction based Hungarian drama of Milán Füst",
+          "score": 0.33675543069839475,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q25908307",
+          "label": "Catullus",
+          "description": "crater on Mercury",
+          "score": 0.3186868235468865,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3240715"
+          ]
+        },
+        {
+          "qid": "Q130323021",
+          "label": "Liber Catulli (ed. Merrill)",
+          "description": "edition of Catullus' poetry",
+          "score": 0.3119916618721826,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q45179156",
+          "label": "Catullus",
+          "description": "dictionary entry",
+          "score": 0.31114925295114515,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1580166"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.3102780151367188,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q35338923",
+          "label": "Catullus 8 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.28880322499602445,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q35337923",
+          "label": "Catullus 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2862122379097284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q35337858",
+          "label": "Catullus 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.28576420171588074,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q35337880",
+          "label": "Catullus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.28537483884423387,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q35337945",
+          "label": "Catullus 7 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2845754735025705,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q35338901",
+          "label": "Catullus 5 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2808948926481546,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.27869720017910005,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q583961",
+          "label": "11965 Catullus",
+          "description": "asteroides",
+          "score": 0.2770525296032429,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q2132934",
+          "label": "Catullus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.26852483451366427,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q136065646",
+          "label": "Catullus",
+          "description": "",
+          "score": 0.26484024375677107,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q138425069",
+          "label": "Laurentianus Plut.33.11",
+          "description": "manuscript of Catullus in the Biblioteca Medicea Laurenziana",
+          "score": 0.24437246042887373,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189",
+            "http://www.wikidata.org/entity/Q87167"
+          ]
+        }
+      ]
+    }
+  ]
+}

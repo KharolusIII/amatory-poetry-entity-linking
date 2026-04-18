@@ -1,0 +1,61 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_059.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Bononiensis",
+      "lemma": "Bononiensis",
+      "ner_label": "NORP",
+      "start": 0,
+      "end": 12,
+      "country": "Bononia",
+      "qid": "Q9177368",
+      "wikidata_label": "Bononia",
+      "wikidata_type": [
+        "Q9177368"
+      ],
+      "description": "ancient city, corresponding to Bologna",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q9177368"
+    },
+    {
+      "surface_form": "Rufa",
+      "lemma": "Rufa",
+      "ner_label": "PERSON",
+      "start": 13,
+      "end": 17,
+      "qid": "Q97738487",
+      "wikidata_label": "Rufa",
+      "wikidata_type": [
+        "Q97738487"
+      ],
+      "description": "female given name",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q97738487"
+    },
+    {
+      "surface_form": "Rufulum",
+      "lemma": "Rufulus",
+      "ner_label": "PERSON",
+      "start": 18,
+      "end": 25,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Meneni",
+      "lemma": "Menenus",
+      "ner_label": "PERSON",
+      "start": 33,
+      "end": 39,
+      "qid": "Q32979294",
+      "wikidata_label": "Menenius",
+      "wikidata_type": [
+        "Q32979294"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979294"
+    }
+  ]
+}

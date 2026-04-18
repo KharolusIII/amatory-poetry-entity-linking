@@ -1,0 +1,63 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_079.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Lesbius",
+      "lemma": "Lesbius",
+      "ner_label": "NORP",
+      "start": 0,
+      "end": 7,
+      "country": "Lesbos",
+      "qid": "Q128087",
+      "wikidata_label": "Lesbos",
+      "wikidata_type": [
+        "Q23442"
+      ],
+      "description": "Greek island located in the northeastern Aegean Sea",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q128087"
+    },
+    {
+      "surface_form": "Lesbia",
+      "lemma": "Lesbia",
+      "ner_label": "PERSON",
+      "start": 36,
+      "end": 42,
+      "qid": "Q1235482",
+      "wikidata_label": "Lesbia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "lover of Catullus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1235482"
+    },
+    {
+      "surface_form": "Catulle",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 62,
+      "end": 69,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    },
+    {
+      "surface_form": "Catullum",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 109,
+      "end": 117,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    }
+  ]
+}

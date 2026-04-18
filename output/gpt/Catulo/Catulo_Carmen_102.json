@@ -1,0 +1,34 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_102.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Corneli",
+      "lemma": "Cornelius",
+      "ner_label": "PERSON",
+      "start": 109,
+      "end": 116,
+      "qid": "Q11915639",
+      "wikidata_label": "Cornelius",
+      "wikidata_type": [
+        "Q11915639"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11915639"
+    },
+    {
+      "surface_form": "Harpocratem",
+      "lemma": "Harpocrates",
+      "ner_label": "PERSON",
+      "start": 137,
+      "end": 148,
+      "qid": "Q787492",
+      "wikidata_label": "Harpocrates",
+      "wikidata_type": [
+        "Q787492"
+      ],
+      "description": "God-child in Egyptian mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q787492"
+    }
+  ]
+}

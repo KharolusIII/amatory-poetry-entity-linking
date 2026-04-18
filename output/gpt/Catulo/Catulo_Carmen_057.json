@@ -1,0 +1,49 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_057.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Mamurrae",
+      "lemma": "Mamurra",
+      "ner_label": "PERSON",
+      "start": 41,
+      "end": 49,
+      "qid": "Q730426",
+      "wikidata_label": "Mamurra",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "friend and possible lover of Julius Caesar",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q730426"
+    },
+    {
+      "surface_form": "Caesarique",
+      "lemma": "Caesar",
+      "ner_label": "PERSON",
+      "start": 59,
+      "end": 69,
+      "qid": "Q1048",
+      "wikidata_label": "Julius Caesar",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman general and dictator",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1048"
+    },
+    {
+      "surface_form": "Formiana",
+      "lemma": "Formianus",
+      "ner_label": "NORP",
+      "start": 108,
+      "end": 117,
+      "country": "Formiae",
+      "qid": "Q11014097",
+      "wikidata_label": "Formiae",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "ancient city of Latium",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11014097"
+    }
+  ]
+}

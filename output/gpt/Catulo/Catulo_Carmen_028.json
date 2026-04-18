@@ -1,0 +1,90 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_028.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Pisonis",
+      "lemma": "Piso",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 7,
+      "qid": "Q235598",
+      "wikidata_label": "Piso",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q235598"
+    },
+    {
+      "surface_form": "Verani",
+      "lemma": "Veranus",
+      "ner_label": "PERSON",
+      "start": 44,
+      "end": 51,
+      "qid": "Q45417918",
+      "wikidata_label": "Verani",
+      "wikidata_type": [
+        "Q101352"
+      ],
+      "description": "family name",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q45417918"
+    },
+    {
+      "surface_form": "Fabulle",
+      "lemma": "Fabullus",
+      "ner_label": "PERSON",
+      "start": 62,
+      "end": 69,
+      "qid": "Q116812828",
+      "wikidata_label": "Fabullus 1 (Pauly-Wissowa)",
+      "wikidata_type": [
+        "Q13442814"
+      ],
+      "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q116812828"
+    },
+    {
+      "surface_form": "Memmi",
+      "lemma": "Memmius",
+      "ner_label": "PERSON",
+      "start": 168,
+      "end": 173,
+      "qid": "Q32979292",
+      "wikidata_label": "Memmius",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979292"
+    },
+    {
+      "surface_form": "Romuli",
+      "lemma": "Romulus",
+      "ner_label": "PERSON",
+      "start": 314,
+      "end": 321,
+      "qid": "Q2186",
+      "wikidata_label": "Romulus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "legendary founder and first king of Rome",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2186"
+    },
+    {
+      "surface_form": "Remique",
+      "lemma": "Remus",
+      "ner_label": "PERSON",
+      "start": 322,
+      "end": 329,
+      "qid": "Q1242632",
+      "wikidata_label": "Remus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "one of the twin brothers of Rome's foundation myth",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1242632"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_067.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Iuppiter",
+      "lemma": "Iuppiter",
+      "ner_label": "PERSON",
+      "start": 49,
+      "end": 57,
+      "qid": "Q4649",
+      "wikidata_label": "Jupiter",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "chief deity of Roman state religion",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4649"
+    },
+    {
+      "surface_form": "Ianua",
+      "lemma": "Ianua",
+      "ner_label": "PERSON",
+      "start": 59,
+      "end": 64,
+      "qid": "Q36794",
+      "wikidata_label": "door",
+      "wikidata_type": [
+        "Q327333"
+      ],
+      "description": "flat, movable structure used to open and close an entrance",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q36794"
+    },
+    {
+      "surface_form": "Balbo",
+      "lemma": "Balbus",
+      "ner_label": "PERSON",
+      "start": 72,
+      "end": 77,
+      "qid": "Q54370244",
+      "wikidata_label": "Balbus",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q54370244"
+    },
+    {
+      "surface_form": "Caecilio",
+      "lemma": "Caecilius",
+      "ner_label": "PERSON",
+      "start": 312,
+      "end": 321,
+      "qid": "Q32978976",
+      "wikidata_label": "Caecilius",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32978976"
+    },
+    {
+      "surface_form": "Brixia",
+      "lemma": "Brixia",
+      "ner_label": "LOC",
+      "start": 823,
+      "end": 829,
+      "qid": "Q3645136",
+      "wikidata_label": "Brixia",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "gallo-roman city, ancestor of Brescia, Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3645136"
+    },
+    {
+      "surface_form": "Veronae",
+      "lemma": "Verona",
+      "ner_label": "LOC",
+      "start": 872,
+      "end": 879,
+      "qid": "Q2028",
+      "wikidata_label": "Verona",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "city in Veneto, northern Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2028"
+    },
+    {
+      "surface_form": "Mella",
+      "lemma": "Mella",
+      "ner_label": "LOC",
+      "start": 860,
+      "end": 865,
+      "qid": "Q257575",
+      "wikidata_label": "Mella",
+      "wikidata_type": [
+        "Q4022"
+      ],
+      "description": "river in Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q257575"
+    },
+    {
+      "surface_form": "Postumio",
+      "lemma": "Postumius",
+      "ner_label": "PERSON",
+      "start": 900,
+      "end": 909,
+      "qid": "Q32979370",
+      "wikidata_label": "Postumius",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979370"
+    },
+    {
+      "surface_form": "Corneli",
+      "lemma": "Cornelius",
+      "ner_label": "PERSON",
+      "start": 912,
+      "end": 919,
+      "qid": "Q11915639",
+      "wikidata_label": "Cornelius",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11915639"
+    }
+  ]
+}

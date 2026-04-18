@@ -1,0 +1,49 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_115.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Croesum",
+      "lemma": "Croesus",
+      "ner_label": "PERSON",
+      "start": 86,
+      "end": 93,
+      "qid": "Q184462",
+      "wikidata_label": "Croesus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "King of Lydia",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q184462"
+    },
+    {
+      "surface_form": "Hyperboreos",
+      "lemma": "Hyperborei",
+      "ner_label": "NORP",
+      "start": 176,
+      "end": 188,
+      "country": "Hyperborea",
+      "qid": "Q11925683",
+      "wikidata_label": "Hyperboreans",
+      "wikidata_type": [
+        "Q16334295"
+      ],
+      "description": "mythical northern people in Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11925683"
+    },
+    {
+      "surface_form": "Oceanum",
+      "lemma": "Oceanus",
+      "ner_label": "LOC",
+      "start": 199,
+      "end": 206,
+      "qid": "Q161419",
+      "wikidata_label": "Oceanus",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "ancient Greek god of the earth-encircling river, Oceanos",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q161419"
+    }
+  ]
+}

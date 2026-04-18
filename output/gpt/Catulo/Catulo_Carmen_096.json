@@ -1,0 +1,34 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_096.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Calve",
+      "lemma": "Calvus",
+      "ner_label": "PERSON",
+      "start": 54,
+      "end": 59,
+      "qid": "Q2064443",
+      "wikidata_label": "Calvus",
+      "wikidata_type": [
+        "Q4167410"
+      ],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2064443"
+    },
+    {
+      "surface_form": "Quintiliae",
+      "lemma": "Quintilia",
+      "ner_label": "PERSON",
+      "start": 168,
+      "end": 178,
+      "qid": "Q104621177",
+      "wikidata_label": "Quintilia",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "female given name",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q104621177"
+    }
+  ]
+}

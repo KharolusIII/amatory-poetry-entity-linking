@@ -1,0 +1,18 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_108.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Comini",
+      "lemma": "Cominus",
+      "ner_label": "PERSON",
+      "start": 4,
+      "end": 10,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    }
+  ]
+}

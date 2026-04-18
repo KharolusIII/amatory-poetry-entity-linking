@@ -1,0 +1,201 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_059.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Rufa Rufulum",
+      "lemma": "Rufa Rufulus",
+      "ner_label": "PERSON",
+      "start": 12,
+      "end": 24,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Meneni",
+      "lemma": "Menenius",
+      "ner_label": "PERSON",
+      "start": 38,
+      "end": 44,
+      "qid": "Q32979293",
+      "same_as": [],
+      "wikidata_label": "Menenia",
+      "wikidata_type": [
+        "Q3760158"
+      ],
+      "description": "Romanum nomen",
+      "score": 0.3646694037394646,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979293",
+      "candidates": [
+        {
+          "qid": "Q32979293",
+          "label": "Menenia",
+          "description": "Romanum nomen",
+          "score": 0.3646694037394646,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q32979294",
+          "label": "Menenius",
+          "description": "Romanum nomen",
+          "score": 0.3614044855038325,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q2252151",
+          "label": "Menenii",
+          "description": "gens Romana",
+          "score": 0.35888912650255056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q10581610",
+          "label": "Menenia",
+          "description": "genus of insects",
+          "score": 0.3303482898152792,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3538798",
+          "label": "Menenia",
+          "description": "tribus romana",
+          "score": 0.32421519132760857,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q938560"
+          ]
+        },
+        {
+          "qid": "Q97834259",
+          "label": "Menenii Lanati",
+          "description": "branch of the Roman gens Menenia",
+          "score": 0.3185037878155708,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104258569"
+          ]
+        },
+        {
+          "qid": "Q104373711",
+          "label": "Menenio",
+          "description": "praenomen masculinum",
+          "score": 0.3165362679041349,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q396971",
+          "label": "Menenius Agrippa",
+          "description": "senator Romanus",
+          "score": 0.277276222705841,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q108658018",
+          "label": "Menenius 5 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2761924706253351,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q110243816",
+          "label": "Menenius 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2711350180062593,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q10581611",
+          "label": "Menenia crocea",
+          "description": "species of insect",
+          "score": 0.2694462367892265,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q110250658",
+          "label": "Menenius 7 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2641709305199922,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108658013",
+          "label": "Menenius 10 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2616544550799188,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q108658016",
+          "label": "Menenius 6 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25946900470584044,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q10581612",
+          "label": "Menenia hypoleuca",
+          "description": "species of insect",
+          "score": 0.2525734789993452,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q118737354",
+          "label": "Menenia hyalinata",
+          "description": "species of insect",
+          "score": 0.247996289315431,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q10581613",
+          "label": "Menenia terebrifera",
+          "description": "species of insect",
+          "score": 0.2467006714344025,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q8253",
+          "label": "fictio",
+          "description": "genre and narrative form, in any medium, consisting of people, events, or places that are imaginary—in other words, not based strictly on history or fact",
+          "score": 0.20913565541307133,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1792379"
+          ]
+        }
+      ]
+    }
+  ]
+}

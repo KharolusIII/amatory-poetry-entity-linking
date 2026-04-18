@@ -1,0 +1,62 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_052.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Catulle",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 9,
+      "end": 16,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    },
+    {
+      "surface_form": "Nonius",
+      "lemma": "Nonius",
+      "ner_label": "PERSON",
+      "start": 54,
+      "end": 60,
+      "qid": "Q116459834",
+      "wikidata_label": "Nonius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "proscribed by Mark Antony in 43 BC because he owned an opal of immense value",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q116459834"
+    },
+    {
+      "surface_form": "Vatinius",
+      "lemma": "Vatinius",
+      "ner_label": "PERSON",
+      "start": 82,
+      "end": 90,
+      "qid": "Q11954388",
+      "wikidata_label": "Vatinius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "courtier of Nero",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11954388"
+    },
+    {
+      "surface_form": "Catulle",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 100,
+      "end": 107,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_026.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Furi",
+      "lemma": "Furius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 4,
+      "qid": "Q30113561",
+      "wikidata_label": "Furius",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q30113561"
+    },
+    {
+      "surface_form": "Austri",
+      "lemma": "Auster",
+      "ner_label": "PERSON",
+      "start": 32,
+      "end": 38,
+      "qid": "Q611138",
+      "wikidata_label": "Auster",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "Roman the embodiment of the sirocco south wind",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q611138"
+    },
+    {
+      "surface_form": "Favoni",
+      "lemma": "Favonius",
+      "ner_label": "PERSON",
+      "start": 56,
+      "end": 62,
+      "qid": "Q4347724",
+      "wikidata_label": "Favonius",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "Roman god of the west wind",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4347724"
+    },
+    {
+      "surface_form": "Boreae",
+      "lemma": "Boreas",
+      "ner_label": "PERSON",
+      "start": 74,
+      "end": 80,
+      "qid": "Q109220",
+      "wikidata_label": "Boreas",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "Greek mythological personification and god of the North wind, storms, and winter",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q109220"
+    },
+    {
+      "surface_form": "Apeliotae",
+      "lemma": "Apeliotes",
+      "ner_label": "PERSON",
+      "start": 85,
+      "end": 95,
+      "qid": "Q2245728",
+      "wikidata_label": "Apeliotes",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "wind from the east in classical antiquity",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2245728"
+    }
+  ]
+}

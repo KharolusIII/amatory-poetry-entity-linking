@@ -1,0 +1,35 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_043.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Formiani",
+      "lemma": "Formianus",
+      "ner_label": "NORP",
+      "start": 74,
+      "end": 82,
+      "country": "Formiae",
+      "qid": "Q11014097",
+      "wikidata_label": "Formiae",
+      "wikidata_type": [
+        "Q11014097"
+      ],
+      "description": "ancient city of Latium",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11014097"
+    },
+    {
+      "surface_form": "Lesbia",
+      "lemma": "Lesbia",
+      "ner_label": "PERSON",
+      "start": 104,
+      "end": 110,
+      "qid": "Q1235482",
+      "wikidata_label": "Lesbia",
+      "wikidata_type": [
+        "Q1235482"
+      ],
+      "description": "lover of Catullus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1235482"
+    }
+  ]
+}

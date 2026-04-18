@@ -1,0 +1,865 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_050.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Hesterno",
+      "lemma": "Hesternus",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 8,
+      "qid": "Q100926978",
+      "same_as": [],
+      "wikidata_label": "Hesternworth",
+      "wikidata_type": [
+        "Q79007"
+      ],
+      "description": "street in Walsrode, Lower Saxony, Germany",
+      "score": 0.30249697784582774,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q100926978",
+      "candidates": [
+        {
+          "qid": "Q100926978",
+          "label": "Hesternworth",
+          "description": "street in Walsrode, Lower Saxony, Germany",
+          "score": 0.30249697784582774,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q79007"
+          ]
+        },
+        {
+          "qid": "Q27161532",
+          "label": "Hesterna Rosa",
+          "description": "painting by Dante Gabriel Rossetti",
+          "score": 0.28146826113973344,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q18398564",
+          "label": "Hesterniasca",
+          "description": "extinct genus of beetles",
+          "score": 0.27439124594841685,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q18395807",
+          "label": "Hesterniasca lata",
+          "description": "extinct species of beetles",
+          "score": 0.25904480471060826,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q11513930",
+          "label": "hesternal tense",
+          "description": "past tense for the current day",
+          "score": 0.2543091844022274,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q177691"
+          ]
+        },
+        {
+          "qid": "Q20718407",
+          "label": "Hesterniasca obesa",
+          "description": "extinct species of beetles",
+          "score": 0.23804809032724455,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Licini",
+      "lemma": "Licinus",
+      "ner_label": "PERSON",
+      "start": 10,
+      "end": 16,
+      "qid": "Q1275409",
+      "same_as": [
+        "Macer",
+        "Cayo Licinio Macer",
+        "Cayo Licinio Mácer",
+        "Gayo Licinio Macer",
+        "Gayo Licinio Mácer",
+        "Gayo Licinio Macro",
+        "Licinius Macer",
+        "Macer Historicus"
+      ],
+      "wikidata_label": "Gaius Licinius Macer",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman historian and senator (died 66 BC)",
+      "score": 0.6799117338657379,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1275409",
+      "candidates": [
+        {
+          "qid": "Q1275409",
+          "label": "Gaius Licinius Macer",
+          "description": "Roman historian and senator (died 66 BC)",
+          "score": 0.6799117338657379,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q552242",
+          "label": "Julius Valens Licinianus",
+          "description": "3rd-century usurper of the Roman Empire",
+          "score": 0.5001956465665032,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q12292773",
+          "label": "Sextus Licinius",
+          "description": "tribune of the plebs 138 BC",
+          "score": 0.49553919613361364,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3831999",
+          "label": "Licinia Lentini",
+          "description": "Italian actress",
+          "score": 0.4915774515696934,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1642952",
+          "label": "Licinia",
+          "description": "wife of Gaius Gracchus",
+          "score": 0.4902524769879304,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q113460462",
+          "label": "Licinius Diocletianus",
+          "description": "vir egregius who set up an inscription for empress Salonina",
+          "score": 0.4830943882465363,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2629038",
+          "label": "Bernardino Licinio",
+          "description": "Italian painter (1489-1565)",
+          "score": 0.351746169924736,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q76421576",
+          "label": "Licini",
+          "description": "nomen gentilicium",
+          "score": 0.3435459891955058,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q56539241",
+          "label": "Licinio",
+          "description": "nomen gentilicium",
+          "score": 0.3258941429929855,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1823583",
+          "label": "Licini",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.3123461551964283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        },
+        {
+          "qid": "Q32979253",
+          "label": "Licinius",
+          "description": "Romanum nomen",
+          "score": 0.3109974227578212,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q5975166",
+          "label": "Licinini",
+          "description": "tribe of beetles",
+          "score": 0.30955259970256266,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q682680",
+          "label": "Lucius Licinius Sura",
+          "description": "late 1st/early 2nd century Roman senator, consul and governor",
+          "score": 0.306399867773056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1327572",
+          "label": "Licinianus",
+          "description": "commune in Hautes-Pyrénées, France",
+          "score": 0.30383168549514283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q184549",
+          "label": "Licinius",
+          "description": "Roman emperor from 308 to 324",
+          "score": 0.3038014078140258,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q6543402",
+          "label": "Licininae",
+          "description": "subfamily of insects",
+          "score": 0.2925059002637863,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q636900",
+          "label": "Licinii",
+          "description": "gens Romana",
+          "score": 0.28597029718068934,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q521520",
+          "label": "Gaius Licinius Mucianus",
+          "description": "Roman writer, politician and soldier",
+          "score": 0.27974494218826296,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q24511193",
+          "label": "Licinio",
+          "description": "praenomen masculinum",
+          "score": 0.2707520731366597,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q12284959",
+          "label": "Licinii Crassi",
+          "description": "nobilitatis familia Romana",
+          "score": 0.23374319165945054,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104258569"
+          ]
+        },
+        {
+          "qid": "Q42782",
+          "label": "Ledegnanum",
+          "description": "Italiae municipium",
+          "score": 0.2256019027531147,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q19997001",
+          "label": "Licinius 31b (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.215733426908652,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q232329",
+          "label": "Licinia Eudoxia",
+          "description": "Roman Empress (422-493)",
+          "score": 0.20592015475034714,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q60320621",
+          "label": "Licinius 94 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20489822795578078,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q60320613",
+          "label": "Licinius 93 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.19994299432226256,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q34620791",
+          "label": "Licinium atrium (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1935714321227761,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q10317990",
+          "label": "Licínio França",
+          "description": "Portuguese actor (1953-2021)",
+          "score": 0.16408099569380286,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Licini",
+      "lemma": "Licinus",
+      "ner_label": "PERSON",
+      "start": 240,
+      "end": 246,
+      "qid": "Q1275409",
+      "same_as": [
+        "Macer",
+        "Cayo Licinio Macer",
+        "Cayo Licinio Mácer",
+        "Gayo Licinio Macer",
+        "Gayo Licinio Mácer",
+        "Gayo Licinio Macro",
+        "Licinius Macer",
+        "Macer Historicus"
+      ],
+      "wikidata_label": "Gaius Licinius Macer",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman historian and senator (died 66 BC)",
+      "score": 0.6467924472689628,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1275409",
+      "candidates": [
+        {
+          "qid": "Q1275409",
+          "label": "Gaius Licinius Macer",
+          "description": "Roman historian and senator (died 66 BC)",
+          "score": 0.6467924472689628,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q552242",
+          "label": "Julius Valens Licinianus",
+          "description": "3rd-century usurper of the Roman Empire",
+          "score": 0.5080246123496224,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1642952",
+          "label": "Licinia",
+          "description": "wife of Gaius Gracchus",
+          "score": 0.5026596986330473,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3831999",
+          "label": "Licinia Lentini",
+          "description": "Italian actress",
+          "score": 0.5016362181731633,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q113460462",
+          "label": "Licinius Diocletianus",
+          "description": "vir egregius who set up an inscription for empress Salonina",
+          "score": 0.4368320696055889,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q12292773",
+          "label": "Sextus Licinius",
+          "description": "tribune of the plebs 138 BC",
+          "score": 0.4315965268015861,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2629038",
+          "label": "Bernardino Licinio",
+          "description": "Italian painter (1489-1565)",
+          "score": 0.3636384946107864,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q76421576",
+          "label": "Licini",
+          "description": "nomen gentilicium",
+          "score": 0.34093037943045296,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q56539241",
+          "label": "Licinio",
+          "description": "nomen gentilicium",
+          "score": 0.3286216142850044,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q32979253",
+          "label": "Licinius",
+          "description": "Romanum nomen",
+          "score": 0.32469512892075075,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q1823583",
+          "label": "Licini",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.3239776283502579,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        },
+        {
+          "qid": "Q5975166",
+          "label": "Licinini",
+          "description": "tribe of beetles",
+          "score": 0.3196413802249092,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q184549",
+          "label": "Licinius",
+          "description": "Roman emperor from 308 to 324",
+          "score": 0.3194913917779923,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q6543402",
+          "label": "Licininae",
+          "description": "subfamily of insects",
+          "score": 0.31151951670646666,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q682680",
+          "label": "Lucius Licinius Sura",
+          "description": "late 1st/early 2nd century Roman senator, consul and governor",
+          "score": 0.3100708194971084,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1327572",
+          "label": "Licinianus",
+          "description": "commune in Hautes-Pyrénées, France",
+          "score": 0.30967427433705796,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q636900",
+          "label": "Licinii",
+          "description": "gens Romana",
+          "score": 0.3039632727435002,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q24511193",
+          "label": "Licinio",
+          "description": "praenomen masculinum",
+          "score": 0.28335679253706564,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q521520",
+          "label": "Gaius Licinius Mucianus",
+          "description": "Roman writer, politician and soldier",
+          "score": 0.28106930971145627,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q42782",
+          "label": "Ledegnanum",
+          "description": "Italiae municipium",
+          "score": 0.2670651459693909,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q10317990",
+          "label": "Licínio França",
+          "description": "Portuguese actor (1953-2021)",
+          "score": 0.22955930009484293,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q232329",
+          "label": "Licinia Eudoxia",
+          "description": "Roman Empress (422-493)",
+          "score": 0.2273567312955856,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q12284959",
+          "label": "Licinii Crassi",
+          "description": "nobilitatis familia Romana",
+          "score": 0.22476917073130606,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104258569"
+          ]
+        },
+        {
+          "qid": "Q19997001",
+          "label": "Licinius 31b (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.19774089391032856,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q60320613",
+          "label": "Licinius 93 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.19064491560646132,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q60320621",
+          "label": "Licinius 94 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.18847512250729637,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q34620791",
+          "label": "Licinium atrium (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.18052385989744385,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Nemesis",
+      "lemma": "Nemesis",
+      "ner_label": "PERSON",
+      "start": 636,
+      "end": 643,
+      "qid": "Q185747",
+      "same_as": [
+        "Adrastea",
+        "Ramnusia",
+        "Rhamnousia",
+        "Rhamnusia"
+      ],
+      "wikidata_label": "Nemesis",
+      "wikidata_type": [
+        "Q22989102",
+        "Q182406"
+      ],
+      "description": "goddess of Greek mythology",
+      "score": 0.575856351852417,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q185747",
+      "candidates": [
+        {
+          "qid": "Q185747",
+          "label": "Nemesis",
+          "description": "goddess of Greek mythology",
+          "score": 0.575856351852417,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q182406"
+          ]
+        },
+        {
+          "qid": "Q122128465",
+          "label": "Nemesis",
+          "description": "book edition published in 2022",
+          "score": 0.3605318153897921,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q122801695",
+          "label": "Nemesis",
+          "description": "2007 studio album by Two Steps from Hell",
+          "score": 0.3499588325619698,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
+          ]
+        },
+        {
+          "qid": "Q308803",
+          "label": "Nemesis",
+          "description": "hypothetical star orbiting the Sun, responsible of extinction events",
+          "score": 0.34931671887636184,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5961276"
+          ]
+        },
+        {
+          "qid": "Q130855747",
+          "label": "Nemesis",
+          "description": "2011 Czech book edition",
+          "score": 0.3478485912084579,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q137383135",
+          "label": "Nemesis",
+          "description": "2009 Vintage edition",
+          "score": 0.34779856801033016,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q10595940",
+          "label": "Nemesis",
+          "description": "animal genus",
+          "score": 0.3476186454296112,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2071504",
+          "label": "Nemesis",
+          "description": "1989 novel by Isaac Asimov",
+          "score": 0.34529150098562245,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q1170245",
+          "label": "Nemesis (Agathae Christie mythistoria)",
+          "description": "1971 novel by Agatha Christie",
+          "score": 0.34241830527782446,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q111731073",
+          "label": "Nemesis",
+          "description": "1998 comic book issue",
+          "score": 0.33968890905380245,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3496994",
+            "http://www.wikidata.org/entity/Q1760610"
+          ]
+        },
+        {
+          "qid": "Q12040642",
+          "label": "Nemesis",
+          "description": "2002 novel by Jeanne Kalogridis",
+          "score": 0.33786943256855007,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q72996181",
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q121942490",
+          "label": "Nemesis",
+          "description": "1994 hardcover edition",
+          "score": 0.3296119168400764,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q2817232",
+          "label": "Nemesis",
+          "description": "South Korean rock band",
+          "score": 0.32875193357467647,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q3874570",
+          "label": "Nemesis",
+          "description": "2012 studio album by Azaghal",
+          "score": 0.3186594516038894,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
+          ]
+        },
+        {
+          "qid": "Q2320050",
+          "label": "Nemesis",
+          "description": "fictional character in Capcom's Resident Evil franchise",
+          "score": 0.317811937580506,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15773347",
+            "http://www.wikidata.org/entity/Q2248485",
+            "http://www.wikidata.org/entity/Q1569167"
+          ]
+        },
+        {
+          "qid": "Q3874565",
+          "label": "Nemesis",
+          "description": "copper engraving by Albrecht Dürer",
+          "score": 0.3154904153943062,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q18887969",
+            "http://www.wikidata.org/entity/Q11060274"
+          ]
+        },
+        {
+          "qid": "Q137541",
+          "label": "128 Nemesis",
+          "description": "asteroides",
+          "score": 0.31292656555771825,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q1783771",
+          "label": "Nemesis",
+          "description": "1992 film by Albert Pyun",
+          "score": 0.30810804367065425,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q137658189",
+          "label": "Nemesis",
+          "description": "2023 studio album by Cairo",
+          "score": 0.3044232584536075,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q482994"
+          ]
+        },
+        {
+          "qid": "Q6991110",
+          "label": "Nemesis",
+          "description": "1839 paddle frigate",
+          "score": 0.3015910737216473,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2506352"
+          ]
+        },
+        {
+          "qid": "Q145391",
+          "label": "archenemy",
+          "description": "main enemy of someone",
+          "score": 0.2983242508769035,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4897819"
+          ]
+        },
+        {
+          "qid": "Q388319",
+          "label": "Star Trek: Nemesis",
+          "description": "2002 film directed by Stuart Baird",
+          "score": 0.27841311365365984,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q61283808",
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q1324646",
+          "label": "Gradius",
+          "description": "1985 arcade game",
+          "score": 0.25500116392970085,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q105619096",
+          "label": "My Name",
+          "description": "2021 South Korean television series",
+          "score": 0.2459665586054325,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5398426"
+          ]
+        }
+      ]
+    }
+  ]
+}

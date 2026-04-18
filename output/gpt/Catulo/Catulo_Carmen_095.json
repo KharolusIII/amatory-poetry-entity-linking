@@ -1,0 +1,88 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_095.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Cinnae",
+      "lemma": "Cinna",
+      "ner_label": "PERSON",
+      "start": 10,
+      "end": 15,
+      "qid": "Q97739293",
+      "wikidata_label": "Cinna",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q97739293"
+    },
+    {
+      "surface_form": "Hortensius",
+      "lemma": "Hortensius",
+      "ner_label": "PERSON",
+      "start": 77,
+      "end": 87,
+      "qid": "Q32979230",
+      "wikidata_label": "Hortensius",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979230"
+    },
+    {
+      "surface_form": "Satrachi",
+      "lemma": "Satrachus",
+      "ner_label": "LOC",
+      "start": 110,
+      "end": 118,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Volusi",
+      "lemma": "Volusius",
+      "ner_label": "PERSON",
+      "start": 181,
+      "end": 187,
+      "qid": "Q23857947",
+      "wikidata_label": "Volusius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Roman annalist, mentioned in Catullus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q23857947"
+    },
+    {
+      "surface_form": "Paduam",
+      "lemma": "Padua",
+      "ner_label": "LOC",
+      "start": 198,
+      "end": 204,
+      "qid": "Q617",
+      "wikidata_label": "Padua",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "commune and capital city of the Province of Padua, Veneto, Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q617"
+    },
+    {
+      "surface_form": "Antimacho",
+      "lemma": "Antimachus",
+      "ner_label": "PERSON",
+      "start": 292,
+      "end": 302,
+      "qid": "Q577769",
+      "wikidata_label": "Antimachus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Greek poet and grammarian",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q577769"
+    }
+  ]
+}

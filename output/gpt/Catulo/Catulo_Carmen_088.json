@@ -1,0 +1,48 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_088.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gelli",
+      "lemma": "Gellius",
+      "ner_label": "PERSON",
+      "start": 15,
+      "end": 20,
+      "qid": "Q32979209",
+      "wikidata_label": "Gellius",
+      "wikidata_type": [
+        "Q32979209"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979209"
+    },
+    {
+      "surface_form": "Tethys",
+      "lemma": "Tethys",
+      "ner_label": "PERSON",
+      "start": 168,
+      "end": 174,
+      "qid": "Q184216",
+      "wikidata_label": "Tethys",
+      "wikidata_type": [
+        "Q184216"
+      ],
+      "description": "ancient Greek mythological figure; mother of the river gods and the Oceanids",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q184216"
+    },
+    {
+      "surface_form": "Oceanus",
+      "lemma": "Oceanus",
+      "ner_label": "PERSON",
+      "start": 200,
+      "end": 207,
+      "qid": "Q161419",
+      "wikidata_label": "Oceanus",
+      "wikidata_type": [
+        "Q161419"
+      ],
+      "description": "ancient Greek god of the earth-encircling river, Oceanos",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q161419"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_022.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Suffenus",
+      "lemma": "Suffenus",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 8,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Vare",
+      "lemma": "Varus",
+      "ner_label": "PERSON",
+      "start": 15,
+      "end": 19,
+      "qid": "Q11954348",
+      "wikidata_label": "Varus",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11954348"
+    },
+    {
+      "surface_form": "Suffenus",
+      "lemma": "Suffenus",
+      "ner_label": "PERSON",
+      "start": 222,
+      "end": 230,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    }
+  ]
+}

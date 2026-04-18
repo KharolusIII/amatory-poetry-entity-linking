@@ -1,0 +1,21 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_041.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Formiani",
+      "lemma": "Formianus",
+      "ner_label": "NORP",
+      "start": 77,
+      "end": 85,
+      "country": "Formiae",
+      "qid": "Q11014097",
+      "wikidata_label": "Formiae",
+      "wikidata_type": [
+        "Q11014097"
+      ],
+      "description": "ancient city of Latium",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11014097"
+    }
+  ]
+}

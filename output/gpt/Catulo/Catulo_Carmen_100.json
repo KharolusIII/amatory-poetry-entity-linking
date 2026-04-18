@@ -1,0 +1,103 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_100.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Caelius",
+      "lemma": "Caelius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 7,
+      "qid": "Q32978983",
+      "wikidata_label": "Caelius",
+      "wikidata_type": [
+        "Q32978983"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32978983"
+    },
+    {
+      "surface_form": "Aufilenum",
+      "lemma": "Aufilenus",
+      "ner_label": "PERSON",
+      "start": 8,
+      "end": 17,
+      "qid": "Q34252134",
+      "wikidata_label": "Aufilenus (Pauly-Wissowa)",
+      "wikidata_type": [
+        "Q34252134"
+      ],
+      "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q34252134"
+    },
+    {
+      "surface_form": "Quintius",
+      "lemma": "Quintius",
+      "ner_label": "PERSON",
+      "start": 21,
+      "end": 29,
+      "qid": "Q29882485",
+      "wikidata_label": "Quinctius",
+      "wikidata_type": [
+        "Q29882485"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q29882485"
+    },
+    {
+      "surface_form": "Aufilenam",
+      "lemma": "Aufilena",
+      "ner_label": "PERSON",
+      "start": 30,
+      "end": 39,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Veronensum",
+      "lemma": "Veronensis",
+      "ner_label": "NORP",
+      "start": 44,
+      "end": 54,
+      "country": "Verona",
+      "qid": "Q2028",
+      "wikidata_label": "Verona",
+      "wikidata_type": [
+        "Q2028"
+      ],
+      "description": "city in Veneto, northern Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2028"
+    },
+    {
+      "surface_form": "Caeli",
+      "lemma": "Caelius",
+      "ner_label": "PERSON",
+      "start": 143,
+      "end": 148,
+      "qid": "Q32978983",
+      "wikidata_label": "Caelius",
+      "wikidata_type": [
+        "Q32978983"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32978983"
+    },
+    {
+      "surface_form": "Caeli",
+      "lemma": "Caelius",
+      "ner_label": "PERSON",
+      "start": 210,
+      "end": 215,
+      "qid": "Q32978983",
+      "wikidata_label": "Caelius",
+      "wikidata_type": [
+        "Q32978983"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32978983"
+    }
+  ]
+}

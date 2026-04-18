@@ -1,0 +1,222 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_069.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Rufe",
+      "lemma": "Rufus",
+      "ner_label": "PERSON",
+      "start": 39,
+      "end": 43,
+      "qid": "Q110139246",
+      "same_as": [],
+      "wikidata_label": "Rufeng Li",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Ph.D., aeronautics and astronautics, University of Washington",
+      "score": 0.41275305553124503,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q110139246",
+      "candidates": [
+        {
+          "qid": "Q110139246",
+          "label": "Rufeng Li",
+          "description": "Ph.D., aeronautics and astronautics, University of Washington",
+          "score": 0.41275305553124503,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q102213212",
+          "label": "Rufeng Liang",
+          "description": "Ph.D. University of North Carolina at Charlotte 1998",
+          "score": 0.36165758632123474,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q106549384",
+          "label": "Rufel",
+          "description": "nomen gentilicium",
+          "score": 0.3418921560049057,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q36960604",
+          "label": "Rufer",
+          "description": "nomen gentilicium",
+          "score": 0.32595736682415005,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q107378025",
+          "label": "Rufera",
+          "description": "nomen gentilicium",
+          "score": 0.3258667967716853,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q37482558",
+          "label": "Rufe",
+          "description": "nomen gentilicium",
+          "score": 0.32556742380062736,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q7377881",
+          "label": "Rufe",
+          "description": "human settlement in Oklahoma, United States of America",
+          "score": 0.3153687732915083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17343829"
+          ]
+        },
+        {
+          "qid": "Q12509005",
+          "label": "Rufei",
+          "description": "subdistrict in Sorong City, Southwest Papua, Indonesia",
+          "score": 0.3144982188940048,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q965568"
+          ]
+        },
+        {
+          "qid": "Q63564962",
+          "label": "Rufet",
+          "description": "nomen gentilicium",
+          "score": 0.29448028951883315,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q106121096",
+          "label": "Rufeisen",
+          "description": "nomen gentilicium",
+          "score": 0.28760018895069756,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q3452772",
+          "label": "Rufe Davis",
+          "description": "actor (1908-1974)",
+          "score": 0.2575288197823933,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q66728",
+          "label": "Rüfenach",
+          "description": "municipality in the canton of Argau, Switzerland",
+          "score": 0.25732270310322447,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q70208"
+          ]
+        },
+        {
+          "qid": "Q36938874",
+          "label": "Rufener",
+          "description": "nomen gentilicium",
+          "score": 0.24243198109395575,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q18585758",
+          "label": "Rufeccopsis",
+          "description": "genus of insects",
+          "score": 0.23487120077013973,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q76411254",
+          "label": "Rüfenacht",
+          "description": "nomen gentilicium",
+          "score": 0.23454705839737866,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q28018718",
+          "label": "Rufenacht",
+          "description": "nomen gentilicium",
+          "score": 0.23025984370555636,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q127693351",
+          "label": "Ruferii vel Rufertii",
+          "description": "gens attested at Altinum",
+          "score": 0.21396257519721984,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q14289909",
+          "label": "Rufeccopsis rufescens",
+          "description": "species of insect",
+          "score": 0.21181774706794665,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3726328",
+          "label": "Prinia rufescens",
+          "description": "species of bird",
+          "score": 0.20317706066370012,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q152357",
+          "label": "red hair",
+          "description": "human hair color",
+          "score": 0.2020421686768532,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1048314"
+          ]
+        },
+        {
+          "qid": "Q14289896",
+          "label": "Rufeccopsis brunneograpta",
+          "description": "species of insect",
+          "score": 0.17884805068887513,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q333239",
+          "label": "Tigrisoma lineatum",
+          "description": "species of bird",
+          "score": 0.13051165856420993,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

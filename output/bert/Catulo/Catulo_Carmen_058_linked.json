@@ -1,0 +1,1152 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_058.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Caeli",
+      "lemma": "Caelius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 5,
+      "qid": "Q100234015",
+      "same_as": [],
+      "wikidata_label": "Caelius Calvinus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "governor of Cappadocia during the reign of Commodus as well as possibly the father of Roman emperor Balbinus",
+      "score": 0.5074728557597036,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q100234015",
+      "candidates": [
+        {
+          "qid": "Q100234015",
+          "label": "Caelius Calvinus",
+          "description": "governor of Cappadocia during the reign of Commodus as well as possibly the father of Roman emperor Balbinus",
+          "score": 0.5074728557597036,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5105",
+          "label": "Caelina Dion",
+          "description": "Canadian singer (born 1968)",
+          "score": 0.4337910287520465,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q10488",
+          "label": "Caelum",
+          "description": "constellation in the southern celestial hemisphere",
+          "score": 0.378416041235129,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q8928"
+          ]
+        },
+        {
+          "qid": "Q216104",
+          "label": "Caelius",
+          "description": "one of the seven hills of Rome, Italy",
+          "score": 0.3601206701993942,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q54050"
+          ]
+        },
+        {
+          "qid": "Q191778",
+          "label": "Caelibatus",
+          "description": "state of voluntarily being unmarried, sexually abstinent, or both",
+          "score": 0.3453881069141276,
+          "instance_of": []
+        },
+        {
+          "qid": "Q14946687",
+          "label": "Caelius",
+          "description": "genus of insects",
+          "score": 0.3319884479045868,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q32978983",
+          "label": "Caelius",
+          "description": "Romanum nomen",
+          "score": 0.3298349524537722,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q5016806",
+          "label": "Caelii",
+          "description": "gens Romana",
+          "score": 0.31409912651235405,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q11303",
+          "label": "Caeliscalpium",
+          "description": "very tall building",
+          "score": 0.3036768713593483,
+          "instance_of": []
+        },
+        {
+          "qid": "Q83902",
+          "label": "Caelifera",
+          "description": "taxon",
+          "score": 0.30178142786026,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q538564",
+          "label": "Coelius Sedulius",
+          "description": "presbyter et poeta",
+          "score": 0.3017769245306651,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q51861",
+          "label": "Caelia",
+          "description": "Italiae municipium",
+          "score": 0.29823984842408785,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q34484673",
+          "label": "Caelius (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26631553093592325,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q51862",
+          "label": "Caelinum",
+          "description": "Italiae municipium",
+          "score": 0.2636730518937111,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q2514828",
+          "label": "Caelius Aurelianus",
+          "description": "5th-century Greco-Roman physician and writer",
+          "score": 0.2542776685357094,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q34484730",
+          "label": "Caelius 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2532950739065806,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34484740",
+          "label": "Caelius 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25168479631344476,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34484806",
+          "label": "Caelius 12 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2509247189669898,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34485279",
+          "label": "Caelius mons 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24451051558460202,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34621962",
+          "label": "Caelius 37 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24353748618653326,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q84321651",
+          "label": "Caelius 38 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24035847841790228,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q34485038",
+          "label": "Caelius 35 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.225094093969374,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34621969",
+          "label": "Caelius 39 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22494183837464363,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q1107869",
+          "label": "Caelius Calcagninus",
+          "description": "Italian humanist",
+          "score": 0.22402031778143,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q34484853",
+          "label": "Caelius 17 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22255844085505513,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34484880",
+          "label": "Caelius 18 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22086508183768302,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q7661708",
+          "label": "Symphosius",
+          "description": "Roman writer and poet",
+          "score": 0.20909806517362595,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1630038",
+          "label": "Psalmus 19",
+          "description": "Book of Psalms, chapter 19(total: 14)",
+          "score": 0.1561729380093953,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q29154515",
+            "http://www.wikidata.org/entity/Q6559906"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Lesbia",
+      "lemma": "Lesbia",
+      "ner_label": "PERSON",
+      "start": 7,
+      "end": 13,
+      "qid": "Q1102155",
+      "same_as": [
+        "Lesbia",
+        "Lesbia",
+        "Lesbia",
+        "Lesbia",
+        "Claudia Pulchra",
+        "Claudia Metelli",
+        "Claudia Quadrantaria",
+        "Claudia Quarta",
+        "Clodia Metelli",
+        "Clodia Pulchra",
+        "Clodia Quadrantaria",
+        "Clodia Quarta",
+        "Quadrantaria",
+        "Clodia Pulcra"
+      ],
+      "wikidata_label": "Clodia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Metelli uxor",
+      "score": 0.816150195101897,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1102155",
+      "candidates": [
+        {
+          "qid": "Q1102155",
+          "label": "Clodia",
+          "description": "Metelli uxor",
+          "score": 0.816150195101897,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1235482",
+          "label": "Lesbia",
+          "description": "nomen puellae in carminibus Catulli",
+          "score": 0.6551874910791715,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3658341",
+            "http://www.wikidata.org/entity/Q61002"
+          ]
+        },
+        {
+          "qid": "Q29472581",
+          "label": "Lesbia",
+          "description": "praenomen femininum (Λεσβία)",
+          "score": 0.3918103992938995,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q1039385",
+          "label": "Lesbia",
+          "description": "genus of birds",
+          "score": 0.38579538464546204,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q122554778",
+          "label": "Lesbia",
+          "description": "hamlet in Quay County, New Mexico, United States",
+          "score": 0.35800666312376656,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972",
+            "http://www.wikidata.org/entity/Q5084"
+          ]
+        },
+        {
+          "qid": "Q20487222",
+          "label": "Lesbia",
+          "description": "painting by James Sant",
+          "score": 0.33097143471241,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q60776258",
+          "label": "Lesbia",
+          "description": "1888 play",
+          "score": 0.3277305081486702,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q6649",
+          "label": "lesbiana",
+          "description": "mulier homophylophila",
+          "score": 0.3152384134275573,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q115870510",
+            "http://www.wikidata.org/entity/Q17888"
+          ]
+        },
+        {
+          "qid": "Q1270091",
+          "label": "Lesbia nuna",
+          "description": "species of bird",
+          "score": 0.3117752913166495,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q931643",
+          "label": "Lesbia victoriae",
+          "description": "species of bird",
+          "score": 0.3027392422611063,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q27612243",
+          "label": "Lesbia nuna gracilis",
+          "description": "subspecies of bird",
+          "score": 0.28338182683174423,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q27612245",
+          "label": "Lesbia nuna aureliae",
+          "description": "subspecies of bird",
+          "score": 0.2759738069314223,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q27612241",
+          "label": "Lesbia nuna gouldii",
+          "description": "subspecies of bird",
+          "score": 0.27511551094055176,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q107539673",
+          "label": "The Escaped Bird",
+          "description": "painting by Willem van Mieris",
+          "score": 0.26745946824550626,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q17625913",
+          "label": "LGBTQ rights",
+          "description": "civil rights of LGBTQ people",
+          "score": 0.2607329241633415,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q780687"
+          ]
+        },
+        {
+          "qid": "Q3294465",
+          "label": "lesbian literature",
+          "description": "subgenre of literature addressing lesbian themes",
+          "score": 0.24563254177570343,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q20442589",
+          "label": "LGBTQ-related film",
+          "description": "film genre dealing with homosexuality, bisexuality, trans, or related topics",
+          "score": 0.2360769134759903,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q59825918",
+            "http://www.wikidata.org/entity/Q201658"
+          ]
+        },
+        {
+          "qid": "Q85133165",
+          "label": "LGBT-related television series",
+          "description": "TV series featuring LGBTI+ characters and topics",
+          "score": 0.21880910578896015,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12343431"
+          ]
+        },
+        {
+          "qid": "Q17422",
+          "label": "matrimonium hominum eiusdem sexus",
+          "description": "matrimonium binorum virorum vel binarum mulierum",
+          "score": 0.21869084534319963,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1367590"
+          ]
+        },
+        {
+          "qid": "Q4612907",
+          "label": "LGBTQ movements",
+          "description": "social identity movements",
+          "score": 0.18004421348157135,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q49773"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Lesbia",
+      "lemma": "Lesbia",
+      "ner_label": "NORP",
+      "start": 22,
+      "end": 28,
+      "qid": "Q1102155",
+      "same_as": [
+        "Lesbia",
+        "Lesbia",
+        "Lesbia",
+        "Lesbia",
+        "Claudia Pulchra",
+        "Claudia Metelli",
+        "Claudia Quadrantaria",
+        "Claudia Quarta",
+        "Clodia Metelli",
+        "Clodia Pulchra",
+        "Clodia Quadrantaria",
+        "Clodia Quarta",
+        "Quadrantaria",
+        "Clodia Pulcra"
+      ],
+      "wikidata_label": "Clodia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Metelli uxor",
+      "score": 0.6213149494926135,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1102155",
+      "candidates": [
+        {
+          "qid": "Q1102155",
+          "label": "Clodia",
+          "description": "Metelli uxor",
+          "score": 0.6213149494926135,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1235482",
+          "label": "Lesbia",
+          "description": "nomen puellae in carminibus Catulli",
+          "score": 0.45043442895015084,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3658341",
+            "http://www.wikidata.org/entity/Q61002"
+          ]
+        },
+        {
+          "qid": "Q29472581",
+          "label": "Lesbia",
+          "description": "praenomen femininum (Λεσβία)",
+          "score": 0.38020791411399846,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q1039385",
+          "label": "Lesbia",
+          "description": "genus of birds",
+          "score": 0.37488477528095243,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q122554778",
+          "label": "Lesbia",
+          "description": "hamlet in Quay County, New Mexico, United States",
+          "score": 0.3533913592497508,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972",
+            "http://www.wikidata.org/entity/Q5084"
+          ]
+        },
+        {
+          "qid": "Q20487222",
+          "label": "Lesbia",
+          "description": "painting by James Sant",
+          "score": 0.31769231408834453,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q60776258",
+          "label": "Lesbia",
+          "description": "1888 play",
+          "score": 0.3159635633230209,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q6649",
+          "label": "lesbiana",
+          "description": "mulier homophylophila",
+          "score": 0.29710073939391546,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q115870510",
+            "http://www.wikidata.org/entity/Q17888"
+          ]
+        },
+        {
+          "qid": "Q1270091",
+          "label": "Lesbia nuna",
+          "description": "species of bird",
+          "score": 0.2964566860128851,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q931643",
+          "label": "Lesbia victoriae",
+          "description": "species of bird",
+          "score": 0.28542118424719026,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q27612243",
+          "label": "Lesbia nuna gracilis",
+          "description": "subspecies of bird",
+          "score": 0.2737938147324782,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q107539673",
+          "label": "The Escaped Bird",
+          "description": "painting by Willem van Mieris",
+          "score": 0.2693071883916855,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q27612245",
+          "label": "Lesbia nuna aureliae",
+          "description": "subspecies of bird",
+          "score": 0.2668701213139754,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q27612241",
+          "label": "Lesbia nuna gouldii",
+          "description": "subspecies of bird",
+          "score": 0.2659407199621201,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q17625913",
+          "label": "LGBTQ rights",
+          "description": "civil rights of LGBTQ people",
+          "score": 0.2519876219034195,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q780687"
+          ]
+        },
+        {
+          "qid": "Q3294465",
+          "label": "lesbian literature",
+          "description": "subgenre of literature addressing lesbian themes",
+          "score": 0.22766231805086135,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q20442589",
+          "label": "LGBTQ-related film",
+          "description": "film genre dealing with homosexuality, bisexuality, trans, or related topics",
+          "score": 0.22538126975297929,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q59825918",
+            "http://www.wikidata.org/entity/Q201658"
+          ]
+        },
+        {
+          "qid": "Q17422",
+          "label": "matrimonium hominum eiusdem sexus",
+          "description": "matrimonium binorum virorum vel binarum mulierum",
+          "score": 0.21867759523066607,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1367590"
+          ]
+        },
+        {
+          "qid": "Q85133165",
+          "label": "LGBT-related television series",
+          "description": "TV series featuring LGBTI+ characters and topics",
+          "score": 0.21183654252220602,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12343431"
+          ]
+        },
+        {
+          "qid": "Q4612907",
+          "label": "LGBTQ movements",
+          "description": "social identity movements",
+          "score": 0.1697002140659353,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q49773"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catullus",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 53,
+      "end": 61,
+      "qid": "Q163079",
+      "same_as": [
+        "Catullo",
+        "Caius Valerius Catullus",
+        "Gaius Valerius Catullus",
+        "Cayo Valerio Catulo",
+        "Caio Valerio Catullo",
+        "Valerio Catullo",
+        "Caius Valerius Catullus",
+        "Catullus"
+      ],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8060625842213631,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8060625842213631,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q67135663",
+          "label": "Catullus",
+          "description": "Ancient Roman poet and mimograph",
+          "score": 0.5419779866933823,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q87494025",
+          "label": "Catullus",
+          "description": "episode of In Our Time",
+          "score": 0.3447414765755335,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q57608327"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.32493061721324923,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q25908307",
+          "label": "Catullus",
+          "description": "crater on Mercury",
+          "score": 0.315240989625454,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3240715"
+          ]
+        },
+        {
+          "qid": "Q2004789",
+          "label": "Catullus",
+          "description": "Dutch publishing house",
+          "score": 0.31035361588001253,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q45179156",
+          "label": "Catullus",
+          "description": "dictionary entry",
+          "score": 0.2926813520491123,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1580166"
+          ]
+        },
+        {
+          "qid": "Q2132934",
+          "label": "Catullus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.2783573567867279,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q35338923",
+          "label": "Catullus 8 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26405185385077606,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q62030469",
+          "label": "Catullus",
+          "description": "Catullus-inspired fiction based Hungarian drama of Milán Füst",
+          "score": 0.2637498788535595,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q35338901",
+          "label": "Catullus 5 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26045817656844267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q35337858",
+          "label": "Catullus 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25925053878157744,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q136065646",
+          "label": "Catullus",
+          "description": "",
+          "score": 0.2554864253848791,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q35337923",
+          "label": "Catullus 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.255145900681907,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q35337945",
+          "label": "Catullus 7 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2544457636627496,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q583961",
+          "label": "11965 Catullus",
+          "description": "asteroides",
+          "score": 0.25376785069704055,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q35337880",
+          "label": "Catullus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24545375852316031,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.23798279619216922,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.23170964896678928,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q130323021",
+          "label": "Liber Catulli (ed. Merrill)",
+          "description": "edition of Catullus' poetry",
+          "score": 0.22149492212704253,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q138425069",
+          "label": "Laurentianus Plut.33.11",
+          "description": "manuscript of Catullus in the Biblioteca Medicea Laurenziana",
+          "score": 0.20281554776827493,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189",
+            "http://www.wikidata.org/entity/Q87167"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Remi",
+      "lemma": "Remus",
+      "ner_label": "NORP",
+      "start": 155,
+      "end": 159,
+      "qid": "Q602017",
+      "same_as": [
+        "Rèmes"
+      ],
+      "wikidata_label": "Remi",
+      "wikidata_type": [
+        "Q4204501"
+      ],
+      "description": "Belgic people of north-eastern Gaul (Gallia Belgica)",
+      "score": 0.5216043964028358,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q602017",
+      "candidates": [
+        {
+          "qid": "Q602017",
+          "label": "Remi",
+          "description": "Belgic people of north-eastern Gaul (Gallia Belgica)",
+          "score": 0.5216043964028358,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4204501"
+          ]
+        },
+        {
+          "qid": "Q517820",
+          "label": "carriage house",
+          "description": "buildings or outbuildings separate from the living quarters designed or used for the storage of coaches, carriages, other vehicles, and often horses",
+          "score": 0.36234995967149736,
+          "instance_of": []
+        },
+        {
+          "qid": "Q37314993",
+          "label": "Remi",
+          "description": "nomen gentilicium",
+          "score": 0.3528257216016451,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q4393085",
+          "label": "Rem",
+          "description": "Egyptian god sometimes called Remi",
+          "score": 0.32328602790832517,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q146083"
+          ]
+        },
+        {
+          "qid": "Q20001985",
+          "label": "Remi",
+          "description": "praenomen masculinum",
+          "score": 0.3178738862276077,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3409032"
+          ]
+        },
+        {
+          "qid": "Q159354",
+          "label": "Remigium",
+          "description": "sport where individuals or teams row boats by oar or steer them as a coxswain",
+          "score": 0.29526021927595136,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q212434",
+            "http://www.wikidata.org/entity/Q47728",
+            "http://www.wikidata.org/entity/Q31629"
+          ]
+        },
+        {
+          "qid": "Q18711969",
+          "label": "Rémi",
+          "description": "praenomen masculinum",
+          "score": 0.29381152540445327,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q41876",
+          "label": "Durocortorum",
+          "description": "city in Marne, France",
+          "score": 0.28817790667215987,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q11240782",
+          "label": "REMI",
+          "description": "Japanese singer",
+          "score": 0.2881560765206814,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q22595610",
+          "label": "Remi River",
+          "description": "river in Cochrane District, Ontario, Canada",
+          "score": 0.2809195433060328,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q18196483",
+          "label": "Remigius",
+          "description": "praenomen masculinum",
+          "score": 0.28088072332052083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q673718",
+          "label": "Remigius Mathis",
+          "description": "French historian and librarian",
+          "score": 0.2743349190950394,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q504853",
+          "label": "Romarici Mons",
+          "description": "commune in Vosges, France",
+          "score": 0.24538748900095622,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q18914863",
+          "label": "Remigio",
+          "description": "praenomen masculinum",
+          "score": 0.24380256655541332,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q113675450",
+          "label": "Remie Hanna",
+          "description": "particle physicist in France",
+          "score": 0.2412984205285708,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q55160829",
+          "label": "Remi",
+          "description": "2018 film by Antoine Blossier",
+          "score": 0.23358033820986748,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q996222",
+          "label": "Remire-Montjoly",
+          "description": "commune in Guyane, France",
+          "score": 0.22234458123905615,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q273067",
+          "label": "Remiz pendulinus",
+          "description": "species of bird",
+          "score": 0.22230168703198433,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q723787",
+          "label": "Rémi Pauriol",
+          "description": "road bicycle racer",
+          "score": 0.18782773226499558,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18526282",
+          "label": "Remigius van Leemput",
+          "description": "Flemish painter, copyist and art dealer (1607–1675)",
+          "score": 0.15916403353214265,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q367208",
+          "label": "Remigius Rhemensis",
+          "description": "archiepiscopus catholicus",
+          "score": 0.10446487605571747,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q31029072",
+          "label": "Maria Creveling",
+          "description": "American professional gamer (1995–2019)",
+          "score": 0.06421197026968001,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2692543",
+          "label": "Remigius Adrianus Haanen",
+          "description": "painter from the Northern Netherlands (1812-1894)",
+          "score": 0.010554424524307215,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

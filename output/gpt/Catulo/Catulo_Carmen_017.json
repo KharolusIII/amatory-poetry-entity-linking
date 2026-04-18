@@ -1,0 +1,47 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_017.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Colonia",
+      "lemma": "Colonia",
+      "ner_label": "LOC",
+      "start": 2,
+      "end": 9,
+      "qid": "Q756780",
+      "wikidata_label": "Roman colony",
+      "wikidata_type": [
+        "Q756780"
+      ],
+      "description": "Roman outpost established in conquered territory to secure it",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q756780"
+    },
+    {
+      "surface_form": "Salisubsili",
+      "lemma": "Salisubsilus",
+      "ner_label": "PERSON",
+      "start": 86,
+      "end": 98,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Liguri",
+      "lemma": "Ligures",
+      "ner_label": "NORP",
+      "start": 522,
+      "end": 528,
+      "country": "Liguria",
+      "qid": "Q207023",
+      "wikidata_label": "Ligures",
+      "wikidata_type": [
+        "Q207023"
+      ],
+      "description": "ethnic group",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q207023"
+    }
+  ]
+}

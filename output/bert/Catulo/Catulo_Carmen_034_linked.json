@@ -1,0 +1,1972 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_034.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Dianae",
+      "lemma": "Diana",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 6,
+      "qid": "Q132543",
+      "same_as": [
+        "Jana",
+        "Diana cacciatrice",
+        "Fósfora",
+        "Dea Diana"
+      ],
+      "wikidata_label": "Diana",
+      "wikidata_type": [
+        "Q11688446",
+        "Q207869"
+      ],
+      "description": "goddess of the hunt, the moon and birthing, equated with the Greek goddess Artemis",
+      "score": 0.6476842194795609,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q132543",
+      "candidates": [
+        {
+          "qid": "Q132543",
+          "label": "Diana",
+          "description": "goddess of the hunt, the moon and birthing, equated with the Greek goddess Artemis",
+          "score": 0.6476842194795609,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q207869"
+          ]
+        },
+        {
+          "qid": "Q78577805",
+          "label": "Diana",
+          "description": "Indonesian badminton player",
+          "score": 0.5586183309555054,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11812048",
+          "label": "Diana Gold",
+          "description": "Czech pornographic actress",
+          "score": 0.5369612303376198,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q36290",
+          "label": "Diana Ross",
+          "description": "American singer and actress (born 1944)",
+          "score": 0.5325733676552773,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q155879",
+          "label": "Diana Krall",
+          "description": "Canadian recording artist; jazz singer and pianist",
+          "score": 0.513919572532177,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q27580499",
+          "label": "Emiliana Nchama",
+          "description": "pedilustrix",
+          "score": 0.49117848396301267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110636133",
+          "label": "Diana L. Harrison",
+          "description": "researcher (ORCID 0000-0001-8687-6588)",
+          "score": 0.4836151960648989,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q113585184",
+          "label": "Diana A. Scannicchio",
+          "description": "particle physicist",
+          "score": 0.4579556381702423,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18627541",
+          "label": "Diana",
+          "description": "nomen gentilicium",
+          "score": 0.4298878262440364,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q645412",
+          "label": "Diana",
+          "description": "praenomen femininum",
+          "score": 0.4193195909261703,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q111585271",
+          "label": "Diana",
+          "description": "genus of plants, synonym of Dianella Lam. ex Juss.",
+          "score": 0.4138657212257385,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3706735",
+          "label": "Diana",
+          "description": "ship of the Italian Regia Marina in World War II",
+          "score": 0.4031901637713114,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q852190",
+            "http://www.wikidata.org/entity/Q782984"
+          ]
+        },
+        {
+          "qid": "Q18085213",
+          "label": "Diána",
+          "description": "praenomen femininum",
+          "score": 0.3593993571400642,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q107274319",
+          "label": "Dianaea",
+          "description": "genus of cnidarians",
+          "score": 0.35908441772827737,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q9685",
+          "label": "Diana Francisca Spencer",
+          "description": "member of the British royal family and Princess of Wales (1961–1997)",
+          "score": 0.35878471553325647,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q113422",
+          "label": "Diane de France, Duchess of Angoulême",
+          "description": "French noble (1538-1619)",
+          "score": 0.3544980627298355,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q20655881",
+          "label": "Diāna",
+          "description": "praenomen femininum",
+          "score": 0.35158965408802034,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q3026163",
+          "label": "Diana Scultori",
+          "description": "Italian engraver (1547–1612)",
+          "score": 0.33851821243762964,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q102642",
+          "label": "Diana Keaton",
+          "description": "American actress and film director (1946–2025)",
+          "score": 0.33153519213199617,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q20894564",
+          "label": "Diane",
+          "description": "1822 Alvand-class frigate",
+          "score": 0.31388371855020525,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q161705"
+          ]
+        },
+        {
+          "qid": "Q121877",
+          "label": "78 Diana",
+          "description": "asteroides",
+          "score": 0.31370910674333574,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q1825585",
+          "label": "Diana",
+          "description": "2013 film directed by Oliver Hirschbiegel",
+          "score": 0.3031222395598888,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q218837",
+          "label": "Diana Ross et Supremae",
+          "description": "American female singing group",
+          "score": 0.28844009722982134,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12376778",
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q68344472",
+          "label": "Dianae oraculum (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2696875216456147,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q76559237",
+          "label": "Dianae Ephesiae Templum (The Temple of Diana at Ephesus)",
+          "description": "print in the National Gallery of Art (NGA 156112)",
+          "score": 0.24618601835863568,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q838948"
+          ]
+        },
+        {
+          "qid": "Q575081",
+          "label": "Russian cruiser Diana",
+          "description": "1899 Pallada-class cruiser",
+          "score": 0.237360926430959,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q830335"
+          ]
+        },
+        {
+          "qid": "Q268261",
+          "label": "21520 Dianaeheart",
+          "description": "asteroides",
+          "score": 0.22440533704617444,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q2725362",
+          "label": "Neotima lucullana",
+          "description": "species of cnidarian",
+          "score": 0.1671606054124625,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Dianam",
+      "lemma": "Diana",
+      "ner_label": "PERSON",
+      "start": 47,
+      "end": 53,
+      "qid": "Q132543",
+      "same_as": [
+        "Jana",
+        "Diana cacciatrice",
+        "Fósfora",
+        "Dea Diana"
+      ],
+      "wikidata_label": "Diana",
+      "wikidata_type": [
+        "Q11688446",
+        "Q207869"
+      ],
+      "description": "goddess of the hunt, the moon and birthing, equated with the Greek goddess Artemis",
+      "score": 0.6422064244747162,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q132543",
+      "candidates": [
+        {
+          "qid": "Q132543",
+          "label": "Diana",
+          "description": "goddess of the hunt, the moon and birthing, equated with the Greek goddess Artemis",
+          "score": 0.6422064244747162,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q207869"
+          ]
+        },
+        {
+          "qid": "Q78577805",
+          "label": "Diana",
+          "description": "Indonesian badminton player",
+          "score": 0.5538522467017174,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11812048",
+          "label": "Diana Gold",
+          "description": "Czech pornographic actress",
+          "score": 0.5272076186537743,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q36290",
+          "label": "Diana Ross",
+          "description": "American singer and actress (born 1944)",
+          "score": 0.5198060393333435,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q155879",
+          "label": "Diana Krall",
+          "description": "Canadian recording artist; jazz singer and pianist",
+          "score": 0.5094299167394638,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q27580499",
+          "label": "Emiliana Nchama",
+          "description": "pedilustrix",
+          "score": 0.4948147681355476,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110636133",
+          "label": "Diana L. Harrison",
+          "description": "researcher (ORCID 0000-0001-8687-6588)",
+          "score": 0.4769283685245012,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q113585184",
+          "label": "Diana A. Scannicchio",
+          "description": "particle physicist",
+          "score": 0.4468792951107025,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18627541",
+          "label": "Diana",
+          "description": "nomen gentilicium",
+          "score": 0.42593135337034865,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q645412",
+          "label": "Diana",
+          "description": "praenomen femininum",
+          "score": 0.41926828026771545,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q123745878",
+          "label": "Dianamir Barreto de Melo",
+          "description": "",
+          "score": 0.4064249849319458,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q111585271",
+          "label": "Diana",
+          "description": "genus of plants, synonym of Dianella Lam. ex Juss.",
+          "score": 0.40222740173339844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3706735",
+          "label": "Diana",
+          "description": "ship of the Italian Regia Marina in World War II",
+          "score": 0.3926504636804263,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q852190",
+            "http://www.wikidata.org/entity/Q782984"
+          ]
+        },
+        {
+          "qid": "Q18085213",
+          "label": "Diána",
+          "description": "praenomen femininum",
+          "score": 0.3618180659413338,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q113422",
+          "label": "Diane de France, Duchess of Angoulême",
+          "description": "French noble (1538-1619)",
+          "score": 0.35616466671228403,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q20655881",
+          "label": "Diāna",
+          "description": "praenomen femininum",
+          "score": 0.3510841381549835,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q9685",
+          "label": "Diana Francisca Spencer",
+          "description": "member of the British royal family and Princess of Wales (1961–1997)",
+          "score": 0.34608813047409054,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q20894564",
+          "label": "Diane",
+          "description": "1822 Alvand-class frigate",
+          "score": 0.3237055522203446,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q161705"
+          ]
+        },
+        {
+          "qid": "Q3026163",
+          "label": "Diana Scultori",
+          "description": "Italian engraver (1547–1612)",
+          "score": 0.32348378717899323,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q121877",
+          "label": "78 Diana",
+          "description": "asteroides",
+          "score": 0.3187871788442135,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q102642",
+          "label": "Diana Keaton",
+          "description": "American actress and film director (1946–2025)",
+          "score": 0.31493036031723026,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q123532392",
+          "label": "Dianamon",
+          "description": "Digimon species",
+          "score": 0.30672600737639844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q136402417"
+          ]
+        },
+        {
+          "qid": "Q1825585",
+          "label": "Diana",
+          "description": "2013 film directed by Oliver Hirschbiegel",
+          "score": 0.30001475960016255,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q218837",
+          "label": "Diana Ross et Supremae",
+          "description": "American female singing group",
+          "score": 0.28595865155969347,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12376778",
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q139072772",
+          "label": "Dianamauve",
+          "description": "estampe de Jacques Hurtubise, publiée en 1975",
+          "score": 0.2653798381487528,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11060274"
+          ]
+        },
+        {
+          "qid": "Q575081",
+          "label": "Russian cruiser Diana",
+          "description": "1899 Pallada-class cruiser",
+          "score": 0.2253914345915501,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q830335"
+          ]
+        },
+        {
+          "qid": "Q724362",
+          "label": "Cercopithecus diana",
+          "description": "species of mammal",
+          "score": 0.22083740786594502,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Latonia",
+      "lemma": "latonia",
+      "ner_label": "PERSON",
+      "start": 90,
+      "end": 97,
+      "qid": "Q123057298",
+      "same_as": [
+        "Latonia Harris",
+        "Latonia M Harris"
+      ],
+      "wikidata_label": "Latonia M. Harris",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "American chemical engineer",
+      "score": 0.47717655181884766,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q123057298",
+      "candidates": [
+        {
+          "qid": "Q123057298",
+          "label": "Latonia M. Harris",
+          "description": "American chemical engineer",
+          "score": 0.47717655181884766,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1807004",
+          "label": "Latonia Moore",
+          "description": "opera singer",
+          "score": 0.4722443449497223,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q89190090",
+          "label": "Latonia Blackman",
+          "description": "Barbadian netball player",
+          "score": 0.4567888686190481,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q14690808",
+          "label": "Latonia",
+          "description": "human settlement in Kentucky, United States of America",
+          "score": 0.36271225015322367,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17343829"
+          ]
+        },
+        {
+          "qid": "Q13422021",
+          "label": "Latonia",
+          "description": "genus of amphibians",
+          "score": 0.3446937170624733,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q2232451",
+          "label": "Latonia Lakes",
+          "description": "unincorporated community and former city in Kenton County, Kentucky",
+          "score": 0.33457106033960976,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17343829",
+            "http://www.wikidata.org/entity/Q1093829"
+          ]
+        },
+        {
+          "qid": "Q15945850",
+          "label": "Latonia",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.31311342120170593,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q6496908",
+          "label": "Latonia Race Track",
+          "description": "horse racing facility in Ohio",
+          "score": 0.3000939122239749,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11822917"
+          ]
+        },
+        {
+          "qid": "Q122569727",
+          "label": "Latonia Terrace",
+          "description": "populated place in Kenton County, Kentucky, United States",
+          "score": 0.2999792184793588,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q6496907",
+          "label": "Latonia Derby",
+          "description": "horse race",
+          "score": 0.29071127355098725,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3001412"
+          ]
+        },
+        {
+          "qid": "Q33958505",
+          "label": "Latonia gigantea",
+          "description": "species of Amphibia",
+          "score": 0.2701031261812086,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q33958495",
+          "label": "Latonia ragei",
+          "description": "species of amphibian (fossil)",
+          "score": 0.2632913123071194,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q20718595",
+          "label": "Latonia seyfriedi",
+          "description": "species of amphibian (fossil)",
+          "score": 0.23688622415065763,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q33958508",
+          "label": "Latonia vertaizoni",
+          "description": "extinct Amphibia species",
+          "score": 0.23338324019312862,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q698787",
+          "label": "U-505",
+          "description": "1941 Type IXC submarine",
+          "score": 0.10394501782054533,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q480500"
+          ]
+        },
+        {
+          "qid": "Q842419",
+          "label": "Discoglossus nigriventer",
+          "description": "species of amphibian",
+          "score": 0.10354799024760725,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q763978"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Iouis",
+      "lemma": "Iuppiter",
+      "ner_label": "PERSON",
+      "start": 125,
+      "end": 130,
+      "qid": "Q4649",
+      "same_as": [
+        "Juppiter",
+        "Diespiter",
+        "Giove adventus",
+        "Giove Feretrio",
+        "Giove Ottimo Massimo",
+        "Giove Tonante",
+        "Iovius",
+        "Iupiter",
+        "Iurarius",
+        "Juppiter",
+        "Iovis",
+        "Diespiter",
+        "Juppiter",
+        "Jove",
+        "Iuppiter",
+        "Iupiter",
+        "Jove",
+        "Diespiter",
+        "Dju Pater",
+        "Ioue",
+        "Jupiter (mythology)"
+      ],
+      "wikidata_label": "Iuppiter",
+      "wikidata_type": [
+        "Q11688446",
+        "Q6058157",
+        "Q1589492"
+      ],
+      "description": "Maximus deus Romanorum",
+      "score": 0.5114900280535221,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4649",
+      "candidates": [
+        {
+          "qid": "Q4649",
+          "label": "Iuppiter",
+          "description": "Maximus deus Romanorum",
+          "score": 0.5114900280535221,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q6058157",
+            "http://www.wikidata.org/entity/Q1589492"
+          ]
+        },
+        {
+          "qid": "Q3768510",
+          "label": "Iuppiter Latiaris",
+          "description": "aspect of the Roman god Jupiter",
+          "score": 0.4534840940117836,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16685255",
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q890208",
+          "label": "Jupiter Dolichenus",
+          "description": "roman deity",
+          "score": 0.43524823745091756,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16685255",
+            "http://www.wikidata.org/entity/Q11688446"
+          ]
+        },
+        {
+          "qid": "Q319",
+          "label": "Iuppiter",
+          "description": "fifth planet in the Solar System and largest among all; gaseous giant mainly composed of hydrogen and helium",
+          "score": 0.34478660474220907,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q844911",
+            "http://www.wikidata.org/entity/Q121750",
+            "http://www.wikidata.org/entity/Q30014"
+          ]
+        },
+        {
+          "qid": "Q986329",
+          "label": "Iupiter",
+          "description": "town located in Palm Beach County, Florida, United States",
+          "score": 0.3348741195599238,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q11903183",
+          "label": "Iuppiter tragoedus",
+          "description": "opera di Luciano",
+          "score": 0.26784359021828724,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q11903181",
+          "label": "Iuppiter confutatus",
+          "description": "opera di Luciano",
+          "score": 0.25282188587718535,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q107372650",
+          "label": "Iuppiter Arborator",
+          "description": "a shrine of the god Iuppiter located in Regio XI of ancient Rome",
+          "score": 0.24997401290979143,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q27916659",
+            "http://www.wikidata.org/entity/Q697295"
+          ]
+        },
+        {
+          "qid": "Q15615462",
+          "label": "Iuppiter",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.24275306053459644,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q2579576",
+          "label": "Temple of Jupiter Stator",
+          "description": "an ancient Rome temple supposedly vowed by Romulus during the battle between the Romans and the Sabines",
+          "score": 0.23365842813253407,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q867143",
+            "http://www.wikidata.org/entity/Q44539"
+          ]
+        },
+        {
+          "qid": "Q937369",
+          "label": "Iuppiter Hammon",
+          "description": "American writer and first known published African-American author",
+          "score": 0.22647128655858662,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q98821818",
+          "label": "Iuppiter (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2240580792228381,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q104843770",
+          "label": "Iuppiter Victor, Templum",
+          "description": "temple on the Palatine Hill of ancient Rome",
+          "score": 0.21800334453582765,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q867143",
+            "http://www.wikidata.org/entity/Q44539"
+          ]
+        },
+        {
+          "qid": "Q108189051",
+          "label": "Iuppitersäulen (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20661145798992692,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q586468",
+          "label": "Aedes Capitolina",
+          "description": "The poliadic temple of the ancient city of Rome",
+          "score": 0.18168152561554543,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14752696",
+            "http://www.wikidata.org/entity/Q867143",
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q44539"
+          ]
+        },
+        {
+          "qid": "Q19946846",
+          "label": "Iuppiter iratus ergo nefas",
+          "description": "",
+          "score": 0.17253890216131418,
+          "instance_of": []
+        },
+        {
+          "qid": "Q11345762",
+          "label": "Iuppiter et Callisto (Boucher)",
+          "description": "painting by François Boucher",
+          "score": 0.1510056241366424,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Deliam",
+      "lemma": "delius",
+      "ner_label": "LOC",
+      "start": 146,
+      "end": 152,
+      "qid": "Q59695696",
+      "same_as": [
+        "Delios"
+      ],
+      "wikidata_label": "Delius",
+      "wikidata_type": [
+        "Q16685255"
+      ],
+      "description": "epithet of Apollo, from Delos",
+      "score": 0.33354600667953493,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q59695696",
+      "candidates": [
+        {
+          "qid": "Q59695696",
+          "label": "Delius",
+          "description": "epithet of Apollo, from Delos",
+          "score": 0.33354600667953493,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16685255"
+          ]
+        },
+        {
+          "qid": "Q21484602",
+          "label": "Delius",
+          "description": "nomen gentilicium",
+          "score": 0.3280466432372729,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q111073009",
+          "label": "Delius",
+          "description": "unisex given name",
+          "score": 0.29224823564291,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3409032"
+          ]
+        },
+        {
+          "qid": "Q56026095",
+          "label": "Delius",
+          "description": "original song written and composed by Kate Bush",
+          "score": 0.28926403671503065,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105543609"
+          ]
+        },
+        {
+          "qid": "Q57880490",
+          "label": "Delius",
+          "description": "genus of beetles",
+          "score": 0.2805201426148415,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q21001969",
+          "label": "Delius",
+          "description": "song performed by Kate Bush",
+          "score": 0.2751551076769829,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105543609"
+          ]
+        },
+        {
+          "qid": "Q1184332",
+          "label": "Delius",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.26452391073107717,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q56026186",
+          "label": "Delius",
+          "description": "vocal track by Kate Bush; 1980 studio recording",
+          "score": 0.24559870325028896,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q123898441",
+          "label": "Delius Tabuni",
+          "description": "Indonesian politician (born 1989)",
+          "score": 0.23509874720322457,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q4794129",
+          "label": "Army Dreamers / Delius / Passing Through Air",
+          "description": "1980 UK 7\" single by Kate Bush; EMI – EMI 5106",
+          "score": 0.2292673297971487,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6128115"
+          ]
+        },
+        {
+          "qid": "Q107069741",
+          "label": "Delius nudus",
+          "description": "species of beetle",
+          "score": 0.22662391215562822,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q27913586",
+          "label": "Delius Tang",
+          "description": "badminton player",
+          "score": 0.2225579518605681,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q119249721",
+          "label": "Delius",
+          "description": "painting by Herbert James Gunn (1893–1964), Cartwright Hall Art Gallery",
+          "score": 0.21832316890358924,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q107069743",
+          "label": "Delius sewelli",
+          "description": "species of beetle",
+          "score": 0.21426740378141404,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q57768312",
+          "label": "Delius robustulus",
+          "description": "species of beetle",
+          "score": 0.1979935832645582,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1184333",
+          "label": "Delius Klasing Verlag",
+          "description": "publisher",
+          "score": 0.19534285763899484,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1395324"
+          ]
+        },
+        {
+          "qid": "Q69910378",
+          "label": "Army Dreamers",
+          "description": "1980 single by Kate Bush",
+          "score": 0.19493880111724138,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q134556"
+          ]
+        },
+        {
+          "qid": "Q88649261",
+          "label": "Delius, Christoph Traugott (BLKÖ)",
+          "description": "entry in the Biographisches Lexikon des Kaiserthums Oesterreich (vol. 3, p. 221)",
+          "score": 0.17260127218487936,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q19389637"
+          ]
+        },
+        {
+          "qid": "Q123140760",
+          "label": "Delius Pit",
+          "description": "born 1913.09.25; portrait painter; painter; landscape painter",
+          "score": 0.05225079059600829,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Lucina",
+      "lemma": "Lucina",
+      "ner_label": "PERSON",
+      "start": 264,
+      "end": 270,
+      "qid": "Q604898",
+      "same_as": [
+        "Juno Lucina"
+      ],
+      "wikidata_label": "Lucina",
+      "wikidata_type": [
+        "Q11688446",
+        "Q205985"
+      ],
+      "description": "Roman goddess of childbirth",
+      "score": 0.6126415476202965,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q604898",
+      "candidates": [
+        {
+          "qid": "Q604898",
+          "label": "Lucina",
+          "description": "Roman goddess of childbirth",
+          "score": 0.6126415476202965,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q205985"
+          ]
+        },
+        {
+          "qid": "Q1873459",
+          "label": "Lucina",
+          "description": "3rd Century saint",
+          "score": 0.5721198603510856,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q10570396",
+          "label": "Lucina",
+          "description": "genus of bivalves",
+          "score": 0.3764455661177635,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3838785",
+          "label": "Lucina",
+          "description": "female given name",
+          "score": 0.37257458865642545,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q122709818",
+          "label": "Lucina",
+          "description": "ship built in 1974",
+          "score": 0.3693577582637469,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q1752943",
+          "label": "Lučina",
+          "description": "river in the Czech Republic",
+          "score": 0.35753952811161677,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4022"
+          ]
+        },
+        {
+          "qid": "Q12018415",
+          "label": "Lučina",
+          "description": "abandoned village in the Czech Republic",
+          "score": 0.35746124784151717,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q350895"
+          ]
+        },
+        {
+          "qid": "Q83640276",
+          "label": "Lucina",
+          "description": "multi-purpose vessel launched in 2004",
+          "score": 0.3503694082299868,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1917626"
+          ]
+        },
+        {
+          "qid": "Q922538",
+          "label": "Lučina",
+          "description": "village in Frýdek-Místek District of Moravian Silesian region",
+          "score": 0.34798157016436265,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5153359"
+          ]
+        },
+        {
+          "qid": "Q27721343",
+          "label": "Lucina",
+          "description": "scientific journal",
+          "score": 0.34754668176174164,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q10320357",
+          "label": "Lucinaea",
+          "description": "genus of plants",
+          "score": 0.34353052846023013,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q59749064",
+          "label": "Lucina",
+          "description": "fictional character from Fire Emblem Awakening",
+          "score": 0.33044927567243576,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15632617",
+            "http://www.wikidata.org/entity/Q1569167"
+          ]
+        },
+        {
+          "qid": "Q269134",
+          "label": "Lucinascum",
+          "description": "Italiae municipium",
+          "score": 0.3282049685716629,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q139442",
+          "label": "(146) Lucine",
+          "description": "asteroides",
+          "score": 0.3094303932785988,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q1057967",
+          "label": "Lúčina",
+          "description": "municipality of Slovakia",
+          "score": 0.28748515248298645,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6784672"
+          ]
+        },
+        {
+          "qid": "Q3805041",
+          "label": "Lucina pectinata",
+          "description": "species of mollusc",
+          "score": 0.26097762340849096,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4118159",
+          "label": "Lucina Hagman",
+          "description": "Finnish politician and feminist (1853–1946)",
+          "score": 0.23478228677260243,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Iuno",
+      "lemma": "Iuno",
+      "ner_label": "PERSON",
+      "start": 282,
+      "end": 286,
+      "qid": "Q125046",
+      "same_as": [
+        "Juno (Giunone)",
+        "Juno",
+        "Regina",
+        "Lucina",
+        "Moneta",
+        "Iuno",
+        "Giunone Licina",
+        "Giunone Lucina",
+        "Giunone Regina",
+        "Iuno Pronuba",
+        "Iuno Saturnia"
+      ],
+      "wikidata_label": "Iuno",
+      "wikidata_type": [
+        "Q11688446",
+        "Q205985"
+      ],
+      "description": "antiquae Romae dea",
+      "score": 0.556878214776516,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q125046",
+      "candidates": [
+        {
+          "qid": "Q125046",
+          "label": "Iuno",
+          "description": "antiquae Romae dea",
+          "score": 0.556878214776516,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q205985"
+          ]
+        },
+        {
+          "qid": "Q4640",
+          "label": "Vulcanus",
+          "description": "god of both beneficial and hindering fire",
+          "score": 0.4391801701486111,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q6058157"
+          ]
+        },
+        {
+          "qid": "Q102132376",
+          "label": "Iuno Z Groot",
+          "description": "researcher",
+          "score": 0.437271516919136,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q38012",
+          "label": "Hera",
+          "description": "Greek goddess, wife and sister of Zeus",
+          "score": 0.3754497051239014,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q113103481",
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q1470705"
+          ]
+        },
+        {
+          "qid": "Q654361",
+          "label": "genius",
+          "description": "in ancient Roman religion, an individual instance of a general divine nature that is present in every individual person, place, or thing",
+          "score": 0.3286766759554545,
+          "instance_of": []
+        },
+        {
+          "qid": "Q134946061",
+          "label": "Iuno",
+          "description": "fictional character in Wuthering Waves",
+          "score": 0.3168065915505091,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15632617",
+            "http://www.wikidata.org/entity/Q1569167"
+          ]
+        },
+        {
+          "qid": "Q3076877",
+          "label": "Iuno",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.2940731972455979,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q16612723",
+          "label": "Iuno Regina",
+          "description": "Roman temple dedicated in 179 BC",
+          "score": 0.29009854535261786,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q867143",
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q41176"
+          ]
+        },
+        {
+          "qid": "Q135254778",
+          "label": "Iuno Iuga",
+          "description": "altar of Juno",
+          "score": 0.28293668879912454,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101687"
+          ]
+        },
+        {
+          "qid": "Q137465625",
+          "label": "Iuno Lucina, aedes",
+          "description": "",
+          "score": 0.27698376016183335,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q27916659",
+            "http://www.wikidata.org/entity/Q44539"
+          ]
+        },
+        {
+          "qid": "Q289902",
+          "label": "Iuno",
+          "description": "band",
+          "score": 0.27109009921550753,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q215380"
+          ]
+        },
+        {
+          "qid": "Q3009",
+          "label": "3 Juno",
+          "description": "asteroides",
+          "score": 0.2655539357662201,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q3769839",
+          "label": "Iuno Sospita",
+          "description": "epithet of Juno meaning \"savior\"",
+          "score": 0.244057759642601,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16685255"
+          ]
+        },
+        {
+          "qid": "Q951089",
+          "label": "Iuno Moneta, aedes",
+          "description": "building in Rome, Italy",
+          "score": 0.22860533195914645,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14752696",
+            "http://www.wikidata.org/entity/Q867143",
+            "http://www.wikidata.org/entity/Q839954"
+          ]
+        },
+        {
+          "qid": "Q135254805",
+          "label": "Iuno Curitis",
+          "description": "shrine in the Campus Martius of Ancient Rome",
+          "score": 0.22847152675191562,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q697295"
+          ]
+        },
+        {
+          "qid": "Q98690671",
+          "label": "Iunonia 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21061077307181797,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q98690668",
+          "label": "Iunonius (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21057273504279908,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q98690674",
+          "label": "Iuno 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.20421459229710776,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q98690670",
+          "label": "Iunonia 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1990135919602438,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q98690673",
+          "label": "Iuno 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1943565286886998,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q98690672",
+          "label": "Iuno 3 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.19344815166714863,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q98690669",
+          "label": "Iunonis promontorium (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.18937866965929667,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Triuia",
+      "lemma": "Triuia",
+      "ner_label": "PERSON",
+      "start": 321,
+      "end": 327,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    },
+    {
+      "surface_form": "Luna",
+      "lemma": "Luna",
+      "ner_label": "PERSON",
+      "start": 346,
+      "end": 350,
+      "qid": "Q1235172",
+      "same_as": [],
+      "wikidata_label": "Luna",
+      "wikidata_type": [
+        "Q119840097",
+        "Q11688446",
+        "Q3658341",
+        "Q1569856"
+      ],
+      "description": "Roman goddess of the Moon",
+      "score": 0.6054447785019875,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1235172",
+      "candidates": [
+        {
+          "qid": "Q1235172",
+          "label": "Luna",
+          "description": "Roman goddess of the Moon",
+          "score": 0.6054447785019875,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q119840097",
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q3658341",
+            "http://www.wikidata.org/entity/Q1569856"
+          ]
+        },
+        {
+          "qid": "Q11230605",
+          "label": "Luna",
+          "description": "British novelist and singer-songwriter",
+          "score": 0.5708670139312745,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q103835150",
+          "label": "Luna",
+          "description": "German singer",
+          "score": 0.557919642329216,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q100592185",
+          "label": "Luna",
+          "description": "Polish singer",
+          "score": 0.553871451318264,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q489432",
+          "label": "Luna",
+          "description": "South Korean singer and actress",
+          "score": 0.5516765996813774,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110302174",
+          "label": "Luna",
+          "description": "",
+          "score": 0.5437701717019081,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q116026031",
+          "label": "Luna",
+          "description": "",
+          "score": 0.5437701717019081,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11229691",
+          "label": "LUNA",
+          "description": "Japanese singer",
+          "score": 0.538427720963955,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q114757621",
+          "label": "Luna Sabella",
+          "description": "Dutch pop singer",
+          "score": 0.5343583342432976,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5978158",
+          "label": "Luna",
+          "description": "Japanese AV idol",
+          "score": 0.5151052564382553,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q579763",
+          "label": "Luna",
+          "description": "Ancient Roma city and village in Luni, Italy",
+          "score": 0.4257536302010218,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1134686",
+            "http://www.wikidata.org/entity/Q839954",
+            "http://www.wikidata.org/entity/Q756780"
+          ]
+        },
+        {
+          "qid": "Q27897338",
+          "label": "Luna",
+          "description": "nomen gentilicium",
+          "score": 0.4166980097691218,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17143070",
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q405",
+          "label": "Luna",
+          "description": "Earth's only natural satellite",
+          "score": 0.37673267692327506,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q109645860",
+            "http://www.wikidata.org/entity/Q85793519",
+            "http://www.wikidata.org/entity/Q1086783"
+          ]
+        },
+        {
+          "qid": "Q11934284",
+          "label": "Luna",
+          "description": "ancient Etrurian city",
+          "score": 0.36731102168560026,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15661340"
+          ]
+        },
+        {
+          "qid": "Q4963425",
+          "label": "Luna",
+          "description": "praenomen femininum",
+          "score": 0.3558014616370201,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q987437",
+          "label": "Luna",
+          "description": "municipality in Zaragoza, Aragon, Spain",
+          "score": 0.3455889205137888,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q61763947"
+          ]
+        },
+        {
+          "qid": "Q616877",
+          "label": "Luna",
+          "description": "urbs Bohemiae",
+          "score": 0.3453390995661418,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15978299",
+            "http://www.wikidata.org/entity/Q8452914",
+            "http://www.wikidata.org/entity/Q7841907",
+            "http://www.wikidata.org/entity/Q7819319",
+            "http://www.wikidata.org/entity/Q5153359",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q49375",
+          "label": "Luna",
+          "description": "municipality of the Philippines in the province of Isabela",
+          "score": 0.34139685581127804,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q24764"
+          ]
+        },
+        {
+          "qid": "Q801777",
+          "label": "Luna",
+          "description": "municipality of the Philippines in the province of Apayao",
+          "score": 0.338516082863013,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q24764"
+          ]
+        },
+        {
+          "qid": "Q1372319",
+          "label": "Luna",
+          "description": "Windows XP theme",
+          "score": 0.32773933261632915,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q48230933"
+          ]
+        },
+        {
+          "qid": "Q99582374",
+          "label": "Amazon Luna",
+          "description": "cloud gaming and streaming service",
+          "score": 0.3217173245549202,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q85632250",
+            "http://www.wikidata.org/entity/Q81989119",
+            "http://www.wikidata.org/entity/Q59152282",
+            "http://www.wikidata.org/entity/Q322948"
+          ]
+        },
+        {
+          "qid": "Q208794",
+          "label": "Lunae Villa",
+          "description": "commune in Meurthe-et-Moselle, France",
+          "score": 0.31850367567478083,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q111650805",
+          "label": "LUNA",
+          "description": "2020 video game",
+          "score": 0.28740195333957674,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q40419",
+          "label": "Q40419",
+          "description": "municipality of the Philippines in the province of La Union",
+          "score": 0.19703995848695438,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q24764"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Romuli",
+      "lemma": "Romulus",
+      "ner_label": "PERSON",
+      "start": 484,
+      "end": 490,
+      "qid": "Q3940932",
+      "same_as": [],
+      "wikidata_label": "Romulianus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman praetorian prefect",
+      "score": 0.4802412181216128,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3940932",
+      "candidates": [
+        {
+          "qid": "Q3940932",
+          "label": "Romulianus",
+          "description": "Roman praetorian prefect",
+          "score": 0.4802412181216128,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q221069",
+          "label": "Romuli",
+          "description": "village in Bistrița-Năsăud County, Romania",
+          "score": 0.35125495294729864,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q34841063",
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q5059064",
+          "label": "Romuli",
+          "description": "commune in Bistrița-Năsăud County, Romania",
+          "score": 0.33219860891501113,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q659103"
+          ]
+        },
+        {
+          "qid": "Q3538807",
+          "label": "Romilia",
+          "description": "tribus romana",
+          "score": 0.2933030811181435,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q938560"
+          ]
+        },
+        {
+          "qid": "Q20848333",
+          "label": "Romuli",
+          "description": "pagina discretiva",
+          "score": 0.28464182615280154,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q268082",
+          "label": "Romulan",
+          "description": "fictional extraterrestrial humanoid species in the Star Trek franchise",
+          "score": 0.27714270548025766,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q73756872",
+            "http://www.wikidata.org/entity/Q24286894"
+          ]
+        },
+        {
+          "qid": "Q14552369",
+          "label": "Felix Romuliana",
+          "description": "archaeological site at Gamzigrad",
+          "score": 0.2584610024690628,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q839954"
+          ]
+        },
+        {
+          "qid": "Q904128",
+          "label": "Felix Romuliana",
+          "description": "Аrchaeological site and UNESCO World Heritage Site in Serbia",
+          "score": 0.25593968148032825,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q60808698",
+          "label": "Romuli railway station",
+          "description": "railway station in Romania",
+          "score": 0.2469627756448019,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55488"
+          ]
+        },
+        {
+          "qid": "Q117217629",
+          "label": "Romulianus 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24062483618656794,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q117217630",
+          "label": "Romulia (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2387672086385475,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108437172",
+          "label": "Romulius (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2375404104910871,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q117229554",
+          "label": "Romulianus 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23188080797592797,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q125492455",
+          "label": "Romulianus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22215796122948328,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q64909479",
+          "label": "Q64909479",
+          "description": "Dorf in Lettland",
+          "score": 0.16099947492281597,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22580836",
+            "http://www.wikidata.org/entity/Q16352482"
+          ]
+        },
+        {
+          "qid": "Q60840436",
+          "label": "Romuli Remique: primum quod Rex",
+          "description": "2019 film directed by Matteo Rovere",
+          "score": 0.15694636771002332,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        },
+        {
+          "qid": "Q2186",
+          "label": "Romulus",
+          "description": "primus rex Regni Romani",
+          "score": 0.13610730538765592,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q124710051"
+          ]
+        }
+      ]
+    }
+  ]
+}

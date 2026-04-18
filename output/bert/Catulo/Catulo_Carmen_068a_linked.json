@@ -1,0 +1,1482 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_068a.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Uenus",
+      "lemma": "Uenus",
+      "ner_label": "PERSON",
+      "start": 194,
+      "end": 199,
+      "qid": "Q47652",
+      "same_as": [
+        "Biblia",
+        "Venus (mythology)",
+        "Dea Venere",
+        "Venus (goddess)"
+      ],
+      "wikidata_label": "Venus",
+      "wikidata_type": [
+        "Q11688446",
+        "Q1470705",
+        "Q205985"
+      ],
+      "description": "Roman goddess of love, sexuality, procreation and pleasure",
+      "score": 0.5122699987888336,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q47652",
+      "candidates": [
+        {
+          "qid": "Q47652",
+          "label": "Venus",
+          "description": "Roman goddess of love, sexuality, procreation and pleasure",
+          "score": 0.5122699987888336,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11688446",
+            "http://www.wikidata.org/entity/Q1470705",
+            "http://www.wikidata.org/entity/Q205985"
+          ]
+        },
+        {
+          "qid": "Q11578",
+          "label": "Venus Williams",
+          "description": "American tennis player (born 1980)",
+          "score": 0.40490589839847463,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q16872729",
+          "label": "Venus",
+          "description": "nomen gentilicium",
+          "score": 0.34139807442824044,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q16429830",
+          "label": "Venus",
+          "description": "praenomen femininum",
+          "score": 0.31882484823465346,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q12582123",
+          "label": "Venus",
+          "description": "2012 debut EP by Hello Venus",
+          "score": 0.30264301419258116,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q169930"
+          ]
+        },
+        {
+          "qid": "Q93158709",
+          "label": "Venus",
+          "description": "vocal track by Frankie Avalon; 1959 studio recording",
+          "score": 0.30236905336380004,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q114381993",
+          "label": "Venus",
+          "description": "vocal track by Shocking Blue; 1969 studio recording",
+          "score": 0.29909449189901355,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q7654972",
+          "label": "Venus",
+          "description": "Swedish frigate",
+          "score": 0.2983500850200653,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q161705"
+          ]
+        },
+        {
+          "qid": "Q749752",
+          "label": "Venus",
+          "description": "song written and composed by Robbie van Leeuwen; first recorded by Shocking Blue",
+          "score": 0.29825454473495483,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105543609"
+          ]
+        },
+        {
+          "qid": "Q1408724",
+          "label": "Venus",
+          "description": "genus of molluscs",
+          "score": 0.29053933143615723,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q313",
+          "label": "Venus",
+          "description": "second planet from the Solar System, tellurian and very similar to Earth",
+          "score": 0.289695146381855,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3901935",
+            "http://www.wikidata.org/entity/Q3504248"
+          ]
+        },
+        {
+          "qid": "Q114380877",
+          "label": "Venus",
+          "description": "vocal track by Bananarama; 1986 studio recording; cover version",
+          "score": 0.2809976410865784,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q5502088",
+          "label": "Vénus",
+          "description": "French corvette launched in 1794",
+          "score": 0.2793416533867518,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q170013"
+          ]
+        },
+        {
+          "qid": "Q15068531",
+          "label": "Venus",
+          "description": "2013 song by Lady Gaga",
+          "score": 0.2743551437556744,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q105543609",
+            "http://www.wikidata.org/entity/Q134556",
+            "http://www.wikidata.org/entity/Q7366"
+          ]
+        },
+        {
+          "qid": "Q52691",
+          "label": "Venusia",
+          "description": "Italiae municipium",
+          "score": 0.274063928425312,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q982348",
+          "label": "Venus",
+          "description": "town in Ellis and Johnson Counties in Texas, United States",
+          "score": 0.2668516672650973,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829"
+          ]
+        },
+        {
+          "qid": "Q18638469",
+          "label": "Vénus",
+          "description": "praenomen femininum",
+          "score": 0.2653143340349198,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q93134935",
+          "label": "Venus",
+          "description": "vocal track by Barry Manilow; 2005 studio recording; cover version",
+          "score": 0.2648209032416344,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q55850593"
+          ]
+        },
+        {
+          "qid": "Q130554451",
+          "label": "Venus",
+          "description": "grape",
+          "score": 0.25116269260644913,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1738379",
+            "http://www.wikidata.org/entity/Q1639967"
+          ]
+        },
+        {
+          "qid": "Q972300",
+          "label": "Venus",
+          "description": "2006 film by Roger Michell",
+          "score": 0.23486597284674643,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11424"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ueneris",
+      "lemma": "Uenus",
+      "ner_label": "PERSON",
+      "start": 431,
+      "end": 438,
+      "qid": "Q4143072",
+      "same_as": [
+        "Saint Gonnery",
+        "Saint Gonnery"
+      ],
+      "wikidata_label": "Gonerius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "hermit",
+      "score": 0.4320609241724014,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4143072",
+      "candidates": [
+        {
+          "qid": "Q4143072",
+          "label": "Gonerius",
+          "description": "hermit",
+          "score": 0.4320609241724014,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37570150",
+          "label": "Veneris",
+          "description": "nomen gentilicium",
+          "score": 0.32639870615232563,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q125364072",
+          "label": "Veneris",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.2944053339106696,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q3921168",
+          "label": "Veneriserva",
+          "description": "genus of annelids",
+          "score": 0.2622840620577336,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q188315",
+          "label": "Veneris Portus",
+          "description": "Italiae municipium",
+          "score": 0.2481256398558617,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q12198",
+          "label": "Morbus venereus",
+          "description": "infection transmitted through human sexual behavior",
+          "score": 0.23219399357383902,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1662340"
+          ]
+        },
+        {
+          "qid": "Q138972703",
+          "label": "Veneris vincula",
+          "description": "Carmen Carminum Buranorum",
+          "score": 0.22846027145331554,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q47461344"
+          ]
+        },
+        {
+          "qid": "Q694552",
+          "label": "lymphogranuloma venereum",
+          "description": "sexually transmitted disease caused by the invasive serovars L1, L2, L2a or L3 of Chlamydia trachomatis.",
+          "score": 0.20910946756601334,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112193867",
+            "http://www.wikidata.org/entity/Q18123741",
+            "http://www.wikidata.org/entity/Q12198"
+          ]
+        },
+        {
+          "qid": "Q1784782",
+          "label": "venereology",
+          "description": "branch of medicine dealing with the study and treatment of sexually transmitted diseases",
+          "score": 0.20267723234076251,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q930752"
+          ]
+        },
+        {
+          "qid": "Q108529669",
+          "label": "Veneris portus (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.19210113043989147,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q108529663",
+          "label": "Veneris oppidum 3 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1867775988082091,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q28940755",
+          "label": "Veneris Shopping Center",
+          "description": "shopping mall in Istanbul",
+          "score": 0.18414385775725045,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11315"
+          ]
+        },
+        {
+          "qid": "Q3698593",
+          "label": "Veneriserva pygoclava",
+          "description": "species of annelid",
+          "score": 0.17815818350229945,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3701212",
+          "label": "Veneriserva pygloclava",
+          "description": "species of annelid",
+          "score": 0.17684991904373829,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q61830832",
+          "label": "Veneriserva pygoclava meridionalis",
+          "description": "Unterart der Art Veneriserva pygoclava",
+          "score": 0.12946848697596935,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q19125969",
+          "label": "Q19125969",
+          "description": "",
+          "score": 0.07141356989741326,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Manli",
+      "lemma": "Manlius",
+      "ner_label": "PERSON",
+      "start": 473,
+      "end": 478,
+      "qid": "Q1890535",
+      "same_as": [],
+      "wikidata_label": "Manlius Sodi",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Italian priest and liturgist",
+      "score": 0.5034195258429176,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1890535",
+      "candidates": [
+        {
+          "qid": "Q1890535",
+          "label": "Manlius Sodi",
+          "description": "Italian priest and liturgist",
+          "score": 0.5034195258429176,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109941633",
+          "label": "Manlio Lilli",
+          "description": "Italian archaeologist and journalist",
+          "score": 0.4682403557440814,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109937294",
+          "label": "Manlio Calegari",
+          "description": "Italian historian (born 1939)",
+          "score": 0.44667846560478214,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11934888",
+          "label": "Manlius Torquatus",
+          "description": "pirate hunter under Pompey",
+          "score": 0.4140100590884685,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110338247",
+          "label": "Manlius Curius",
+          "description": "",
+          "score": 0.4113558195531368,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q114417659",
+          "label": "Manlio Giacanelli",
+          "description": "researcher",
+          "score": 0.4106756100600416,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q42322785",
+          "label": "Manlio Ferrarini",
+          "description": "researcher",
+          "score": 0.40957569607666555,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q114447193",
+          "label": "Manlio Barbarisi",
+          "description": "researcher",
+          "score": 0.40621750333479467,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q99910130",
+          "label": "Manlio",
+          "description": "nomen gentilicium",
+          "score": 0.3633638798287421,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q29946972",
+          "label": "Manlius",
+          "description": "Romanum nomen",
+          "score": 0.3395763064424197,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q409825",
+          "label": "Manlii",
+          "description": "gens Romana",
+          "score": 0.3375302070921118,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q32979280",
+          "label": "Manlia",
+          "description": "Romanum nomen",
+          "score": 0.3351555704167395,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q3844712",
+          "label": "Manlio",
+          "description": "praenomen masculinum",
+          "score": 0.31937530677426945,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q1076509",
+          "label": "masculinity",
+          "description": "attributes associated with boys and men",
+          "score": 0.31077168822288515,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15404978"
+          ]
+        },
+        {
+          "qid": "Q643011",
+          "label": "Manlius Cancogni",
+          "description": "Italian writer and journalist (1916-2015)",
+          "score": 0.2593349152932996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3844747",
+          "label": "Manlius Sargenti",
+          "description": "Italian historian of Roman law and politician (1915-2012)",
+          "score": 0.25856923849686336,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q956836",
+          "label": "Manlio Brosio",
+          "description": "Italian politician, lawyer, and diplomat; NATO Secretary General (1897-1980)",
+          "score": 0.25556010951598485,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3286019",
+          "label": "Manlio Morgagni",
+          "description": "Italian Fascist, journalist (1879–1943)",
+          "score": 0.2482497036457062,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q102216971",
+          "label": "Manlii Vulsones",
+          "description": "familia Romana",
+          "score": 0.24601711942390964,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104258569"
+          ]
+        },
+        {
+          "qid": "Q97592458",
+          "label": "Manlio Trucco",
+          "description": "Italian ceramicist and painter",
+          "score": 0.24035773366689678,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3844715",
+          "label": "Manlio Busoni",
+          "description": "Italian actor (1906-1999)",
+          "score": 0.2329175179203351,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3844744",
+          "label": "Manlio Rossi-Doria",
+          "description": "Italian economist, politician and writer (1905–1988)",
+          "score": 0.2257265808939934,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2479052",
+          "label": "Manlia Scantilla",
+          "description": "wife of Roman Emperor Didius Julianus",
+          "score": 0.21697725284358726,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11934887",
+          "label": "Manlii Torquati",
+          "description": "familia Romana",
+          "score": 0.21568446064537222,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104258569"
+          ]
+        },
+        {
+          "qid": "Q224202",
+          "label": "Manlianum Sabinum",
+          "description": "Italiae municipium",
+          "score": 0.21313356012105938,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q1679448",
+          "label": "Manlio Rocchetti",
+          "description": "Italian make-up artist",
+          "score": 0.21309430503419463,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2755363",
+          "label": "Manlius Sgalambro",
+          "description": "Italian philosopher (1924-2014)",
+          "score": 0.20116050764918325,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q102260138",
+          "label": "Manlii Capitolini",
+          "description": "familia Romana",
+          "score": 0.17295797115022488,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104258569"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ueronae",
+      "lemma": "Uerona",
+      "ner_label": "PERSON",
+      "start": 1145,
+      "end": 1152,
+      "qid": "Q47128033",
+      "same_as": [
+        "Verona",
+        "Verona",
+        "Verona",
+        "Verona"
+      ],
+      "wikidata_label": "O. Verona",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "mycologist (fl. 1933)",
+      "score": 0.5112252354621887,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q47128033",
+      "candidates": [
+        {
+          "qid": "Q47128033",
+          "label": "O. Verona",
+          "description": "mycologist (fl. 1933)",
+          "score": 0.5112252354621887,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q68027",
+          "label": "Verona Pooth",
+          "description": "German television personality",
+          "score": 0.41552939263257116,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q8639",
+          "label": "Hellas Verona Football Club",
+          "description": "Italian football club based in Verona, Veneto",
+          "score": 0.3397327820460002,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q476028"
+          ]
+        },
+        {
+          "qid": "Q37452460",
+          "label": "Verona",
+          "description": "nomen gentilicium",
+          "score": 0.3292951027552287,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1433197",
+          "label": "Verona Villafranca Airport",
+          "description": "international airport serving Verona, Italy",
+          "score": 0.323094654083252,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q94993988",
+            "http://www.wikidata.org/entity/Q1248784",
+            "http://www.wikidata.org/entity/Q695850"
+          ]
+        },
+        {
+          "qid": "Q2028",
+          "label": "Verona",
+          "description": "Italiae municipium",
+          "score": 0.31953692138195045,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4115680",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q747074",
+            "http://www.wikidata.org/entity/Q702492",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q959082",
+          "label": "Verona",
+          "description": "city in Lawrence County, Missouri, United States",
+          "score": 0.31296600202719377,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829"
+          ]
+        },
+        {
+          "qid": "Q1182094",
+          "label": "Verona",
+          "description": "borough in Allegheny County, Pennsylvania, United States",
+          "score": 0.31009163955847424,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777120"
+          ]
+        },
+        {
+          "qid": "Q1569520",
+          "label": "Verona",
+          "description": "city in Dane County, Wisconsin, United States",
+          "score": 0.3050869996349017,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15221373"
+          ]
+        },
+        {
+          "qid": "Q3708365",
+          "label": "Verona",
+          "description": "town in Oneida County, New York, United States of America",
+          "score": 0.3035889054338137,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q106071004",
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q314585",
+          "label": "Véronne",
+          "description": "commune in Drôme, France",
+          "score": 0.29930931056539223,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q12805580",
+          "label": "Verona",
+          "description": "praenomen femininum",
+          "score": 0.29671961069107056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q16314",
+          "label": "Provincia Veronensis",
+          "description": "one of seven provinces in the Italian region Veneto",
+          "score": 0.2964325542251269,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15089"
+          ]
+        },
+        {
+          "qid": "Q2998532",
+          "label": "Verona",
+          "description": "census-designated place (CDP) in Augusta County, Virginia, United States",
+          "score": 0.29138612846533457,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17343829",
+            "http://www.wikidata.org/entity/Q498162"
+          ]
+        },
+        {
+          "qid": "Q7922371",
+          "label": "Veronaea",
+          "description": "genus of fungi",
+          "score": 0.2904854190349579,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q867136",
+          "label": "Verona",
+          "description": "city in Lee County, Mississippi, United States",
+          "score": 0.2836297566692035,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829"
+          ]
+        },
+        {
+          "qid": "Q1087483",
+          "label": "Verona",
+          "description": "township in Essex County, New Jersey, United States",
+          "score": 0.26946554730335875,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7830213",
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q827041",
+          "label": "Verona (Bohemia)",
+          "description": "town in the Czech Republic",
+          "score": 0.2363260005459641,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15978299",
+            "http://www.wikidata.org/entity/Q8452914",
+            "http://www.wikidata.org/entity/Q7841907",
+            "http://www.wikidata.org/entity/Q7819319",
+            "http://www.wikidata.org/entity/Q5153359"
+          ]
+        },
+        {
+          "qid": "Q153642",
+          "label": "(4335) Verona",
+          "description": "asteroides",
+          "score": 0.21937837898731236,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q109969165",
+          "label": "Verona",
+          "description": "medieval saint",
+          "score": 0.09294918924570089,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21070568"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catullo",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 1134,
+      "end": 1141,
+      "qid": "Q163079",
+      "same_as": [
+        "Catullo",
+        "Caius Valerius Catullus",
+        "Gaius Valerius Catullus",
+        "Cayo Valerio Catulo",
+        "Caio Valerio Catullo",
+        "Valerio Catullo",
+        "Caius Valerius Catullus",
+        "Catullus"
+      ],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8466504952311515,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8466504952311515,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3663797",
+          "label": "Catullo Gadda",
+          "description": "Italian association football player",
+          "score": 0.4535978491604328,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q37131171",
+          "label": "Catullo",
+          "description": "nomen gentilicium",
+          "score": 0.35608892391125363,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941",
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q104412852",
+          "label": "Catullo",
+          "description": "praenomen masculinum",
+          "score": 0.3189915761351585,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q28872078",
+          "label": "Catullo",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.30079753547906873,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q52802350",
+          "label": "Catullo Serale",
+          "description": "professional institute in Belluno, Belluno, Veneto, Italy",
+          "score": 0.30063273410002395,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3803808"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.3005823820829392,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q133042264",
+          "label": "Catullo Branco",
+          "description": "brazilian engineer, researcher, politician and university professor",
+          "score": 0.28272267580032345,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q60440034",
+          "label": "Catullo Ciacci",
+          "description": "italien cyclist",
+          "score": 0.28021509200334543,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q23842064",
+          "label": "Catulloceras",
+          "description": "genus of molluscs (fossil)",
+          "score": 0.2770562409570343,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q52800871",
+          "label": "Catullo- Corso Serale Artistico",
+          "description": "artistic lyceum in Belluno, Belluno, Veneto, Italy",
+          "score": 0.27274595817975833,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3831895"
+          ]
+        },
+        {
+          "qid": "Q16337108",
+          "label": "Catulo da Paixão Cearense",
+          "description": "Brazilian writer, poet and composer (1863-1946)",
+          "score": 0.2720907252485102,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q138709298",
+          "label": "Catullocalvos-Satura",
+          "description": "work by Giovanni Pascoli",
+          "score": 0.2656455205546485,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q16538636",
+          "label": "Catullo Maffioli",
+          "description": "Italian entrepreneur and politician",
+          "score": 0.25689841003521624,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q137004789",
+          "label": "Catullo Urmacher",
+          "description": "",
+          "score": 0.24755334572299664,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q23855583",
+          "label": "Catulloceras dumortieri",
+          "description": "species of mollusc (fossil)",
+          "score": 0.23432722806930545,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Manli",
+      "lemma": "Manlius",
+      "ner_label": "PERSON",
+      "start": 1227,
+      "end": 1232,
+      "qid": "Q109937294",
+      "same_as": [],
+      "wikidata_label": "Manlio Calegari",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Italian historian (born 1939)",
+      "score": 0.49557781815528873,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q109937294",
+      "candidates": [
+        {
+          "qid": "Q109937294",
+          "label": "Manlio Calegari",
+          "description": "Italian historian (born 1939)",
+          "score": 0.49557781815528873,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109941633",
+          "label": "Manlio Lilli",
+          "description": "Italian archaeologist and journalist",
+          "score": 0.4774374090573367,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1890535",
+          "label": "Manlius Sodi",
+          "description": "Italian priest and liturgist",
+          "score": 0.4658291041066772,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q42322785",
+          "label": "Manlio Ferrarini",
+          "description": "researcher",
+          "score": 0.4449118686573846,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q114417659",
+          "label": "Manlio Giacanelli",
+          "description": "researcher",
+          "score": 0.44094293063337153,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q114447193",
+          "label": "Manlio Barbarisi",
+          "description": "researcher",
+          "score": 0.42566137292555395,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11934888",
+          "label": "Manlius Torquatus",
+          "description": "pirate hunter under Pompey",
+          "score": 0.4209729060530662,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q110338247",
+          "label": "Manlius Curius",
+          "description": "",
+          "score": 0.41856851428747177,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q99910130",
+          "label": "Manlio",
+          "description": "nomen gentilicium",
+          "score": 0.3180759339621573,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q409825",
+          "label": "Manlii",
+          "description": "gens Romana",
+          "score": 0.31337310617620295,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q32979280",
+          "label": "Manlia",
+          "description": "Romanum nomen",
+          "score": 0.3032062902143507,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q29946972",
+          "label": "Manlius",
+          "description": "Romanum nomen",
+          "score": 0.3012429664532344,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q3844712",
+          "label": "Manlio",
+          "description": "praenomen masculinum",
+          "score": 0.3004399706016887,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q643011",
+          "label": "Manlius Cancogni",
+          "description": "Italian writer and journalist (1916-2015)",
+          "score": 0.283025110674941,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3844747",
+          "label": "Manlius Sargenti",
+          "description": "Italian historian of Roman law and politician (1915-2012)",
+          "score": 0.2700306528936262,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1076509",
+          "label": "masculinity",
+          "description": "attributes associated with boys and men",
+          "score": 0.25996810808777815,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15404978"
+          ]
+        },
+        {
+          "qid": "Q956836",
+          "label": "Manlio Brosio",
+          "description": "Italian politician, lawyer, and diplomat; NATO Secretary General (1897-1980)",
+          "score": 0.2523146231969197,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q224202",
+          "label": "Manlianum Sabinum",
+          "description": "Italiae municipium",
+          "score": 0.25114790499210354,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q102216971",
+          "label": "Manlii Vulsones",
+          "description": "familia Romana",
+          "score": 0.24713539941744372,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104258569"
+          ]
+        },
+        {
+          "qid": "Q3286019",
+          "label": "Manlio Morgagni",
+          "description": "Italian Fascist, journalist (1879–1943)",
+          "score": 0.2460781201720238,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q97592458",
+          "label": "Manlio Trucco",
+          "description": "Italian ceramicist and painter",
+          "score": 0.24525656715035432,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3844715",
+          "label": "Manlio Busoni",
+          "description": "Italian actor (1906-1999)",
+          "score": 0.2433207069834073,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3844744",
+          "label": "Manlio Rossi-Doria",
+          "description": "Italian economist, politician and writer (1905–1988)",
+          "score": 0.24078180668354032,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2755363",
+          "label": "Manlius Sgalambro",
+          "description": "Italian philosopher (1924-2014)",
+          "score": 0.23654324337840077,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1679448",
+          "label": "Manlio Rocchetti",
+          "description": "Italian make-up artist",
+          "score": 0.23074053802660527,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2479052",
+          "label": "Manlia Scantilla",
+          "description": "wife of Roman Emperor Didius Julianus",
+          "score": 0.21767346042653785,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11934887",
+          "label": "Manlii Torquati",
+          "description": "familia Romana",
+          "score": 0.21645727211778815,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104258569"
+          ]
+        },
+        {
+          "qid": "Q102260138",
+          "label": "Manlii Capitolini",
+          "description": "familia Romana",
+          "score": 0.20772703086788002,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104258569"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Romae",
+      "lemma": "Roma",
+      "ner_label": "LOC",
+      "start": 1417,
+      "end": 1422,
+      "qid": "Q1069139",
+      "same_as": [
+        "Romeo (first name)",
+        "Romeo (given name)",
+        "Romeus"
+      ],
+      "wikidata_label": "Romaeus",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "praenomen masculinum",
+      "score": 0.32977979481220254,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1069139",
+      "candidates": [
+        {
+          "qid": "Q1069139",
+          "label": "Romaeus",
+          "description": "praenomen masculinum",
+          "score": 0.32977979481220254,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q387165",
+          "label": "Romaero",
+          "description": "Romanian aerospace company",
+          "score": 0.3154983192682267,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4830453"
+          ]
+        },
+        {
+          "qid": "Q666621",
+          "label": "Parilia",
+          "description": "ancient Roman festival purifying shepherds and flocks of sheep, eventually taken as the anniversary of the founding of Rome",
+          "score": 0.3030845077877695,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q132241"
+          ]
+        },
+        {
+          "qid": "Q1247524",
+          "label": "Roma condita",
+          "description": "mythical tale",
+          "score": 0.27806545080322975,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q116181743",
+            "http://www.wikidata.org/entity/Q390248"
+          ]
+        },
+        {
+          "qid": "Q584475",
+          "label": "anti-Romanyism",
+          "description": "bias, prejudice or discrimination against Romani people",
+          "score": 0.27249046396750676,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12909644",
+            "http://www.wikidata.org/entity/Q7451247"
+          ]
+        },
+        {
+          "qid": "Q110819555",
+          "label": "In Romam",
+          "description": "oration by Aelius Aristides",
+          "score": 0.2658597886562347,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634",
+            "http://www.wikidata.org/entity/Q861911"
+          ]
+        },
+        {
+          "qid": "Q8060",
+          "label": "Zingari",
+          "description": "Indo-Aryan ethnic group",
+          "score": 0.26436128214001653,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17150753",
+            "http://www.wikidata.org/entity/Q41710"
+          ]
+        },
+        {
+          "qid": "Q83186",
+          "label": "Romeo and Juliet",
+          "description": "tragedy by William Shakespeare",
+          "score": 0.26219340860843654,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q116476516"
+          ]
+        },
+        {
+          "qid": "Q491414",
+          "label": "I Need Romance",
+          "description": "television series",
+          "score": 0.2594030411619889,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5398426"
+          ]
+        },
+        {
+          "qid": "Q55829521",
+          "label": "Romaeuropa Festival",
+          "description": "Romaeuropa Festival",
+          "score": 0.2551091641187668,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q132241"
+          ]
+        },
+        {
+          "qid": "Q3943294",
+          "label": "Rum",
+          "description": "exonym of the indigenous pre-Islamic inhabitants of Anatolia",
+          "score": 0.2411376529932022,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q81639"
+          ]
+        },
+        {
+          "qid": "Q135640299",
+          "label": "Romae antiquae notitia: or, the antiquities of Rome. In two parts...",
+          "description": "ninth edition of Basil Kennett's work",
+          "score": 0.23487338662555776,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q15623744",
+          "label": "I Need Romance 3",
+          "description": "2014 South Korean television series",
+          "score": 0.23279972353151862,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5398426"
+          ]
+        },
+        {
+          "qid": "Q116476699",
+          "label": "Romaen Campbell",
+          "description": "rugby league footballer",
+          "score": 0.21941424012184146,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q60174208",
+          "label": "Romance Is a Bonus Book",
+          "description": "2019 South Korean television series",
+          "score": 0.20733389130660462,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5398426"
+          ]
+        },
+        {
+          "qid": "Q137130844",
+          "label": "Q137130844",
+          "description": "",
+          "score": -0.05060264468193054,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

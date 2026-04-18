@@ -1,0 +1,18 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_104.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Tappone",
+      "lemma": "Tappon",
+      "ner_label": "PERSON",
+      "start": 109,
+      "end": 116,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    }
+  ]
+}

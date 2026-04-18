@@ -1,0 +1,561 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_080.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gelli",
+      "lemma": "Gellius",
+      "ner_label": "PERSON",
+      "start": 12,
+      "end": 17,
+      "qid": "Q5530466",
+      "same_as": [
+        "Anna Gianelli Yap de Belen-Rivera"
+      ],
+      "wikidata_label": "Gelli de Belen",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Filipino actress",
+      "score": 0.442452043451761,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5530466",
+      "candidates": [
+        {
+          "qid": "Q5530466",
+          "label": "Gelli de Belen",
+          "description": "Filipino actress",
+          "score": 0.442452043451761,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q21449892",
+          "label": "Gelli",
+          "description": "nomen gentilicium",
+          "score": 0.38482845822970074,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q29504165",
+          "label": "Gelli",
+          "description": "Grade II listed building in Anglesey. A walled enclosure set well back from the NE side of the A5025 between the junctions to Marianglas and Llanallgo.",
+          "score": 0.3764931584397952,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q37297223",
+          "label": "Gellis",
+          "description": "nomen gentilicium",
+          "score": 0.3584559324460152,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q29507028",
+          "label": "Gelli",
+          "description": "Grade II listed building in Gwynedd. A terraced house fronting the street to the W of Market Square.",
+          "score": 0.3571956972281138,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q32979209",
+          "label": "Gellius",
+          "description": "Romanum nomen",
+          "score": 0.35567802290121714,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q132579902",
+          "label": "Gelli",
+          "description": "house in Llanfrothen",
+          "score": 0.3478721509377161,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3947"
+          ]
+        },
+        {
+          "qid": "Q37056751",
+          "label": "Gelling",
+          "description": "nomen gentilicium",
+          "score": 0.3438625286022822,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q294800",
+          "label": "Aulus Gellius",
+          "description": "2nd century Roman author and grammarian",
+          "score": 0.34314869761466976,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q29503796",
+          "label": "Gelli",
+          "description": "Grade II listed building in Llanycrwys. Approximately 1.1km WNW of Ffaldybrenin, reached by a short farm road on the W side of minor road from Ffaldybrenin",
+          "score": 0.34249457667271294,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q489357"
+          ]
+        },
+        {
+          "qid": "Q29500486",
+          "label": "Gelli",
+          "description": "Grade II listed building in Llandygai. Located opposite churchyard of Eglwys y Santes Fawr at junction of Lon-y-Wern (minor road to Bryn-twrw) and B 4409; low rubblestone wall with decorated iron gates and cobbled paths in front of cottage.",
+          "score": 0.33987247596184417,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q17744077",
+          "label": "Gelli",
+          "description": "building in Nantcwnlle, United Kingdom",
+          "score": 0.3398290912310283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41176"
+          ]
+        },
+        {
+          "qid": "Q37179586",
+          "label": "Gellings",
+          "description": "nomen gentilicium",
+          "score": 0.33740828851858773,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q19904042",
+          "label": "Gelli",
+          "description": "village in Pembrokeshire, Wales, United Kingdom",
+          "score": 0.3369168693820635,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5084"
+          ]
+        },
+        {
+          "qid": "Q41153778",
+          "label": "Gellius",
+          "description": "genus of sponges",
+          "score": 0.3364093452692032,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q61480358",
+          "label": "Gellius",
+          "description": "subgenus of sponges",
+          "score": 0.3229367166757584,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q29493757",
+          "label": "Gelli",
+          "description": "Grade II listed building in Brithdir and Llanfachreth.",
+          "score": 0.3202063719431559,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q5530463",
+          "label": "Gelli",
+          "description": "village in Rhondda Cynon Taf, Wales",
+          "score": 0.316490942488114,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q123519811",
+          "label": "Gelli",
+          "description": "house in Welshpool, Powys",
+          "score": 0.31537468756238624,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3947"
+          ]
+        },
+        {
+          "qid": "Q20596973",
+          "label": "Gelli",
+          "description": "hamlet in Powys, Wales, United Kingdom",
+          "score": 0.3006136330465476,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5084"
+          ]
+        },
+        {
+          "qid": "Q4118440",
+          "label": "Gelliodes",
+          "description": "genus of sponges",
+          "score": 0.2955923780798912,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q947213",
+          "label": "Gellin",
+          "description": "commune in Doubs, France",
+          "score": 0.28314821487574865,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q20586616",
+          "label": "Y Gaer, Pencarreg",
+          "description": "hillfort in Carmarthenshire",
+          "score": 0.2778728126982848,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28045079"
+          ]
+        },
+        {
+          "qid": "Q105460492",
+          "label": "Gelli Vries",
+          "description": "Holocaust victim (born 1864)",
+          "score": 0.24463450312614438,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2287323",
+          "label": "Gelliodes callista",
+          "description": "species of sponge",
+          "score": 0.239107056081295,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q16425050",
+          "label": "Gellir",
+          "description": "praenomen masculinum",
+          "score": 0.23078437041152605,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Uictoris",
+      "lemma": "Uictor",
+      "ner_label": "PERSON",
+      "start": 262,
+      "end": 270,
+      "qid": "Q22102711",
+      "same_as": [
+        "Benjamin Victor",
+        "Victor",
+        "Victor",
+        "Victor",
+        "Victor"
+      ],
+      "wikidata_label": "Benjamin C. Victor",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ichthyologus",
+      "score": 0.5112312704324722,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q22102711",
+      "candidates": [
+        {
+          "qid": "Q22102711",
+          "label": "Benjamin C. Victor",
+          "description": "ichthyologus",
+          "score": 0.5112312704324722,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q563649",
+          "label": "Victor",
+          "description": "Brazilian association football player, born 1983",
+          "score": 0.5084510833024979,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q127989",
+          "label": "Victor I",
+          "description": "Pope and Bishop of Rome from 189 to 199",
+          "score": 0.4645219817757607,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18087186",
+          "label": "Victor",
+          "description": "nomen gentilicium",
+          "score": 0.36132649878660844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q57389728",
+          "label": "Victor",
+          "description": "US record label; primary imprint of Victor Talking Machine Company",
+          "score": 0.34954581111669547,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q18127"
+          ]
+        },
+        {
+          "qid": "Q539581",
+          "label": "Victor",
+          "description": "praenomen masculinum",
+          "score": 0.3466690748929978,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q30106749",
+          "label": "Viktor",
+          "description": "praenomen masculinum (Виктор)",
+          "score": 0.34221514314413076,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q99329989",
+          "label": "Victor",
+          "description": "Romanum cognomen",
+          "score": 0.3395836845040322,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q114872531",
+          "label": "Victor",
+          "description": "Breaking Bad character",
+          "score": 0.3307242274284363,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15773317",
+            "http://www.wikidata.org/entity/Q15632617"
+          ]
+        },
+        {
+          "qid": "Q18224405",
+          "label": "Víctor",
+          "description": "praenomen masculinum",
+          "score": 0.32500438839197165,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q590893",
+          "label": "Victoria",
+          "description": "praenomen femininum",
+          "score": 0.30493899136781694,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q457948",
+          "label": "Victor",
+          "description": "pair of Christian martyrs",
+          "score": 0.3033238530158997,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21070568",
+            "http://www.wikidata.org/entity/Q10648343"
+          ]
+        },
+        {
+          "qid": "Q1470456",
+          "label": "La Chaussée-Saint-Victor",
+          "description": "commune in Loir-et-Cher, France",
+          "score": 0.30123667220274614,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q963152",
+          "label": "Victoria",
+          "description": "historical city in Hong Kong",
+          "score": 0.2874180677036444,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q10901384",
+          "label": "VICTOR",
+          "description": "Taiwanese sports equipment manufacturer",
+          "score": 0.2796476520597935,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4830453"
+          ]
+        },
+        {
+          "qid": "Q116728",
+          "label": "Victoria",
+          "description": "British princess (1840-1901), Empress of Germany and Queen consort of Prussia from March to June 1888",
+          "score": 0.2742958195507526,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q9439",
+          "label": "Victoria",
+          "description": "Queen of the United Kingdom from 1837 to 1901, Empress of India from 1876 to 1901 (1819–1901)",
+          "score": 0.27215463086962705,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5505",
+          "label": "Lacus Victoria",
+          "description": "lake in east-central Africa",
+          "score": 0.2702750343942281,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3505788",
+            "http://www.wikidata.org/entity/Q23397"
+          ]
+        },
+        {
+          "qid": "Q535",
+          "label": "Victor Hugo",
+          "description": "French novelist, poet, dramatist and politician (1802–1885)",
+          "score": 0.2628655854393454,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q150642",
+          "label": "Victorius Emmanuel III",
+          "description": "King of Italy from 1900 to 1946",
+          "score": 0.2618678848702332,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q36687",
+          "label": "Victoria",
+          "description": "state of Australia",
+          "score": 0.26061339527368543,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5852411"
+          ]
+        },
+        {
+          "qid": "Q234542",
+          "label": "Princess Victoria of the United Kingdom",
+          "description": "fourth child and second daughter of Edward VII and Alexandra of Denmark (1868-1935)",
+          "score": 0.2583977220608638,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2132",
+          "label": "Victoria (urbs)",
+          "description": "capital city of the province of British Columbia, Canada",
+          "score": 0.25544885538910567,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q60458065",
+            "http://www.wikidata.org/entity/Q1549591"
+          ]
+        },
+        {
+          "qid": "Q9963",
+          "label": "V",
+          "description": "littera abecedarii Latini canonici",
+          "score": 0.25485044717788696,
+          "instance_of": []
+        },
+        {
+          "qid": "Q1202628",
+          "label": "Victor Entertainment",
+          "description": "Japanese entertainment company",
+          "score": 0.25181244343519216,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q20739124",
+            "http://www.wikidata.org/entity/Q11396960",
+            "http://www.wikidata.org/entity/Q4830453",
+            "http://www.wikidata.org/entity/Q2442401",
+            "http://www.wikidata.org/entity/Q219577",
+            "http://www.wikidata.org/entity/Q18127"
+          ]
+        },
+        {
+          "qid": "Q168691",
+          "label": "Victorius Emmanuel II",
+          "description": "King of Sardinia (1849–1861) and King of Italy (1861–1878)",
+          "score": 0.2479658463597298,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3557723",
+          "label": "Victorian Periodicals Review",
+          "description": "academic journal",
+          "score": 0.20926579907536508,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q627517"
+          ]
+        },
+        {
+          "qid": "Q57648",
+          "label": "Victoria of Baden",
+          "description": "Queen consort of Sweden (1907-1930)",
+          "score": 0.1988542267382145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q50776",
+          "label": "Australian rules football",
+          "description": "contact sport invented in Melbourne",
+          "score": 0.1930309300211029,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q31629"
+          ]
+        },
+        {
+          "qid": "Q57658",
+          "label": "Princess Victoria of Hesse and by Rhine",
+          "description": "Member of the House of Hesse-Darmstadt (1863–1950)",
+          "score": 0.16580950528383254,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

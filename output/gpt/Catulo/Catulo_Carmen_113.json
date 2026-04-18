@@ -1,0 +1,48 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_113.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Pompeio",
+      "lemma": "Pompeius",
+      "ner_label": "PERSON",
+      "start": 8,
+      "end": 15,
+      "qid": "Q125414",
+      "wikidata_label": "Pompey",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman general and statesman (106–48 BC)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q125414"
+    },
+    {
+      "surface_form": "Cinna",
+      "lemma": "Cinna",
+      "ner_label": "PERSON",
+      "start": 29,
+      "end": 34,
+      "qid": "Q11913876",
+      "wikidata_label": "Cinna",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "late Roman Republican jurist and disciple of Servius Sulpicius",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11913876"
+    },
+    {
+      "surface_form": "Maeciliam",
+      "lemma": "Maecilia",
+      "ner_label": "PERSON",
+      "start": 46,
+      "end": 55,
+      "qid": "Q32979286",
+      "wikidata_label": "Maecilia",
+      "wikidata_type": [
+        "Q35120"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979286"
+    }
+  ]
+}

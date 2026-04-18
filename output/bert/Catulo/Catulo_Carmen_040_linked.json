@@ -1,0 +1,21 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_040.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Rauide",
+      "lemma": "Rauida",
+      "ner_label": "PERSON",
+      "start": 31,
+      "end": 37,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": []
+    }
+  ]
+}

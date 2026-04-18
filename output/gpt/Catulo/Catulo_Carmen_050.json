@@ -1,0 +1,48 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_050.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Licini",
+      "lemma": "Licinius",
+      "ner_label": "PERSON",
+      "start": 10,
+      "end": 16,
+      "qid": "Q32979253",
+      "wikidata_label": "Licinius",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979253"
+    },
+    {
+      "surface_form": "Licini",
+      "lemma": "Licinius",
+      "ner_label": "PERSON",
+      "start": 120,
+      "end": 126,
+      "qid": "Q32979253",
+      "wikidata_label": "Licinius",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979253"
+    },
+    {
+      "surface_form": "Nemesis",
+      "lemma": "Nemesis",
+      "ner_label": "PERSON",
+      "start": 388,
+      "end": 395,
+      "qid": "Q185747",
+      "wikidata_label": "Nemesis",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "goddess of Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q185747"
+    }
+  ]
+}

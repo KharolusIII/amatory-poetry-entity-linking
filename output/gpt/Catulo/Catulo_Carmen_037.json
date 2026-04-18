@@ -1,0 +1,49 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_037.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Celtiberiae",
+      "lemma": "Celtiberia",
+      "ner_label": "LOC",
+      "start": 246,
+      "end": 257,
+      "qid": "Q11913408",
+      "wikidata_label": "Celtiberia",
+      "wikidata_type": [
+        "Q82794"
+      ],
+      "description": "territory of the Iberian peninsula where the Celtiberian tribes lived",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11913408"
+    },
+    {
+      "surface_form": "Egnati",
+      "lemma": "Egnatius",
+      "ner_label": "PERSON",
+      "start": 259,
+      "end": 265,
+      "qid": "Q32979099",
+      "wikidata_label": "Egnatius",
+      "wikidata_type": [
+        "Q101352"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979099"
+    },
+    {
+      "surface_form": "Hibera",
+      "lemma": "Hiberus",
+      "ner_label": "NORP",
+      "start": 292,
+      "end": 298,
+      "country": "Hispania",
+      "qid": "Q10965",
+      "wikidata_label": "Ebro",
+      "wikidata_type": [
+        "Q4022"
+      ],
+      "description": "river in Spain",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q10965"
+    }
+  ]
+}

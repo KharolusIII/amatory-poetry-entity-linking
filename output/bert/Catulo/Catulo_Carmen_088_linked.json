@@ -1,0 +1,982 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_088.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gelli",
+      "lemma": "Gellius",
+      "ner_label": "PERSON",
+      "start": 15,
+      "end": 20,
+      "qid": "Q5530466",
+      "same_as": [
+        "Anna Gianelli Yap de Belen-Rivera"
+      ],
+      "wikidata_label": "Gelli de Belen",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Filipino actress",
+      "score": 0.46302816734502195,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5530466",
+      "candidates": [
+        {
+          "qid": "Q5530466",
+          "label": "Gelli de Belen",
+          "description": "Filipino actress",
+          "score": 0.46302816734502195,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q29504165",
+          "label": "Gelli",
+          "description": "Grade II listed building in Anglesey. A walled enclosure set well back from the NE side of the A5025 between the junctions to Marianglas and Llanallgo.",
+          "score": 0.36849986712137855,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q29507028",
+          "label": "Gelli",
+          "description": "Grade II listed building in Gwynedd. A terraced house fronting the street to the W of Market Square.",
+          "score": 0.35990188519159955,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q294800",
+          "label": "Aulus Gellius",
+          "description": "2nd century Roman author and grammarian",
+          "score": 0.35945305496454233,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q19904042",
+          "label": "Gelli",
+          "description": "village in Pembrokeshire, Wales, United Kingdom",
+          "score": 0.3573210368553797,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5084"
+          ]
+        },
+        {
+          "qid": "Q29500486",
+          "label": "Gelli",
+          "description": "Grade II listed building in Llandygai. Located opposite churchyard of Eglwys y Santes Fawr at junction of Lon-y-Wern (minor road to Bryn-twrw) and B 4409; low rubblestone wall with decorated iron gates and cobbled paths in front of cottage.",
+          "score": 0.34326642254988354,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q123519811",
+          "label": "Gelli",
+          "description": "house in Welshpool, Powys",
+          "score": 0.33447206268707913,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3947"
+          ]
+        },
+        {
+          "qid": "Q20596973",
+          "label": "Gelli",
+          "description": "hamlet in Powys, Wales, United Kingdom",
+          "score": 0.33330518106619517,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5084"
+          ]
+        },
+        {
+          "qid": "Q21449892",
+          "label": "Gelli",
+          "description": "nomen gentilicium",
+          "score": 0.3297669182221095,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q132579902",
+          "label": "Gelli",
+          "description": "house in Llanfrothen",
+          "score": 0.32892547572652503,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3947"
+          ]
+        },
+        {
+          "qid": "Q29493757",
+          "label": "Gelli",
+          "description": "Grade II listed building in Brithdir and Llanfachreth.",
+          "score": 0.3282998035351435,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q17744077",
+          "label": "Gelli",
+          "description": "building in Nantcwnlle, United Kingdom",
+          "score": 0.32520309935013453,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41176"
+          ]
+        },
+        {
+          "qid": "Q5530463",
+          "label": "Gelli",
+          "description": "village in Rhondda Cynon Taf, Wales",
+          "score": 0.32492386798063916,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q29503796",
+          "label": "Gelli",
+          "description": "Grade II listed building in Llanycrwys. Approximately 1.1km WNW of Ffaldybrenin, reached by a short farm road on the W side of minor road from Ffaldybrenin",
+          "score": 0.31955074618260065,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q489357"
+          ]
+        },
+        {
+          "qid": "Q41153778",
+          "label": "Gellius",
+          "description": "genus of sponges",
+          "score": 0.311428202688694,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q61480358",
+          "label": "Gellius",
+          "description": "subgenus of sponges",
+          "score": 0.3107934176921845,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q947213",
+          "label": "Gellin",
+          "description": "commune in Doubs, France",
+          "score": 0.309751309364131,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q37179586",
+          "label": "Gellings",
+          "description": "nomen gentilicium",
+          "score": 0.3040329850713412,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q37056751",
+          "label": "Gelling",
+          "description": "nomen gentilicium",
+          "score": 0.29933917323748277,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q37297223",
+          "label": "Gellis",
+          "description": "nomen gentilicium",
+          "score": 0.29370299459267885,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q20586616",
+          "label": "Y Gaer, Pencarreg",
+          "description": "hillfort in Carmarthenshire",
+          "score": 0.2920072160164515,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28045079"
+          ]
+        },
+        {
+          "qid": "Q32979209",
+          "label": "Gellius",
+          "description": "Romanum nomen",
+          "score": 0.28685121859113377,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q105460492",
+          "label": "Gelli Vries",
+          "description": "Holocaust victim (born 1864)",
+          "score": 0.2815559148788452,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q4118440",
+          "label": "Gelliodes",
+          "description": "genus of sponges",
+          "score": 0.26578323245048524,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q16425050",
+          "label": "Gellir",
+          "description": "praenomen masculinum",
+          "score": 0.23337857614864002,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q2287323",
+          "label": "Gelliodes callista",
+          "description": "species of sponge",
+          "score": 0.20518989276885985,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Gelli",
+      "lemma": "Gellius",
+      "ner_label": "PERSON",
+      "start": 190,
+      "end": 195,
+      "qid": "Q5530466",
+      "same_as": [
+        "Anna Gianelli Yap de Belen-Rivera"
+      ],
+      "wikidata_label": "Gelli de Belen",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Filipino actress",
+      "score": 0.4536892117638337,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5530466",
+      "candidates": [
+        {
+          "qid": "Q5530466",
+          "label": "Gelli de Belen",
+          "description": "Filipino actress",
+          "score": 0.4536892117638337,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q29504165",
+          "label": "Gelli",
+          "description": "Grade II listed building in Anglesey. A walled enclosure set well back from the NE side of the A5025 between the junctions to Marianglas and Llanallgo.",
+          "score": 0.35202064315478004,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q294800",
+          "label": "Aulus Gellius",
+          "description": "2nd century Roman author and grammarian",
+          "score": 0.3484406691789627,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q61480358",
+          "label": "Gellius",
+          "description": "subgenus of sponges",
+          "score": 0.3456212043762207,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q21449892",
+          "label": "Gelli",
+          "description": "nomen gentilicium",
+          "score": 0.342418576280276,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q41153778",
+          "label": "Gellius",
+          "description": "genus of sponges",
+          "score": 0.338402870297432,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q19904042",
+          "label": "Gelli",
+          "description": "village in Pembrokeshire, Wales, United Kingdom",
+          "score": 0.3235630157093207,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5084"
+          ]
+        },
+        {
+          "qid": "Q132579902",
+          "label": "Gelli",
+          "description": "house in Llanfrothen",
+          "score": 0.3219575057427088,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3947"
+          ]
+        },
+        {
+          "qid": "Q29507028",
+          "label": "Gelli",
+          "description": "Grade II listed building in Gwynedd. A terraced house fronting the street to the W of Market Square.",
+          "score": 0.32172492469350494,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q37179586",
+          "label": "Gellings",
+          "description": "nomen gentilicium",
+          "score": 0.320661017994086,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q123519811",
+          "label": "Gelli",
+          "description": "house in Welshpool, Powys",
+          "score": 0.3198372262219588,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3947"
+          ]
+        },
+        {
+          "qid": "Q29500486",
+          "label": "Gelli",
+          "description": "Grade II listed building in Llandygai. Located opposite churchyard of Eglwys y Santes Fawr at junction of Lon-y-Wern (minor road to Bryn-twrw) and B 4409; low rubblestone wall with decorated iron gates and cobbled paths in front of cottage.",
+          "score": 0.3182416739563147,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q17744077",
+          "label": "Gelli",
+          "description": "building in Nantcwnlle, United Kingdom",
+          "score": 0.31705287198225657,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41176"
+          ]
+        },
+        {
+          "qid": "Q37297223",
+          "label": "Gellis",
+          "description": "nomen gentilicium",
+          "score": 0.31623259142805366,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q37056751",
+          "label": "Gelling",
+          "description": "nomen gentilicium",
+          "score": 0.31253515879313154,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q20596973",
+          "label": "Gelli",
+          "description": "hamlet in Powys, Wales, United Kingdom",
+          "score": 0.3111833135286967,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5084"
+          ]
+        },
+        {
+          "qid": "Q5530463",
+          "label": "Gelli",
+          "description": "village in Rhondda Cynon Taf, Wales",
+          "score": 0.31090705941120783,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q32979209",
+          "label": "Gellius",
+          "description": "Romanum nomen",
+          "score": 0.3006650442878405,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q105460492",
+          "label": "Gelli Vries",
+          "description": "Holocaust victim (born 1864)",
+          "score": 0.2941887974739074,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q29503796",
+          "label": "Gelli",
+          "description": "Grade II listed building in Llanycrwys. Approximately 1.1km WNW of Ffaldybrenin, reached by a short farm road on the W side of minor road from Ffaldybrenin",
+          "score": 0.29244202176729833,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q489357"
+          ]
+        },
+        {
+          "qid": "Q4118440",
+          "label": "Gelliodes",
+          "description": "genus of sponges",
+          "score": 0.2901144489645958,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q29493757",
+          "label": "Gelli",
+          "description": "Grade II listed building in Brithdir and Llanfachreth.",
+          "score": 0.2870468455056349,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979"
+          ]
+        },
+        {
+          "qid": "Q947213",
+          "label": "Gellin",
+          "description": "commune in Doubs, France",
+          "score": 0.28624873450308136,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q20586616",
+          "label": "Y Gaer, Pencarreg",
+          "description": "hillfort in Carmarthenshire",
+          "score": 0.2698170929650466,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28045079"
+          ]
+        },
+        {
+          "qid": "Q16425050",
+          "label": "Gellir",
+          "description": "praenomen masculinum",
+          "score": 0.26253521408547054,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q2287323",
+          "label": "Gelliodes callista",
+          "description": "species of sponge",
+          "score": 0.2279568986296654,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Tethys",
+      "lemma": "Tethys",
+      "ner_label": "PERSON",
+      "start": 216,
+      "end": 222,
+      "qid": "Q208136",
+      "same_as": [
+        "Tethys",
+        "Tetis",
+        "Neotethys",
+        "Tethys Sea",
+        "mar de Tethys",
+        "mar de Tetis",
+        "mar de Thetis",
+        "mar Tetis",
+        "oceano de Tethys",
+        "océano de Tethys",
+        "oceano de Tetis",
+        "océano de Tetis",
+        "oceano Tethys",
+        "océano Tethys",
+        "oceano Tetis",
+        "Mar della Tetide",
+        "Oceano Tetide"
+      ],
+      "wikidata_label": "Tethys (oceanus)",
+      "wikidata_type": [
+        "Q11802343"
+      ],
+      "description": "prehistoric ocean",
+      "score": 0.3835931640863419,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q208136",
+      "candidates": [
+        {
+          "qid": "Q208136",
+          "label": "Tethys (oceanus)",
+          "description": "prehistoric ocean",
+          "score": 0.3835931640863419,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11802343"
+          ]
+        },
+        {
+          "qid": "Q117102469",
+          "label": "Tethys",
+          "description": "oil tanker built in 2010",
+          "score": 0.3660126815239589,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q14928"
+          ]
+        },
+        {
+          "qid": "Q16679384",
+          "label": "Tethys",
+          "description": "genus of molluscs",
+          "score": 0.358201515674591,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q184216",
+          "label": "Tethys",
+          "description": "ancient Greek mythological figure; mother of the river gods and the Oceanids",
+          "score": 0.35241127014160156,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3059255",
+            "http://www.wikidata.org/entity/Q205985",
+            "http://www.wikidata.org/entity/Q45713"
+          ]
+        },
+        {
+          "qid": "Q15047",
+          "label": "Tethys",
+          "description": "moon of Saturn",
+          "score": 0.33547208756208424,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1086783",
+            "http://www.wikidata.org/entity/Q1972"
+          ]
+        },
+        {
+          "qid": "Q18204998",
+          "label": "Tethys",
+          "description": "online knowledge management system",
+          "score": 0.3340440675616264,
+          "instance_of": []
+        },
+        {
+          "qid": "Q229323",
+          "label": "Tethys",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.32202278077602386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q96334299",
+          "label": "Tethys",
+          "description": "scientific journal",
+          "score": 0.3157691836357117,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q64957573",
+          "label": "Tethys",
+          "description": "print in the National Gallery of Art (NGA 7370)",
+          "score": 0.31524601529041923,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11060274"
+          ]
+        },
+        {
+          "qid": "Q17488413",
+          "label": "Tethys",
+          "description": "fictional moon from the Serenityverse",
+          "score": 0.3133034825325012,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q108060255",
+            "http://www.wikidata.org/entity/Q17480853",
+            "http://www.wikidata.org/entity/Q17413155"
+          ]
+        },
+        {
+          "qid": "Q120802048",
+          "label": "TETHYS",
+          "description": "",
+          "score": 0.30957822948694225,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4830453"
+          ]
+        },
+        {
+          "qid": "Q98558062",
+          "label": "Téthys",
+          "description": "French scientific journal",
+          "score": 0.30712030723690986,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5633421"
+          ]
+        },
+        {
+          "qid": "Q21714842",
+          "label": "Tethyspira",
+          "description": "genus of sponges",
+          "score": 0.2790148913860321,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q310890"
+          ]
+        },
+        {
+          "qid": "Q134571510",
+          "label": "Tethys",
+          "description": "fictional character from Fire Emblem: The Sacred Stones",
+          "score": 0.26941864043474195,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15632617",
+            "http://www.wikidata.org/entity/Q1569167"
+          ]
+        },
+        {
+          "qid": "Q14696533",
+          "label": "Tethystola",
+          "description": "genus of insects",
+          "score": 0.26683304235339167,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q133402",
+          "label": "Tethyshadros",
+          "description": "extinct genus of ornithopod dinosaurs (Ornithopoda)",
+          "score": 0.2661984845995903,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q4514853",
+          "label": "Tethysbaena",
+          "description": "genus of arthropods",
+          "score": 0.2621607545544119,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q7706131",
+          "label": "Tethysuchia",
+          "description": "extinct suborder of archosaurian reptiles",
+          "score": 0.2545640077222796,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q20719430",
+          "label": "Tethyshadros insularis",
+          "description": "extinct species of ornithopod dinosaurs (Ornithopoda)",
+          "score": 0.22570588375840867,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23038290"
+          ]
+        },
+        {
+          "qid": "Q4507653",
+          "label": "Tethysbaena somala",
+          "description": "species of arthropods",
+          "score": 0.2094093456864357,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q105767553",
+          "label": "Ocean Astro",
+          "description": "ship built in 2012",
+          "score": 0.16360014018182661,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1009600",
+            "http://www.wikidata.org/entity/Q15254"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Oceanus",
+      "lemma": "Oceanus",
+      "ner_label": "PERSON",
+      "start": 252,
+      "end": 259,
+      "qid": "Q120599190",
+      "same_as": [],
+      "wikidata_label": "Oceanus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "presbyter",
+      "score": 0.5393609955906868,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q120599190",
+      "candidates": [
+        {
+          "qid": "Q120599190",
+          "label": "Oceanus",
+          "description": "presbyter",
+          "score": 0.5393609955906868,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q42860875",
+          "label": "Oceanus",
+          "description": "praenomen masculinum",
+          "score": 0.35421366095542905,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q9430",
+          "label": "Oceanus",
+          "description": "very large body of saline water",
+          "score": 0.35321696698665617,
+          "instance_of": []
+        },
+        {
+          "qid": "Q83652602",
+          "label": "Oceanus",
+          "description": "ship built in 1954",
+          "score": 0.3501522968212763,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q97",
+          "label": "Oceanus Atlanticus",
+          "description": "ocean between Europe, Africa and the Americas",
+          "score": 0.34349267750978474,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9430"
+          ]
+        },
+        {
+          "qid": "Q83568156",
+          "label": "Oceanus",
+          "description": "ship built in 1996",
+          "score": 0.341509226957957,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11446"
+          ]
+        },
+        {
+          "qid": "Q107549003",
+          "label": "Oceanus",
+          "description": "river encircling the earth in Greek mythology",
+          "score": 0.3374249468247095,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q24336031"
+          ]
+        },
+        {
+          "qid": "Q3880745",
+          "label": "oceanus",
+          "description": "very large dark area",
+          "score": 0.3362049087882042,
+          "instance_of": []
+        },
+        {
+          "qid": "Q161419",
+          "label": "Oceanus",
+          "description": "ancient Greek god of the earth-encircling river, Oceanos",
+          "score": 0.3336020648479462,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3059255",
+            "http://www.wikidata.org/entity/Q207174",
+            "http://www.wikidata.org/entity/Q45713"
+          ]
+        },
+        {
+          "qid": "Q6048400",
+          "label": "Oceanus",
+          "description": "hypothetical planet",
+          "score": 0.3186323076486588,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17444909"
+          ]
+        },
+        {
+          "qid": "Q51513261",
+          "label": "Oceanus",
+          "description": "Woods Hole, Mass.,Woods Hole Oceanographic Institution | MBLWHOI Library",
+          "score": 0.30197635963559155,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1002697"
+          ]
+        },
+        {
+          "qid": "Q788",
+          "label": "Oceanus Arcticus",
+          "description": "smallest, shallowest, coldest, and northernmost of the world's major oceans",
+          "score": 0.2951938554644585,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9430"
+          ]
+        },
+        {
+          "qid": "Q7278053",
+          "label": "RV Oceanus",
+          "description": "American research vessel",
+          "score": 0.29326733469963073,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q391022"
+          ]
+        },
+        {
+          "qid": "Q1482804",
+          "label": "Oceanus Atlanticus Meridionalis",
+          "description": "southern area of the Atlantic ocean",
+          "score": 0.29266961349890785,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        },
+        {
+          "qid": "Q7354",
+          "label": "Oceanus Australis",
+          "description": "ocean around Antarctica",
+          "score": 0.28479754477739333,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9430"
+          ]
+        },
+        {
+          "qid": "Q98",
+          "label": "Oceanus Pacificus",
+          "description": "ocean between Asia, Australia and the Americas",
+          "score": 0.2813998919725418,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9430"
+          ]
+        },
+        {
+          "qid": "Q1239",
+          "label": "Oceanus Indicus",
+          "description": "ocean bounded by Africa, Asia, Australia, and Antarctica",
+          "score": 0.2779409186406569,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q82794",
+            "http://www.wikidata.org/entity/Q9430",
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        },
+        {
+          "qid": "Q350134",
+          "label": "Oceanus Atlanticus Septentrionalis",
+          "description": "northern area of the Atlantic ocean",
+          "score": 0.2666787258509932,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        },
+        {
+          "qid": "Q34640",
+          "label": "Oceanus Britannicus",
+          "description": "arm of the Atlantic Ocean that separates southern England from northern France",
+          "score": 0.262545234308793,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q37901",
+            "http://www.wikidata.org/entity/Q165"
+          ]
+        },
+        {
+          "qid": "Q39055750",
+          "label": "Oceanus",
+          "description": "2017 proposed NASA Triton orbiter space probe",
+          "score": 0.26194995567202567,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q64728694",
+            "http://www.wikidata.org/entity/Q928667"
+          ]
+        },
+        {
+          "qid": "Q715269",
+          "label": "Oceanus Mundi",
+          "description": "Earth's interconnected water system",
+          "score": 0.25651624679565427,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q9430"
+          ]
+        },
+        {
+          "qid": "Q60758332",
+          "label": "Oceanus",
+          "description": "ceramic by Frankenthal Porcelain Factory (German); Konrad Linck (German, 1732-1793) (1947.281)",
+          "score": 0.25441048070788386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17379525",
+            "http://www.wikidata.org/entity/Q13464614"
+          ]
+        },
+        {
+          "qid": "Q488299",
+          "label": "Oceanus Procellarum",
+          "description": "vast lunar mare on the western edge of the near side of Earth's Moon",
+          "score": 0.25241762545975777,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3880745"
+          ]
+        },
+        {
+          "qid": "Q48851572",
+          "label": "OCEANUS",
+          "description": "2016/17 proposed orbiter space mission to Uranus",
+          "score": 0.23939561881124974,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q64728694",
+            "http://www.wikidata.org/entity/Q928667"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_034.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Dianae",
+      "lemma": "Diana",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 6,
+      "qid": "Q132543",
+      "wikidata_label": "Diana",
+      "wikidata_type": ["Q132543"],
+      "description": "goddess of the hunt, the moon and birthing, equated with the Greek goddess Artemis",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q132543"
+    },
+    {
+      "surface_form": "Dianam",
+      "lemma": "Diana",
+      "ner_label": "PERSON",
+      "start": 38,
+      "end": 44,
+      "qid": "Q132543",
+      "wikidata_label": "Diana",
+      "wikidata_type": ["Q132543"],
+      "description": "goddess of the hunt, the moon and birthing, equated with the Greek goddess Artemis",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q132543"
+    },
+    {
+      "surface_form": "Latonia",
+      "lemma": "Latonia",
+      "ner_label": "PERSON",
+      "start": 70,
+      "end": 77,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Iovis",
+      "lemma": "Iuppiter",
+      "ner_label": "PERSON",
+      "start": 97,
+      "end": 102,
+      "qid": "Q4649",
+      "wikidata_label": "Jupiter",
+      "wikidata_type": ["Q4649"],
+      "description": "chief deity of Roman state religion",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4649"
+    },
+    {
+      "surface_form": "Deliam",
+      "lemma": "Delia",
+      "ner_label": "PERSON",
+      "start": 120,
+      "end": 126,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Lucina",
+      "lemma": "Lucina",
+      "ner_label": "PERSON",
+      "start": 246,
+      "end": 252,
+      "qid": "Q604898",
+      "wikidata_label": "Lucina",
+      "wikidata_type": ["Q604898"],
+      "description": "Roman goddess of childbirth",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q604898"
+    },
+    {
+      "surface_form": "Iuno",
+      "lemma": "Iuno",
+      "ner_label": "PERSON",
+      "start": 266,
+      "end": 270,
+      "qid": "Q125046",
+      "wikidata_label": "Juno",
+      "wikidata_type": ["Q125046"],
+      "description": "ancient Roman goddess",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q125046"
+    },
+    {
+      "surface_form": "Trivia",
+      "lemma": "Trivia",
+      "ner_label": "PERSON",
+      "start": 295,
+      "end": 301,
+      "qid": "Q2622041",
+      "wikidata_label": "Trivia",
+      "wikidata_type": ["Q2622041"],
+      "description": "Roman goddess of sorcery and witchcraft",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2622041"
+    },
+    {
+      "surface_form": "Luna",
+      "lemma": "Luna",
+      "ner_label": "PERSON",
+      "start": 329,
+      "end": 333,
+      "qid": "Q1235172",
+      "wikidata_label": "Luna",
+      "wikidata_type": ["Q1235172"],
+      "description": "Roman goddess of the Moon",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1235172"
+    },
+    {
+      "surface_form": "Romuli",
+      "lemma": "Romulus",
+      "ner_label": "PERSON",
+      "start": 480,
+      "end": 486,
+      "qid": "Q2186",
+      "wikidata_label": "Romulus",
+      "wikidata_type": ["Q2186"],
+      "description": "legendary founder and first king of Rome",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2186"
+    }
+  ]
+}

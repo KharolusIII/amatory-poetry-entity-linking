@@ -1,0 +1,49 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_080.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gelli",
+      "lemma": "Gellius",
+      "ner_label": "PERSON",
+      "start": 17,
+      "end": 22,
+      "qid": "Q32979209",
+      "wikidata_label": "Gellius",
+      "wikidata_type": [
+        "Q32979209"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979209"
+    },
+    {
+      "surface_form": "Hiberna",
+      "lemma": "Hiberna",
+      "ner_label": "NORP",
+      "start": 41,
+      "end": 48,
+      "country": "Hispania",
+      "qid": "Q29",
+      "wikidata_label": "Spain",
+      "wikidata_type": [
+        "Q29"
+      ],
+      "description": "country in southwestern Europe with territories in Africa",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q29"
+    },
+    {
+      "surface_form": "Victoris",
+      "lemma": "Victor",
+      "ner_label": "PERSON",
+      "start": 181,
+      "end": 189,
+      "qid": "Q539581",
+      "wikidata_label": "Victor",
+      "wikidata_type": [
+        "Q539581"
+      ],
+      "description": "male given name",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q539581"
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_102.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Corneli",
+      "lemma": "Cornelius",
+      "ner_label": "PERSON",
+      "start": 126,
+      "end": 133,
+      "qid": "Q109594",
+      "same_as": [
+        "Cornelio Nepos",
+        "Nep.",
+        "Nepote",
+        "Cornelius Nepos Historicus"
+      ],
+      "wikidata_label": "Cornelius Nepos",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman historian and biographer (c.110 BC–c.25 BC)",
+      "score": 0.802366203069687,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q109594",
+      "candidates": [
+        {
+          "qid": "Q109594",
+          "label": "Cornelius Nepos",
+          "description": "Roman historian and biographer (c.110 BC–c.25 BC)",
+          "score": 0.802366203069687,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1133302",
+          "label": "Cornelia Denz",
+          "description": "German physicist",
+          "score": 0.44905011683702467,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q310926",
+          "label": "Chevy Chase",
+          "description": "American actor, comedian and writer (born 1943)",
+          "score": 0.42772703707218174,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q111507246",
+          "label": "Corneli",
+          "description": "nomen gentilicium",
+          "score": 0.3957227865854899,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q21147629",
+          "label": "Corneli",
+          "description": "male given name",
+          "score": 0.3916159927845001,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q11915639",
+          "label": "Cornelius",
+          "description": "Romanum nomen",
+          "score": 0.3751620988051097,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q221312",
+          "label": "Cornelii",
+          "description": "gens Romana",
+          "score": 0.36186357301473615,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q17518364",
+          "label": "Cornelius",
+          "description": "praenomen masculinum",
+          "score": 0.3610856682062149,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q7054913",
+          "label": "North Cornelly",
+          "description": "village in Bridgend County Borough, Wales, UK",
+          "score": 0.33162715132037796,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q1119228",
+          "label": "Cornelia",
+          "description": "praenomen femininum",
+          "score": 0.32952813744544984,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590",
+            "http://www.wikidata.org/entity/Q202444"
+          ]
+        },
+        {
+          "qid": "Q850449",
+          "label": "Cornelis",
+          "description": "praenomen masculinum",
+          "score": 0.32838687099078123,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q5171583",
+          "label": "Cornelly",
+          "description": "community in Bridgend County Borough, Wales, UK",
+          "score": 0.3253114006916682,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2630741"
+          ]
+        },
+        {
+          "qid": "Q247183",
+          "label": "Cornelius van Poelenburgh",
+          "description": "Dutch painter (1594–1667)",
+          "score": 0.3220536501407623,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q54798",
+          "label": "Cornelius",
+          "description": "pope Saint (251 to 253)",
+          "score": 0.30812407657504076,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q158030",
+          "label": "Cornelius Castoriades",
+          "description": "Greek-French philosopher (1922–1997)",
+          "score": 0.28428900480270386,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1133546",
+          "label": "Cornelis Dusart",
+          "description": "Dutch painter (1660-1704)",
+          "score": 0.27234799802303317,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2161",
+          "label": "Cornelius Tacitus",
+          "description": "Roman historian and senator (c. 56 – c. 120)",
+          "score": 0.26590966487160095,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q313721",
+          "label": "Cornelius Vanderbilt",
+          "description": "American businessman and tycoon (1794–1877)",
+          "score": 0.2642986334603408,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q592396",
+          "label": "Cornelis Schut",
+          "description": "Flemish painter, engraver and tapestry designer (1597-1655)",
+          "score": 0.2591691115498543,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q347685",
+          "label": "Cornelius Čukovskij",
+          "description": "Russian children's poet (1882–1969)",
+          "score": 0.25789085828832214,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q336095",
+          "label": "Cornelius Iohannes van Houten",
+          "description": "Dutch astronomer (1920–2002)",
+          "score": 0.23343577697873114,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q4078945",
+          "label": "Cornelis Bas",
+          "description": "Dutch mycologist (1928-2013)",
+          "score": 0.22918095673833572,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q19961",
+          "label": "Cornelianum Albensium Pompeianorum",
+          "description": "comune in Italy",
+          "score": 0.22234339238137238,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q723907",
+          "label": "Cornelis Rugier Willem Karel van Alderwerelt van Rosenburgh",
+          "description": "Dutch botanist (1863–1936)",
+          "score": 0.20487816693151695,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2541552",
+          "label": "Cornelis Ploos van Amstel",
+          "description": "18th-century Dutch painter and art collector (1726–1798)",
+          "score": 0.19036969835267342,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2627927",
+          "label": "Q2627927",
+          "description": "Dutch painter (1696-1750)",
+          "score": 0.1649255809761584,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Harpocratem",
+      "lemma": "Harpocrates",
+      "ner_label": "PERSON",
+      "start": 158,
+      "end": 169,
+      "qid": "Q787492",
+      "same_as": [
+        "Harpocrates",
+        "Harpocrate",
+        "Hor pa khred"
+      ],
+      "wikidata_label": "Harpocrates",
+      "wikidata_type": [
+        "Q22989102",
+        "Q146083"
+      ],
+      "description": "God-child in Egyptian mythology",
+      "score": 0.5327660642067592,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q787492",
+      "candidates": [
+        {
+          "qid": "Q787492",
+          "label": "Harpocrates",
+          "description": "God-child in Egyptian mythology",
+          "score": 0.5327660642067592,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22989102",
+            "http://www.wikidata.org/entity/Q146083"
+          ]
+        },
+        {
+          "qid": "Q116444710",
+          "label": "Harpocrates",
+          "description": "amulet, child deity at the Metropolitan Museum of Art (MET, 08.202.40d)",
+          "score": 0.2863117024302483,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q131557"
+          ]
+        },
+        {
+          "qid": "Q26720973",
+          "label": "Harpocrates Ra 40",
+          "description": "sculpture stored in the musée Saint-Raymond of Toulouse",
+          "score": 0.2858028283431417,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q860861",
+            "http://www.wikidata.org/entity/Q220659"
+          ]
+        },
+        {
+          "qid": "Q116429378",
+          "label": "Harpocrates",
+          "description": "amulet, child deity at the Metropolitan Museum of Art (MET, 08.202.40a)",
+          "score": 0.28384496867656706,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q131557"
+          ]
+        },
+        {
+          "qid": "Q139309425",
+          "label": "Harpocrates statuette",
+          "description": "bronze figurine of the Egyptian Hellenistic period - Roman period, in the collection of Museo Egizio, Turin, Italy (Suppl. 17601)",
+          "score": 0.27888963321844734,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10855061",
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q64570766",
+          "label": "Harpocrates",
+          "description": "drawing in the National Gallery of Art (NGA 53110)",
+          "score": 0.277959273258845,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q93184"
+          ]
+        },
+        {
+          "qid": "Q74038703",
+          "label": "Harpocrates",
+          "description": "print in the National Gallery of Art (NGA 61237)",
+          "score": 0.27667220185200375,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11060274"
+          ]
+        },
+        {
+          "qid": "Q139309405",
+          "label": "Harpocrates statuette",
+          "description": "bronze figurine of the Late Period of ancient Egypt, 712–332 BCE, in the collection of Museo Egizio, Turin, Italy (Suppl. 20)",
+          "score": 0.2628766442338626,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10855061",
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q139309344",
+          "label": "Harpocrates statuette",
+          "description": "bronze figurine of the Late Period of ancient Egypt, 712–332 BCE, in the collection of Museo Egizio, Turin, Italy (Cat. 422)",
+          "score": 0.2613112802306811,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10855061",
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q139309348",
+          "label": "Harpocrates statuette",
+          "description": "bronze figurine of the Late Period (?) of ancient Egypt, 712–332 BCE, in the collection of Museo Egizio, Turin, Italy (Cat. 425)",
+          "score": 0.2612846995393435,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10855061",
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q117395186",
+          "label": "Harpocrates statuette",
+          "description": "bronze figurine of the Egyptian Late Period, 722–332 BCE, in the collection of Museo Egizio, Turin, Italy (Cat.409)",
+          "score": 0.25822466785709064,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10855061",
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q139309406",
+          "label": "Harpocrates statuette",
+          "description": "bronze figurine of the Twenty–sixth Dynasty (?) of Egypt (Late Period of ancient Egypt), in the collection of Museo Egizio, Turin, Italy (Suppl. 22)",
+          "score": 0.25329776505629226,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q10855061",
+            "http://www.wikidata.org/entity/Q1066288"
+          ]
+        },
+        {
+          "qid": "Q63439462",
+          "label": "Harpocrates-MAHG A 2004-56",
+          "description": "statuette of Harpocrates",
+          "score": 0.22182838421415635,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1066288",
+            "http://www.wikidata.org/entity/Q220659"
+          ]
+        },
+        {
+          "qid": "Q84122",
+          "label": "Horus",
+          "description": "Egyptian sky deity",
+          "score": 0.2011880147457123,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41863069"
+          ]
+        },
+        {
+          "qid": "Q63438503",
+          "label": "Harpocrates-MAHG A 1998-318dt",
+          "description": "statuette of Harpocrates",
+          "score": 0.19226241305470465,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1066288",
+            "http://www.wikidata.org/entity/Q220659"
+          ]
+        }
+      ]
+    }
+  ]
+}

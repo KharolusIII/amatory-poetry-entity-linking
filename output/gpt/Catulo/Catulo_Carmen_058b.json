@@ -1,0 +1,88 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_058b.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Cretum",
+      "lemma": "Cretus",
+      "ner_label": "NORP",
+      "start": 23,
+      "end": 29,
+      "country": "Crete",
+      "qid": "Q34374",
+      "wikidata_label": "Crete",
+      "wikidata_type": [
+        "Q23442"
+      ],
+      "description": "island of Greece",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q34374"
+    },
+    {
+      "surface_form": "Pegaseo",
+      "lemma": "Pegaseus",
+      "ner_label": "NORP",
+      "start": 39,
+      "end": 47,
+      "country": "Pegasus (mythical, Greece)",
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Ladas",
+      "lemma": "Ladas",
+      "ner_label": "PERSON",
+      "start": 57,
+      "end": 62,
+      "qid": "Q1799865",
+      "wikidata_label": "Ladas",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "male given name",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1799865"
+    },
+    {
+      "surface_form": "Perseus",
+      "lemma": "Perseus",
+      "ner_label": "PERSON",
+      "start": 76,
+      "end": 83,
+      "qid": "Q130832",
+      "wikidata_label": "Perseus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "legendary Greek hero and founder of Mycenae, demigod son of Zeus and Danae; famous for beheading the Gorgon Medusa",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q130832"
+    },
+    {
+      "surface_form": "Rhesi",
+      "lemma": "Rhesus",
+      "ner_label": "PERSON",
+      "start": 90,
+      "end": 95,
+      "qid": "Q1061782",
+      "wikidata_label": "Rhesus of Thrace",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "mythical king and demigod",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1061782"
+    },
+    {
+      "surface_form": "Cameri",
+      "lemma": "Camerus",
+      "ner_label": "PERSON",
+      "start": 181,
+      "end": 187,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    }
+  ]
+}

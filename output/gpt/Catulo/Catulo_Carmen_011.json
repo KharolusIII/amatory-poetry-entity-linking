@@ -1,0 +1,209 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_011.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Furi",
+      "lemma": "Furius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 4,
+      "qid": "Q30113561",
+      "wikidata_label": "Furius",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q30113561"
+    },
+    {
+      "surface_form": "Aureli",
+      "lemma": "Aurelius",
+      "ner_label": "PERSON",
+      "start": 7,
+      "end": 13,
+      "qid": "Q32978882",
+      "wikidata_label": "Aurelius",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32978882"
+    },
+    {
+      "surface_form": "Catulli",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 22,
+      "end": 29,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    },
+    {
+      "surface_form": "Indos",
+      "lemma": "Indi",
+      "ner_label": "NORP",
+      "start": 56,
+      "end": 61,
+      "country": "India",
+      "qid": "Q668",
+      "wikidata_label": "India",
+      "wikidata_type": [
+        "Q6256"
+      ],
+      "description": "country in South Asia",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q668"
+    },
+    {
+      "surface_form": "Hyrcanos",
+      "lemma": "Hyrcani",
+      "ner_label": "NORP",
+      "start": 98,
+      "end": 106,
+      "country": "Hyrcania",
+      "qid": "Q28457753",
+      "wikidata_label": "Hyrcani",
+      "wikidata_type": [
+        "Q41710"
+      ],
+      "description": "historic tribe of Western Asia",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q28457753"
+    },
+    {
+      "surface_form": "Arabas",
+      "lemma": "Arabi",
+      "ner_label": "NORP",
+      "start": 107,
+      "end": 113,
+      "country": "Arabia",
+      "qid": "Q35323",
+      "wikidata_label": "Arabs",
+      "wikidata_type": [
+        "Q41710"
+      ],
+      "description": "Arabic-speaking ethnic and national groups, originally from the Arabian Peninsula",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q35323"
+    },
+    {
+      "surface_form": "Sacas",
+      "lemma": "Sacae",
+      "ner_label": "NORP",
+      "start": 121,
+      "end": 126,
+      "country": "Saka",
+      "qid": "Q673001",
+      "wikidata_label": "Saka",
+      "wikidata_type": [
+        "Q41710"
+      ],
+      "description": "Eastern Iranian peoples who lived in the Eurasian Steppe and the Tarim Basin",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q673001"
+    },
+    {
+      "surface_form": "Parthos",
+      "lemma": "Parthi",
+      "ner_label": "NORP",
+      "start": 142,
+      "end": 149,
+      "country": "Parthia",
+      "qid": "Q1986139",
+      "wikidata_label": "Parthian Empire",
+      "wikidata_type": [
+        "Q3624078"
+      ],
+      "description": "second ancient Iranian Empire (247 BC–224 AD)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1986139"
+    },
+    {
+      "surface_form": "Nilus",
+      "lemma": "Nilus",
+      "ner_label": "LOC",
+      "start": 186,
+      "end": 191,
+      "qid": "Q3392",
+      "wikidata_label": "Nile",
+      "wikidata_type": [
+        "Q4022"
+      ],
+      "description": "major river in northeastern Africa",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3392"
+    },
+    {
+      "surface_form": "Alpes",
+      "lemma": "Alpes",
+      "ner_label": "LOC",
+      "start": 213,
+      "end": 218,
+      "qid": "Q1286",
+      "wikidata_label": "Alps",
+      "wikidata_type": [
+        "Q8502"
+      ],
+      "description": "major mountain range system in central Europe",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1286"
+    },
+    {
+      "surface_form": "Caesaris",
+      "lemma": "Caesar",
+      "ner_label": "PERSON",
+      "start": 220,
+      "end": 228,
+      "qid": "Q1048",
+      "wikidata_label": "Julius Caesar",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman general and dictator",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1048"
+    },
+    {
+      "surface_form": "Gallicum",
+      "lemma": "Gallicus",
+      "ner_label": "NORP",
+      "start": 247,
+      "end": 255,
+      "country": "Gaul",
+      "qid": "Q109289157",
+      "wikidata_label": "Gallicus",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q109289157"
+    },
+    {
+      "surface_form": "Rhenum",
+      "lemma": "Rhenus",
+      "ner_label": "LOC",
+      "start": 256,
+      "end": 262,
+      "qid": "Q584",
+      "wikidata_label": "Rhine",
+      "wikidata_type": [
+        "Q4022"
+      ],
+      "description": "river in Western Europe to the North Sea",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q584"
+    },
+    {
+      "surface_form": "Britannos",
+      "lemma": "Britanni",
+      "ner_label": "NORP",
+      "start": 285,
+      "end": 294,
+      "country": "Britain",
+      "qid": "Q849967",
+      "wikidata_label": "Celtic Britons",
+      "wikidata_type": [
+        "Q41710"
+      ],
+      "description": "ancient Celtic people who lived in Great Britain from the Iron Age through the Roman and Sub-Roman periods",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q849967"
+    }
+  ]
+}

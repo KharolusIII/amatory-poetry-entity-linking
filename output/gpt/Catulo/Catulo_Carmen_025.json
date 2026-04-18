@@ -1,0 +1,60 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_025.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Thalle",
+      "lemma": "Thallus",
+      "ner_label": "PERSON",
+      "start": 8,
+      "end": 14,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Thalle",
+      "lemma": "Thallus",
+      "ner_label": "PERSON",
+      "start": 97,
+      "end": 103,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Saetabum",
+      "lemma": "Saetabus",
+      "ner_label": "NORP",
+      "start": 210,
+      "end": 218,
+      "country": "Saetabis",
+      "qid": "Q42907493",
+      "wikidata_label": "Saetabis",
+      "wikidata_type": [
+        "Q42907493"
+      ],
+      "description": "ancient Roman city, modern Xàtiva",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q42907493"
+    },
+    {
+      "surface_form": "Thynos",
+      "lemma": "Thynus",
+      "ner_label": "NORP",
+      "start": 235,
+      "end": 241,
+      "country": "Thynia",
+      "qid": "Q3991590",
+      "wikidata_label": "Thynia",
+      "wikidata_type": [
+        "Q3991590"
+      ],
+      "description": "region of Europe along the northern coast of the Propontis",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3991590"
+    }
+  ]
+}

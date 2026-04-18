@@ -1,0 +1,49 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_001.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Corneli",
+      "lemma": "Cornelius",
+      "ner_label": "PERSON",
+      "start": 49,
+      "end": 56,
+      "qid": "Q109594",
+      "wikidata_label": "Cornelius Nepos",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman historian and biographer (c.110 BC–c.25 BC)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q109594"
+    },
+    {
+      "surface_form": "Iuppiter",
+      "lemma": "Iuppiter",
+      "ner_label": "PERSON",
+      "start": 143,
+      "end": 151,
+      "qid": "Q4649",
+      "wikidata_label": "Jupiter",
+      "wikidata_type": [
+        "Q22989102",
+        "Q2"
+      ],
+      "description": "chief deity of Roman state religion",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4649"
+    },
+    {
+      "surface_form": "Italorum",
+      "lemma": "Italus",
+      "ner_label": "NORP",
+      "start": 110,
+      "end": 118,
+      "qid": "Q2722978",
+      "wikidata_label": "Italus",
+      "wikidata_type": [
+        "Q95074"
+      ],
+      "description": "mythical eponym of Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2722978"
+    }
+  ]
+}

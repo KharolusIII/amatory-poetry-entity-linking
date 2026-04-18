@@ -1,0 +1,481 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_082.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Quinti",
+      "lemma": "Quintius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 6,
+      "qid": "Q1293541",
+      "same_as": [
+        "Quintinus",
+        "Quintin",
+        "Quintín (santo)",
+        "San Quintino"
+      ],
+      "wikidata_label": "Quintinus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Gallo-Roman saint",
+      "score": 0.5246646492621477,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1293541",
+      "candidates": [
+        {
+          "qid": "Q1293541",
+          "label": "Quintinus",
+          "description": "Gallo-Roman saint",
+          "score": 0.5246646492621477,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3772",
+          "label": "Quintinus Tarantino",
+          "description": "actor et scriptor Americanus",
+          "score": 0.46447532955143184,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q47492979",
+          "label": "Quintinus Hughes",
+          "description": "American ice hockey player (born 1999)",
+          "score": 0.44216518774628644,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q25374231",
+          "label": "Quintin",
+          "description": "nomen gentilicium",
+          "score": 0.33541172028352056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q121",
+          "label": "Iulius",
+          "description": "seventh month of the year in the Julian and Gregorian calendars",
+          "score": 0.33217831710974377,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q47018901"
+          ]
+        },
+        {
+          "qid": "Q314275",
+          "label": "Quintinus Mesius",
+          "description": "Flemish painter (1466-1530)",
+          "score": 0.30832410874275057,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18595908",
+          "label": "Quintin",
+          "description": "praenomen masculinum",
+          "score": 0.30297928383717165,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q207853",
+          "label": "Quintinum",
+          "description": "commune in Côtes-d'Armor, France",
+          "score": 0.30134305951304924,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q2423162",
+          "label": "Quinctii",
+          "description": "gens Romana",
+          "score": 0.30116228880790563,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q309685",
+          "label": "Quintinia",
+          "description": "genus of plants",
+          "score": 0.3001326408982277,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q52200",
+          "label": "Quintianum",
+          "description": "Italiae municipium",
+          "score": 0.29583828548590346,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q16280735",
+          "label": "Quintino",
+          "description": "praenomen masculinum",
+          "score": 0.2922505008322852,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q201107",
+          "label": "Quintillan",
+          "description": "commune in Aude, France",
+          "score": 0.2921732554833094,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q185844",
+          "label": "Quintillus",
+          "description": "Roman emperor",
+          "score": 0.2920021464427312,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q19817837",
+          "label": "Quintí",
+          "description": "praenomen masculinum",
+          "score": 0.28916165530681615,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q654658",
+          "label": "Quintien",
+          "description": "praenomen masculinum",
+          "score": 0.28892912140914373,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q541300",
+          "label": "Quintinus Sella",
+          "description": "Italian statesman and financier (1827-1884)",
+          "score": 0.28626794471688893,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q816501",
+          "label": "Quintigny",
+          "description": "commune in Jura, France",
+          "score": 0.2837528429428736,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q40432655",
+          "label": "Quintín",
+          "description": "praenomen masculinum",
+          "score": 0.27996203991082996,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q193769",
+          "label": "Marcus Fabius Quintilianus",
+          "description": "1st century Hispanic-born Roman educator and rhetorician",
+          "score": 0.27957590168714525,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3115521",
+          "label": "quintillio",
+          "description": "numerus naturalis",
+          "score": 0.25824585631489755,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41068772",
+            "http://www.wikidata.org/entity/Q37947496",
+            "http://www.wikidata.org/entity/Q28920044",
+            "http://www.wikidata.org/entity/Q28874617",
+            "http://www.wikidata.org/entity/Q13366104",
+            "http://www.wikidata.org/entity/Q10549775",
+            "http://www.wikidata.org/entity/Q3006684",
+            "http://www.wikidata.org/entity/Q1816844",
+            "http://www.wikidata.org/entity/Q375355",
+            "http://www.wikidata.org/entity/Q184611",
+            "http://www.wikidata.org/entity/Q50707",
+            "http://www.wikidata.org/entity/Q50705"
+          ]
+        },
+        {
+          "qid": "Q3414649",
+          "label": "quintilliardum",
+          "description": "numerus naturalis",
+          "score": 0.246632729023695,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41068772",
+            "http://www.wikidata.org/entity/Q28920044",
+            "http://www.wikidata.org/entity/Q28874617",
+            "http://www.wikidata.org/entity/Q13366104",
+            "http://www.wikidata.org/entity/Q3006684",
+            "http://www.wikidata.org/entity/Q1816844",
+            "http://www.wikidata.org/entity/Q375355",
+            "http://www.wikidata.org/entity/Q184611",
+            "http://www.wikidata.org/entity/Q50707"
+          ]
+        },
+        {
+          "qid": "Q1797410",
+          "label": "Quintino Bocaiuva",
+          "description": "Brazilian politician (1836-1912)",
+          "score": 0.24016450948689294,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q3523736",
+          "label": "Quintin Hogg",
+          "description": "Merchant and philanthropist (1845–1903)",
+          "score": 0.23906044363975526,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Catullum",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 34,
+      "end": 42,
+      "qid": "Q163079",
+      "same_as": [
+        "Catullo",
+        "Caius Valerius Catullus",
+        "Gaius Valerius Catullus",
+        "Cayo Valerio Catulo",
+        "Caio Valerio Catullo",
+        "Valerio Catullo",
+        "Caius Valerius Catullus",
+        "Catullus"
+      ],
+      "wikidata_label": "Gaius Valerius Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "poëta Romanus",
+      "score": 0.8212943395972252,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079",
+      "candidates": [
+        {
+          "qid": "Q163079",
+          "label": "Gaius Valerius Catullus",
+          "description": "poëta Romanus",
+          "score": 0.8212943395972252,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q67135663",
+          "label": "Catullus",
+          "description": "Ancient Roman poet and mimograph",
+          "score": 0.5026222288608551,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q2004789",
+          "label": "Catullus",
+          "description": "Dutch publishing house",
+          "score": 0.3059933431446552,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2085381"
+          ]
+        },
+        {
+          "qid": "Q87494025",
+          "label": "Catullus",
+          "description": "episode of In Our Time",
+          "score": 0.3046024466554324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q57608327"
+          ]
+        },
+        {
+          "qid": "Q45179156",
+          "label": "Catullus",
+          "description": "dictionary entry",
+          "score": 0.30245695784688,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1580166"
+          ]
+        },
+        {
+          "qid": "Q62030469",
+          "label": "Catullus",
+          "description": "Catullus-inspired fiction based Hungarian drama of Milán Füst",
+          "score": 0.2986835390329361,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q3663798",
+          "label": "Catullus",
+          "description": "Romanum cognomen",
+          "score": 0.29798120930790906,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q25908307",
+          "label": "Catullus",
+          "description": "crater on Mercury",
+          "score": 0.2833738923072815,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3240715"
+          ]
+        },
+        {
+          "qid": "Q35337923",
+          "label": "Catullus 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26980487032263883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q2132934",
+          "label": "Catullus",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.2681247964501381,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q4992858",
+          "label": "Carmina XVI",
+          "description": "poem by Gaius Valerius Catullus",
+          "score": 0.2656197312474251,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q35338901",
+          "label": "Catullus 5 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.260931908324653,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q35338923",
+          "label": "Catullus 8 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.26061457617610106,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q35337945",
+          "label": "Catullus 7 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2571489877852739,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q5054190",
+          "label": "Carmina V",
+          "description": "Latin poem by Catullus",
+          "score": 0.24990638202428822,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q35337858",
+          "label": "Catullus 2 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24625101833074697,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q583961",
+          "label": "11965 Catullus",
+          "description": "asteroides",
+          "score": 0.24533025816082954,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q35337880",
+          "label": "Catullus 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2358748860511125,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q130323021",
+          "label": "Liber Catulli (ed. Merrill)",
+          "description": "edition of Catullus' poetry",
+          "score": 0.22770219802856445,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q136065646",
+          "label": "Catullus",
+          "description": "",
+          "score": 0.2245297972112894,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189"
+          ]
+        },
+        {
+          "qid": "Q138425069",
+          "label": "Laurentianus Plut.33.11",
+          "description": "manuscript of Catullus in the Biblioteca Medicea Laurenziana",
+          "score": 0.19031059983770052,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3331189",
+            "http://www.wikidata.org/entity/Q87167"
+          ]
+        }
+      ]
+    }
+  ]
+}

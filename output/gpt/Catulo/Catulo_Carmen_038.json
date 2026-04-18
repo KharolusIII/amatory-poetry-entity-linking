@@ -1,0 +1,48 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_038.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Cornifici",
+      "lemma": "Cornificius",
+      "ner_label": "PERSON",
+      "start": 10,
+      "end": 20,
+      "qid": "Q11944250",
+      "wikidata_label": "Quintus Cornificius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman politician and poet",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11944250"
+    },
+    {
+      "surface_form": "Catullo",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 26,
+      "end": 33,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    },
+    {
+      "surface_form": "Simonideis",
+      "lemma": "Simonides",
+      "ner_label": "PERSON",
+      "start": 154,
+      "end": 165,
+      "qid": "Q273003",
+      "wikidata_label": "Simonides of Ceos",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Greek lyric poet (c. 556–468 BC)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q273003"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_065.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Ortale",
+      "lemma": "Ortalis",
+      "ner_label": "PERSON",
+      "start": 49,
+      "end": 56,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Musarum",
+      "lemma": "Musae",
+      "ner_label": "PERSON",
+      "start": 83,
+      "end": 90,
+      "qid": "Q66016",
+      "wikidata_label": "Muse",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "goddess of the inspiration of literature, science and the arts",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q66016"
+    },
+    {
+      "surface_form": "Lethaeo",
+      "lemma": "Letheus",
+      "ner_label": "LOC",
+      "start": 168,
+      "end": 175,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Troia",
+      "lemma": "Troia",
+      "ner_label": "LOC",
+      "start": 217,
+      "end": 222,
+      "qid": "Q22647",
+      "wikidata_label": "Troy",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q22647"
+    },
+    {
+      "surface_form": "Rhoeteo",
+      "lemma": "Rhoeteus",
+      "ner_label": "LOC",
+      "start": 223,
+      "end": 231,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Daulias",
+      "lemma": "Daulias",
+      "ner_label": "PERSON",
+      "start": 370,
+      "end": 377,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Ityli",
+      "lemma": "Itylus",
+      "ner_label": "PERSON",
+      "start": 397,
+      "end": 402,
+      "qid": "Q1675357",
+      "wikidata_label": "Itylus",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "son of Zethos in Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1675357"
+    },
+    {
+      "surface_form": "Ortale",
+      "lemma": "Ortalis",
+      "ner_label": "PERSON",
+      "start": 434,
+      "end": 441,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Battiadae",
+      "lemma": "Battiades",
+      "ner_label": "PERSON",
+      "start": 470,
+      "end": 480,
+      "qid": "Q192417",
+      "wikidata_label": "Callimachus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "3rd-century BC Greek poet, scholar and librarian",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q192417"
+    }
+  ]
+}

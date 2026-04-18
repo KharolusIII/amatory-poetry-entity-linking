@@ -1,0 +1,34 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_116.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Battiadae",
+      "lemma": "Battiades",
+      "ner_label": "PERSON",
+      "start": 56,
+      "end": 65,
+      "qid": "Q192417",
+      "wikidata_label": "Callimachus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "3rd-century BC Greek poet, scholar and librarian",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q192417"
+    },
+    {
+      "surface_form": "Gelli",
+      "lemma": "Gellius",
+      "ner_label": "PERSON",
+      "start": 154,
+      "end": 159,
+      "qid": "Q32979209",
+      "wikidata_label": "Gellius",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979209"
+    }
+  ]
+}

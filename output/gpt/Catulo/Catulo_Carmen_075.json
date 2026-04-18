@@ -1,0 +1,20 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_075.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Lesbia",
+      "lemma": "Lesbia",
+      "ner_label": "PERSON",
+      "start": 32,
+      "end": 38,
+      "qid": "Q1235482",
+      "wikidata_label": "Lesbia",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "lover of Catullus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1235482"
+    }
+  ]
+}

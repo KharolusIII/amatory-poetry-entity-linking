@@ -1,0 +1,156 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_029.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Mamurram",
+      "lemma": "Mamurra",
+      "ner_label": "PERSON",
+      "start": 66,
+      "end": 74,
+      "qid": "Q730426",
+      "wikidata_label": "Mamurra",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "friend and possible lover of Julius Caesar",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q730426"
+    },
+    {
+      "surface_form": "Gallia",
+      "lemma": "Gallia",
+      "ner_label": "LOC",
+      "start": 92,
+      "end": 98,
+      "qid": "Q38060",
+      "wikidata_label": "Gaul",
+      "wikidata_type": [
+        "Q82794"
+      ],
+      "description": "historical region of Western Europe inhabited by Celtic tribes",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q38060"
+    },
+    {
+      "surface_form": "Britannia",
+      "lemma": "Britannia",
+      "ner_label": "LOC",
+      "start": 117,
+      "end": 126,
+      "qid": "Q3240725",
+      "wikidata_label": "Britannia",
+      "wikidata_type": [
+        "Q82794"
+      ],
+      "description": "Latin name for Britain",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3240725"
+    },
+    {
+      "surface_form": "Romule",
+      "lemma": "Romulus",
+      "ner_label": "PERSON",
+      "start": 136,
+      "end": 142,
+      "qid": "Q2186",
+      "wikidata_label": "Romulus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "legendary founder and first king of Rome",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2186"
+    },
+    {
+      "surface_form": "Adoneus",
+      "lemma": "Adoneus",
+      "ner_label": "PERSON",
+      "start": 222,
+      "end": 230,
+      "qid": "Q21547904",
+      "wikidata_label": "Adoneus",
+      "wikidata_type": [],
+      "description": "",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q21547904"
+    },
+    {
+      "surface_form": "Romule",
+      "lemma": "Romulus",
+      "ner_label": "PERSON",
+      "start": 241,
+      "end": 247,
+      "qid": "Q2186",
+      "wikidata_label": "Romulus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "legendary founder and first king of Rome",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2186"
+    },
+    {
+      "surface_form": "Pontica",
+      "lemma": "Ponticus",
+      "ner_label": "NORP",
+      "start": 471,
+      "end": 478,
+      "country": "Pontus",
+      "qid": "Q1239067",
+      "wikidata_label": "Ponticus",
+      "wikidata_type": [],
+      "description": "",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1239067"
+    },
+    {
+      "surface_form": "Hibera",
+      "lemma": "Hiberus",
+      "ner_label": "NORP",
+      "start": 495,
+      "end": 501,
+      "country": "Hispania",
+      "qid": "Q3135141",
+      "wikidata_label": "Hibera",
+      "wikidata_type": [],
+      "description": "ancient city",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3135141"
+    },
+    {
+      "surface_form": "Tagus",
+      "lemma": "Tagus",
+      "ner_label": "LOC",
+      "start": 523,
+      "end": 528,
+      "qid": "Q14294",
+      "wikidata_label": "Tagus River",
+      "wikidata_type": [
+        "Q4022"
+      ],
+      "description": "longest river in the Iberian Peninsula",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q14294"
+    },
+    {
+      "surface_form": "Galliae",
+      "lemma": "Gallia",
+      "ner_label": "LOC",
+      "start": 536,
+      "end": 543,
+      "qid": "Q38060",
+      "wikidata_label": "Gaul",
+      "wikidata_type": [
+        "Q82794"
+      ],
+      "description": "historical region of Western Europe inhabited by Celtic tribes",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q38060"
+    },
+    {
+      "surface_form": "Britanniae",
+      "lemma": "Britannia",
+      "ner_label": "LOC",
+      "start": 557,
+      "end": 567,
+      "qid": "Q3240725",
+      "wikidata_label": "Britannia",
+      "wikidata_type": [
+        "Q82794"
+      ],
+      "description": "Latin name for Britain",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3240725"
+    }
+  ]
+}

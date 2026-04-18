@@ -1,0 +1,33 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_027.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Postumiae",
+      "lemma": "Postumia",
+      "ner_label": "PERSON",
+      "start": 61,
+      "end": 70,
+      "qid": "Q997450",
+      "wikidata_label": "Postumia gens",
+      "wikidata_type": [
+        "Q4175034"
+      ],
+      "description": "Roman gens",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q997450"
+    },
+    {
+      "surface_form": "Thyonianus",
+      "lemma": "Thyonianus",
+      "ner_label": "NORP",
+      "start": 154,
+      "end": 164,
+      "country": "Thyone/Bacchus (Greece)",
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "wikidata_url": null
+    }
+  ]
+}

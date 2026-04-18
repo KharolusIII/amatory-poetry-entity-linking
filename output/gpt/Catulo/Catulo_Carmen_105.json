@@ -1,0 +1,32 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_105.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Pipleum",
+      "lemma": "Pipleus",
+      "ner_label": "LOC",
+      "start": 18,
+      "end": 25,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Musae",
+      "lemma": "Musa",
+      "ner_label": "PERSON",
+      "start": 44,
+      "end": 49,
+      "qid": "Q66016",
+      "wikidata_label": "Muse",
+      "wikidata_type": [
+        "Q66016"
+      ],
+      "description": "goddess of the inspiration of literature, science and the arts",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q66016"
+    }
+  ]
+}

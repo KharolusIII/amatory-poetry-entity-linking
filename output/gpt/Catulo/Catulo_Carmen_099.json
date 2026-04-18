@@ -1,0 +1,35 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_099.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Iuventi",
+      "lemma": "Iuventius",
+      "ner_label": "PERSON",
+      "start": 32,
+      "end": 39,
+      "qid": "Q1102286",
+      "wikidata_label": "Juventius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Roman comic poet",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1102286"
+    },
+    {
+      "surface_form": "Amori",
+      "lemma": "Amor",
+      "ner_label": "PERSON",
+      "start": 355,
+      "end": 361,
+      "qid": "Q5011",
+      "wikidata_label": "Cupid",
+      "wikidata_type": [
+        "Q22989102",
+        "Q5"
+      ],
+      "description": "Roman deity, counterpart of Eros",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5011"
+    }
+  ]
+}

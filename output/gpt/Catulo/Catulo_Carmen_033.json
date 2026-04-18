@@ -1,0 +1,20 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_033.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Vibenni",
+      "lemma": "Vibennius",
+      "ner_label": "PERSON",
+      "start": 29,
+      "end": 36,
+      "qid": "Q117837748",
+      "wikidata_label": "Vibennius (Pauly-Wissowa)",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q117837748"
+    }
+  ]
+}

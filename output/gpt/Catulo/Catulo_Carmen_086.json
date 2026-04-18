@@ -1,0 +1,48 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_086.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Quintia",
+      "lemma": "Quintia",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 7,
+      "qid": "Q47015597",
+      "wikidata_label": "Quintia",
+      "wikidata_type": [
+        "Q47015597"
+      ],
+      "description": "female given name",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q47015597"
+    },
+    {
+      "surface_form": "Lesbia",
+      "lemma": "Lesbia",
+      "ner_label": "PERSON",
+      "start": 120,
+      "end": 126,
+      "qid": "Q1235482",
+      "wikidata_label": "Lesbia",
+      "wikidata_type": [
+        "Q1235482"
+      ],
+      "description": "lover of Catullus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1235482"
+    },
+    {
+      "surface_form": "Veneres",
+      "lemma": "Venus",
+      "ner_label": "PERSON",
+      "start": 186,
+      "end": 193,
+      "qid": "Q47652",
+      "wikidata_label": "Venus",
+      "wikidata_type": [
+        "Q47652"
+      ],
+      "description": "Roman goddess of love, sexuality, procreation and pleasure",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q47652"
+    }
+  ]
+}

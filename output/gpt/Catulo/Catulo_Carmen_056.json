@@ -1,0 +1,62 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_056.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Cato",
+      "lemma": "Cato",
+      "ner_label": "PERSON",
+      "start": 19,
+      "end": 23,
+      "qid": "Q11015791",
+      "wikidata_label": "Cato",
+      "wikidata_type": [
+        "Q11015791"
+      ],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11015791"
+    },
+    {
+      "surface_form": "Cato",
+      "lemma": "Cato",
+      "ner_label": "PERSON",
+      "start": 74,
+      "end": 78,
+      "qid": "Q11015791",
+      "wikidata_label": "Cato",
+      "wikidata_type": [
+        "Q11015791"
+      ],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11015791"
+    },
+    {
+      "surface_form": "Catullum",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 89,
+      "end": 97,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": [
+        "Q163079"
+      ],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    },
+    {
+      "surface_form": "Dionae",
+      "lemma": "Dione",
+      "ner_label": "PERSON",
+      "start": 168,
+      "end": 174,
+      "qid": "Q2441485",
+      "wikidata_label": "Dione",
+      "wikidata_type": [
+        "Q2441485"
+      ],
+      "description": "female given name",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2441485"
+    }
+  ]
+}

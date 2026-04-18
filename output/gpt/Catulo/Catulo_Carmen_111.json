@@ -1,0 +1,18 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_111.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Aufilena",
+      "lemma": "Aufilena",
+      "ner_label": "PERSON",
+      "start": 1,
+      "end": 9,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    }
+  ]
+}

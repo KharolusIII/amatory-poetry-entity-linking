@@ -1,0 +1,34 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_074.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gellius",
+      "lemma": "Gellius",
+      "ner_label": "PERSON",
+      "start": 1,
+      "end": 8,
+      "qid": "Q32979209",
+      "wikidata_label": "Gellius",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979209"
+    },
+    {
+      "surface_form": "Harpocratem",
+      "lemma": "Harpocrates",
+      "ner_label": "PERSON",
+      "start": 120,
+      "end": 132,
+      "qid": "Q787492",
+      "wikidata_label": "Harpocrates",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "God-child in Egyptian mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q787492"
+    }
+  ]
+}

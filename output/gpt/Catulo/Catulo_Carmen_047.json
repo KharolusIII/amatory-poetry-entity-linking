@@ -1,0 +1,86 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_047.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Porci",
+      "lemma": "Porcius",
+      "ner_label": "PERSON",
+      "start": 1,
+      "end": 6,
+      "qid": "Q32979368",
+      "wikidata_label": "Porcius",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979368"
+    },
+    {
+      "surface_form": "Socration",
+      "lemma": "Socration",
+      "ner_label": "PERSON",
+      "start": 9,
+      "end": 18,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Pisonis",
+      "lemma": "Piso",
+      "ner_label": "PERSON",
+      "start": 32,
+      "end": 39,
+      "qid": "Q235598",
+      "wikidata_label": "Piso",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q235598"
+    },
+    {
+      "surface_form": "Veraniolo",
+      "lemma": "Veraniolus",
+      "ner_label": "PERSON",
+      "start": 70,
+      "end": 80,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Fabullo",
+      "lemma": "Fabullus",
+      "ner_label": "PERSON",
+      "start": 83,
+      "end": 91,
+      "qid": "Q116812828",
+      "wikidata_label": "Fabullus 1 (Pauly-Wissowa)",
+      "wikidata_type": [
+        "Q13442814"
+      ],
+      "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q116812828"
+    },
+    {
+      "surface_form": "Priapus",
+      "lemma": "Priapus",
+      "ner_label": "PERSON",
+      "start": 110,
+      "end": 117,
+      "qid": "Q206878",
+      "wikidata_label": "Priapus",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "ancient Greek deity",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q206878"
+    }
+  ]
+}

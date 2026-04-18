@@ -1,0 +1,151 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_039.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Egnatius",
+      "lemma": "Egnatius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 9,
+      "qid": "Q987887",
+      "wikidata_label": "Egnatius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Roman poet",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q987887"
+    },
+    {
+      "surface_form": "Egnati",
+      "lemma": "Egnatius",
+      "ner_label": "PERSON",
+      "start": 246,
+      "end": 252,
+      "qid": "Q987887",
+      "wikidata_label": "Egnatius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "ancient Roman poet",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q987887"
+    },
+    {
+      "surface_form": "Sabinus",
+      "lemma": "Sabinus",
+      "ner_label": "NORP",
+      "start": 277,
+      "end": 284,
+      "country": "Sabini",
+      "qid": "Q108356",
+      "wikidata_label": "Sabines",
+      "wikidata_type": [
+        "Q16334295"
+      ],
+      "description": "ancient Italic people",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q108356"
+    },
+    {
+      "surface_form": "Tiburs",
+      "lemma": "Tiburs",
+      "ner_label": "NORP",
+      "start": 289,
+      "end": 295,
+      "country": "Tibur",
+      "qid": "Q2273010",
+      "wikidata_label": "Tibur",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "ancient city of Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2273010"
+    },
+    {
+      "surface_form": "Umber",
+      "lemma": "Umber",
+      "ner_label": "NORP",
+      "start": 307,
+      "end": 312,
+      "country": "Umbria",
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": [],
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Etruscus",
+      "lemma": "Etruscus",
+      "ner_label": "NORP",
+      "start": 326,
+      "end": 334,
+      "country": "Etruria",
+      "qid": "Q17161",
+      "wikidata_label": "Etruscans",
+      "wikidata_type": [
+        "Q41710"
+      ],
+      "description": "ancient civilization on the Appenine Peninsula",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q17161"
+    },
+    {
+      "surface_form": "Lanuvinus",
+      "lemma": "Lanuvinus",
+      "ner_label": "NORP",
+      "start": 344,
+      "end": 353,
+      "country": "Lanuvium",
+      "qid": "Q2832670",
+      "wikidata_label": "Lanuvium",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "ancient city and archaeological site in Lavinio, Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2832670"
+    },
+    {
+      "surface_form": "Transpadanus",
+      "lemma": "Transpadanus",
+      "ner_label": "NORP",
+      "start": 374,
+      "end": 386,
+      "country": "Transpadana",
+      "qid": "Q651732",
+      "wikidata_label": "Regio XI Transpadana",
+      "wikidata_type": [
+        "Q82794"
+      ],
+      "description": "region of Augustan Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q651732"
+    },
+    {
+      "surface_form": "Celtiber",
+      "lemma": "Celtiber",
+      "ner_label": "NORP",
+      "start": 497,
+      "end": 505,
+      "country": "Celtiberia",
+      "qid": "Q5011445",
+      "wikidata_label": "Celtiberians",
+      "wikidata_type": [
+        "Q16334295"
+      ],
+      "description": "ancient Celtic peoples of the Iberian Peninsula",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5011445"
+    },
+    {
+      "surface_form": "Celtiberia",
+      "lemma": "Celtiberia",
+      "ner_label": "LOC",
+      "start": 507,
+      "end": 518,
+      "qid": "Q11913408",
+      "wikidata_label": "Celtiberia",
+      "wikidata_type": [
+        "Q82794"
+      ],
+      "description": "territory of the Iberian peninsula where the Celtiberian tribes lived",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11913408"
+    }
+  ]
+}

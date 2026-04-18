@@ -1,0 +1,388 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_022.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Suffenus",
+      "lemma": "Suffenus",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 8,
+      "qid": null,
+      "same_as": [],
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "score": null,
+      "wikidata_url": null,
+      "candidates": [
+        {
+          "qid": "Q93265598",
+          "label": "Suffenus",
+          "description": "genus of Hemiptera",
+          "score": 0.27332370206713674,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q113105408",
+          "label": "Suffenus fusconervosus",
+          "description": "taxon, (Motschulsky, 1863) species of rhyparochromidae",
+          "score": 0.18362258851528168,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Uare",
+      "lemma": "Uarus",
+      "ner_label": "PERSON",
+      "start": 16,
+      "end": 20,
+      "qid": "Q19002882",
+      "same_as": [
+        "Väre",
+        "Väre",
+        "Väre",
+        "Väre"
+      ],
+      "wikidata_label": "Henry Väre",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Finnish botanist",
+      "score": 0.42554209887981415,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q19002882",
+      "candidates": [
+        {
+          "qid": "Q19002882",
+          "label": "Henry Väre",
+          "description": "Finnish botanist",
+          "score": 0.42554209887981415,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q134059",
+          "label": "Uaru",
+          "description": "genus of fishes",
+          "score": 0.26735854645570123,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q21493457",
+          "label": "Vare",
+          "description": "nomen gentilicium",
+          "score": 0.26690219963590306,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q60674700",
+          "label": "Varé",
+          "description": "nomen gentilicium",
+          "score": 0.2644926827649276,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q42776",
+          "label": "Varena",
+          "description": "Italiae municipium",
+          "score": 0.2531069613695145,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q496056",
+          "label": "Varel",
+          "description": "town in the district of Friesland, in Lower Saxony, Germany",
+          "score": 0.2468321273724238,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q133997300",
+            "http://www.wikidata.org/entity/Q42744322",
+            "http://www.wikidata.org/entity/Q2267870",
+            "http://www.wikidata.org/entity/Q3957"
+          ]
+        },
+        {
+          "qid": "Q33059989",
+          "label": "Varela",
+          "description": "nomen gentilicium",
+          "score": 0.2396010186771552,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q27619",
+          "label": "Varennes-Vauzelles",
+          "description": "commune in Nièvre, France",
+          "score": 0.23460601727167762,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1383802",
+          "label": "Varennes-sur-Loire",
+          "description": "commune in Maine-et-Loire, France",
+          "score": 0.2327278603929462,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q6450052",
+          "label": "Kwale",
+          "description": "lingua",
+          "score": 0.2324633762985468,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1288568",
+            "http://www.wikidata.org/entity/Q34770"
+          ]
+        },
+        {
+          "qid": "Q15283512",
+          "label": "Warekena",
+          "description": "gruppo etnico del Brasile e del Venezuela",
+          "score": 0.23111551105976108,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q103817"
+          ]
+        },
+        {
+          "qid": "Q40815",
+          "label": "Varedeum",
+          "description": "Italiae municipium",
+          "score": 0.2304667553305626,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q816277",
+          "label": "Varengeville-sur-Mer",
+          "description": "commune in Seine-Maritime, France",
+          "score": 0.2287882603208224,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q59220",
+          "label": "Varennae",
+          "description": "commune Franciae",
+          "score": 0.22633990183472635,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q6285",
+          "label": "Baretium",
+          "description": "Italiae municipium",
+          "score": 0.22245570939779283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q956214",
+            "http://www.wikidata.org/entity/Q747074",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q27870066",
+          "label": "Väre",
+          "description": "nomen gentilicium",
+          "score": 0.21359876493612925,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q512351",
+          "label": "Varennes-sur-Allier",
+          "description": "commune in Allier, France",
+          "score": 0.21063197169830833,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q3550146",
+          "label": "Waray people",
+          "description": "ethnic group",
+          "score": 0.20828226790978357,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41710"
+          ]
+        },
+        {
+          "qid": "Q34279",
+          "label": "Waray",
+          "description": "lingua",
+          "score": 0.20692114174365997,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1288568",
+            "http://www.wikidata.org/entity/Q34770"
+          ]
+        },
+        {
+          "qid": "Q40303",
+          "label": "Vareglatum",
+          "description": "Italiae municipium",
+          "score": 0.20289560045514787,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q696041",
+          "label": "Varennes-Jarcy",
+          "description": "commune in Essonne, France",
+          "score": 0.1957722459236781,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q129675415",
+          "label": "Uare (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.1856232429544131,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q105653349",
+          "label": "Universal Academy Records",
+          "description": "Record label",
+          "score": 0.18387355770915748,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q41176",
+            "http://www.wikidata.org/entity/Q18127"
+          ]
+        },
+        {
+          "qid": "Q1091095",
+          "label": "Warekena",
+          "description": "lingua",
+          "score": 0.16997743412852287,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1288568",
+            "http://www.wikidata.org/entity/Q34770"
+          ]
+        },
+        {
+          "qid": "Q998074",
+          "label": "Varecia variegata",
+          "description": "species of mammal",
+          "score": 0.1681185148656368,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q516703",
+          "label": "Varecia rubra",
+          "description": "species of mammal",
+          "score": 0.16161051014766975,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q622974",
+          "label": "Hocken Collections",
+          "description": "research library, historical archive, and art gallery in Dunedin, New Zealand (formerly the Hocken Linrary)",
+          "score": 0.16039640913407008,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q811979",
+            "http://www.wikidata.org/entity/Q207694",
+            "http://www.wikidata.org/entity/Q166118",
+            "http://www.wikidata.org/entity/Q7075"
+          ]
+        },
+        {
+          "qid": "Q1655707",
+          "label": "Iaret",
+          "description": "Altägyptische Gottheit",
+          "score": 0.1546868048608303,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q205985"
+          ]
+        },
+        {
+          "qid": "Q16299",
+          "label": "Provincia Baretiensis",
+          "description": "province of Italy",
+          "score": 0.15377055338397622,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15089"
+          ]
+        },
+        {
+          "qid": "Q57601344",
+          "label": "Q57601344",
+          "description": "",
+          "score": 0.08544361414387822,
+          "instance_of": []
+        },
+        {
+          "qid": "Q12072832",
+          "label": "Q12072832",
+          "description": "",
+          "score": 0.03552668951451779,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q35127"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Suffenum",
+      "lemma": "Suffenus",
+      "ner_label": "LOC",
+      "start": 748,
+      "end": 756,
+      "qid": "Q93265598",
+      "same_as": [],
+      "wikidata_label": "Suffenus",
+      "wikidata_type": [
+        "Q16521"
+      ],
+      "description": "genus of Hemiptera",
+      "score": 0.32142652571201324,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q93265598",
+      "candidates": [
+        {
+          "qid": "Q93265598",
+          "label": "Suffenus",
+          "description": "genus of Hemiptera",
+          "score": 0.32142652571201324,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q113105408",
+          "label": "Suffenus fusconervosus",
+          "description": "taxon, (Motschulsky, 1863) species of rhyparochromidae",
+          "score": 0.2547518748044968,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

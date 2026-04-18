@@ -1,0 +1,34 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_112.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Naso",
+      "lemma": "Naso",
+      "ner_label": "PERSON",
+      "start": 18,
+      "end": 22,
+      "qid": "Q25510268",
+      "wikidata_label": "Naso",
+      "wikidata_type": [
+        "Q25510268"
+      ],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q25510268"
+    },
+    {
+      "surface_form": "Naso",
+      "lemma": "Naso",
+      "ner_label": "PERSON",
+      "start": 44,
+      "end": 48,
+      "qid": "Q25510268",
+      "wikidata_label": "Naso",
+      "wikidata_type": [
+        "Q25510268"
+      ],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q25510268"
+    }
+  ]
+}

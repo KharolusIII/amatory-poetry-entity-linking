@@ -1,0 +1,1561 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_035.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Caecilio",
+      "lemma": "Caecilius",
+      "ner_label": "PERSON",
+      "start": 32,
+      "end": 40,
+      "qid": "Q66384729",
+      "same_as": [
+        "Pseudo-Caecilius",
+        "Pseudo-Caecilius Balbus",
+        "Pseudo-Cecilio Balbo",
+        "Pseudo-Cecilio Balbo",
+        "Pseudo-Caecilius Balbus",
+        "Caecilius",
+        "Cecilio Balbo"
+      ],
+      "wikidata_label": "Caecilius Balbus",
+      "wikidata_type": [
+        "Q92306274",
+        "Q5"
+      ],
+      "description": "autore medievale",
+      "score": 0.57335663408041,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q66384729",
+      "candidates": [
+        {
+          "qid": "Q66384729",
+          "label": "Caecilius Balbus",
+          "description": "autore medievale",
+          "score": 0.57335663408041,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q92306274",
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1243793",
+          "label": "Quintus Caecilius Epirota",
+          "description": "Roman grammarian",
+          "score": 0.5090836209975756,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q107111797",
+          "label": "Metellus",
+          "description": "Roman official, Monetalis c. 192 AD",
+          "score": 0.44113792881369596,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q32978976",
+          "label": "Caecilius",
+          "description": "Romanum nomen",
+          "score": 0.3739738533894221,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q10439152",
+          "label": "Caecilius",
+          "description": "genus of insects",
+          "score": 0.3473233342170715,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q350781",
+          "label": "Caecilius Statius",
+          "description": "Roman comic poet (c. 220 BC – c. 166 BC)",
+          "score": 0.34573862233987224,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18914744",
+          "label": "Caeciliusinae",
+          "description": "subfamily of insects",
+          "score": 0.3155626543543556,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q94576807",
+          "label": "Caecilius Wagner",
+          "description": "(1750-1784)",
+          "score": 0.315177260518074,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1952486",
+          "label": "Caeciliusidae",
+          "description": "family of insects",
+          "score": 0.31434726498343724,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q34485555",
+          "label": "Caecilius 136 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.30249563241214084,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34621906",
+          "label": "Caecilionicum (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.30008721889944767,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q34485572",
+          "label": "Caecilius 138 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.29926445567817017,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q209102",
+          "label": "Lucius Caecilius Firmianus Lactantius",
+          "description": "Roman Christian author (c. 250 - c. 325)",
+          "score": 0.29719320865053883,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q515249",
+          "label": "Caecilius Calactinus",
+          "description": "Greek critic and rhetorician during the reign of Augustus",
+          "score": 0.2960559673309326,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q34484149",
+          "label": "Caecilius 77 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.29582563617207985,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q19825",
+          "label": "Caecilius Ioannes Rhodes",
+          "description": "British businessman, mining magnate and politician in South Africa (1853-1902)",
+          "score": 0.2955909505938038,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q34484498",
+          "label": "Caecilius 117 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.29230923289269733,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q178103",
+          "label": "Caecilius Powell",
+          "description": "British physicist",
+          "score": 0.28749573695659636,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q20668750",
+          "label": "Caecilius 57 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2874375639198063,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q33188436",
+          "label": "Caeciliusoidea",
+          "description": "superfamily of insects",
+          "score": 0.28699226496012314,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5016714",
+          "label": "Caeciliusetae",
+          "description": "infraorder of insects",
+          "score": 0.2779947698793628,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q72267",
+          "label": "Caecilius B. DeMille",
+          "description": "American film director, producer and actor (1881–1959)",
+          "score": 0.2757583982985595,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q363972",
+          "label": "Caecilius Harland Underwood",
+          "description": "American politician (1922–2008)",
+          "score": 0.21811006597850635,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Ueronam",
+      "lemma": "Uerona",
+      "ner_label": "PERSON",
+      "start": 61,
+      "end": 68,
+      "qid": "Q47128033",
+      "same_as": [
+        "Verona",
+        "Verona",
+        "Verona",
+        "Verona"
+      ],
+      "wikidata_label": "O. Verona",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "mycologist (fl. 1933)",
+      "score": 0.509450900554657,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q47128033",
+      "candidates": [
+        {
+          "qid": "Q47128033",
+          "label": "O. Verona",
+          "description": "mycologist (fl. 1933)",
+          "score": 0.509450900554657,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q68027",
+          "label": "Verona Pooth",
+          "description": "German television personality",
+          "score": 0.4249435037103566,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q8639",
+          "label": "Hellas Verona Football Club",
+          "description": "Italian football club based in Verona, Veneto",
+          "score": 0.36055984000364943,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q476028"
+          ]
+        },
+        {
+          "qid": "Q37452460",
+          "label": "Verona",
+          "description": "nomen gentilicium",
+          "score": 0.3558675463000934,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1433197",
+          "label": "Verona Villafranca Airport",
+          "description": "international airport serving Verona, Italy",
+          "score": 0.3409335166215897,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q94993988",
+            "http://www.wikidata.org/entity/Q1248784",
+            "http://www.wikidata.org/entity/Q695850"
+          ]
+        },
+        {
+          "qid": "Q2028",
+          "label": "Verona",
+          "description": "Italiae municipium",
+          "score": 0.330030956864357,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4115680",
+            "http://www.wikidata.org/entity/Q1549591",
+            "http://www.wikidata.org/entity/Q747074",
+            "http://www.wikidata.org/entity/Q702492",
+            "http://www.wikidata.org/entity/Q515"
+          ]
+        },
+        {
+          "qid": "Q3708365",
+          "label": "Verona",
+          "description": "town in Oneida County, New York, United States of America",
+          "score": 0.32117176453272506,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q106071004",
+            "http://www.wikidata.org/entity/Q15127012"
+          ]
+        },
+        {
+          "qid": "Q314585",
+          "label": "Véronne",
+          "description": "commune in Drôme, France",
+          "score": 0.3196323613325755,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1182094",
+          "label": "Verona",
+          "description": "borough in Allegheny County, Pennsylvania, United States",
+          "score": 0.3125610152880351,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777120"
+          ]
+        },
+        {
+          "qid": "Q959082",
+          "label": "Verona",
+          "description": "city in Lawrence County, Missouri, United States",
+          "score": 0.3115906725327174,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829"
+          ]
+        },
+        {
+          "qid": "Q1087483",
+          "label": "Verona",
+          "description": "township in Essex County, New Jersey, United States",
+          "score": 0.31079394916693376,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7830213",
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q1569520",
+          "label": "Verona",
+          "description": "city in Dane County, Wisconsin, United States",
+          "score": 0.305546502272288,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15221373"
+          ]
+        },
+        {
+          "qid": "Q12805580",
+          "label": "Verona",
+          "description": "praenomen femininum",
+          "score": 0.2945016384124756,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q11879590"
+          ]
+        },
+        {
+          "qid": "Q2998532",
+          "label": "Verona",
+          "description": "census-designated place (CDP) in Augusta County, Virginia, United States",
+          "score": 0.29291051502029103,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17343829",
+            "http://www.wikidata.org/entity/Q498162"
+          ]
+        },
+        {
+          "qid": "Q867136",
+          "label": "Verona",
+          "description": "city in Lee County, Mississippi, United States",
+          "score": 0.28702090034882227,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829"
+          ]
+        },
+        {
+          "qid": "Q7922371",
+          "label": "Veronaea",
+          "description": "genus of fungi",
+          "score": 0.2818208639110838,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q16314",
+          "label": "Provincia Veronensis",
+          "description": "one of seven provinces in the Italian region Veneto",
+          "score": 0.26949447194735204,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15089"
+          ]
+        },
+        {
+          "qid": "Q827041",
+          "label": "Verona (Bohemia)",
+          "description": "town in the Czech Republic",
+          "score": 0.2678896327361916,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15978299",
+            "http://www.wikidata.org/entity/Q8452914",
+            "http://www.wikidata.org/entity/Q7841907",
+            "http://www.wikidata.org/entity/Q7819319",
+            "http://www.wikidata.org/entity/Q5153359"
+          ]
+        },
+        {
+          "qid": "Q153642",
+          "label": "(4335) Verona",
+          "description": "asteroides",
+          "score": 0.20423054993152623,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q109969165",
+          "label": "Verona",
+          "description": "medieval saint",
+          "score": 0.11164299249649051,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q21070568"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Comi",
+      "lemma": "Comum",
+      "ner_label": "LOC",
+      "start": 89,
+      "end": 93,
+      "qid": "Q37442351",
+      "same_as": [],
+      "wikidata_label": "Comi",
+      "wikidata_type": [
+        "Q101352"
+      ],
+      "description": "nomen gentilicium",
+      "score": 0.3312751779953638,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q37442351",
+      "candidates": [
+        {
+          "qid": "Q37442351",
+          "label": "Comi",
+          "description": "nomen gentilicium",
+          "score": 0.3312751779953638,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q1004",
+          "label": "narratio picta",
+          "description": "creative work in which images and text convey information such as narratives",
+          "score": 0.31708727071682613,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q56055944",
+            "http://www.wikidata.org/entity/Q4263830",
+            "http://www.wikidata.org/entity/Q223393"
+          ]
+        },
+        {
+          "qid": "Q245068",
+          "label": "comedian",
+          "description": "person who seeks to entertain an audience, primarily by making them laugh",
+          "score": 0.3104527229070664,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q103810966",
+            "http://www.wikidata.org/entity/Q12737077",
+            "http://www.wikidata.org/entity/Q28640"
+          ]
+        },
+        {
+          "qid": "Q626537",
+          "label": "Comineum",
+          "description": "commune in Nord, France",
+          "score": 0.3061969511401959,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q902814",
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q116761659",
+          "label": "Comi",
+          "description": "praenomen masculinum",
+          "score": 0.27308513298630716,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q838581",
+          "label": "comitative case",
+          "description": "casus grammaticus",
+          "score": 0.2712634561955929,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q128234"
+          ]
+        },
+        {
+          "qid": "Q14406742",
+          "label": "comic book series",
+          "description": "group of published comic stories typically sharing the same title",
+          "score": 0.2586520712971687,
+          "instance_of": []
+        },
+        {
+          "qid": "Q1141470",
+          "label": "double act",
+          "description": "two comedians who perform together as a single act",
+          "score": 0.25840448271769745,
+          "instance_of": []
+        },
+        {
+          "qid": "Q715301",
+          "label": "comics artist",
+          "description": "person who creates the artwork for comics",
+          "score": 0.24295866101980207,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28640"
+          ]
+        },
+        {
+          "qid": "Q1760610",
+          "label": "Liber nubeculatus",
+          "description": "publication type, book of comic art",
+          "score": 0.24237998142838477,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26971562",
+            "http://www.wikidata.org/entity/Q18602566"
+          ]
+        },
+        {
+          "qid": "Q178283",
+          "label": "Comitatus Limericensis",
+          "description": "county in Ireland",
+          "score": 0.24106403226653733,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q179872"
+          ]
+        },
+        {
+          "qid": "Q184469",
+          "label": "Comitatus Kerriensis",
+          "description": "county in Ireland",
+          "score": 0.2390590561780275,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q179872"
+          ]
+        },
+        {
+          "qid": "Q162475",
+          "label": "Comitatus Corcagiensis",
+          "description": "county in Ireland",
+          "score": 0.23788619125882782,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q179872"
+          ]
+        },
+        {
+          "qid": "Q3137818",
+          "label": "Comitas",
+          "description": "genus of molluscs",
+          "score": 0.2292957988652316,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q40231",
+          "label": "Comitia",
+          "description": "process by which a population chooses the holder of a public office",
+          "score": 0.22879403802481563,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3249551"
+          ]
+        },
+        {
+          "qid": "Q169923",
+          "label": "Comitatus Gallivensis",
+          "description": "county in Ireland",
+          "score": 0.2280259836713473,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q179872"
+          ]
+        },
+        {
+          "qid": "Q1114461",
+          "label": "comics character",
+          "description": "fictional character in comics",
+          "score": 0.22467380484206634,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q112265308"
+          ]
+        },
+        {
+          "qid": "Q183544",
+          "label": "Comitatus Midiensis",
+          "description": "county in Ireland, formerly known as East Meath",
+          "score": 0.22406336982752761,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q179872"
+          ]
+        },
+        {
+          "qid": "Q178626",
+          "label": "Comitatus Maigonensis",
+          "description": "county in Ireland",
+          "score": 0.22395727880073316,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q179872"
+          ]
+        },
+        {
+          "qid": "Q838795",
+          "label": "comic strip",
+          "description": "short serialized comics",
+          "score": 0.22280786001682285,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q26971562"
+          ]
+        },
+        {
+          "qid": "Q181862",
+          "label": "Comitatus Clarensis",
+          "description": "county in Ireland",
+          "score": 0.2193209080251993,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q179872"
+          ]
+        },
+        {
+          "qid": "Q2831984",
+          "label": "comic book album",
+          "description": "book with one or more comics",
+          "score": 0.21543647826594464,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q104624828"
+          ]
+        },
+        {
+          "qid": "Q179437",
+          "label": "Comitatus Roscomensis",
+          "description": "county in Ireland",
+          "score": 0.20968698526422183,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q179872"
+          ]
+        },
+        {
+          "qid": "Q184594",
+          "label": "Comitatus Waterfordiensis",
+          "description": "county in Ireland",
+          "score": 0.20171969527999561,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q179872"
+          ]
+        },
+        {
+          "qid": "Q108143",
+          "label": "Didacopolis Comitatus",
+          "description": "county in California, United States",
+          "score": 0.19624864165765651,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13212489"
+          ]
+        },
+        {
+          "qid": "Q184618",
+          "label": "Comitatus Tiperariensis",
+          "description": "county in Ireland",
+          "score": 0.19396339053908984,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q19953632"
+          ]
+        },
+        {
+          "qid": "Q179424",
+          "label": "Comitatus Dungalensis",
+          "description": "county in Ireland",
+          "score": 0.18247953409949938,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q179872"
+          ]
+        },
+        {
+          "qid": "Q173500",
+          "label": "Comitatus Eblanensis",
+          "description": "county of Ireland",
+          "score": 0.18243362517311024,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q19953632"
+          ]
+        },
+        {
+          "qid": "Q51343652",
+          "label": "Q51343652",
+          "description": "online biographical reference work on cartoonists",
+          "score": 0.1749618562310934,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q35127",
+            "http://www.wikidata.org/entity/Q13136"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Larium",
+      "lemma": "lares",
+      "ner_label": "LOC",
+      "start": 101,
+      "end": 107,
+      "qid": "Q5970070",
+      "same_as": [
+        "Lares, Puerto Rico",
+        "Lares (Puerto Rico)",
+        "Lares (Lares)",
+        "Lares Barrio",
+        "Lares, Lares",
+        "Barrio Lares"
+      ],
+      "wikidata_label": "Lares",
+      "wikidata_type": [
+        "Q3677932"
+      ],
+      "description": "barrio in Lares, Puerto Rico",
+      "score": 0.32916021595398587,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5970070",
+      "candidates": [
+        {
+          "qid": "Q5970070",
+          "label": "Lares",
+          "description": "barrio in Lares, Puerto Rico",
+          "score": 0.32916021595398587,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3677932"
+          ]
+        },
+        {
+          "qid": "Q1026894",
+          "label": "Lares",
+          "description": "municipality in Puerto Rico",
+          "score": 0.3221391985813777,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q263639"
+          ]
+        },
+        {
+          "qid": "Q504377",
+          "label": "Lar",
+          "description": "guardian deities in ancient Roman religion",
+          "score": 0.3198058060805003,
+          "instance_of": []
+        },
+        {
+          "qid": "Q37542734",
+          "label": "Lares",
+          "description": "nomen gentilicium",
+          "score": 0.31961203465859095,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q3820198",
+          "label": "LARES",
+          "description": "compagnia aerea rumena",
+          "score": 0.31622306704521175,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4830453",
+            "http://www.wikidata.org/entity/Q46970"
+          ]
+        },
+        {
+          "qid": "Q104837259",
+          "label": "Larès",
+          "description": "nomen gentilicium",
+          "score": 0.29478160361448924,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q115504943",
+          "label": "Lares",
+          "description": "triangulation station in Bordalba, Spain",
+          "score": 0.29157526592413585,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q131862"
+          ]
+        },
+        {
+          "qid": "Q6489522",
+          "label": "Larium",
+          "description": "pagina discretiva Vicimediorum",
+          "score": 0.28936950117349625,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q6457090",
+          "label": "LARES",
+          "description": "electroacoustic enhancement system",
+          "score": 0.28650067895650866,
+          "instance_of": []
+        },
+        {
+          "qid": "Q21152563",
+          "label": "Lares",
+          "description": "academic journal",
+          "score": 0.2854917779564857,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1002697",
+            "http://www.wikidata.org/entity/Q737498"
+          ]
+        },
+        {
+          "qid": "Q1805907",
+          "label": "Lares",
+          "description": "titular see in Tunisia",
+          "score": 0.2813103045026461,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15217609"
+          ]
+        },
+        {
+          "qid": "Q21711950",
+          "label": "LARES",
+          "description": "French research center on social science",
+          "score": 0.2768945604562759,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q483242"
+          ]
+        },
+        {
+          "qid": "Q1805903",
+          "label": "Lares",
+          "description": "archaeological site in Tunisia",
+          "score": 0.2768198440472285,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q839954"
+          ]
+        },
+        {
+          "qid": "Q28553644",
+          "label": "Lares",
+          "description": "painting by Paul Nash",
+          "score": 0.2707356721162796,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3305213"
+          ]
+        },
+        {
+          "qid": "Q427370",
+          "label": "LARES",
+          "description": "satellite",
+          "score": 0.2658373281359673,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12832168",
+            "http://www.wikidata.org/entity/Q40218"
+          ]
+        },
+        {
+          "qid": "Q3312892",
+          "label": "Lares District",
+          "description": "district in Cusco, Peru",
+          "score": 0.22332096959938086,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2179958"
+          ]
+        },
+        {
+          "qid": "Q1264566",
+          "label": "Larestan County",
+          "description": "county in Fars Province, Iran",
+          "score": 0.18680675911406674,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q137535"
+          ]
+        },
+        {
+          "qid": "Q533958",
+          "label": "Gerard de Lairesse",
+          "description": "painter and engraver from the Northern Netherlands (1641-1711)",
+          "score": 0.12187059938907624,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Dindymi",
+      "lemma": "Dindymus",
+      "ner_label": "PERSON",
+      "start": 395,
+      "end": 402,
+      "qid": "Q5278019",
+      "same_as": [
+        "Dindymus",
+        "Dindyma"
+      ],
+      "wikidata_label": "Dindymon",
+      "wikidata_type": [
+        "Q1595289",
+        "Q8502"
+      ],
+      "description": "sacred mountain of ancient Phrygia",
+      "score": 0.34622867822647097,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5278019",
+      "candidates": [
+        {
+          "qid": "Q5278019",
+          "label": "Dindymon",
+          "description": "sacred mountain of ancient Phrygia",
+          "score": 0.34622867822647097,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1595289",
+            "http://www.wikidata.org/entity/Q8502"
+          ]
+        },
+        {
+          "qid": "Q20720035",
+          "label": "Dindymus",
+          "description": "genus of insects",
+          "score": 0.3430125415325165,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q95594615",
+          "label": "Dindymis (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.29804349544868675,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q21268442",
+          "label": "Dindymus fecialis",
+          "description": "species of insect",
+          "score": 0.2848462394475937,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q49414598",
+          "label": "Dindymus semirufus",
+          "description": "species of hemipterans",
+          "score": 0.28311427785800053,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q18231846",
+          "label": "Dindymus brevis",
+          "description": "species of hemipterans",
+          "score": 0.27876331164785056,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q136953424",
+          "label": "Dindymus lanius",
+          "description": "species of insect",
+          "score": 0.276583051228005,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q42307248",
+          "label": "Dindymus pulcher",
+          "description": "species of hemipterans",
+          "score": 0.2747563004493714,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q110657650",
+          "label": "Dindymus ventralis",
+          "description": "species of pyrrhocoridae",
+          "score": 0.26594093843148303,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q111234140",
+          "label": "Dindymus pectoralis",
+          "description": "taxon, (Schmidt, 1932) species of pyrrhocoridae",
+          "score": 0.2636547916465335,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q49414602",
+          "label": "Dindymus rutilans",
+          "description": "species of hemipterans",
+          "score": 0.2611989996433258,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5278017",
+          "label": "Dindymus versicolor",
+          "description": "species of insect",
+          "score": 0.2587841951184803,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q11143917",
+          "label": "Dindymus rubiginosus",
+          "description": "species of hemipterans",
+          "score": 0.25817716334547314,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q136953483",
+          "label": "Dindymus sanguineus",
+          "description": "species of insect",
+          "score": 0.25294222318463855,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q111234139",
+          "label": "Dindymus minutus",
+          "description": "taxon, (Bl?te, 1933) species of pyrrhocoridae",
+          "score": 0.24996328800916673,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q111234138",
+          "label": "Dindymus circumcinctus",
+          "description": "taxon, (St?l, 1863) species of pyrrhocoridae",
+          "score": 0.23425168424844744,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q134371177",
+          "label": "Dindymus albonotum",
+          "description": "taxon",
+          "score": 0.22879544823215558,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q131724760",
+          "label": "Q131724760",
+          "description": "species of insect",
+          "score": 0.11325259059667588,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Musa",
+      "lemma": "Musa",
+      "ner_label": "PERSON",
+      "start": 490,
+      "end": 494,
+      "qid": "Q123885476",
+      "same_as": [],
+      "wikidata_label": "Musa",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Indonesian politician (born 1995 in Dompu)",
+      "score": 0.5264516140023868,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q123885476",
+      "candidates": [
+        {
+          "qid": "Q123885476",
+          "label": "Musa",
+          "description": "Indonesian politician (born 1995 in Dompu)",
+          "score": 0.5264516140023868,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q123888449",
+          "label": "Musa",
+          "description": "Indonesian politician (born 1971 in Sungai Asam)",
+          "score": 0.5108538175622622,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q109719864",
+          "label": "Musa",
+          "description": "Indonesian political candidate",
+          "score": 0.5019243448972702,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q111364748",
+          "label": "Musa",
+          "description": "Afghan bomb maker and member of the Taliban",
+          "score": 0.4516893863677979,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q66016",
+          "label": "Musae",
+          "description": "goddess of the inspiration of literature, science and the arts",
+          "score": 0.35259385526180265,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28061975"
+          ]
+        },
+        {
+          "qid": "Q37545393",
+          "label": "Musa",
+          "description": "nomen gentilicium",
+          "score": 0.3507102633515993,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q503",
+          "label": "Musa",
+          "description": "fructus",
+          "score": 0.3152283564209938,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3314483"
+          ]
+        },
+        {
+          "qid": "Q106066292",
+          "label": "Musa",
+          "description": "Romanum cognomen",
+          "score": 0.314003498852253,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q66978294",
+          "label": "Musa",
+          "description": "praenomen masculinum",
+          "score": 0.31356934309005735,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q56693879",
+          "label": "Museu de Alcântara",
+          "description": "museum in Alcântara, Maranhão",
+          "score": 0.2997357196609179,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q33506"
+          ]
+        },
+        {
+          "qid": "Q8666090",
+          "label": "Musa",
+          "description": "genus plantarum",
+          "score": 0.29703360497951503,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q135452735",
+          "label": "MUSA",
+          "description": "2024 video game developed by LENACLASSY Inc.",
+          "score": 0.29638188183307645,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q4118996",
+          "label": "Mawza District",
+          "description": "District of Ta'izz Governorate, Yemen",
+          "score": 0.2952128280699253,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q6617100"
+          ]
+        },
+        {
+          "qid": "Q135286605",
+          "label": "Musa",
+          "description": "work by Raoul of Presles",
+          "score": 0.2886459082365036,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13136"
+          ]
+        },
+        {
+          "qid": "Q6584797",
+          "label": "Musa",
+          "description": "köy in İnebolu, Turkey",
+          "score": 0.2847716281811396,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q17051044"
+          ]
+        },
+        {
+          "qid": "Q156525",
+          "label": "Musaceae",
+          "description": "family of plants",
+          "score": 0.2641907843947411,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1095287",
+          "label": "Musa Çelebi",
+          "description": "Ottoman prince",
+          "score": 0.25462100470066074,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q132970",
+          "label": "Musa acuminata",
+          "description": "species of plant",
+          "score": 0.2477941703796387,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q114661",
+          "label": "(600) đĩ mẹ và con người và Sơn hahah",
+          "description": "asteroides",
+          "score": 0.24048445865511894,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3863"
+          ]
+        },
+        {
+          "qid": "Q94643",
+          "label": "Musa balbisiana",
+          "description": "species of plant",
+          "score": 0.22697236756745137,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q109709690",
+          "label": "Musa A. Haxhiu",
+          "description": "",
+          "score": 0.18882897893587747,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1990155",
+          "label": "Moses in Islam",
+          "description": "one of the most important prophets in Islam",
+          "score": 0.1514256156484286,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q168827"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Caecilio",
+      "lemma": "Caecilius",
+      "ner_label": "PERSON",
+      "start": 527,
+      "end": 535,
+      "qid": "Q66384729",
+      "same_as": [
+        "Pseudo-Caecilius",
+        "Pseudo-Caecilius Balbus",
+        "Pseudo-Cecilio Balbo",
+        "Pseudo-Cecilio Balbo",
+        "Pseudo-Caecilius Balbus",
+        "Caecilius",
+        "Cecilio Balbo"
+      ],
+      "wikidata_label": "Caecilius Balbus",
+      "wikidata_type": [
+        "Q92306274",
+        "Q5"
+      ],
+      "description": "autore medievale",
+      "score": 0.5139172931015491,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q66384729",
+      "candidates": [
+        {
+          "qid": "Q66384729",
+          "label": "Caecilius Balbus",
+          "description": "autore medievale",
+          "score": 0.5139172931015491,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q92306274",
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1243793",
+          "label": "Quintus Caecilius Epirota",
+          "description": "Roman grammarian",
+          "score": 0.46229132467737566,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q107111797",
+          "label": "Metellus",
+          "description": "Roman official, Monetalis c. 192 AD",
+          "score": 0.4378443638980388,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q10439152",
+          "label": "Caecilius",
+          "description": "genus of insects",
+          "score": 0.3258291974663734,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q32978976",
+          "label": "Caecilius",
+          "description": "Romanum nomen",
+          "score": 0.3242100315789382,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q18914744",
+          "label": "Caeciliusinae",
+          "description": "subfamily of insects",
+          "score": 0.31451156369664457,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q33188436",
+          "label": "Caeciliusoidea",
+          "description": "superfamily of insects",
+          "score": 0.2993881877997647,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1952486",
+          "label": "Caeciliusidae",
+          "description": "family of insects",
+          "score": 0.29392908296801823,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5016714",
+          "label": "Caeciliusetae",
+          "description": "infraorder of insects",
+          "score": 0.28891906521537086,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q20668750",
+          "label": "Caecilius 57 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2686797229287861,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q72267",
+          "label": "Caecilius B. DeMille",
+          "description": "American film director, producer and actor (1881–1959)",
+          "score": 0.2630600161593536,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q178103",
+          "label": "Caecilius Powell",
+          "description": "British physicist",
+          "score": 0.2542211638689041,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q34484149",
+          "label": "Caecilius 77 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2520879869995354,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34485555",
+          "label": "Caecilius 136 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.25135215604514405,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34485572",
+          "label": "Caecilius 138 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2481164732000284,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34484498",
+          "label": "Caecilius 117 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24415102833718583,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q34621906",
+          "label": "Caecilionicum (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24367699714394303,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q350781",
+          "label": "Caecilius Statius",
+          "description": "Roman comic poet (c. 220 BC – c. 166 BC)",
+          "score": 0.24316272863974936,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q209102",
+          "label": "Lucius Caecilius Firmianus Lactantius",
+          "description": "Roman Christian author (c. 250 - c. 325)",
+          "score": 0.23926160441417443,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q515249",
+          "label": "Caecilius Calactinus",
+          "description": "Greek critic and rhetorician during the reign of Augustus",
+          "score": 0.22624161389470104,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q94576807",
+          "label": "Caecilius Wagner",
+          "description": "(1750-1784)",
+          "score": 0.20892398449778554,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q19825",
+          "label": "Caecilius Ioannes Rhodes",
+          "description": "British businessman, mining magnate and politician in South Africa (1853-1902)",
+          "score": 0.190979253545855,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q363972",
+          "label": "Caecilius Harland Underwood",
+          "description": "American politician (1922–2008)",
+          "score": 0.167589740526417,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    }
+  ]
+}

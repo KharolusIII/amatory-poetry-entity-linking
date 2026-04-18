@@ -1,0 +1,20 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_089.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Gellius",
+      "lemma": "Gellius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 7,
+      "qid": "Q32979209",
+      "wikidata_label": "Gellius",
+      "wikidata_type": [
+        "Q12308941"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979209"
+    }
+  ]
+}

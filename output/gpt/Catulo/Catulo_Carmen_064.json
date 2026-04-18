@@ -1,0 +1,1378 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_064.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Peliaco",
+      "lemma": "Pelius",
+      "ner_label": "LOC",
+      "start": 0,
+      "end": 7,
+      "qid": "Q206644",
+      "wikidata_label": "Pelion",
+      "wikidata_type": [
+        "Q8502"
+      ],
+      "description": "mountain in Greece",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q206644"
+    },
+    {
+      "surface_form": "Neptuni",
+      "lemma": "Neptunus",
+      "ner_label": "PERSON",
+      "start": 54,
+      "end": 61,
+      "qid": "Q39854",
+      "wikidata_label": "Neptune",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "Roman god of the sea",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q39854"
+    },
+    {
+      "surface_form": "Phasidos",
+      "lemma": "Phasis",
+      "ner_label": "LOC",
+      "start": 75,
+      "end": 83,
+      "qid": "Q174906",
+      "wikidata_label": "Rioni River",
+      "wikidata_type": [
+        "Q4022"
+      ],
+      "description": "river in Georgia",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q174906"
+    },
+    {
+      "surface_form": "Aeeteos",
+      "lemma": "Aeeteus",
+      "ner_label": "NORP",
+      "start": 94,
+      "end": 102,
+      "qid": "Q170425",
+      "wikidata_label": "Aeetes",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "mythological king of Colchis",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q170425"
+    },
+    {
+      "surface_form": "Argivae",
+      "lemma": "Argivus",
+      "ner_label": "NORP",
+      "start": 124,
+      "end": 131,
+      "qid": "Q1117500",
+      "wikidata_label": "Argives",
+      "wikidata_type": [
+        "Q13317"
+      ],
+      "description": "citizens of Argos; used as a synonym for Greeks",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1117500"
+    },
+    {
+      "surface_form": "Colchis",
+      "lemma": "Colchis",
+      "ner_label": "LOC",
+      "start": 157,
+      "end": 163,
+      "qid": "Q172201",
+      "wikidata_label": "Colchis",
+      "wikidata_type": [
+        "Q1205306"
+      ],
+      "description": "ancient Georgian state on the coast of the Black Sea",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q172201"
+    },
+    {
+      "surface_form": "Amphitriten",
+      "lemma": "Amphitrite",
+      "ner_label": "PERSON",
+      "start": 314,
+      "end": 325,
+      "qid": "Q180902",
+      "wikidata_label": "Amphitrite",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "sea goddess in Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q180902"
+    },
+    {
+      "surface_form": "Nereides",
+      "lemma": "Nereis",
+      "ner_label": "NORP",
+      "start": 377,
+      "end": 385,
+      "qid": "Q54239",
+      "wikidata_label": "Nereid",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "sea nymphs (daughters of Nereus and Doris)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q54239"
+    },
+    {
+      "surface_form": "Thetidis",
+      "lemma": "Thetis",
+      "ner_label": "PERSON",
+      "start": 522,
+      "end": 530,
+      "qid": "Q181214",
+      "wikidata_label": "Thetis",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "Greek sea goddess, one of the Nereids",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q181214"
+    },
+    {
+      "surface_form": "Peleus",
+      "lemma": "Peleus",
+      "ner_label": "PERSON",
+      "start": 540,
+      "end": 546,
+      "qid": "Q178830",
+      "wikidata_label": "Peleus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "mythical king of the Myrmidons",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q178830"
+    },
+    {
+      "surface_form": "Thetis",
+      "lemma": "Thetis",
+      "ner_label": "PERSON",
+      "start": 563,
+      "end": 569,
+      "qid": "Q181214",
+      "wikidata_label": "Thetis",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "Greek sea goddess, one of the Nereids",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q181214"
+    },
+    {
+      "surface_form": "Thetidi",
+      "lemma": "Thetis",
+      "ner_label": "PERSON",
+      "start": 591,
+      "end": 598,
+      "qid": "Q181214",
+      "wikidata_label": "Thetis",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "Greek sea goddess, one of the Nereids",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q181214"
+    },
+    {
+      "surface_form": "Pelea",
+      "lemma": "Peleus",
+      "ner_label": "PERSON",
+      "start": 606,
+      "end": 611,
+      "qid": "Q178830",
+      "wikidata_label": "Peleus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "mythical king of the Myrmidons",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q178830"
+    },
+    {
+      "surface_form": "Thessaliae",
+      "lemma": "Thessalia",
+      "ner_label": "LOC",
+      "start": 670,
+      "end": 680,
+      "qid": "Q117630",
+      "wikidata_label": "Thessaly",
+      "wikidata_type": [
+        "Q1205306"
+      ],
+      "description": "region of Greece",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q117630"
+    },
+    {
+      "surface_form": "Peleu",
+      "lemma": "Peleus",
+      "ner_label": "PERSON",
+      "start": 713,
+      "end": 718,
+      "qid": "Q178830",
+      "wikidata_label": "Peleus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "mythical king of the Myrmidons",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q178830"
+    },
+    {
+      "surface_form": "Iuppiter",
+      "lemma": "Iuppiter",
+      "ner_label": "PERSON",
+      "start": 726,
+      "end": 734,
+      "qid": "Q33999",
+      "wikidata_label": "Jupiter",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "god in Roman mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q33999"
+    },
+    {
+      "surface_form": "Nereine",
+      "lemma": "Nereis",
+      "ner_label": "NORP",
+      "start": 771,
+      "end": 778,
+      "qid": "Q54239",
+      "wikidata_label": "Nereid",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "sea nymphs (daughters of Nereus and Doris)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q54239"
+    },
+    {
+      "surface_form": "Tethys",
+      "lemma": "Tethys",
+      "ner_label": "PERSON",
+      "start": 784,
+      "end": 790,
+      "qid": "Q184444",
+      "wikidata_label": "Tethys",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "Titanide and sea goddess in Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q184444"
+    },
+    {
+      "surface_form": "Oceanus",
+      "lemma": "Oceanus",
+      "ner_label": "PERSON",
+      "start": 818,
+      "end": 825,
+      "qid": "Q161419",
+      "wikidata_label": "Oceanus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "Titan and personification of the world-ocean in Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q161419"
+    },
+    {
+      "surface_form": "Thessalia",
+      "lemma": "Thessalia",
+      "ner_label": "LOC",
+      "start": 900,
+      "end": 909,
+      "qid": "Q117630",
+      "wikidata_label": "Thessaly",
+      "wikidata_type": [
+        "Q1205306"
+      ],
+      "description": "region of Greece",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q117630"
+    },
+    {
+      "surface_form": "Cieros",
+      "lemma": "Cieros",
+      "ner_label": "LOC",
+      "start": 1002,
+      "end": 1008,
+      "qid": "Q5119565",
+      "wikidata_label": "Cierium",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "ancient city of Thessaly",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5119565"
+    },
+    {
+      "surface_form": "Phthiotica Tempe",
+      "lemma": "Phthioticum Tempe",
+      "ner_label": "LOC",
+      "start": 1020,
+      "end": 1036,
+      "qid": "Q600645",
+      "wikidata_label": "Phthia",
+      "wikidata_type": [
+        "Q1205306"
+      ],
+      "description": "region in ancient Greece, home of the Myrmidons",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q600645"
+    },
+    {
+      "surface_form": "Crannonis",
+      "lemma": "Crannon",
+      "ner_label": "LOC",
+      "start": 1047,
+      "end": 1057,
+      "qid": "Q5182181",
+      "wikidata_label": "Crannon",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "ancient city in Thessaly",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5182181"
+    },
+    {
+      "surface_form": "Larisaea",
+      "lemma": "Larisaeus",
+      "ner_label": "NORP",
+      "start": 1070,
+      "end": 1078,
+      "qid": "Q423",
+      "wikidata_label": "Larissa",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "capital and largest city of the Thessaly region in Greece",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q423"
+    },
+    {
+      "surface_form": "Pharsalum",
+      "lemma": "Pharsalus",
+      "ner_label": "LOC",
+      "start": 1080,
+      "end": 1089,
+      "qid": "Q651139",
+      "wikidata_label": "Pharsalus",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "ancient Greek city-state in southern Thessaly",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q651139"
+    },
+    {
+      "surface_form": "Pharsalia",
+      "lemma": "Pharsalia",
+      "ner_label": "LOC",
+      "start": 1099,
+      "end": 1108,
+      "qid": "Q651139",
+      "wikidata_label": "Pharsalus",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "territory of Pharsalus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q651139"
+    },
+    {
+      "surface_form": "Diae",
+      "lemma": "Dia",
+      "ner_label": "LOC",
+      "start": 1227,
+      "end": 1231,
+      "qid": "Q130229",
+      "wikidata_label": "Naxos",
+      "wikidata_type": [
+        "Q131013"
+      ],
+      "description": "Greek island in the South Aegean",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q130229"
+    },
+    {
+      "surface_form": "Thesea",
+      "lemma": "Theseus",
+      "ner_label": "PERSON",
+      "start": 1232,
+      "end": 1238,
+      "qid": "Q149430",
+      "wikidata_label": "Theseus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "legendary king and founder-hero of Athens",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q149430"
+    },
+    {
+      "surface_form": "Ariadna",
+      "lemma": "Ariadna",
+      "ner_label": "PERSON",
+      "start": 1277,
+      "end": 1284,
+      "qid": "Q184874",
+      "wikidata_label": "Ariadne",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "daughter of Minos in Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q184874"
+    },
+    {
+      "surface_form": "Minois",
+      "lemma": "Minois",
+      "ner_label": "NORP",
+      "start": 1447,
+      "end": 1453,
+      "qid": "Q184874",
+      "wikidata_label": "Ariadne",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "daughter of Minos",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q184874"
+    },
+    {
+      "surface_form": "Androgeoneae",
+      "lemma": "Androgeoneus",
+      "ner_label": "NORP",
+      "start": 1547,
+      "end": 1559,
+      "qid": "Q473685",
+      "wikidata_label": "Androgeos",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "son of Minos",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q473685"
+    },
+    {
+      "surface_form": "Cecropiam",
+      "lemma": "Cecropius",
+      "ner_label": "NORP",
+      "start": 1602,
+      "end": 1611,
+      "qid": "Q1524",
+      "wikidata_label": "Athens",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "ancient city related to Cecrops",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1524"
+    },
+    {
+      "surface_form": "Minotauro",
+      "lemma": "Minotaurus",
+      "ner_label": "PERSON",
+      "start": 1627,
+      "end": 1637,
+      "qid": "Q47223",
+      "wikidata_label": "Minotaur",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "mythological creature from Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q47223"
+    },
+    {
+      "surface_form": "Theseus",
+      "lemma": "Theseus",
+      "ner_label": "PERSON",
+      "start": 1677,
+      "end": 1684,
+      "qid": "Q149430",
+      "wikidata_label": "Theseus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "legendary king and founder-hero of Athens",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q149430"
+    },
+    {
+      "surface_form": "Athenis",
+      "lemma": "Athenae",
+      "ner_label": "LOC",
+      "start": 1702,
+      "end": 1709,
+      "qid": "Q1524",
+      "wikidata_label": "Athens",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "ancient Greek city-state",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1524"
+    },
+    {
+      "surface_form": "Cretam",
+      "lemma": "Creta",
+      "ner_label": "LOC",
+      "start": 1737,
+      "end": 1743,
+      "qid": "Q34374",
+      "wikidata_label": "Crete",
+      "wikidata_type": [
+        "Q131013"
+      ],
+      "description": "island in Greece",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q34374"
+    },
+    {
+      "surface_form": "Cecropiae",
+      "lemma": "Cecropius",
+      "ner_label": "NORP",
+      "start": 1752,
+      "end": 1761,
+      "qid": "Q1524",
+      "wikidata_label": "Athens",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "ancient city related to Cecrops",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1524"
+    },
+    {
+      "surface_form": "Minoa",
+      "lemma": "Minos",
+      "ner_label": "PERSON",
+      "start": 1807,
+      "end": 1812,
+      "qid": "Q23148",
+      "wikidata_label": "Minos",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "mythical king of Crete",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q23148"
+    },
+    {
+      "surface_form": "Eurotae",
+      "lemma": "Eurotas",
+      "ner_label": "LOC",
+      "start": 1912,
+      "end": 1920,
+      "qid": "Q214349",
+      "wikidata_label": "Eurotas",
+      "wikidata_type": [
+        "Q4022"
+      ],
+      "description": "main river of Laconia",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q214349"
+    },
+    {
+      "surface_form": "Golgos",
+      "lemma": "Golgi",
+      "ner_label": "LOC",
+      "start": 2027,
+      "end": 2033,
+      "qid": "Q5580879",
+      "wikidata_label": "Golgoi",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "ancient city on Cyprus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5580879"
+    },
+    {
+      "surface_form": "Idalium",
+      "lemma": "Idalium",
+      "ner_label": "LOC",
+      "start": 2043,
+      "end": 2051,
+      "qid": "Q1656641",
+      "wikidata_label": "Idalium",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "ancient city on Cyprus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1656641"
+    },
+    {
+      "surface_form": "Theseus",
+      "lemma": "Theseus",
+      "ner_label": "PERSON",
+      "start": 2107,
+      "end": 2114,
+      "qid": "Q149430",
+      "wikidata_label": "Theseus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "legendary king and founder-hero of Athens",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q149430"
+    },
+    {
+      "surface_form": "Piraei",
+      "lemma": "Piraeus",
+      "ner_label": "LOC",
+      "start": 2152,
+      "end": 2158,
+      "qid": "Q189674",
+      "wikidata_label": "Piraeus",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "port of ancient Athens",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q189674"
+    },
+    {
+      "surface_form": "Gortynia",
+      "lemma": "Gortynius",
+      "ner_label": "NORP",
+      "start": 2182,
+      "end": 2190,
+      "qid": "Q216839",
+      "wikidata_label": "Gortyn",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "ancient city in Crete",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q216839"
+    },
+    {
+      "surface_form": "Androgeoneae",
+      "lemma": "Androgeoneus",
+      "ner_label": "NORP",
+      "start": 2242,
+      "end": 2254,
+      "qid": "Q473685",
+      "wikidata_label": "Androgeos",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "son of Minos",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q473685"
+    },
+    {
+      "surface_form": "Cecropiam",
+      "lemma": "Cecropius",
+      "ner_label": "NORP",
+      "start": 2309,
+      "end": 2318,
+      "qid": "Q1524",
+      "wikidata_label": "Athens",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "ancient city related to Cecrops",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1524"
+    },
+    {
+      "surface_form": "Minotauro",
+      "lemma": "Minotaurus",
+      "ner_label": "PERSON",
+      "start": 2334,
+      "end": 2344,
+      "qid": "Q47223",
+      "wikidata_label": "Minotaur",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "mythological creature from Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q47223"
+    },
+    {
+      "surface_form": "Theseus",
+      "lemma": "Theseus",
+      "ner_label": "PERSON",
+      "start": 2384,
+      "end": 2391,
+      "qid": "Q149430",
+      "wikidata_label": "Theseus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "legendary king and founder-hero of Athens",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q149430"
+    },
+    {
+      "surface_form": "Athenis",
+      "lemma": "Athenae",
+      "ner_label": "LOC",
+      "start": 2409,
+      "end": 2416,
+      "qid": "Q1524",
+      "wikidata_label": "Athens",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "ancient Greek city-state",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1524"
+    },
+    {
+      "surface_form": "Cretam",
+      "lemma": "Creta",
+      "ner_label": "LOC",
+      "start": 2444,
+      "end": 2450,
+      "qid": "Q34374",
+      "wikidata_label": "Crete",
+      "wikidata_type": [
+        "Q131013"
+      ],
+      "description": "island in Greece",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q34374"
+    },
+    {
+      "surface_form": "Cecropiae",
+      "lemma": "Cecropius",
+      "ner_label": "NORP",
+      "start": 2459,
+      "end": 2468,
+      "qid": "Q1524",
+      "wikidata_label": "Athens",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "ancient city related to Cecrops",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1524"
+    },
+    {
+      "surface_form": "Minoa",
+      "lemma": "Minos",
+      "ner_label": "PERSON",
+      "start": 2514,
+      "end": 2519,
+      "qid": "Q23148",
+      "wikidata_label": "Minos",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "mythical king of Crete",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q23148"
+    },
+    {
+      "surface_form": "Ariadna",
+      "lemma": "Ariadna",
+      "ner_label": "PERSON",
+      "start": 2577,
+      "end": 2584,
+      "qid": "Q184874",
+      "wikidata_label": "Ariadne",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "daughter of Minos in Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q184874"
+    },
+    {
+      "surface_form": "Theseus",
+      "lemma": "Theseus",
+      "ner_label": "PERSON",
+      "start": 2677,
+      "end": 2684,
+      "qid": "Q149430",
+      "wikidata_label": "Theseus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "legendary king and founder-hero of Athens",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q149430"
+    },
+    {
+      "surface_form": "Diae",
+      "lemma": "Dia",
+      "ner_label": "LOC",
+      "start": 2822,
+      "end": 2826,
+      "qid": "Q130229",
+      "wikidata_label": "Naxos",
+      "wikidata_type": [
+        "Q131013"
+      ],
+      "description": "Greek island in the South Aegean",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q130229"
+    },
+    {
+      "surface_form": "Theseu",
+      "lemma": "Theseus",
+      "ner_label": "PERSON",
+      "start": 2972,
+      "end": 2978,
+      "qid": "Q149430",
+      "wikidata_label": "Theseus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "legendary king and founder-hero of Athens",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q149430"
+    },
+    {
+      "surface_form": "Erycina",
+      "lemma": "Erycina",
+      "ner_label": "PERSON",
+      "start": 3042,
+      "end": 3050,
+      "qid": "Q167643",
+      "wikidata_label": "Venus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "Roman goddess of love (Venus of Eryx)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q167643"
+    },
+    {
+      "surface_form": "Theseus",
+      "lemma": "Theseus",
+      "ner_label": "PERSON",
+      "start": 3097,
+      "end": 3104,
+      "qid": "Q149430",
+      "wikidata_label": "Theseus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "legendary king and founder-hero of Athens",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q149430"
+    },
+    {
+      "surface_form": "Piraei",
+      "lemma": "Piraeus",
+      "ner_label": "LOC",
+      "start": 3138,
+      "end": 3144,
+      "qid": "Q189674",
+      "wikidata_label": "Piraeus",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "port of ancient Athens",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q189674"
+    },
+    {
+      "surface_form": "Gortynia",
+      "lemma": "Gortynius",
+      "ner_label": "NORP",
+      "start": 3168,
+      "end": 3176,
+      "qid": "Q216839",
+      "wikidata_label": "Gortyn",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "ancient city in Crete",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q216839"
+    },
+    {
+      "surface_form": "Aegeus",
+      "lemma": "Aegeus",
+      "ner_label": "PERSON",
+      "start": 3552,
+      "end": 3558,
+      "qid": "Q193139",
+      "wikidata_label": "Aegeus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "legendary king of Athens",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q193139"
+    },
+    {
+      "surface_form": "Itoni",
+      "lemma": "Itonus",
+      "ner_label": "LOC",
+      "start": 3707,
+      "end": 3713,
+      "qid": "Q1671373",
+      "wikidata_label": "Itonus",
+      "wikidata_type": [
+        "Q5116327"
+      ],
+      "description": "ancient Greek city in Thessaly with a sanctuary of Athena",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1671373"
+    },
+    {
+      "surface_form": "Erechthei",
+      "lemma": "Erechtheus",
+      "ner_label": "PERSON",
+      "start": 3737,
+      "end": 3747,
+      "qid": "Q466360",
+      "wikidata_label": "Erechtheus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "mythic king of Athens",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q466360"
+    },
+    {
+      "surface_form": "Erechtheum",
+      "lemma": "Erechtheus",
+      "ner_label": "PERSON",
+      "start": 3862,
+      "end": 3872,
+      "qid": "Q466360",
+      "wikidata_label": "Erechtheus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "mythic king of Athens (referring to port of Athens)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q466360"
+    },
+    {
+      "surface_form": "Thesea",
+      "lemma": "Theseus",
+      "ner_label": "PERSON",
+      "start": 3937,
+      "end": 3943,
+      "qid": "Q149430",
+      "wikidata_label": "Theseus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "legendary king and founder-hero of Athens",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q149430"
+    },
+    {
+      "surface_form": "Minoidi",
+      "lemma": "Minois",
+      "ner_label": "NORP",
+      "start": 3977,
+      "end": 3984,
+      "qid": "Q184874",
+      "wikidata_label": "Ariadne",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "daughter of Minos",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q184874"
+    },
+    {
+      "surface_form": "Ariadna",
+      "lemma": "Ariadna",
+      "ner_label": "PERSON",
+      "start": 4067,
+      "end": 4074,
+      "qid": "Q184874",
+      "wikidata_label": "Ariadne",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "daughter of Minos in Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q184874"
+    },
+    {
+      "surface_form": "Iacchus",
+      "lemma": "Iacchus",
+      "ner_label": "PERSON",
+      "start": 4097,
+      "end": 4104,
+      "qid": "Q1122820",
+      "wikidata_label": "Iacchus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "minor deity in Greek mythology, often identified with Dionysus",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1122820"
+    },
+    {
+      "surface_form": "Thessala",
+      "lemma": "Thessalus",
+      "ner_label": "NORP",
+      "start": 4347,
+      "end": 4355,
+      "qid": "Q117630",
+      "wikidata_label": "Thessaly",
+      "wikidata_type": [
+        "Q1205306"
+      ],
+      "description": "people of Thessaly",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q117630"
+    },
+    {
+      "surface_form": "Peli",
+      "lemma": "Pelius",
+      "ner_label": "LOC",
+      "start": 4412,
+      "end": 4416,
+      "qid": "Q206644",
+      "wikidata_label": "Pelion",
+      "wikidata_type": [
+        "Q8502"
+      ],
+      "description": "mountain in Greece",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q206644"
+    },
+    {
+      "surface_form": "Chiron",
+      "lemma": "Chiron",
+      "ner_label": "PERSON",
+      "start": 4426,
+      "end": 4432,
+      "qid": "Q183417",
+      "wikidata_label": "Chiron",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "centaur in Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q183417"
+    },
+    {
+      "surface_form": "Thessala",
+      "lemma": "Thessalus",
+      "ner_label": "NORP",
+      "start": 4459,
+      "end": 4467,
+      "qid": "Q117630",
+      "wikidata_label": "Thessaly",
+      "wikidata_type": [
+        "Q1205306"
+      ],
+      "description": "region of Greece",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q117630"
+    },
+    {
+      "surface_form": "Penios",
+      "lemma": "Peneus",
+      "ner_label": "PERSON",
+      "start": 4532,
+      "end": 4538,
+      "qid": "Q651130",
+      "wikidata_label": "Pineios",
+      "wikidata_type": [
+        "Q4022"
+      ],
+      "description": "river god in Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q651130"
+    },
+    {
+      "surface_form": "Tempe",
+      "lemma": "Tempe",
+      "ner_label": "LOC",
+      "start": 4546,
+      "end": 4551,
+      "qid": "Q1140321",
+      "wikidata_label": "Vale of Tempe",
+      "wikidata_type": [
+        "Q43612"
+      ],
+      "description": "gorge in northern Thessaly",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1140321"
+    },
+    {
+      "surface_form": "Doris",
+      "lemma": "Doris",
+      "ner_label": "PERSON",
+      "start": 4577,
+      "end": 4582,
+      "qid": "Q192271",
+      "wikidata_label": "Doris",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "sea nymph in Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q192271"
+    },
+    {
+      "surface_form": "Phaethontis",
+      "lemma": "Phaethon",
+      "ner_label": "PERSON",
+      "start": 4627,
+      "end": 4638,
+      "qid": "Q201083",
+      "wikidata_label": "Phaethon",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "son of Helios in Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q201083"
+    },
+    {
+      "surface_form": "Prometheus",
+      "lemma": "Prometheus",
+      "ner_label": "PERSON",
+      "start": 4687,
+      "end": 4697,
+      "qid": "Q131002",
+      "wikidata_label": "Prometheus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "Titan in Greek mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q131002"
+    },
+    {
+      "surface_form": "Phoebe",
+      "lemma": "Phoebus",
+      "ner_label": "PERSON",
+      "start": 4747,
+      "end": 4753,
+      "qid": "Q192409",
+      "wikidata_label": "Apollo",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "god in Greek and Roman mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q192409"
+    },
+    {
+      "surface_form": "Idri",
+      "lemma": "Idrus",
+      "ner_label": "LOC",
+      "start": 4777,
+      "end": 4781,
+      "qid": "Q30278795",
+      "wikidata_label": "Idrieus",
+      "wikidata_type": [
+        "Q8502"
+      ],
+      "description": "mountain in Caria associated with Artemis",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q30278795"
+    },
+    {
+      "surface_form": "Pelea",
+      "lemma": "Peleus",
+      "ner_label": "PERSON",
+      "start": 4789,
+      "end": 4794,
+      "qid": "Q178830",
+      "wikidata_label": "Peleus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "mythical king of the Myrmidons",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q178830"
+    },
+    {
+      "surface_form": "Thetidis",
+      "lemma": "Thetis",
+      "ner_label": "PERSON",
+      "start": 4817,
+      "end": 4825,
+      "qid": "Q181214",
+      "wikidata_label": "Thetis",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "Greek sea goddess, one of the Nereids",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q181214"
+    },
+    {
+      "surface_form": "Parcae",
+      "lemma": "Parcae",
+      "ner_label": "NORP",
+      "start": 4917,
+      "end": 4923,
+      "qid": "Q190844",
+      "wikidata_label": "Parcae",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "female personifications of destiny in Roman mythology",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q190844"
+    },
+    {
+      "surface_form": "Emathiae",
+      "lemma": "Emathia",
+      "ner_label": "LOC",
+      "start": 5002,
+      "end": 5010,
+      "qid": "Q1337651",
+      "wikidata_label": "Emathia",
+      "wikidata_type": [
+        "Q1205306"
+      ],
+      "description": "ancient region of Macedonia",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1337651"
+    },
+    {
+      "surface_form": "Hesperus",
+      "lemma": "Hesperus",
+      "ner_label": "PERSON",
+      "start": 5077,
+      "end": 5085,
+      "qid": "Q167571",
+      "wikidata_label": "Hesperus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "personification of the evening star",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q167571"
+    },
+    {
+      "surface_form": "Thetidi",
+      "lemma": "Thetis",
+      "ner_label": "PERSON",
+      "start": 5157,
+      "end": 5164,
+      "qid": "Q181214",
+      "wikidata_label": "Thetis",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "Greek sea goddess, one of the Nereids",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q181214"
+    },
+    {
+      "surface_form": "Peleo",
+      "lemma": "Peleus",
+      "ner_label": "PERSON",
+      "start": 5172,
+      "end": 5177,
+      "qid": "Q178830",
+      "wikidata_label": "Peleus",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "mythical king of the Myrmidons",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q178830"
+    },
+    {
+      "surface_form": "Achilles",
+      "lemma": "Achilles",
+      "ner_label": "PERSON",
+      "start": 5197,
+      "end": 5205,
+      "qid": "Q41746",
+      "wikidata_label": "Achilles",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "hero of the Trojan War",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q41746"
+    },
+    {
+      "surface_form": "Phrygii",
+      "lemma": "Phrygius",
+      "ner_label": "NORP",
+      "start": 5237,
+      "end": 5244,
+      "qid": "Q31662",
+      "wikidata_label": "Phrygia",
+      "wikidata_type": [
+        "Q1205306"
+      ],
+      "description": "kingdom in the central part of Anatolia",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q31662"
+    },
+    {
+      "surface_form": "Teucro",
+      "lemma": "Teucer",
+      "ner_label": "PERSON",
+      "start": 5245,
+      "end": 5251,
+      "qid": "Q471542",
+      "wikidata_label": "Teucer",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "mythical founder of Salamis",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q471542"
+    },
+    {
+      "surface_form": "Troica",
+      "lemma": "Troicus",
+      "ner_label": "NORP",
+      "start": 5252,
+      "end": 5258,
+      "qid": "Q120964",
+      "wikidata_label": "Trojans",
+      "wikidata_type": [
+        "Q13317"
+      ],
+      "description": "inhabitants of Troy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q120964"
+    },
+    {
+      "surface_form": "Pelopis",
+      "lemma": "Pelops",
+      "ner_label": "PERSON",
+      "start": 5282,
+      "end": 5289,
+      "qid": "Q192323",
+      "wikidata_label": "Pelops",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "king of Pisa in the Peloponnese",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q192323"
+    },
+    {
+      "surface_form": "Troiugenum",
+      "lemma": "Troiugenus",
+      "ner_label": "NORP",
+      "start": 5347,
+      "end": 5357,
+      "qid": "Q120964",
+      "wikidata_label": "Trojans",
+      "wikidata_type": [
+        "Q13317"
+      ],
+      "description": "people born of Troy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q120964"
+    },
+    {
+      "surface_form": "Scamandri",
+      "lemma": "Scamander",
+      "ner_label": "LOC",
+      "start": 5377,
+      "end": 5386,
+      "qid": "Q1355470",
+      "wikidata_label": "Karamenderes River",
+      "wikidata_type": [
+        "Q4022"
+      ],
+      "description": "river in Troy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1355470"
+    },
+    {
+      "surface_form": "Hellesponto",
+      "lemma": "Hellespontus",
+      "ner_label": "LOC",
+      "start": 5412,
+      "end": 5424,
+      "qid": "Q12459",
+      "wikidata_label": "Dardanelles",
+      "wikidata_type": [
+        "Q35992"
+      ],
+      "description": "narrow, natural strait in northwestern Turkey",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q12459"
+    },
+    {
+      "surface_form": "Polyxenia",
+      "lemma": "Polyxena",
+      "ner_label": "PERSON",
+      "start": 5477,
+      "end": 5486,
+      "qid": "Q541811",
+      "wikidata_label": "Polyxena",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "daughter of King Priam of Troy and his queen, Hecuba",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q541811"
+    },
+    {
+      "surface_form": "Achivis",
+      "lemma": "Achivus",
+      "ner_label": "NORP",
+      "start": 5507,
+      "end": 5514,
+      "qid": "Q10978",
+      "wikidata_label": "Achaeans",
+      "wikidata_type": [
+        "Q13317"
+      ],
+      "description": "name used for the Greeks by Homer",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q10978"
+    },
+    {
+      "surface_form": "Dardaniae",
+      "lemma": "Dardania",
+      "ner_label": "LOC",
+      "start": 5521,
+      "end": 5530,
+      "qid": "Q120964",
+      "wikidata_label": "Trojans",
+      "wikidata_type": [
+        "Q13317"
+      ],
+      "description": "ancient region of Troy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q120964"
+    },
+    {
+      "surface_form": "Neptunia",
+      "lemma": "Neptunius",
+      "ner_label": "NORP",
+      "start": 5531,
+      "end": 5540,
+      "qid": "Q39854",
+      "wikidata_label": "Neptune",
+      "wikidata_type": [
+        "Q40348"
+      ],
+      "description": "related to Neptune (referring to Troy built by Neptune)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q39854"
+    }
+  ]
+}

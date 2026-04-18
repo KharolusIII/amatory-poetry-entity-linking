@@ -1,0 +1,635 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_054.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Othonis",
+      "lemma": "Otho",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 7,
+      "qid": "Q12901319",
+      "same_as": [],
+      "wikidata_label": "Otho",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "episcopus Carcassonis",
+      "score": 0.49139261096715925,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q12901319",
+      "candidates": [
+        {
+          "qid": "Q12901319",
+          "label": "Otho",
+          "description": "episcopus Carcassonis",
+          "score": 0.49139261096715925,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q120599065",
+          "label": "Otho",
+          "description": "cardinal, -1251",
+          "score": 0.4218492645770311,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q4079207",
+          "label": "Othon Bastos",
+          "description": "Brazilian actor",
+          "score": 0.41893945054004067,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q20552324",
+          "label": "Vita Othonis",
+          "description": "biography by Plutarch",
+          "score": 0.34763286828994755,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q111474475",
+          "label": "Otho",
+          "description": "nomen gentilicium",
+          "score": 0.34076701949040095,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q19970353",
+          "label": "Othon",
+          "description": "praenomen masculinum",
+          "score": 0.33165214260419207,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q21296588",
+          "label": "Otho",
+          "description": "praenomen masculinum",
+          "score": 0.3270370632410049,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q110768621",
+          "label": "Otho",
+          "description": "eight part of The Twelve Caesars by Suetonius",
+          "score": 0.3086160339415074,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7725634"
+          ]
+        },
+        {
+          "qid": "Q99160915",
+          "label": "Otho",
+          "description": "Romanum cognomen",
+          "score": 0.30085885077714924,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q1927861",
+          "label": "Otho",
+          "description": "human settlement in Webster County, Iowa, United States of America",
+          "score": 0.2928263957301776,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1093829",
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q18113657",
+          "label": "Otho",
+          "description": "genus of insects",
+          "score": 0.28240156471729283,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q77067",
+          "label": "Otho",
+          "description": "King of Greece (1832-1862)",
+          "score": 0.2653887957334518,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5230439",
+          "label": "Othonna",
+          "description": "genus of plants",
+          "score": 0.2602541407942772,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q41617319",
+          "label": "Otho",
+          "description": "jurist (12th-13th century)",
+          "score": 0.25525902770459646,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1416",
+          "label": "Marcus Salvius Otho",
+          "description": "imperator Romanus",
+          "score": 0.24296325832605364,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q21445905",
+          "label": "Othocallis",
+          "description": "genus of plants",
+          "score": 0.22922818993820862,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q1209129",
+          "label": "Diapontia Islands",
+          "description": "Greek island group in Ionian Sea",
+          "score": 0.2148202213148276,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1402592"
+          ]
+        },
+        {
+          "qid": "Q708482",
+          "label": "Othon Friesz",
+          "description": "French artist (1879-1949)",
+          "score": 0.2138309018392312,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q76325",
+          "label": "Philippus Melanchthon",
+          "description": "theologus, vir doctus, et Martini Lutheri socius",
+          "score": 0.2128172630539127,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q5221384",
+          "label": "Otholobium",
+          "description": "genus of plants",
+          "score": 0.2053779527983245,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q8442",
+          "label": "Otho de Bismarck",
+          "description": "German statesman and Chancellor (1815-1898)",
+          "score": 0.16306150056421753,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q461381",
+          "label": "Ottus Federicus Muller",
+          "description": "zoologiae Danicae prodromus",
+          "score": 0.13368496438631644,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Libonis",
+      "lemma": "Libo",
+      "ner_label": "PERSON",
+      "start": 87,
+      "end": 94,
+      "qid": "Q97727318",
+      "same_as": [],
+      "wikidata_label": "Libo",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Catholic bishop",
+      "score": 0.5024724543094635,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q97727318",
+      "candidates": [
+        {
+          "qid": "Q97727318",
+          "label": "Libo",
+          "description": "Catholic bishop",
+          "score": 0.5024724543094635,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q45586884",
+          "label": "Wang Zaiqian",
+          "description": "Ming dynasty person CBDB = 205627",
+          "score": 0.4552731131017208,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q12033364",
+          "label": "Libor Hruška",
+          "description": "Czech dubbing actor, actor and director",
+          "score": 0.39577995896339413,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q10856191",
+          "label": "Libor Bouček",
+          "description": "Czech dubbing actor and presenter",
+          "score": 0.3895827753841877,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q175989",
+          "label": "Libor Kozák",
+          "description": "Czech soccer player and soccer representant",
+          "score": 0.386432656660676,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q112453648",
+          "label": "Libor Nožka",
+          "description": "Czech physicist, born 1978",
+          "score": 0.378058444460233,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q26722340",
+          "label": "Libo",
+          "description": "barangay of the Philippines in the municipality of Enrique Villanueva, Siquijor",
+          "score": 0.30755425790945684,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q61878"
+          ]
+        },
+        {
+          "qid": "Q6544",
+          "label": "Liburnia",
+          "description": "commune in Gironde, France",
+          "score": 0.307101346516248,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q113491944",
+          "label": "Libo",
+          "description": "historical administrative division of China",
+          "score": 0.3039128877222538,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q28739697"
+          ]
+        },
+        {
+          "qid": "Q28946721",
+          "label": "Libo",
+          "description": "Libo barangay in Sibonga, Cebu",
+          "score": 0.3013578588763873,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q61878"
+          ]
+        },
+        {
+          "qid": "Q29000530",
+          "label": "Libo",
+          "description": "Libo barangay in Tuburan, Cebu",
+          "score": 0.29510593811670943,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q61878"
+          ]
+        },
+        {
+          "qid": "Q16853710",
+          "label": "Libo",
+          "description": "Romanum cognomen",
+          "score": 0.2928455032408237,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q777342"
+          ]
+        },
+        {
+          "qid": "Q119238300",
+          "label": "Libo",
+          "description": "barangay of the Philippines in the municipality of Carigara, Leyte",
+          "score": 0.2918055335680643,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q61878"
+          ]
+        },
+        {
+          "qid": "Q488749",
+          "label": "Liborius",
+          "description": "episcopus Cenomannensis",
+          "score": 0.29042426466941834,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18668782",
+          "label": "Liborius",
+          "description": "praenomen masculinum",
+          "score": 0.2879063141345978,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q1010617",
+          "label": "Libochovice",
+          "description": "town in the Czech Republic",
+          "score": 0.28386832773685455,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q15978299",
+            "http://www.wikidata.org/entity/Q7841907",
+            "http://www.wikidata.org/entity/Q5153359"
+          ]
+        },
+        {
+          "qid": "Q265409",
+          "label": "Libor",
+          "description": "praenomen masculinum",
+          "score": 0.28091050808628404,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q1825701",
+          "label": "Lincoln Boyhood National Memorial",
+          "description": "United States historic place in Spencer County, Indiana",
+          "score": 0.27914230893055597,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1967454"
+          ]
+        },
+        {
+          "qid": "Q11755690",
+          "label": "Liborio",
+          "description": "praenomen masculinum",
+          "score": 0.2740916666659442,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q2340419",
+          "label": "Libocedrus",
+          "description": "genus of plants",
+          "score": 0.2192452751538333,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4114665",
+          "label": "Libocedrus yateensis",
+          "description": "species of plant",
+          "score": 0.19832959787713159,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q3740633",
+          "label": "Libocedrus chevalieri",
+          "description": "species of plant",
+          "score": 0.19460387251206807,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q255029",
+          "label": "Libocedrus bidwillii",
+          "description": "species of plant",
+          "score": 0.19223676580521795,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q4069268",
+          "label": "Libocedrus plumosa",
+          "description": "species of plant",
+          "score": 0.1879682219028473,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    },
+    {
+      "surface_form": "Fufidio",
+      "lemma": "Fufidius",
+      "ner_label": "PERSON",
+      "start": 136,
+      "end": 143,
+      "qid": "Q11923219",
+      "same_as": [
+        "Fufidius",
+        "Fufidio",
+        "Fufidio",
+        "Fufidius"
+      ],
+      "wikidata_label": "Lucius Fufidius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "préteur romain en 81 av. J.-C.",
+      "score": 0.558314926624298,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q11923219",
+      "candidates": [
+        {
+          "qid": "Q11923219",
+          "label": "Lucius Fufidius",
+          "description": "préteur romain en 81 av. J.-C.",
+          "score": 0.558314926624298,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q1004235",
+          "label": "Fufidius",
+          "description": "Roman lawyer in the 1st century AD.",
+          "score": 0.5409514884154002,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q32979175",
+          "label": "Fufidius",
+          "description": "Romanum nomen",
+          "score": 0.37333085457483933,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q4493755",
+          "label": "Fufidii",
+          "description": "gens Romana",
+          "score": 0.3333164871931076,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q21067562",
+          "label": "Fufidius",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.3101987451314926,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4167410"
+          ]
+        },
+        {
+          "qid": "Q117600849",
+          "label": "Fufidius 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2612633757147134,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q117600854",
+          "label": "Fufidius 1 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2607976101192773,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q117600845",
+          "label": "Fufidius 9 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24681398047536024,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q117600852",
+          "label": "Fufidius 3 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24557755588024266,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109106447",
+          "label": "Fufidius 6 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.24251228047936568,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109106443",
+          "label": "Fufidius 14 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23517638505924315,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q117600837",
+          "label": "Fufidius 15 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23510333509672254,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109106446",
+          "label": "Fufidius 8 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2341840483102144,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q117600840",
+          "label": "Fufidius 13 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23338371054757207,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q109106445",
+          "label": "Fufidius 10 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22898280234563917,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q117600842",
+          "label": "Fufidius 11 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22511461438167663,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q108465795",
+          "label": "Fufidius 12 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2154026775204,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    }
+  ]
+}

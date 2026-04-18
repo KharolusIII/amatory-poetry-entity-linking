@@ -1,0 +1,74 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_055.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Iovis",
+      "lemma": "Iuppiter",
+      "ner_label": "PERSON",
+      "start": 109,
+      "end": 114,
+      "qid": "Q4649",
+      "wikidata_label": "Jupiter",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "chief deity of Roman state religion",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4649"
+    },
+    {
+      "surface_form": "Magni",
+      "lemma": "Magnus",
+      "ner_label": "PERSON",
+      "start": 134,
+      "end": 139,
+      "qid": "Q21491273",
+      "wikidata_label": "Magni",
+      "wikidata_type": [
+        "Q101352"
+      ],
+      "description": "family name",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q21491273"
+    },
+    {
+      "surface_form": "camerium",
+      "lemma": "Camerius",
+      "ner_label": "PERSON",
+      "start": 217,
+      "end": 225,
+      "qid": null,
+      "wikidata_label": null,
+      "wikidata_type": null,
+      "description": null,
+      "wikidata_url": null
+    },
+    {
+      "surface_form": "Herculi",
+      "lemma": "Hercules",
+      "ner_label": "PERSON",
+      "start": 292,
+      "end": 299,
+      "qid": "Q240679",
+      "wikidata_label": "Hercules",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "Roman adaptation of the Greek divine hero Heracles",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q240679"
+    },
+    {
+      "surface_form": "Venus",
+      "lemma": "Venus",
+      "ner_label": "PERSON",
+      "start": 430,
+      "end": 435,
+      "qid": "Q47652",
+      "wikidata_label": "Venus",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "Roman goddess of love, sexuality, procreation and pleasure",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q47652"
+    }
+  ]
+}

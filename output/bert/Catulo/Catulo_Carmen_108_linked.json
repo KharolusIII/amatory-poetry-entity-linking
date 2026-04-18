@@ -1,0 +1,267 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_108.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Comini",
+      "lemma": "Comini",
+      "ner_label": "PERSON",
+      "start": 4,
+      "end": 10,
+      "qid": "Q868536",
+      "same_as": [
+        "Cominianus",
+        "Cominiano",
+        "Cominianus",
+        "Cominianus Grammaticus",
+        "Comminianus Grammaticus"
+      ],
+      "wikidata_label": "Comminianus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman grammarian",
+      "score": 0.49067199921607974,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q868536",
+      "candidates": [
+        {
+          "qid": "Q868536",
+          "label": "Comminianus",
+          "description": "Roman grammarian",
+          "score": 0.49067199921607974,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q11914907",
+          "label": "Comini",
+          "description": "",
+          "score": 0.44791494831442835,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q18444405",
+          "label": "Comini",
+          "description": "human settlement in Italy",
+          "score": 0.35287247250477477,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q486972"
+          ]
+        },
+        {
+          "qid": "Q100989364",
+          "label": "Cominius Bonus Agricola Laelius Aper",
+          "description": "chevalier romain",
+          "score": 0.3470949027155127,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q21501484",
+          "label": "Comini",
+          "description": "nomen gentilicium",
+          "score": 0.34021932582060493,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q32979032",
+          "label": "Cominius",
+          "description": "Romanum nomen",
+          "score": 0.33688995313950076,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q32979031",
+          "label": "Cominia",
+          "description": "Romanum nomen",
+          "score": 0.3308419469075325,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q112230316",
+          "label": "Cominia",
+          "description": "genus of echinoderms",
+          "score": 0.31692854097256296,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5151988",
+          "label": "Cominii",
+          "description": "gens Romana",
+          "score": 0.3071176243057618,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q899409"
+          ]
+        },
+        {
+          "qid": "Q11914906",
+          "label": "Comini",
+          "description": "Wikimedia disambiguation page",
+          "score": 0.3044310972094536,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q22808320"
+          ]
+        },
+        {
+          "qid": "Q626537",
+          "label": "Comineum",
+          "description": "commune in Nord, France",
+          "score": 0.28837646926442784,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q902814",
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q2463781",
+          "label": "Comineum",
+          "description": "section of Comines-Warneton, Wallonia, Belgium",
+          "score": 0.2568115665018559,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q2785216",
+            "http://www.wikidata.org/entity/Q902814",
+            "http://www.wikidata.org/entity/Q532"
+          ]
+        },
+        {
+          "qid": "Q72069",
+          "label": "Cominianum",
+          "description": "Italiae municipium",
+          "score": 0.25296521037817,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q52396243",
+          "label": "Cominianus 1 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.2448630612854864,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q112230345",
+          "label": "Cominia decameros",
+          "description": "species of echinoderm",
+          "score": 0.23766435984036197,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q22189",
+          "label": "Cominiacum ad Ticinum",
+          "description": "Italiae municipium",
+          "score": 0.23439502879977228,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q747074"
+          ]
+        },
+        {
+          "qid": "Q52396241",
+          "label": "Cominiana (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23231425110691334,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q52396190",
+          "label": "Cominius 19 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23108457561695214,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q52396186",
+          "label": "Cominius 17 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23084260013067362,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q51264171",
+          "label": "Cominius 2b (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.23028673913442727,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q52396160",
+          "label": "Cominius 5 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22891135091582934,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q52396198",
+          "label": "Cominius 22 (Pauly-Wissowa)",
+          "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22734936487042542,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q13433827"
+          ]
+        },
+        {
+          "qid": "Q52396246",
+          "label": "Cominius 3 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.22005053261915844,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q52396250",
+          "label": "Cominius 11 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21841057475769157,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q52396251",
+          "label": "Cominius 18 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21603627663218614,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        },
+        {
+          "qid": "Q52396254",
+          "label": "Cominius 25 (Pauly-Wissowa)",
+          "description": "cross-reference in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+          "score": 0.21424670007192728,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q1302249"
+          ]
+        }
+      ]
+    }
+  ]
+}

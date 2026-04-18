@@ -1,0 +1,133 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_035.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Caecilio",
+      "lemma": "Caecilius",
+      "ner_label": "PERSON",
+      "start": 38,
+      "end": 47,
+      "qid": "Q350781",
+      "wikidata_label": "Caecilius Statius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman comic poet (c. 220 BC – c. 166 BC)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q350781"
+    },
+    {
+      "surface_form": "Veronam",
+      "lemma": "Verona",
+      "ner_label": "LOC",
+      "start": 49,
+      "end": 56,
+      "qid": "Q2028",
+      "wikidata_label": "Verona",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "city in Veneto, northern Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2028"
+    },
+    {
+      "surface_form": "Novi",
+      "lemma": "Novum Comum",
+      "ner_label": "LOC",
+      "start": 69,
+      "end": 73,
+      "qid": "Q50711037",
+      "wikidata_label": "Novum Comum",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "Roman city located on the site of present-day Como, Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q50711037"
+    },
+    {
+      "surface_form": "Comi",
+      "lemma": "Comum",
+      "ner_label": "LOC",
+      "start": 74,
+      "end": 78,
+      "qid": "Q1308",
+      "wikidata_label": "Como",
+      "wikidata_type": [
+        "Q515"
+      ],
+      "description": "Italian city",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1308"
+    },
+    {
+      "surface_form": "Larium",
+      "lemma": "Larius",
+      "ner_label": "LOC",
+      "start": 87,
+      "end": 93,
+      "qid": "Q15523",
+      "wikidata_label": "Lake Como",
+      "wikidata_type": [
+        "Q23397"
+      ],
+      "description": "lake in Lombardy, Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q15523"
+    },
+    {
+      "surface_form": "Dindymi",
+      "lemma": "Dindymus",
+      "ner_label": "LOC",
+      "start": 246,
+      "end": 253,
+      "qid": "Q5278019",
+      "wikidata_label": "Dindymon",
+      "wikidata_type": [
+        "Q8502"
+      ],
+      "description": "sacred mountain of ancient Phrygia",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5278019"
+    },
+    {
+      "surface_form": "Sapphica",
+      "lemma": "Sapphicus",
+      "ner_label": "NORP",
+      "start": 292,
+      "end": 300,
+      "country": "Lesbos",
+      "qid": "Q128087",
+      "wikidata_label": "Lesbos",
+      "wikidata_type": [
+        "Q23442"
+      ],
+      "description": "Greek island located in the northeastern Aegean Sea",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q128087"
+    },
+    {
+      "surface_form": "Caecilio",
+      "lemma": "Caecilius",
+      "ner_label": "PERSON",
+      "start": 334,
+      "end": 343,
+      "qid": "Q350781",
+      "wikidata_label": "Caecilius Statius",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "Roman comic poet (c. 220 BC – c. 166 BC)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q350781"
+    },
+    {
+      "surface_form": "Magna Mater",
+      "lemma": "Magna Mater",
+      "ner_label": "PERSON",
+      "start": 353,
+      "end": 364,
+      "qid": "Q1127735",
+      "wikidata_label": "Magna Mater",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "mother goddess",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q1127735"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_016.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Aureli",
+      "lemma": "Aurelius",
+      "ner_label": "PERSON",
+      "start": 25,
+      "end": 31,
+      "qid": "Q32978882",
+      "wikidata_label": "Aurelius",
+      "wikidata_type": [
+        "Q4173967"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32978882"
+    },
+    {
+      "surface_form": "Furi",
+      "lemma": "Furius",
+      "ner_label": "PERSON",
+      "start": 43,
+      "end": 47,
+      "qid": "Q30113561",
+      "wikidata_label": "Furius",
+      "wikidata_type": [
+        "Q4173967"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q30113561"
+    }
+  ]
+}

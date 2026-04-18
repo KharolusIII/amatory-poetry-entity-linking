@@ -1,0 +1,18 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_106.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "bello",
+      "lemma": "Bellus",
+      "ner_label": "PERSON",
+      "start": 9,
+      "end": 14,
+      "qid": "Q37093945",
+      "wikidata_label": "Bellus",
+      "wikidata_type": ["Q37093945"],
+      "description": "family name",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q37093945"
+    }
+  ]
+}

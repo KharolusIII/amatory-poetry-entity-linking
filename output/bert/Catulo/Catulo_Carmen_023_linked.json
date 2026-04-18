@@ -1,0 +1,234 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_023.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Furi",
+      "lemma": "Furius",
+      "ner_label": "PERSON",
+      "start": 0,
+      "end": 4,
+      "qid": "Q56353715",
+      "same_as": [
+        "Furi"
+      ],
+      "wikidata_label": "Shō Furi",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "",
+      "score": 0.44187380269169807,
+      "wikidata_url": "https://www.wikidata.org/wiki/Q56353715",
+      "candidates": [
+        {
+          "qid": "Q56353715",
+          "label": "Shō Furi",
+          "description": "",
+          "score": 0.44187380269169807,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q99908998",
+          "label": "Furi",
+          "description": "nomen gentilicium",
+          "score": 0.3361492077509562,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q30113561",
+          "label": "Furius",
+          "description": "Romanum nomen",
+          "score": 0.31869785736004513,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q3760158"
+          ]
+        },
+        {
+          "qid": "Q537566",
+          "label": "Furio",
+          "description": "male given name",
+          "score": 0.3157375638683637,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q12308941"
+          ]
+        },
+        {
+          "qid": "Q37194414",
+          "label": "Furia",
+          "description": "nomen gentilicium",
+          "score": 0.30793565809726714,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q13174248",
+          "label": "Furi",
+          "description": "historical ethnic group in Central Asia",
+          "score": 0.30633978719512617,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q4204501"
+          ]
+        },
+        {
+          "qid": "Q17376154",
+          "label": "Furia",
+          "description": "genus of fungi",
+          "score": 0.28637115707000094,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q76422271",
+          "label": "Füri",
+          "description": "nomen gentilicium",
+          "score": 0.28373296062151593,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q101352"
+          ]
+        },
+        {
+          "qid": "Q11504398",
+          "label": "Ofuri",
+          "description": "daughter of Oda Nobunaga",
+          "score": 0.28331309378147124,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q35454155",
+          "label": "Furi",
+          "description": "spring in Sanaag Region, Somalia",
+          "score": 0.27793532113234204,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q124714"
+          ]
+        },
+        {
+          "qid": "Q25906647",
+          "label": "Furi",
+          "description": "2016 video game by The Game Bakers",
+          "score": 0.2778162881731987,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q7889"
+          ]
+        },
+        {
+          "qid": "Q35413343",
+          "label": "Furi",
+          "description": "Wadi in Somalia",
+          "score": 0.2769211108485858,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q187971"
+          ]
+        },
+        {
+          "qid": "Q27765012",
+          "label": "Furi",
+          "description": "island in Maldives",
+          "score": 0.2748378659288088,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q23442"
+          ]
+        },
+        {
+          "qid": "Q22618981",
+          "label": "Furi",
+          "description": "watercourse in Democratic Republic of the Congo",
+          "score": 0.2743394176165263,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q355304"
+          ]
+        },
+        {
+          "qid": "Q4493490",
+          "label": "Furi",
+          "description": "mountain",
+          "score": 0.27026787474751474,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q169358",
+            "http://www.wikidata.org/entity/Q8072"
+          ]
+        },
+        {
+          "qid": "Q210086",
+          "label": "Furina",
+          "description": "genus of reptiles",
+          "score": 0.2701794338226318,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q125910471",
+          "label": "Furi",
+          "description": "",
+          "score": 0.2678502187132835,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5327369"
+          ]
+        },
+        {
+          "qid": "Q637279",
+          "label": "Furiani",
+          "description": "French commune in Haute-Corse, Corsica",
+          "score": 0.2645301244927175,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q484170"
+          ]
+        },
+        {
+          "qid": "Q1474937",
+          "label": "Furi",
+          "description": "Swiss ski resort",
+          "score": 0.2637380838394165,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q130003"
+          ]
+        },
+        {
+          "qid": "Q581472",
+          "label": "Furipteridae",
+          "description": "family of mammals",
+          "score": 0.22629377202076073,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        },
+        {
+          "qid": "Q5809",
+          "label": "Ernestus Guevara",
+          "description": "Argentine Marxist revolutionary (1928–1967)",
+          "score": 0.22017741084098813,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q729701",
+          "label": "Furius Colombo",
+          "description": "Italian journalist and politician (1931–2025)",
+          "score": 0.21016749307513233,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q5"
+          ]
+        },
+        {
+          "qid": "Q301278",
+          "label": "Furipterus horrens",
+          "description": "species of mammal",
+          "score": 0.20829396918416027,
+          "instance_of": [
+            "http://www.wikidata.org/entity/Q16521"
+          ]
+        }
+      ]
+    }
+  ]
+}

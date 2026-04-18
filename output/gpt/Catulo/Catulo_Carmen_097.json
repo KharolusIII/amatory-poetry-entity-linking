@@ -1,0 +1,20 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_097.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Aemilio",
+      "lemma": "Aemilius",
+      "ner_label": "PERSON",
+      "start": 65,
+      "end": 73,
+      "qid": "Q32979107",
+      "wikidata_label": "Aemilius",
+      "wikidata_type": [
+        "Q4164871"
+      ],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979107"
+    }
+  ]
+}

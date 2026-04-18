@@ -1,0 +1,76 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_013.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Fabulle",
+      "lemma": "Fabullus",
+      "ner_label": "PERSON",
+      "start": 17,
+      "end": 24,
+      "qid": "Q116812828",
+      "wikidata_label": "Fabullus 1 (Pauly-Wissowa)",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q116812828"
+    },
+    {
+      "surface_form": "Catulli",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 143,
+      "end": 150,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    },
+    {
+      "surface_form": "Veneres",
+      "lemma": "Venus",
+      "ner_label": "PERSON",
+      "start": 270,
+      "end": 277,
+      "qid": "Q47652",
+      "wikidata_label": "Venus",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "Roman goddess of love, sexuality, procreation and pleasure",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q47652"
+    },
+    {
+      "surface_form": "Cupidinesque",
+      "lemma": "Cupido",
+      "ner_label": "PERSON",
+      "start": 278,
+      "end": 290,
+      "qid": "Q5011",
+      "wikidata_label": "Cupid",
+      "wikidata_type": [
+        "Q22989102"
+      ],
+      "description": "Roman deity, counterpart of Eros",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q5011"
+    },
+    {
+      "surface_form": "Fabulle",
+      "lemma": "Fabullus",
+      "ner_label": "PERSON",
+      "start": 355,
+      "end": 362,
+      "qid": "Q116812828",
+      "wikidata_label": "Fabullus 1 (Pauly-Wissowa)",
+      "wikidata_type": [
+        "Q5"
+      ],
+      "description": "encyclopedic article in Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q116812828"
+    }
+  ]
+}

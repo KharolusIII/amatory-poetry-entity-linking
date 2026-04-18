@@ -1,0 +1,138 @@
+{
+  "source_file": "D:\\Descargas\\poesia romantica\\input\\Catulo\\Catulo_Carmen_044.txt",
+  "author": "Catulo",
+  "mentions": [
+    {
+      "surface_form": "Sabine",
+      "lemma": "Sabinus",
+      "ner_label": "NORP",
+      "start": 19,
+      "end": 25,
+      "qid": "Q108356",
+      "wikidata_label": "Sabines",
+      "wikidata_type": ["Q108356"],
+      "description": "ancient Italic people",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q108356"
+    },
+    {
+      "surface_form": "Tiburs",
+      "lemma": "Tibur",
+      "ner_label": "NORP",
+      "start": 30,
+      "end": 36,
+      "qid": "Q2273010",
+      "wikidata_label": "Tibur",
+      "wikidata_type": ["Q2273010"],
+      "description": "ancient city of Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2273010"
+    },
+    {
+      "surface_form": "Tiburtem",
+      "lemma": "Tibur",
+      "ner_label": "NORP",
+      "start": 46,
+      "end": 54,
+      "qid": "Q2273010",
+      "wikidata_label": "Tibur",
+      "wikidata_type": ["Q2273010"],
+      "description": "ancient city of Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2273010"
+    },
+    {
+      "surface_form": "Catullum",
+      "lemma": "Catullus",
+      "ner_label": "PERSON",
+      "start": 68,
+      "end": 76,
+      "qid": "Q163079",
+      "wikidata_label": "Catullus",
+      "wikidata_type": ["Q163079"],
+      "description": "lyric Latin poet of the Roman Republic",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q163079"
+    },
+    {
+      "surface_form": "Sabinum",
+      "lemma": "Sabinus",
+      "ner_label": "NORP",
+      "start": 120,
+      "end": 127,
+      "qid": "Q108356",
+      "wikidata_label": "Sabines",
+      "wikidata_type": ["Q108356"],
+      "description": "ancient Italic people",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q108356"
+    },
+    {
+      "surface_form": "Sabine",
+      "lemma": "Sabinus",
+      "ner_label": "NORP",
+      "start": 146,
+      "end": 152,
+      "qid": "Q61042185",
+      "wikidata_label": "Sabinus",
+      "wikidata_type": ["Q61042185"],
+      "description": "ancient Roman cognomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q61042185"
+    },
+    {
+      "surface_form": "Tiburs",
+      "lemma": "Tibur",
+      "ner_label": "NORP",
+      "start": 165,
+      "end": 171,
+      "qid": "Q2273010",
+      "wikidata_label": "Tibur",
+      "wikidata_type": ["Q2273010"],
+      "description": "ancient city of Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q2273010"
+    },
+    {
+      "surface_form": "Sestianus",
+      "lemma": "Sestianus",
+      "ner_label": "NORP",
+      "start": 272,
+      "end": 281,
+      "qid": "Q3480612",
+      "wikidata_label": "Sestia gens",
+      "wikidata_type": ["Q3480612"],
+      "description": "Roman gens",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q3480612"
+    },
+    {
+      "surface_form": "Antium",
+      "lemma": "Antium",
+      "ner_label": "LOC",
+      "start": 314,
+      "end": 321,
+      "qid": "Q16010710",
+      "wikidata_label": "Antium",
+      "wikidata_type": ["Q16010710"],
+      "description": "ancient coastal town in Latium, Italy",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16010710"
+    },
+    {
+      "surface_form": "Sestio",
+      "lemma": "Sestius",
+      "ner_label": "PERSON",
+      "start": 522,
+      "end": 528,
+      "qid": "Q32979415",
+      "wikidata_label": "Sestius",
+      "wikidata_type": ["Q32979415"],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979415"
+    },
+    {
+      "surface_form": "Sestio",
+      "lemma": "Sestius",
+      "ner_label": "PERSON",
+      "start": 570,
+      "end": 576,
+      "qid": "Q32979415",
+      "wikidata_label": "Sestius",
+      "wikidata_type": ["Q32979415"],
+      "description": "ancient Roman nomen",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q32979415"
+    }
+  ]
+}
