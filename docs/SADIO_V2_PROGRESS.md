@@ -1,7 +1,7 @@
 # SADIO v2 — progreso
 
 ## Etapa actual
-Etapas 1–6 completadas: auditoría, esqueleto, dummy, puerto JAIIO, adapters opcionales Kev/Laya y experimentos híbridos con evaluación sintética. No se cargaron modelos ni se hicieron consultas reales.
+Etapas 1–7 completadas: auditoría, esqueleto, dummy, puerto JAIIO, adapters opcionales, experimentos híbridos y notebook Colab offline. No se cargaron modelos ni se hicieron consultas reales.
 
 ## Rama y base
 - Rama activa: research/sadio-pipeline-v2, creada desde main en 107dab6.
@@ -82,4 +82,10 @@ Archivos añadidos: src/catulo_el/hybrids.py, evaluation.py; configs/variants.ya
 Decisiones: rerank siempre consulta top-k y cascada solo bajo la política de score/margen configurable. Ambos usan candidatos congelados y verifican selección dentro de shortlist. El fallback geográfico queda separado, apagado y requiere relación revisada por QID; no equivale colectividades con lugares. Las métricas NER/EL requieren gold HUMAN_VALIDATED; el dummy provisional se rechaza. Variantes comerciales y GPT quedan declaradas como futuras e inactivas. Los registros incluyen score, ranking, decisión, ruta, latencia, recursos, modelo, hash de candidatos y poema. Los límites de incertidumbre de la matriz son parámetros sin calibración con el dummy.
 
 Comandos: revisión de rama/estado y lectura del procedimiento/brief/progreso; py -3.10 -m pytest -q (30 passed tras los ajustes finales); git diff --check (sin errores). No se ejecutaron modelos, red, GPU ni APIs de pago.
+
+## Etapa 7 — 2026-11-16
+
+Añadido: notebooks/Catulo_SADIO_v2_Colab.ipynb. Actualizado: este progreso. La notebook importa módulos comunes y documenta cada celda en español; Drive, instalación del extra LaBSE, preparación del modelo, salud Kev y exportación quedan desactivados. La visualización usa candidatos sintéticos. Algunos parámetros de modelos e híbrido quedan reservados y se indican como tales, no activan inferencia.
+
+Verificación: lectura JSON, comprobación de una celda Markdown previa a cada celda ejecutable, análisis AST y ejecución secuencial local en CPU de las celdas offline con display simulado; se omitió la celda de instalación con magia IPython. La validación devolvió 96 registros y el smoke sintético fue exitoso. No se ejecutó en Colab ni se validó el montaje Drive, instalación o servidor Kev reales; no se descargaron modelos ni hubo inferencia GPU.
 
