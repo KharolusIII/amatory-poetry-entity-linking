@@ -67,7 +67,7 @@ def build_full_dataset(workbook, destination):
             'accepted_qids','nil_by_user_policy','had_multiple_original_qids','is_gentilicio',
             'is_geographic_adjective','fallback_allowed','target_rule','reference_status']
     with (destination/'dummy_full.csv').open('w',encoding='utf-8',newline='') as stream:
-        writer=csv.DictWriter(stream,fields,extrasaction='ignore');writer.writeheader()
+        writer=csv.DictWriter(stream,fields,extrasaction='ignore',lineterminator='\n');writer.writeheader()
         for row in records:
             writer.writerow({k:'|'.join(v) if isinstance(v,list) else v for k,v in row.items() if k in fields})
     summary = {'policy': POLICY, 'records': len(records), 'source_sha256': digest,
@@ -81,7 +81,7 @@ def build_full_dataset(workbook, destination):
                'rules': dict(Counter(r['target_rule'] for r in records)),
                'human_validation_claimed': False,
                'warning': 'AI audit accepted as experiment reference by user; not independent human validation'}
-    (destination/'manifest.json').write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding='utf-8')
+    (destination/'manifest.json').write_bytes(json.dumps(summary, ensure_ascii=False, indent=2).encode('utf-8'))
     return summary
 
 
