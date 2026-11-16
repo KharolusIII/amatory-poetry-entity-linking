@@ -8,6 +8,24 @@ import sys
 import time
 
 
+# Official versioned wheel; the upstream -any- alias was removed (invalid PEP 440).
+LATINCY_WHEEL = (
+    'https://huggingface.co/latincy/la_core_web_lg/resolve/'
+    'eef57207424f80d2e3806315bdc08554f432f740/'
+    'la_core_web_lg-3.9.8-py3-none-any.whl'
+    '#sha256=5b5ca107fd74f5d5abc5269aa3a9710a93c69ff31109c89a5d7ac289f9ddfe72'
+)
+
+
+def install_dependencies(packages):
+    """Make pip diagnostics visible in notebook outputs, including failures."""
+    result = subprocess.run([sys.executable, '-m', 'pip', 'install', *packages],
+                            stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+    print(result.stdout or '(pip emitted no output)', flush=True)
+    if result.returncode:
+        raise RuntimeError('Dependency installation failed; inspect the pip output above before continuing.')
+
+
 def start_kev(log_dir, checkpoint='kev-0.8b', timeout=1200):
     from .kev_adapter import CHECKPOINTS, KevDecisionRanker
     if not Path('/content').is_dir():
