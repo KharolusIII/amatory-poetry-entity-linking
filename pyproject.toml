@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "catulo-el"
+version = "0.1.0"
+description = "Modular entity linking research scaffold for Catullus"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+labse = ["sentence-transformers>=3"]
+latin = ["spacy>=3.8", "latincy-preprocess>=0.2"]
+kev = []
+notebook = ["ipykernel>=6", "pandas>=2"]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

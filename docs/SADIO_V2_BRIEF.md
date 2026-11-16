@@ -1,0 +1,20 @@
+# SADIO 2027 — brief persistente
+
+## Propósito
+Preparar SADIO 2027 a partir de la experiencia del pipeline JAIIO 2026, con trazabilidad de datos, spans y decisiones de linking. Esta rama documenta y preserva el software histórico; no modifica su comportamiento.
+
+## Reglas de trabajo
+- Conservar intactos notebooks, CSV y resultados versionados de JAIIO 2026. Las mejoras van en módulos nuevos y revisables.
+- Python local y Google Colab deben ejecutar los mismos módulos; los notebooks serán interfaces finas, no copias divergentes de la lógica.
+- El dummy estratificado de 96 registros es un artefacto de smoke testing, no ground truth validado. Sus QID requieren validación humana antes de usarse para métricas.
+- El enfoque Kev/LaBSE permanece abierto a evaluación; LaBSE no es una decisión final.
+- El enfoque híbrido LaBSE → GPT queda preparado conceptualmente, pero apagado por defecto. No ejecutar llamadas GPT sin activación explícita.
+- Evitar gastos de API. Usar fixtures locales o mocks; cualquier API paga requiere instrucción expresa.
+- No descargar modelos grandes ni ejecutar inferencia GPU sin instrucción expresa.
+- Mantener separados el CSV histórico JAIIO de 723 menciones y la auditoría posterior de 690 registros que originó el dummy. Reportar por separado núcleo aleatorio (72) y desafío dirigido (24).
+- Separar ausencia de QID, NIL confirmado y QID múltiple; ninguno implica automáticamente otro.
+- ASAID-15 es referencia metodológica, no especificación superior al código. Registrar discrepancias observables.
+
+## Estado
+Etapa 1: auditoría de la implementación histórica y preparación documental. No comenzar SADIO v2 hasta que se solicite esa etapa.
+

@@ -1,0 +1,1 @@
+{"name": "offline_smoke", "dataset": "synthetic", "network": false, "hybrid": false, "ranker": "lexical_fake"}
