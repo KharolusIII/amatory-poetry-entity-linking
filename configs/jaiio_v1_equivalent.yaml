@@ -1,0 +1,1 @@
+{"name":"jaiio_v1_equivalent","initial_candidates":15,"ranked_candidates":10,"threshold":0.3,"weights":{"embedding":0.45,"type":0.25,"string":0.15,"latin_description":0.05},"historical_epoch":{"Catulo":[-84,-54]},"languages":["la","en"],"device":"auto","network":false,"hybrid":false}

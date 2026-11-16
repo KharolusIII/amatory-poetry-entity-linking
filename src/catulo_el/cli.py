@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 from .contracts import RunMetadata
 from .dummy_data import DEFAULT_DIR, load_dummy, summarize
+from .jaiio_v1 import WikidataCandidateGenerator
 from .offline import FIXTURE, DisabledHybridPolicy, FakeLoader, FakeNER, FakeRetrieval, IdentityEnrichment, LexicalRanker
 from .pipeline import freeze_candidates, run_rankers
 
@@ -26,6 +27,10 @@ def main(argv=None) -> int:
     validate.add_argument("--poems-dir", type=Path)
     run = sub.add_parser("run")
     run.add_argument("--config", required=True)
+    live = sub.add_parser("wikidata-smoke")
+    live.add_argument("--live", action="store_true", required=True)
+    live.add_argument("--user-agent", required=True)
+    live.add_argument("--query", default="Catullus")
     args = parser.parse_args(argv)
     if args.command == "validate-data":
         if args.dataset == "synthetic":
@@ -34,6 +39,10 @@ def main(argv=None) -> int:
             rows, manifest, poem_texts = load_dummy(args.data_dir, args.poems_dir)
             result = {**summarize(rows, manifest, poem_texts), "valid": True}
         print(json.dumps(result, sort_keys=True))
+        return 0
+    if args.command == "wikidata-smoke":
+        generator = WikidataCandidateGenerator(args.user_agent, allow_network=True)
+        print(json.dumps({"query": args.query, "qids": sorted(generator.search(args.query))}, sort_keys=True))
         return 0
     config = _config(args.config)
     mentions = tuple(mention for poem_id, text in FakeLoader().load()

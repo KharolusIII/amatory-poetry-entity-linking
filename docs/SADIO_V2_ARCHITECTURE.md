@@ -36,3 +36,13 @@ Las 96 filas tienen gold_exact_qids vacío, gold_validation_status PENDING_HUMAN
 ## Próxima integración
 
 Implementar adapters reales detrás de los Protocol sin cambiar contratos ni tocar notebooks/resultados v1. Antes de métricas, fijar protocolo de matching, offsets verificados y política de NIL; evaluar Kev/LaBSE por separado. El híbrido LaBSE → GPT permanecerá apagado hasta autorización expresa.
+
+## Puerto JAIIO v1 — etapa 4
+
+configs/jaiio_v1_equivalent.yaml registra 15 candidatos iniciales, 10 rankeados, umbral 0.3, pesos 0.45 embedding + 0.25 tipo + 0.15 string + 0.05 descripción latina, más ajuste histórico para Catulo (-84, -54). El archivo usa YAML compatible con JSON. La función run_jaiio_v1 comprueba límites de adapters contra esa configuración, congela candidatos enriquecidos, puede guardar snapshot y aplica ThresholdPolicy.
+
+jaiio_v1.py porta stemming de sufijos, variantes u/v y ae/e, consultas wbsearchentities en la/en, enriquecimiento SPARQL para etiqueta, descripción, aliases, P31 y fechas. Separa recuperación de enrichment y ranking. Usa timeout, reintentos con backoff, caché en memoria y opcional en disco, User-Agent configurable con contacto y transporte inyectable. La red está apagada por defecto; el comando wikidata-smoke exige --live y --user-agent. No se ejecutó ese comando.
+
+labse.py porta la fórmula y heurísticas de EntityRanker. LaBSERanker acepta encoder inyectado para pruebas; la carga real de SentenceTransformer exige allow_model_load=True y extra labse. device acepta auto/cpu/cuda; no se incrusta token HF. Normaliza y cachea embeddings de contexto/candidatos. LatinCyNER también exige carga explícita o un modelo inyectado. GoldMentionReader lee el CSV histórico sin modificarlo. format_legacy_mention devuelve los campos de salida antiguos en memoria, sin escribir en output/.
+
+Diferencias frente al notebook: orden determinista de variantes extra y QID; límite estricto de 15 candidatos iniciales; corte explícito a 10 rankeados; errores de HTTP visibles tras reintentos en vez de excepciones silenciadas; User-Agent de contacto obligatorio; timeout y caché; dispositivo configurable; token literal eliminado; ejecución desacoplada de rutas históricas. El artículo afirma hasta 10 rankeados, pero format_mention del notebook serializa all_candidates sin corte. Los pesos, tipos P31, cronología y umbral siguen los valores del código. No se reprodujeron métricas publicadas ni se evaluó el dummy como gold.

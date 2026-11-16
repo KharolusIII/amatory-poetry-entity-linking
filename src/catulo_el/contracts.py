@@ -25,6 +25,8 @@ class Mention:
     start: int | None = None
     end: int | None = None
     context: str | None = None
+    lemma: str | None = None
+    author: str = "Catulo"
 
     def __post_init__(self) -> None:
         if not all((self.id, self.poem_id, self.surface, self.entity_type, self.provenance)):
@@ -44,6 +46,8 @@ class Candidate:
     p31: tuple[str, ...] = ()
     provenance: str = "unknown"
     fallback: bool = False
+    birth_year: int | None = None
+    death_year: int | None = None
 
     def __post_init__(self) -> None:
         _qid(self.qid)

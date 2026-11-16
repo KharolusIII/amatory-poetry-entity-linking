@@ -31,9 +31,10 @@ def run_rankers(frozen: tuple[FrozenCandidates, ...], rankers: tuple[Ranker, ...
         decisions = []
         for item in frozen:
             ranked = tuple(ranker.rank(item.mention, item.candidates)) if item.candidates else ()
-            if (len(ranked) != len(item.candidates) or
-                    {r.candidate.qid for r in ranked} != {c.qid for c in item.candidates}):
-                raise ValueError("Ranker changed candidate set")
+            ranked_qids = [r.candidate.qid for r in ranked]
+            if (len(ranked_qids) != len(set(ranked_qids)) or
+                    not set(ranked_qids).issubset({c.qid for c in item.candidates})):
+                raise ValueError("Ranker introduced or duplicated candidates")
             decisions.append(policy.decide(item.mention, ranked))
         results[ranker.name] = tuple(decisions)
     return results

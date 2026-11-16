@@ -10,7 +10,7 @@ requires-python = ">=3.10"
 dependencies = []
 
 [project.optional-dependencies]
-labse = ["sentence-transformers>=3"]
+labse = ["sentence-transformers>=3", "RapidFuzz>=3"]
 latin = ["spacy>=3.8", "latincy-preprocess>=0.2"]
 kev = []
 notebook = ["ipykernel>=6", "pandas>=2"]

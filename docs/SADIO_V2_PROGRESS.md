@@ -1,7 +1,7 @@
 # SADIO v2 — progreso
 
 ## Etapa actual
-Etapas 1, 2 y 3 completadas: auditoría histórica, esqueleto modular offline e incorporación/validación del dummy de 96. No se integraron motores reales.
+Etapas 1–4 completadas: auditoría histórica, esqueleto modular offline, dummy de 96 y puerto modular de recuperación/ranking JAIIO. No se cargaron modelos ni se hicieron consultas reales.
 
 ## Rama y base
 - Rama activa: research/sadio-pipeline-v2, creada desde main en 107dab6.
@@ -58,4 +58,12 @@ SHA256 de los tres adjuntos y copias, en orden JSONL/XLSX/manifiesto: c279a81853
 Comandos ejecutados: git branch --show-current y git status --short --branch; lectura del procedimiento, brief y progreso; inspección JSONL/manifiesto con Python 3.10; Get-FileHash y comparación fuente/copia; py -3.10 -m catulo_el.cli validate-data (96 registros); mismo comando con --poems-dir input/Catulo (50 poemas con TXT); py -3.10 -m pytest -q (11 passed). No se consultó Wikidata ni se descargaron modelos; no hubo inferencia ni API paga. El Excel fuente de la auditoría de 690 no fue adjuntado, por lo que ese conteo sigue basado en el manifiesto.
 
 Se añadió .gitattributes para marcar data/dummy/** como contenido sin conversión de finales de línea. Se verificaron SHA256 iguales en archivos originales, copias de trabajo y blobs de Git para los tres adjuntos. Los cambios de esta etapa se guardaron exclusivamente en research/sadio-pipeline-v2; main sigue en 107dab6.
+
+## Etapa 4 — 2026-11-16
+
+Archivos añadidos: configs/jaiio_v1_equivalent.yaml, src/catulo_el/jaiio_v1.py, src/catulo_el/labse.py, src/catulo_el/readers.py, tests/test_jaiio_v1.py. Archivos modificados: pyproject.toml, src/catulo_el/contracts.py, src/catulo_el/pipeline.py, src/catulo_el/cli.py, docs/SADIO_V2_BRIEF.md, docs/SADIO_V2_ARCHITECTURE.md y este progreso.
+
+Decisiones: se conservaron fórmula 0.45/0.25/0.15/0.05 + hist, TYPE_MAP y umbral 0.3 del notebook. Se fijan 15 candidatos iniciales y 10 rankeados como pide el procedimiento; el notebook no hace el corte final a 10, discrepancia registrada. Recuperación, enriquecimiento y ranking quedan separados. HTTP exige User-Agent de contacto, timeout, backoff y caché; servicio real requiere activación explícita. LaBSE y LatinCy se importan/cargan solo por opción explícita. Snapshots y salida JSON legacy se generan fuera de rutas históricas. GoldMentionReader conserva el CSV JAIIO como entrada de solo lectura.
+
+Comandos ejecutados: lectura de notebook latin.ipynb y archivos de etapa anterior; py -3.10 -c para comprobar disponibilidad de rapidfuzz/spacy (no instalados); py -3.10 -m pytest -q (17 passed tras el ajuste final); py -3.10 -m catulo_el.cli validate-data y run --config configs/offline_smoke.yaml (exitosos); git diff --check (sin errores). No se ejecutó wikidata-smoke ni se descargaron modelos; no se reprodujeron métricas publicadas con el dummy.
 
