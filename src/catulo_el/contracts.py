@@ -48,6 +48,8 @@ class Candidate:
     fallback: bool = False
     birth_year: int | None = None
     death_year: int | None = None
+    fallback_origin_qid: str | None = None
+    fallback_relation: str | None = None
 
     def __post_init__(self) -> None:
         _qid(self.qid)
@@ -55,6 +57,10 @@ class Candidate:
             _qid(item)
         if not self.labels or not self.provenance:
             raise ValueError("Candidate labels and provenance are required")
+        if self.fallback:
+            if self.fallback_origin_qid is None or self.fallback_relation is None:
+                raise ValueError("Fallback requires origin QID and relation")
+            _qid(self.fallback_origin_qid)
 
 
 @dataclass(frozen=True)

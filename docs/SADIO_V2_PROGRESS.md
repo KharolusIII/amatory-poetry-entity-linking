@@ -1,7 +1,7 @@
 # SADIO v2 — progreso
 
 ## Etapa actual
-Etapas 1–5 completadas: auditoría histórica, esqueleto modular offline, dummy de 96, puerto JAIIO y adapters opcionales Kev/Laya. No se cargaron modelos ni se hicieron consultas reales.
+Etapas 1–6 completadas: auditoría, esqueleto, dummy, puerto JAIIO, adapters opcionales Kev/Laya y experimentos híbridos con evaluación sintética. No se cargaron modelos ni se hicieron consultas reales.
 
 ## Rama y base
 - Rama activa: research/sadio-pipeline-v2, creada desde main en 107dab6.
@@ -74,4 +74,12 @@ Archivos añadidos: src/catulo_el/decisions.py, kev_adapter.py, laya_adapter.py;
 Decisiones: contratos verificados en los README oficiales jaredpalmer/kev y NandhaKishorM/laya. Kev usa POST /v1/systemone, GET /v1/models, choice con QID/descripción y NO_CANDIDATE, y checkpoints 0.8B/4B/9B configurables; la respuesta y metadatos se conservan. Laya Multilingual usa Agent.predict y checkpoint documentado. Ambos apagados por defecto y desacoplados de LaBSE; sus probabilidades no se tratan como coseno ni como calibración para Catulo. Proveedores comerciales solo documentados como esquemas comentados e inactivos.
 
 Comandos/inspecciones: git branch --show-current y git status --short --branch; lectura de brief/progreso; consulta de documentación oficial Kev/Laya; py -3.10 -m pytest -q (22 passed); git diff --check (sin errores). No se instaló Kev o Laya, no se inició servidor/GPU, no se descargaron modelos y no hubo peticiones a proveedores comerciales.
+
+## Etapa 6 — 2026-11-16
+
+Archivos añadidos: src/catulo_el/hybrids.py, evaluation.py; configs/variants.yaml; tests/fixtures/synthetic_eval.json; tests/test_hybrids_evaluation.py; docs/SADIO_V2_EXPERIMENTS.md. Modificados: src/catulo_el/contracts.py (procedencia del fallback), jaiio_v1.py (conservar orden de recuperación), docs/SADIO_V2_BRIEF.md y este progreso.
+
+Decisiones: rerank siempre consulta top-k y cascada solo bajo la política de score/margen configurable. Ambos usan candidatos congelados y verifican selección dentro de shortlist. El fallback geográfico queda separado, apagado y requiere relación revisada por QID; no equivale colectividades con lugares. Las métricas NER/EL requieren gold HUMAN_VALIDATED; el dummy provisional se rechaza. Variantes comerciales y GPT quedan declaradas como futuras e inactivas. Los registros incluyen score, ranking, decisión, ruta, latencia, recursos, modelo, hash de candidatos y poema. Los límites de incertidumbre de la matriz son parámetros sin calibración con el dummy.
+
+Comandos: revisión de rama/estado y lectura del procedimiento/brief/progreso; py -3.10 -m pytest -q (30 passed tras los ajustes finales); git diff --check (sin errores). No se ejecutaron modelos, red, GPU ni APIs de pago.
 

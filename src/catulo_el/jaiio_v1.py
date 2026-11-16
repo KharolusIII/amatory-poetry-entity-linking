@@ -109,21 +109,26 @@ class WikidataCandidateGenerator:
         return result
 
     def search(self, form):
-        qids = set()
+        qids = []
         for language in ("la", "en"):
             data = self._request("https://www.wikidata.org/w/api.php", {
                 "action": "wbsearchentities", "search": form, "language": language,
                 "limit": self.search_limit, "format": "json"})
-            qids.update(item["id"] for item in data.get("search", []) if re.fullmatch(r"Q\d+", item.get("id", "")))
-        return qids
+            for item in data.get("search", []):
+                qid = item.get("id", "")
+                if re.fullmatch(r"Q\d+", qid) and qid not in qids:
+                    qids.append(qid)
+        return tuple(qids)
 
     def retrieve(self, mention):
-        qids = set()
+        qids = []
         for form in generate_forms(mention.surface, mention.lemma or mention.surface):
-            qids.update(self.search(form))
+            for qid in self.search(form):
+                if qid not in qids:
+                    qids.append(qid)
             if len(qids) >= self.search_limit:
                 break
-        return tuple(Candidate(qid, (qid,), provenance="mediawiki_search") for qid in sorted(qids)[:self.search_limit])
+        return tuple(Candidate(qid, (qid,), provenance="mediawiki_search") for qid in qids[:self.search_limit])
 
 
 def sparql_query(qids):
