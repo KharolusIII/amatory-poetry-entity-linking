@@ -149,3 +149,7 @@ El runtime del usuario recibió 401 invalid_api_key desde OpenAI. La corrección
 ## Importaciones de la celda de ejecución
 
 El preflight Wikidata del usuario fue exitoso. La celda falló antes de iniciar el experimento porque dependía de datetime/uuid4 importados en otra celda. Se añadieron imports explícitos en la propia celda, se validó la construcción del identificador en namespace vacío y se sincronizó la notebook de Drive. No se ejecutó inferencia durante la corrección.
+
+## Restauración de la celda de modelos
+
+Ante primary no definido se encontró una regresión de la edición anterior: el reemplazo genérico de celdas con import colab_runtime había sustituido también la celda GPU por otra instalación. Se restauró la creación explícita de nlp/primary/kev y se añadió comprobación de componentes antes de cualquier consulta o corrida. Dos regresiones ejecutan la celda real de la notebook con modelos/servidor simulados y prueban el rechazo anterior a red si faltan variables (2 passed). Notebook sincronizada; no se ejecutó GPU/API local. El usuario actualizó la clave en Secretos Colab; debe recrear el cliente ejecutando la celda GPT, sin cambiar el secreto desde archivos.
