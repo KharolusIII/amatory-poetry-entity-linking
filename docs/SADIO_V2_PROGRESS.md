@@ -171,3 +171,7 @@ Verificación: 50 tests offline exitosos, compilación, sintaxis/orden notebook,
 ## Ajuste FULL 690: Luna y A100 de 40 GB
 
 Notebook corregida para reanudar la campaña existente sin repetir preparación. Autorización actual del usuario: Luna exclusivamente, límite US$10. Kev 0.8B/4B/9B; Kev-27B excluido, cuatro variantes Laya/Vega conservadas. Control GPU según selección sin monkeypatch, modelos terminados omitidos antes de cargar pesos, selección persistida y completitud evaluada respecto de 31 variantes y 93 combinaciones. Secretos leídos solo en Colab durante inferencia habilitada. No se ejecutaron API, GPU ni descargas de pesos localmente.
+
+## Recuperación de Drive y bloqueo de etapas
+
+La notebook reutiliza el montaje existente; ante fallo de autorización permite hasta tres intentos, sin imprimir credenciales. Una ruta ausente en un Drive ya conectado produce un diagnóstico de cuenta/ruta en lugar de forzar otra autorización. PROJECT_READY se invalida al iniciar la conexión y las seis etapas posteriores lo comprueban antes de importar modelos o leer secretos. En reanudación se validan los 690 snapshots, su hash de referencia y la presencia de los baselines LaBSE de los tres órdenes. El código no puede reparar una autorización rechazada por Google; si persiste, hay que recuperar la sesión del navegador y repetir la celda de Drive. No se borran checkpoints ni se reinicia el runtime. Verificación: 58 pruebas offline, incluidos montaje existente, reintento, fallo persistente, ruta ausente y bloqueo de todas las etapas posteriores.

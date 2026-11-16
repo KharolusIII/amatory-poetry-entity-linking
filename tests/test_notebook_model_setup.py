@@ -24,9 +24,9 @@ def test_paid_cell_rejects_sol_before_installation_or_secret_access():
     source=''.join(next(c['source'] for c in notebook['cells']
                         if c['cell_type']=='code' and 'if AUTHORIZE_PAID_GPT:' in ''.join(c['source'])))
     with pytest.raises(ValueError,match='Solo Luna'):
-        exec(source,{'AUTHORIZE_PAID_GPT':True,'GPT_MODELS':('gpt-6.1-sol',)})
+        exec(source,{'PROJECT_READY':True,'AUTHORIZE_PAID_GPT':True,'GPT_MODELS':('gpt-6.1-sol',)})
     with pytest.raises(PermissionError,match=r'US\$10'):
-        exec(source,{'AUTHORIZE_PAID_GPT':True,'GPT_MODELS':('gpt-6-luna',),
+        exec(source,{'PROJECT_READY':True,'AUTHORIZE_PAID_GPT':True,'GPT_MODELS':('gpt-6-luna',),
                      'plan':{},'GPT_BUDGET_USD':11})
 
 
