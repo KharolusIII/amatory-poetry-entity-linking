@@ -19,7 +19,7 @@ class LaBSERanker:
     name = "labse_jaiio_v1"
 
     def __init__(self, encoder=None, *, device="auto", model_name="LaBSE", allow_model_load=False,
-                 similarity=None, max_ranked=10):
+                 similarity=None, max_ranked=10, signals=None):
         if device not in {"auto", "cpu", "cuda"}:
             raise ValueError("device must be auto, cpu or cuda")
         if encoder is None and not allow_model_load:
@@ -37,6 +37,11 @@ class LaBSERanker:
         self.allow_model_load = allow_model_load
         self.max_ranked = max_ranked
         self._vectors = {}
+        self.signals = {k: True for k in ('embedding', 'type', 'string', 'latin', 'history')}
+        if signals:
+            if set(signals) - set(self.signals):
+                raise ValueError('Unknown ablation signal')
+            self.signals.update(signals)
 
     def _model(self):
         if self.encoder is None:
@@ -84,15 +89,15 @@ class LaBSERanker:
             return ()
         if mention.context is None:
             raise ValueError("LaBSE ranking requires text context")
-        context = self._encode(f"{mention.surface} . {mention.context}")
+        context = self._encode(f"{mention.surface} . {mention.context}") if self.signals['embedding'] else None
         scored = []
         for candidate in candidates:
             description = candidate.descriptions[0] if candidate.descriptions else ""
-            embedding = _dot(context, self._encode(f"{candidate.labels[0]} : {description}"))
-            score = (0.45 * embedding + 0.25 * self._type_score(mention.entity_type, candidate.p31)
-                     + 0.15 * self._string_score(mention, candidate)
-                     + 0.05 * self._latin_bonus(description)
-                     + self._historical(candidate, mention.author))
+            embedding = _dot(context, self._encode(f"{candidate.labels[0]} : {description}")) if context is not None else 0
+            score = (0.45 * embedding + (0.25 * self._type_score(mention.entity_type, candidate.p31) if self.signals['type'] else 0)
+                     + (0.15 * self._string_score(mention, candidate) if self.signals['string'] else 0)
+                     + (0.05 * self._latin_bonus(description) if self.signals['latin'] else 0)
+                     + (self._historical(candidate, mention.author) if self.signals['history'] else 0))
             scored.append((candidate, score))
         scored.sort(key=lambda item: item[1], reverse=True)
         return tuple(RankedCandidate(candidate, score, index)

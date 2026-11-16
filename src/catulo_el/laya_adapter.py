@@ -16,12 +16,13 @@ class LayaMultilingualDecisionRanker:
             raise ValueError("Invalid Laya configuration")
         return cls(agent, allow_model_load=allow_model_load, checkpoint=CHECKPOINT)
 
-    def __init__(self, agent=None, *, allow_model_load=False, checkpoint=CHECKPOINT):
+    def __init__(self, agent=None, *, allow_model_load=False, checkpoint=CHECKPOINT, include_nil=False):
         if agent is None and not allow_model_load:
             raise ValueError("Laya checkpoint loading requires explicit allow_model_load")
         self.agent = agent
         self.allow_model_load = allow_model_load
         self.checkpoint = checkpoint
+        self.include_nil = include_nil
 
     def _agent(self):
         if self.agent is None:
@@ -33,9 +34,9 @@ class LayaMultilingualDecisionRanker:
         return self.agent
 
     def decide(self, mention, candidates):
-        if not candidates:
+        if not candidates and not self.include_nil:
             return DecisionResult(mention.id, DecisionStatus.NO_CANDIDATE, None, "laya", self.checkpoint,
                                   metadata={"reason": "retrieval_returned_no_candidates"})
-        state, questions = choice_question(mention, tuple(candidates))
+        state, questions = choice_question(mention, tuple(candidates), self.include_nil)
         response = self._agent().predict(state, questions)
-        return parse_choice(mention, candidates, "laya", self.checkpoint, response)
+        return parse_choice(mention, candidates, "laya", self.checkpoint, response, self.include_nil)

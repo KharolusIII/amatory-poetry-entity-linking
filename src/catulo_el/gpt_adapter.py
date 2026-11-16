@@ -67,14 +67,16 @@ def validate_openai_access(client, model):
 
 
 class GPTDecisionRanker:
-    def __init__(self, client, ledger_path, *, model='gpt-6.1-sol', max_usd=5.0):
-        if model not in MODEL_RATES or not 0 < max_usd <= 5:
-            raise ValueError('Supported models: gpt-6.1-sol / gpt-6-luna, at most US$5')
+    def __init__(self, client, ledger_path, *, model='gpt-6.1-sol', max_usd=5.0, include_nil=False,
+                 campaign_limit_usd=5.0):
+        if model not in MODEL_RATES or not 0 < max_usd <= campaign_limit_usd:
+            raise ValueError('Model/budget outside the explicitly authorized campaign limit')
         self.client, self.model, self.max_usd = client, model, max_usd
         self.path = Path(ledger_path)
         self.path.parent.mkdir(parents=True, exist_ok=True)
         self.ledger = json.loads(self.path.read_text(encoding='utf-8')) if self.path.exists() else []
         self.quota_unavailable = False
+        self.include_nil = include_nil
 
     def health(self):
         return {'provider': 'openai', 'model': self.model, 'max_usd': self.max_usd,
@@ -86,11 +88,11 @@ class GPTDecisionRanker:
         temporary.replace(self.path)
 
     def decide(self, mention, candidates):
-        if not candidates:
+        if not candidates and not self.include_nil:
             return DecisionResult(mention.id, DecisionStatus.NO_CANDIDATE, None, 'openai', self.model)
         if self.quota_unavailable:
             raise QuotaUnavailable('OpenAI has no credit; remaining paid requests are disabled')
-        state, questions = choice_question(mention, tuple(candidates))
+        state, questions = choice_question(mention, tuple(candidates), self.include_nil)
         choices = list(questions['entity_link']['criteria'])
         prompt = json.dumps({'state': state, 'questions': questions}, ensure_ascii=False)
         key = sha256((self.model + prompt).encode()).hexdigest()
@@ -144,6 +146,6 @@ class GPTDecisionRanker:
                           if c.get('type') == 'output_text')
         choice = json.loads(content)['choice']
         parsed = parse_choice(mention, candidates, 'openai', self.model,
-                              {'answers': {'entity_link': {'choice': choice}}})
+                              {'answers': {'entity_link': {'choice': choice}}}, self.include_nil)
         return DecisionResult(parsed.mention_id, parsed.status, parsed.qid, 'openai',
                               self.model, raw, {'accounted_usd': cost, 'probabilities': None})

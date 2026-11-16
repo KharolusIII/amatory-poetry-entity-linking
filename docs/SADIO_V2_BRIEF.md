@@ -22,3 +22,7 @@ Etapas 1–8 realizadas. Kev, Laya e híbridos permanecen opcionales y apagados;
 
 El usuario autorizó descargar modelos y usar GPU exclusivamente en Colab, recuperar candidatos reales y probar los híbridos. Confirmó gold histórico coincidente como referencia humana y autorizó GPT con máximo US$5 para esta campaña. La clave solo se lee de Secretos Colab; no se pega en archivos ni conversación. La notebook actual prepara la ejecución real con esos controles. Estas autorizaciones reemplazan los defaults apagados para esta corrida concreta; no modifican ni validan las etiquetas originales del dummy.
 
+## Campaña completa posterior
+
+El usuario autorizó crear un derivado de la auditoría de 690 filas aceptando sus recomendaciones para esta prueba, NIL para ausencia de QID y GPU Colab de 80 GB. La referencia lleva USER_ACCEPTED_AI_AUDIT_V1, no HUMAN_VALIDATED. No se modifica la fuente ni los conjuntos 723/96. Para GPT completo el usuario eligió solo precálculo: la etapa paga queda desactivada y el presupuesto nuevo sin definir. Consultar FULL_CAMPAIGN.md para matriz, tratamiento de alternativas y límites.
+

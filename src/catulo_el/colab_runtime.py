@@ -52,7 +52,7 @@ def start_kev(log_dir, checkpoint='kev-0.8b', timeout=1200):
     # The server is a separate environment and process; no secret values are printed.
     process = subprocess.Popen(['uv', 'run', '--extra', 'serve', 'python', '-m', 'kev.serve',
                                 '--run', CHECKPOINTS[checkpoint], '--port', '8009', '--device', 'cuda'],
-                               cwd=repo, stdout=log, stderr=subprocess.STDOUT)
+                               cwd=repo, stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
     log.close()
     (target/'kev_launch.json').write_text(json.dumps({'git_commit': revision, 'pid': process.pid,
                                                       'checkpoint': CHECKPOINTS[checkpoint]}), encoding='utf-8')

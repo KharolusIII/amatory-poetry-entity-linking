@@ -11,6 +11,7 @@ CHECKPOINTS = {
     "kev-0.8b": "jaredpalmer/kev-0.8b@v1.0",
     "kev-4b": "jaredpalmer/kev-4b@v1.0",
     "kev-9b": "jaredpalmer/kev-9b@v1.0",
+    "kev-27b": "jaredpalmer/kev-27b@v1.0",
 }
 
 
@@ -43,7 +44,7 @@ class KevDecisionRanker:
         return cls(checkpoint, config["base_url"], enabled=enabled, transport=transport)
 
     def __init__(self, checkpoint="kev-0.8b", base_url="http://127.0.0.1:8009", *,
-                 enabled=False, transport=None, timeout=20.0, api_key=None):
+                 enabled=False, transport=None, timeout=20.0, api_key=None, include_nil=False):
         if checkpoint not in CHECKPOINTS:
             raise ValueError(f"Unknown Kev checkpoint: {checkpoint}")
         if not base_url.startswith(("http://127.0.0.1:", "http://localhost:")):
@@ -53,6 +54,7 @@ class KevDecisionRanker:
         self.enabled = enabled
         self.transport = transport or KevHttpTransport(api_key or os.environ.get("KEV_API_KEY"))
         self.timeout = timeout
+        self.include_nil = include_nil
 
     def _call(self, method, path, payload=None):
         if not self.enabled:
@@ -68,12 +70,12 @@ class KevDecisionRanker:
         return self._call("GET", "/v1/models")
 
     def decide(self, mention, candidates):
-        if not candidates:
+        if not candidates and not self.include_nil:
             return DecisionResult(mention.id, DecisionStatus.NO_CANDIDATE, None, "kev", self.checkpoint,
                                   metadata={"reason": "retrieval_returned_no_candidates"})
-        state, questions = choice_question(mention, tuple(candidates))
+        state, questions = choice_question(mention, tuple(candidates), self.include_nil)
         response = self._call("POST", "/v1/systemone", {
             "state": state, "model": "kev-latest", "questions": questions})
-        result = parse_choice(mention, candidates, "kev", self.checkpoint, response)
+        result = parse_choice(mention, candidates, "kev", self.checkpoint, response, self.include_nil)
         result.metadata["server_model"] = response.get("model")
         return result
