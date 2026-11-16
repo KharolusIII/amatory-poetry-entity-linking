@@ -16,5 +16,5 @@ Preparar SADIO 2027 a partir de la experiencia del pipeline JAIIO 2026, con traz
 - ASAID-15 es referencia metodológica, no especificación superior al código. Registrar discrepancias observables.
 
 ## Estado
-Etapa 1: auditoría de la implementación histórica y preparación documental. No comenzar SADIO v2 hasta que se solicite esa etapa.
+Etapas 1 y 2 realizadas; etapa 3 incorpora el dummy como dato de ingeniería sin validación humana. Consultar SADIO_V2_PROGRESS.md para el avance preciso. No integrar motores reales hasta que se solicite la etapa correspondiente.
 

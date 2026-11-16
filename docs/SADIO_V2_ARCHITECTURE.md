@@ -23,7 +23,15 @@ Comandos desde la raíz, tras instalar en editable:
     py -3.10 -m catulo_el.cli run --config configs/offline_smoke.yaml
     py -3.10 -m pytest -q
 
-La CLI valida solo el fixture sintético. El CSV JAIIO de 723 y la auditoría fuente declarada de 690 no se importan en esta etapa. El dummy 96 no es gold humano y no interviene en el smoke.
+La CLI acepta validate-data sobre el dummy real de 96 por defecto y sobre el fixture sintético con --dataset synthetic. El smoke run sigue usando únicamente datos sintéticos. El CSV JAIIO de 723 y la auditoría fuente declarada de 690 no se importan en la ejecución. El dummy 96 no es gold humano.
+
+## Datos de la etapa 3
+
+data/dummy contiene copias byte a byte del JSONL, XLSX y manifiesto adjuntos. El loader JSONL preserva los campos originales record_id, subset, source, poem_id, mention, span, entity_type_original, qid_original_raw, qid_original_list, qid_status, smoke_expected_qid_UNVERIFIED, gold_exact_qids, gold_validation_status, nil_confirmed, context_text y restantes campos de auditoría. Comprueba esquema, unicidad de IDs, correspondencia con manifest y procedencia, 96 filas y distribución 72 estratificada_base / 24 desafio_dirigido.
+
+Existen tres poblaciones distintas: GT-JAIIO histórico 723; auditoría posterior 690 declarada por el manifiesto y no recalculada desde su Excel fuente; dummy 96 derivado de esa auditoría. Los 24 casos dirigidos no son una muestra probabilística. No se deben agregar resultados de ambas partes como si fueran una muestra representativa.
+
+Las 96 filas tienen gold_exact_qids vacío, gold_validation_status PENDING_HUMAN_VALIDATION, nil_confirmed falso y context_text nulo. smoke_expected_qid_UNVERIFIED prueba cableado exclusivamente; no es gold. QID ausente no confirma NIL y QID múltiple no representa varias respuestas gold. require_publishable_gold impide métricas de publicación con estas filas. require_context rechaza inferencia contextual sin texto. --poems-dir permite leer TXT futuros por poem_id en un mapa separado, sin modificar los registros ni fabricar char offsets o versos. tests/fixtures/synthetic_gold.json es una fixture inventada y separada para probar futuros cálculos de métricas.
 
 ## Próxima integración
 

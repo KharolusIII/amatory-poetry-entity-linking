@@ -3,6 +3,7 @@ import argparse
 import json
 from pathlib import Path
 from .contracts import RunMetadata
+from .dummy_data import DEFAULT_DIR, load_dummy, summarize
 from .offline import FIXTURE, DisabledHybridPolicy, FakeLoader, FakeNER, FakeRetrieval, IdentityEnrichment, LexicalRanker
 from .pipeline import freeze_candidates, run_rankers
 
@@ -19,12 +20,20 @@ def _config(path: str) -> dict[str, str]:
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(prog="catulo_el")
     sub = parser.add_subparsers(dest="command", required=True)
-    sub.add_parser("validate-data")
+    validate = sub.add_parser("validate-data")
+    validate.add_argument("--dataset", choices=("dummy", "synthetic"), default="dummy")
+    validate.add_argument("--data-dir", type=Path, default=DEFAULT_DIR)
+    validate.add_argument("--poems-dir", type=Path)
     run = sub.add_parser("run")
     run.add_argument("--config", required=True)
     args = parser.parse_args(argv)
     if args.command == "validate-data":
-        print(json.dumps({"dataset": "synthetic", "valid": True, "mentions": len(FIXTURE)}, sort_keys=True))
+        if args.dataset == "synthetic":
+            result = {"dataset": "synthetic", "valid": True, "mentions": len(FIXTURE)}
+        else:
+            rows, manifest, poem_texts = load_dummy(args.data_dir, args.poems_dir)
+            result = {**summarize(rows, manifest, poem_texts), "valid": True}
+        print(json.dumps(result, sort_keys=True))
         return 0
     config = _config(args.config)
     mentions = tuple(mention for poem_id, text in FakeLoader().load()

@@ -1,7 +1,7 @@
 # SADIO v2 — progreso
 
 ## Etapa actual
-Etapas 1 y 2 completadas: auditoría histórica y esqueleto modular offline. No se integraron motores reales.
+Etapas 1, 2 y 3 completadas: auditoría histórica, esqueleto modular offline e incorporación/validación del dummy de 96. No se integraron motores reales.
 
 ## Rama y base
 - Rama activa: research/sadio-pipeline-v2, creada desde main en 107dab6.
@@ -46,4 +46,14 @@ Archivos añadidos: pyproject.toml; configs/offline_smoke.yaml; src/catulo_el/{_
 Decisiones: Python >=3.10; base sin dependencias externas; extras labse, latin, kev (vacío a la espera de definición) y notebook. YAML restringido al subconjunto JSON para no requerir parser extra. Se congelan los candidatos antes de probar rankers. Fixture y QID de smoke son sintéticos. Híbrido apagado.
 
 Comandos ejecutados: py -0p; comprobación de wheel/setuptools/pytest; intento de instalación editable sin red con Python 3.11 (falló por falta de wheel); instalación editable con Python 3.10 mediante pip install --no-index --no-build-isolation -e . (exitosa); CLI validate-data y run --config configs/offline_smoke.yaml (exitosas); pytest -q (5 passed). Tras completar la documentación y adaptadores fake, se repitió la verificación final. No hubo consultas de red, descarga de modelos, inferencia GPU ni uso de API paga.
+
+## Etapa 3 — 2026-11-16
+
+Archivos añadidos: data/dummy/Catulo_SADIO_dummy_estratificado_96.jsonl, .xlsx y _manifest.json (copias byte a byte); src/catulo_el/dummy_data.py; tests/test_dummy_data.py; tests/fixtures/synthetic_gold.json. Actualizados: src/catulo_el/cli.py, tests/test_smoke.py, docs/SADIO_V2_BRIEF.md, docs/SADIO_V2_ARCHITECTURE.md y este progreso.
+
+Decisiones: validate-data usa por defecto el JSONL real de 96 y acepta --dataset synthetic. El loader conserva estructura, IDs, provenance, subset y hashes declarados; valida 96 filas, 72 estratificada_base, 24 desafio_dirigido y correspondencia con el manifiesto. Los QID smoke no entran en gold; el guard de publicación rechaza las 96 filas. --poems-dir incorpora texto en memoria por poem_id sin asignar offsets/versos. La parte dirigida no es probabilística. GT-JAIIO=723, auditoría posterior=690 (declarado) y dummy=96 siguen separados.
+
+SHA256 de los tres adjuntos y copias, en orden JSONL/XLSX/manifiesto: c279a81853e3a0494dd17a5f40b1f265505d1397f2cfa4d4334cb597149191fc; 7853bcffd05674d47a056500e37cfdcad086199305879901ee05521e5226ef56; 23939916458f364bc4f375395961266cd634216b5f2e967d1d6bc22e6f3e5633.
+
+Comandos ejecutados: git branch --show-current y git status --short --branch; lectura del procedimiento, brief y progreso; inspección JSONL/manifiesto con Python 3.10; Get-FileHash y comparación fuente/copia; py -3.10 -m catulo_el.cli validate-data (96 registros); mismo comando con --poems-dir input/Catulo (50 poemas con TXT); py -3.10 -m pytest -q (11 passed). No se consultó Wikidata ni se descargaron modelos; no hubo inferencia ni API paga. El Excel fuente de la auditoría de 690 no fue adjuntado, por lo que ese conteo sigue basado en el manifiesto.
 

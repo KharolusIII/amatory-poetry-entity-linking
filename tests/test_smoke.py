@@ -12,6 +12,11 @@ def test_offline_smoke_is_deterministic(capsys):
     assert '"qid": "Q1"' in first
 
 
+def test_validate_synthetic_fixture(capsys):
+    assert main(["validate-data", "--dataset", "synthetic"]) == 0
+    assert '"valid": true' in capsys.readouterr().out
+
+
 def test_frozen_candidates_shared_across_rankers():
     frozen = freeze_candidates(FIXTURE, FakeRetrieval(), IdentityEnrichment())
     class OtherRanker(LexicalRanker):
