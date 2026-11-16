@@ -153,3 +153,9 @@ El preflight Wikidata del usuario fue exitoso. La celda falló antes de iniciar 
 ## Restauración de la celda de modelos
 
 Ante primary no definido se encontró una regresión de la edición anterior: el reemplazo genérico de celdas con import colab_runtime había sustituido también la celda GPU por otra instalación. Se restauró la creación explícita de nlp/primary/kev y se añadió comprobación de componentes antes de cualquier consulta o corrida. Dos regresiones ejecutan la celda real de la notebook con modelos/servidor simulados y prueban el rechazo anterior a red si faltan variables (2 passed). Notebook sincronizada; no se ejecutó GPU/API local. El usuario actualizó la clave en Secretos Colab; debe recrear el cliente ejecutando la celda GPT, sin cambiar el secreto desde archivos.
+
+## Cambio a Luna y reanudación selectiva
+
+El usuario pidió usar Luna y evitar repetir toda la corrida. Se habilitó gpt-6-luna con tarifas conservadoras por modelo, rechazo explícito de cuota libera reserva y bloquea siguientes llamadas. Se añadió gpt_replay.py para reutilizar candidatos y rankings guardados, sin inferencia de modelos abiertos ni NER nuevo. La notebook muestra primero precálculo (EXECUTE_LUNA=False) y luego permite activar solo las tres variantes GPT. Se comparan métricas abiertas por separado para que una falla GPT no reduzca su cohorte a un caso.
+
+Se reconciliaron 73 reservas con errores credit_balance_exhausted del reporte previo; se preservó backup del ledger y se liberaron US$4.947905 de reservas locales, no de cobros. Cota del replay Luna: hasta 175 payloads únicos, US$0.63099275 con márgenes conservadores. Verificación: 44 tests offline y recorrido con modelo simulado sobre snapshots guardados (16 tablas de métricas), sin llamadas API ni GPU. Documentación en LUNA_REPLAY.md. Secretos y saldo API quedan a cargo del runtime del usuario.

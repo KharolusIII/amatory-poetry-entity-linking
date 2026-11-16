@@ -2,12 +2,46 @@
 import json
 from hashlib import sha256
 from pathlib import Path
+from collections import Counter
 from .contracts import DecisionStatus
 from .decisions import DecisionResult, choice_question, parse_choice
 
 
 class BudgetExceeded(RuntimeError):
     pass
+
+
+class QuotaUnavailable(RuntimeError):
+    pass
+
+
+# Conservative rates above current Standard prices; USD per million tokens.
+MODEL_RATES = {'gpt-6.1-sol': (5, 20), 'gpt-6-luna': (0.25, 1)}
+
+
+def reconcile_rejected_quota(ledger_path, report_path):
+    """Release old reservations only when report evidence accounts for every attempt."""
+    path, source = Path(ledger_path), Path(report_path)
+    ledger = json.loads(path.read_text(encoding='utf-8'))
+    report = json.loads(source.read_text(encoding='utf-8'))
+    rejected = Counter(f['mention_id'] for f in report['failures']
+                       if f['stage'] in ('gpt', 'labse_gpt_rerank', 'labse_gpt_cascade')
+                       and 'credit_balance_exhausted' in f['error'])
+    pending = Counter(e['mention_id'] for e in ledger if e['status'] == 'reserved')
+    released = 0.0
+    for entry in ledger:
+        mid = entry['mention_id']
+        if entry['status'] == 'reserved' and rejected[mid] == pending[mid] and pending[mid] > 0:
+            released += entry['usd']
+            entry.update(usd=0.0, status='rejected_quota_reconciled', evidence=str(source))
+    if released:
+        backup = path.with_suffix('.before_quota_reconcile.json')
+        if not backup.exists():
+            backup.write_bytes(path.read_bytes())
+        temp = path.with_suffix('.tmp')
+        temp.write_text(json.dumps(ledger, indent=2), encoding='utf-8')
+        temp.replace(path)
+    return {'released_reservations_usd': released, 'remaining_usd': sum(e['usd'] for e in ledger)}
 
 
 def validate_openai_access(client, model):
@@ -34,12 +68,13 @@ def validate_openai_access(client, model):
 
 class GPTDecisionRanker:
     def __init__(self, client, ledger_path, *, model='gpt-6.1-sol', max_usd=5.0):
-        if model != 'gpt-6.1-sol' or not 0 < max_usd <= 5:
-            raise ValueError('This experiment authorizes gpt-6.1-sol, at most US$5')
+        if model not in MODEL_RATES or not 0 < max_usd <= 5:
+            raise ValueError('Supported models: gpt-6.1-sol / gpt-6-luna, at most US$5')
         self.client, self.model, self.max_usd = client, model, max_usd
         self.path = Path(ledger_path)
         self.path.parent.mkdir(parents=True, exist_ok=True)
         self.ledger = json.loads(self.path.read_text(encoding='utf-8')) if self.path.exists() else []
+        self.quota_unavailable = False
 
     def health(self):
         return {'provider': 'openai', 'model': self.model, 'max_usd': self.max_usd,
@@ -53,6 +88,8 @@ class GPTDecisionRanker:
     def decide(self, mention, candidates):
         if not candidates:
             return DecisionResult(mention.id, DecisionStatus.NO_CANDIDATE, None, 'openai', self.model)
+        if self.quota_unavailable:
+            raise QuotaUnavailable('OpenAI has no credit; remaining paid requests are disabled')
         state, questions = choice_question(mention, tuple(candidates))
         choices = list(questions['entity_link']['criteria'])
         prompt = json.dumps({'state': state, 'questions': questions}, ensure_ascii=False)
@@ -64,23 +101,37 @@ class GPTDecisionRanker:
         max_output = 1024
         # UTF-8 bytes upper bound + generous schema/framing allowance, rates above
         # verified standard Sol prices ($2 input, $10 output per million).
-        reserve = ((len(prompt.encode('utf-8')) + 8192)*5 + max_output*20) / 1_000_000
+        input_rate, output_rate = MODEL_RATES[self.model]
+        reserve = ((len(prompt.encode('utf-8')) + 8192)*input_rate + max_output*output_rate) / 1_000_000
         if sum(r['usd'] for r in self.ledger) + reserve > self.max_usd:
             raise BudgetExceeded('GPT budget exhausted; no request sent')
         entry = {'key': key, 'mention_id': mention.id, 'usd': reserve, 'status': 'reserved'}
         self.ledger.append(entry)
         self._save()  # Keep reservation if timeout/crash makes billing uncertain.
-        response = self.client.responses.create(
+        request = dict(
             model=self.model, input=prompt, reasoning={'effort': 'low'},
             max_output_tokens=max_output, store=False, service_tier='default',
             text={'format': {'type': 'json_schema', 'name': 'entity_link_choice', 'strict': True,
                             'schema': {'type': 'object', 'properties': {
                                 'choice': {'type': 'string', 'enum': choices}},
                                        'required': ['choice'], 'additionalProperties': False}}})
+        try:
+            response = self.client.responses.create(**request)
+        except Exception as exc:
+            code = getattr(exc, 'code', None)
+            body = getattr(exc, 'body', {}) or {}
+            if isinstance(body, dict):
+                code = code or body.get('code') or body.get('error', {}).get('code')
+            if code in ('credit_balance_exhausted', 'insufficient_quota'):
+                entry.update(status='rejected_quota', usd=0.0)
+                self.quota_unavailable = True
+                self._save()
+                raise QuotaUnavailable('OpenAI has no credit; no more paid requests will be sent') from None
+            raise  # Timeouts/unknown errors retain reservations.
         raw = response.model_dump(mode='json')
         usage = raw.get('usage') or {}
         # Conservative accounting: no cached-input discount, includes reasoning output.
-        cost = (usage.get('input_tokens', 0)*5 + usage.get('output_tokens', 0)*20)/1_000_000
+        cost = (usage.get('input_tokens', 0)*input_rate + usage.get('output_tokens', 0)*output_rate)/1_000_000
         entry.update(status='received', usd=cost if usage else reserve, raw_response=raw)
         self._save()
         return self._result(mention, candidates, raw, entry['usd'])
