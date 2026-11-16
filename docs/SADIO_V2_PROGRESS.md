@@ -1,7 +1,7 @@
 # SADIO v2 — progreso
 
 ## Etapa actual
-Etapas 1–8 completadas: auditoría, paquete, dummy, adapters, experimentos, notebook Colab y documentación de uso. No se cargaron modelos ni se hicieron consultas reales.
+Etapas 1–9 realizadas; la auditoría final identifica una candidata offline con pendientes de diseño y de validación real. Ver SADIO_V2_RELEASE_CHECK.md. Los cierres de etapas anteriores describen entregas de ingeniería y no garantizan que todos los criterios científicos estén satisfechos.
 
 ## Rama y base
 - Rama activa: research/sadio-pipeline-v2, creada desde main en 107dab6.
@@ -96,4 +96,12 @@ Añadidos: README.md, docs/EXPERIMENTAL_PROTOCOL.md, tests/test_routine_guards.p
 La documentación refleja comandos disponibles, instalación Windows/Linux, extras opcionales, separación v1/v2, procedencia/licencias y protocolo de variantes, snapshots, ablaciones y métricas. Añadí guards offline para IDs duplicados, QID vacío/múltiple, corpus ausente, provider Kev apagado y endpoint remoto. La configuración histórica y datos v1 permanecen sin modificar.
 
 Verificación: py -3.10 -m pytest -q (33 passed); py -3.10 -m compileall -q src tests; validación JSON/AST y celda Markdown precedente para notebook; git diff --check sin errores. No hay configuración de linter en el proyecto, por lo que no ejecuté lint. Sin red/modelos/GPU/API paga.
+
+## Etapa 9 — 2026-11-16
+
+Añadido docs/SADIO_V2_RELEASE_CHECK.md; actualizados este progreso y el protocolo experimental para corregir la afirmación de ablaciones operativas. Revisados inventario del diff completo y archivos v2 relevantes frente a main; ningún artefacto histórico figura modificado. Comparación directa de bytes con un blob falló por finales CRLF del checkout: no se interpretó como cambio del dataset.
+
+Ejecutados pytest (33 passed), validate-data (96, 72/24, no validado), offline_smoke (Q1 sintético), pip check (falló por conflictos del Anaconda global, detallados en release check), pip show (editable disponible), validación JSON/AST/orden de notebook (OK), búsqueda de endpoints/claves/activación. Reinstalación sin índice demorada sin cierre inequívoco observado; no se afirma entorno limpio. Un chequeo exhaustivo adicional de blobs quedó demorado; la confirmación histórica se basa en git diff/main y su inventario. No se ejecutaron modelos ni servicios.
+
+Pendientes documentados: ablaciones no conectadas al YAML, MRR de híbridos conserva ranking primario, alineación de spans NER y separación automática por subset, modelos reales/Colab, dependencia del entorno existente y lectura directa del PDF local. Se propuso prompt independiente para Astra; no se delegó ni ejecutó otro modelo.
 

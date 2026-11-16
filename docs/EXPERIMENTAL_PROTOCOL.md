@@ -8,7 +8,7 @@ No mezclar tres tamaños: GT-JAIIO tiene 723 menciones históricas; el manifiest
 
 configs/variants.yaml declara labse, kev, labse_kev_rerank y labse_kev_cascade. Están apagadas por defecto. El baseline JAIIO v1 equivalente está en configs/jaiio_v1_equivalent.yaml: retrieval hasta 15, ranking hasta 10, umbral 0.3 y puntuación 0.45 embedding + 0.25 tipo + 0.15 léxico + 0.05 bonus latino + ajuste histórico. Es una referencia de código, no un benchmark reproducido.
 
-Las ablaciones de ranking se documentan por pesos en la configuración de v1 (embedding, tipos, léxico, bonus latino e historia); variar un peso exige registrar la configuración exacta y no recalibrar contra el dummy. FALLBACK_GEO es una opción aparte, apagada, basada en relaciones QID revisadas. Un lugar no equivale automáticamente a su colectivo. GPT rerank/cascade, Jev, Microsoft Decision y GPT Luna están previstos, no activados ni llamados.
+Las ablaciones de embedding, tipos, léxico, bonus latino e historia están previstas: el ranker actual tiene pesos fijos y el loader de configuración exige los valores históricos. Editar YAML no ejecuta ablaciones. Requieren implementación posterior y registrar la configuración exacta sin recalibrar contra el dummy. FALLBACK_GEO es una opción aparte, apagada, basada en relaciones QID revisadas. Un lugar no equivale automáticamente a su colectivo. GPT rerank/cascade, Jev, Microsoft Decision y GPT Luna están previstos, no activados ni llamados.
 
 ## Snapshots y comparabilidad
 
