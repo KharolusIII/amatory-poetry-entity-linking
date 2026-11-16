@@ -145,3 +145,7 @@ Ante ModuleNotFoundError de colab_runtime se verificó presencia/hash idéntico 
 ## Autenticación GPT
 
 El runtime del usuario recibió 401 invalid_api_key desde OpenAI. La corrección requiere una clave aceptada por OpenAI en Secretos Colab, fuera del control local. Se añadió validate_openai_access para mostrar diagnóstico sin repetir fragmentos de clave, y se movió esa comprobación antes de cargar modelos GPU. Se sincronizaron notebook y módulo. Se agregó regresión con excepción 401 simulada; no se leyó ninguna clave ni se hicieron llamadas API de inferencia.
+
+## Importaciones de la celda de ejecución
+
+El preflight Wikidata del usuario fue exitoso. La celda falló antes de iniciar el experimento porque dependía de datetime/uuid4 importados en otra celda. Se añadieron imports explícitos en la propia celda, se validó la construcción del identificador en namespace vacío y se sincronizó la notebook de Drive. No se ejecutó inferencia durante la corrección.
