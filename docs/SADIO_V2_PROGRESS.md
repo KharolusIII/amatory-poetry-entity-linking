@@ -105,3 +105,9 @@ Ejecutados pytest (33 passed), validate-data (96, 72/24, no validado), offline_s
 
 Pendientes documentados: ablaciones no conectadas al YAML, MRR de híbridos conserva ranking primario, alineación de spans NER y separación automática por subset, modelos reales/Colab, dependencia del entorno existente y lectura directa del PDF local. Se propuso prompt independiente para Astra; no se delegó ni ejecutó otro modelo.
 
+## Corrección de preparación Colab
+
+Ante ModuleNotFoundError de catulo_el en Colab, se corrigió la celda de instalación de notebooks/Catulo_SADIO_v2_Colab.ipynb: parámetro REPO_DIR, detección de pyproject/src, instalación mediante el Python del kernel, raíz de trabajo y ruta src explícita para importar en la misma sesión. El fallo de repositorio ausente ahora explica qué carpeta falta. Se preparó un ZIP externo al repositorio con los archivos v2 necesarios, sin requerir push.
+
+Verificación local: sintaxis de la celda, comando de instalación interceptado con mock, import real desde src, rechazo de carpeta vacía y smoke sintético exitoso. No se ejecutó Colab ni instalación real en esta corrección.
+
