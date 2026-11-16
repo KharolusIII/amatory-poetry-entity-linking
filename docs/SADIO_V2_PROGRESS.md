@@ -111,3 +111,9 @@ Ante ModuleNotFoundError de catulo_el en Colab, se corrigió la celda de instala
 
 Verificación local: sintaxis de la celda, comando de instalación interceptado con mock, import real desde src, rechazo de carpeta vacía y smoke sintético exitoso. No se ejecutó Colab ni instalación real en esta corrección.
 
+## Sincronización con Drive
+
+Se actualizó la notebook para buscar el paquete en /content/Catulo_SADIO_v2, en Drive/MyDrive/A___Doctorado/Tareas_PLN/04_PLN_y_TEI/Entity Linking/Journal SADIO (incluida la estructura Catulo_SADIO_v2_Colab_offline/Catulo_SADIO_v2) y en H:/Mi unidad con la misma ruta. Drive requiere activar MOUNT_DRIVE; REPO_DIR permite seleccionar otra ubicación.
+
+Se copiaron los archivos v2 a Journal SADIO y al proyecto anidado existente, con copias sueltas de notebook en ambas carpetas solicitadas y ZIP actualizado. Se verificaron hashes de las copias, sin borrar archivos externos. /content es una ruta del runtime Colab, no un directorio accesible desde Windows; la notebook la resolverá allí. La propagación remota depende del cliente de Google Drive.
+
