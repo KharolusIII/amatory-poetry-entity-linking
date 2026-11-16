@@ -13,6 +13,7 @@ dependencies = []
 labse = ["sentence-transformers>=3", "RapidFuzz>=3"]
 latin = ["spacy>=3.8", "latincy-preprocess>=0.2"]
 kev = []
+laya = ["laya>=0.4"]
 notebook = ["ipykernel>=6", "pandas>=2"]
 test = ["pytest>=8"]
 

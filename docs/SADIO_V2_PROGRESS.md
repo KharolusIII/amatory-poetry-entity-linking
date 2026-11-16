@@ -1,7 +1,7 @@
 # SADIO v2 — progreso
 
 ## Etapa actual
-Etapas 1–4 completadas: auditoría histórica, esqueleto modular offline, dummy de 96 y puerto modular de recuperación/ranking JAIIO. No se cargaron modelos ni se hicieron consultas reales.
+Etapas 1–5 completadas: auditoría histórica, esqueleto modular offline, dummy de 96, puerto JAIIO y adapters opcionales Kev/Laya. No se cargaron modelos ni se hicieron consultas reales.
 
 ## Rama y base
 - Rama activa: research/sadio-pipeline-v2, creada desde main en 107dab6.
@@ -66,4 +66,12 @@ Archivos añadidos: configs/jaiio_v1_equivalent.yaml, src/catulo_el/jaiio_v1.py,
 Decisiones: se conservaron fórmula 0.45/0.25/0.15/0.05 + hist, TYPE_MAP y umbral 0.3 del notebook. Se fijan 15 candidatos iniciales y 10 rankeados como pide el procedimiento; el notebook no hace el corte final a 10, discrepancia registrada. Recuperación, enriquecimiento y ranking quedan separados. HTTP exige User-Agent de contacto, timeout, backoff y caché; servicio real requiere activación explícita. LaBSE y LatinCy se importan/cargan solo por opción explícita. Snapshots y salida JSON legacy se generan fuera de rutas históricas. GoldMentionReader conserva el CSV JAIIO como entrada de solo lectura.
 
 Comandos ejecutados: lectura de notebook latin.ipynb y archivos de etapa anterior; py -3.10 -c para comprobar disponibilidad de rapidfuzz/spacy (no instalados); py -3.10 -m pytest -q (17 passed tras el ajuste final); py -3.10 -m catulo_el.cli validate-data y run --config configs/offline_smoke.yaml (exitosos); git diff --check (sin errores). No se ejecutó wikidata-smoke ni se descargaron modelos; no se reprodujeron métricas publicadas con el dummy.
+
+## Etapa 5 — 2026-11-16
+
+Archivos añadidos: src/catulo_el/decisions.py, kev_adapter.py, laya_adapter.py; configs/open_kev08.yaml, open_kev4b.yaml, open_laya.yaml; tests/test_decision_models.py; docs/SADIO_V2_DECISION_MODELS.md. Modificados: pyproject.toml (extra laya), docs/SADIO_V2_BRIEF.md y este progreso.
+
+Decisiones: contratos verificados en los README oficiales jaredpalmer/kev y NandhaKishorM/laya. Kev usa POST /v1/systemone, GET /v1/models, choice con QID/descripción y NO_CANDIDATE, y checkpoints 0.8B/4B/9B configurables; la respuesta y metadatos se conservan. Laya Multilingual usa Agent.predict y checkpoint documentado. Ambos apagados por defecto y desacoplados de LaBSE; sus probabilidades no se tratan como coseno ni como calibración para Catulo. Proveedores comerciales solo documentados como esquemas comentados e inactivos.
+
+Comandos/inspecciones: git branch --show-current y git status --short --branch; lectura de brief/progreso; consulta de documentación oficial Kev/Laya; py -3.10 -m pytest -q (22 passed); git diff --check (sin errores). No se instaló Kev o Laya, no se inició servidor/GPU, no se descargaron modelos y no hubo peticiones a proveedores comerciales.
 

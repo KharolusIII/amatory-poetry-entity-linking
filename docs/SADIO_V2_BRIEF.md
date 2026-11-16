@@ -16,5 +16,5 @@ Preparar SADIO 2027 a partir de la experiencia del pipeline JAIIO 2026, con traz
 - ASAID-15 es referencia metodológica, no especificación superior al código. Registrar discrepancias observables.
 
 ## Estado
-Etapas 1–3 realizadas. Etapa 4 porta recuperación y ranking históricos detrás de activación explícita; el dummy sigue sin validación humana. Consultar SADIO_V2_PROGRESS.md para el avance preciso.
+Etapas 1–5 realizadas. Kev y Laya permanecen opcionales y apagados; el dummy sigue sin validación humana. Consultar SADIO_V2_PROGRESS.md para el avance preciso.
 
