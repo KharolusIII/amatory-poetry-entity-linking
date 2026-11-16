@@ -18,3 +18,7 @@ Preparar SADIO 2027 a partir de la experiencia del pipeline JAIIO 2026, con traz
 ## Estado
 Etapas 1–8 realizadas. Kev, Laya e híbridos permanecen opcionales y apagados; el dummy sigue sin validación humana. Consultar SADIO_V2_PROGRESS.md para el avance preciso.
 
+## Autorización posterior para corrida real en Colab
+
+El usuario autorizó descargar modelos y usar GPU exclusivamente en Colab, recuperar candidatos reales y probar los híbridos. Confirmó gold histórico coincidente como referencia humana y autorizó GPT con máximo US$5 para esta campaña. La clave solo se lee de Secretos Colab; no se pega en archivos ni conversación. La notebook actual prepara la ejecución real con esos controles. Estas autorizaciones reemplazan los defaults apagados para esta corrida concreta; no modifican ni validan las etiquetas originales del dummy.
+

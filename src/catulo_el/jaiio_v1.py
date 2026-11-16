@@ -59,7 +59,7 @@ def parse_year(value):
 class JsonTransport:
     """Inject a fake for tests; urllib is used only when network is enabled."""
     def get(self, url, params, user_agent, timeout):
-        request = Request(url + "?" + urlencode(params), headers={"User-Agent": user_agent})
+        request = Request(url + "?" + urlencode(params), headers={"User-Agent": user_agent, "Accept": "application/sparql-results+json, application/json"})
         with urlopen(request, timeout=timeout) as response:
             return json.load(response)
 
@@ -74,6 +74,7 @@ class WikidataCandidateGenerator:
     backoff: float = 0.5
     search_limit: int = 15
     cache_dir: Path | None = None
+    request_delay: float = 0.3
 
     def __post_init__(self):
         if not self.user_agent or "your@email.com" in self.user_agent or "(" not in self.user_agent:
@@ -96,7 +97,11 @@ class WikidataCandidateGenerator:
                 raise ValueError("Live network disabled")
             for attempt in range(self.retries + 1):
                 try:
+                    if isinstance(self.transport, JsonTransport):
+                        time.sleep(self.request_delay)
                     result = self.transport.get(endpoint, params, self.user_agent, self.timeout)
+                    if 'error' in result:
+                        raise ValueError(f"Wikidata error: {result['error']}")
                     break
                 except Exception:
                     if attempt == self.retries:
@@ -135,7 +140,12 @@ def sparql_query(qids):
     if not qids or any(not re.fullmatch(r"Q\d+", qid) for qid in qids):
         raise ValueError("SPARQL requires valid QIDs")
     values = " ".join("wd:" + qid for qid in sorted(qids))
-    return ("SELECT ?item ?itemLabel ?itemDescription "
+    return ("PREFIX wd: <http://www.wikidata.org/entity/> "
+            "PREFIX wdt: <http://www.wikidata.org/prop/direct/> "
+            "PREFIX skos: <http://www.w3.org/2004/02/skos/core#> "
+            "PREFIX wikibase: <http://wikiba.se/ontology#> "
+            "PREFIX bd: <http://www.bigdata.com/rdf#> "
+            "SELECT ?item ?itemLabel ?itemDescription "
             "(GROUP_CONCAT(DISTINCT STR(?instanceOf); separator=\"|\") AS ?instanceOfs) "
             "(GROUP_CONCAT(DISTINCT ?alias; separator=\"|\") AS ?aliases) ?birth ?death WHERE { "
             f"VALUES ?item {{ {values} }} "
@@ -166,7 +176,8 @@ class WikidataEnrichment:
                                       values("aliases"), tuple(x.rsplit("/", 1)[-1] for x in values("instanceOfs")),
                                       "wikidata_sparql", False, parse_year(row.get("birth", {}).get("value")),
                                       parse_year(row.get("death", {}).get("value"))))
-        return tuple(enriched)
+        by_qid = {c.qid: c for c in enriched}
+        return tuple(by_qid[c.qid] for c in candidates if c.qid in by_qid)
 
 
 def write_candidate_snapshot(path, frozen):
