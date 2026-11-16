@@ -1,7 +1,7 @@
 # SADIO v2 — progreso
 
 ## Etapa actual
-Etapas 1–7 completadas: auditoría, esqueleto, dummy, puerto JAIIO, adapters opcionales, experimentos híbridos y notebook Colab offline. No se cargaron modelos ni se hicieron consultas reales.
+Etapas 1–8 completadas: auditoría, paquete, dummy, adapters, experimentos, notebook Colab y documentación de uso. No se cargaron modelos ni se hicieron consultas reales.
 
 ## Rama y base
 - Rama activa: research/sadio-pipeline-v2, creada desde main en 107dab6.
@@ -88,4 +88,12 @@ Comandos: revisión de rama/estado y lectura del procedimiento/brief/progreso; p
 Añadido: notebooks/Catulo_SADIO_v2_Colab.ipynb. Actualizado: este progreso. La notebook importa módulos comunes y documenta cada celda en español; Drive, instalación del extra LaBSE, preparación del modelo, salud Kev y exportación quedan desactivados. La visualización usa candidatos sintéticos. Algunos parámetros de modelos e híbrido quedan reservados y se indican como tales, no activan inferencia.
 
 Verificación: lectura JSON, comprobación de una celda Markdown previa a cada celda ejecutable, análisis AST y ejecución secuencial local en CPU de las celdas offline con display simulado; se omitió la celda de instalación con magia IPython. La validación devolvió 96 registros y el smoke sintético fue exitoso. No se ejecutó en Colab ni se validó el montaje Drive, instalación o servidor Kev reales; no se descargaron modelos ni hubo inferencia GPU.
+
+## Etapa 8 — 2026-11-16
+
+Añadidos: README.md, docs/EXPERIMENTAL_PROTOCOL.md, tests/test_routine_guards.py. Actualizados: este progreso y docs/SADIO_V2_BRIEF.md.
+
+La documentación refleja comandos disponibles, instalación Windows/Linux, extras opcionales, separación v1/v2, procedencia/licencias y protocolo de variantes, snapshots, ablaciones y métricas. Añadí guards offline para IDs duplicados, QID vacío/múltiple, corpus ausente, provider Kev apagado y endpoint remoto. La configuración histórica y datos v1 permanecen sin modificar.
+
+Verificación: py -3.10 -m pytest -q (33 passed); py -3.10 -m compileall -q src tests; validación JSON/AST y celda Markdown precedente para notebook; git diff --check sin errores. No hay configuración de linter en el proyecto, por lo que no ejecuté lint. Sin red/modelos/GPU/API paga.
 
