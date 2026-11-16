@@ -93,3 +93,43 @@ def test_full_staged_matrix_with_mock_models(tmp_path,monkeypatch):
     report=module.summarize_full(tmp_path,tmp_path)
     assert len(report['metrics'])==30  # 10 variants x 3 orders
     assert report['metrics']['mock_direct/original']['all/fallback_True/exclude_multi_False']['accuracy']==1
+    selected={'primary':['labse'],'kev':[],'laya':[],'gpt':['mock'],
+              'orders':['original','reverse','shuffle'],'decision_modes':['direct','rerank','cascade']}
+    report=module.summarize_full(tmp_path,tmp_path,plan=selected)
+    assert report['completion']['fully_complete']
+    assert report['completion']['planned_variant_orders']==12
+    (tmp_path/'outputs/mock_direct/shuffle/synthetic-0.json').unlink()
+    report=module.summarize_full(tmp_path,tmp_path,plan=selected)
+    assert not report['completion']['fully_complete']
+    assert report['completion']['incomplete_variant_orders']==['mock_direct/shuffle']
+
+
+def test_gpu_guard_depends_on_selected_models(monkeypatch):
+    import sys
+    import catulo_el.full_hardware as module
+    gpu=SimpleNamespace(name='A100 40GB',total_memory=40*1024**3)
+    torch=SimpleNamespace(cuda=SimpleNamespace(is_available=lambda:True,
+                          get_device_properties=lambda _:gpu))
+    monkeypatch.setitem(sys.modules,'torch',torch)
+    monkeypatch.setattr(module.Path,'is_dir',lambda _:True)
+    assert module.require_campaign_gpu(checkpoints=('kev-9b',),models=('laya_vega4b',))['total_gib']==40
+    with pytest.raises(RuntimeError,match='80 GB'):module.require_80gb_gpu()
+    with pytest.raises(ValueError,match='Unknown'):module.require_campaign_gpu(checkpoints=('typo',))
+
+
+def test_completed_open_model_does_not_restart_server(tmp_path,monkeypatch):
+    import sys
+    import catulo_el.full_hardware as module
+    import catulo_el.full_experiment as experiment
+    import catulo_el.colab_runtime as runtime
+    monkeypatch.setattr(experiment,'_items',lambda *a:([],[{'mention':{'id':'m'}}]))
+    for order in ('original','reverse','shuffle'):
+        for mode in ('direct','rerank','cascade'):
+            p=tmp_path/'outputs'/f'kev-4b_{mode}'/order/'m.json'
+            p.parent.mkdir(parents=True,exist_ok=True);p.write_text('{}')
+    assert module._model_complete(tmp_path,tmp_path,'kev-4b')
+    monkeypatch.setattr(module,'require_campaign_gpu',lambda **kw:None)
+    monkeypatch.setitem(sys.modules,'torch',SimpleNamespace(cuda=SimpleNamespace(empty_cache=lambda:None)))
+    def no_start(*a,**kw):raise AssertionError('Complete model must not start server')
+    monkeypatch.setattr(runtime,'start_kev',no_start)
+    module.run_full_kev(tmp_path,tmp_path,checkpoints=('kev-4b',))

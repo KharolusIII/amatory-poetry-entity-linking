@@ -1,3 +1,15 @@
+## Perfil vigente: reanudación A100 40 GB y Luna
+
+El usuario autorizó GPT Luna con un límite de US$10 para FULL 690. La notebook actual habilita esa ejecución y excluye Sol; puede desactivarse con AUTHORIZE_PAID_GPT=False. Kev usa 0.8B/4B/9B y excluye 27B. Se mantienen las cuatro variantes Laya/Vega y todos los modos/órdenes: 31 variantes × 3 órdenes = 93 combinaciones, 64.170 salidas previstas. No se repite la preparación por defecto (PREPARE_AND_PRECALCULATE=False); desde cero debe activarse.
+
+REPO_DIR=None resuelve la raíz única en Drive. La selección efectiva se aplica después de leer el JSON y se registra en runs/full690_<hash>/campaign_plan.json. La inferencia GPT vuelve a comprobar que solo se use Luna y que el límite no supere US$10 antes de consultar secretos o API. El ledger conserva el gasto y las reservas entre reanudaciones. No reiniciar ni borrar ese ledger para reanudar.
+
+El control GPU exige al menos 35 GiB para este perfil y 75 GiB si se usa Kev-27B desde el módulo. Esto no garantiza memoria libre suficiente. No hay monkeypatch en la notebook. Los modelos abiertos con todas sus salidas guardadas no se cargan de nuevo. La evaluación usa la matriz seleccionada y lista combinaciones incompletas; conserva cualquier resultado adicional previo.
+
+La descripción siguiente documenta el plan máximo original (80 GB, Sol y Luna, sin autorización paga inicial), anterior a esta selección. Ante diferencias rige el perfil vigente de arriba.
+
+---
+
 # Campaña completa de auditoría: 690 menciones
 
 ## Estado y autorización

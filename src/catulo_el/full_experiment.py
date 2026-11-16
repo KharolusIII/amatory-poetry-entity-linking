@@ -165,7 +165,7 @@ def precalculate_full_gpt(repo,run_dir,models=('gpt-6.1-sol','gpt-6-luna'),order
     _save(run/'gpt_precalculation.json',data);return data
 
 
-def summarize_full(repo,run_dir):
+def summarize_full(repo,run_dir,plan=None):
     rows,items=_items(repo,run_dir);run=Path(run_dir)
     snapshots={r['mention']['id']:tuple(_candidate(c) for c in r['candidates']) for r in items}
     metrics={};sensitivity={};original_outputs={};intervals={}
@@ -194,6 +194,19 @@ def summarize_full(repo,run_dir):
                           'planned_variant_orders':expected*3,
                           'fully_complete':len(metrics)==expected*3 and
                               all(value['all/fallback_True/exclude_multi_False']['completed']==690 for value in metrics.values())}
+    if plan is not None:
+        variants=list(plan['primary'])+[
+            f'{model}_{mode}' for family in ('kev','laya','gpt')
+            for model in plan[family] for mode in plan['decision_modes']]
+        expected_keys=[f'{variant}/{order}' for variant in variants for order in plan['orders']]
+        incomplete=[key for key in expected_keys if key not in metrics or
+                    metrics[key]['all/fallback_True/exclude_multi_False']['completed']!=len(rows)]
+        report['completion']={'planned_variants':len(variants),
+                              'observed_variants':len(original_outputs),
+                              'observed_variant_orders':len(metrics),
+                              'planned_variant_orders':len(expected_keys),
+                              'incomplete_variant_orders':incomplete,
+                              'fully_complete':not incomplete}
     _save(run/'evaluation.json',report)
     return report
 
