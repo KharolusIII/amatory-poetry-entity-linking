@@ -137,3 +137,7 @@ Verificado: 38 tests offline, incluyendo orquestacion simulada de 96x8 decisione
 ## Corrección instalación LatinCy en Colab
 
 El usuario reportó fallo de pip en la URL la_core_web_lg-any-py3-none-any.whl. Se verificó en el repositorio oficial que ese alias fue eliminado por nombre de versión inválido (commit eef57207424f80d2e3806315bdc08554f432f740). Se fijó wheel 3.9.8 y SHA256 publicado en colab_runtime.py; la notebook usa el instalador común que captura y muestra diagnósticos pip antes de lanzar error. Se sincronizaron módulo y notebook en Drive. El usuario confirmó que sus dos claves están en Secretos Colab; el código solo lee OPENAI_API_KEY. No se accedió a claves ni se instaló el modelo localmente.
+
+## Corrección importación persistente del kernel
+
+Ante ModuleNotFoundError de colab_runtime se verificó presencia/hash idéntico del módulo en Drive y repositorio. La celda ahora comprueba archivos necesarios antes de instalar, purga módulos catulo_el previos, prioriza el src seleccionado e invalida cachés antes de importar. Imprime el archivo activo y explica faltantes de sincronización. Se verificó recuperación con un paquete obsoleto simulado en sys.modules; import real del módulo y wheel 3.9.8 exitosos. Notebook y módulos requeridos resincronizados; no hubo instalación pesada ni inferencia.
