@@ -141,3 +141,7 @@ El usuario reportó fallo de pip en la URL la_core_web_lg-any-py3-none-any.whl. 
 ## Corrección importación persistente del kernel
 
 Ante ModuleNotFoundError de colab_runtime se verificó presencia/hash idéntico del módulo en Drive y repositorio. La celda ahora comprueba archivos necesarios antes de instalar, purga módulos catulo_el previos, prioriza el src seleccionado e invalida cachés antes de importar. Imprime el archivo activo y explica faltantes de sincronización. Se verificó recuperación con un paquete obsoleto simulado en sys.modules; import real del módulo y wheel 3.9.8 exitosos. Notebook y módulos requeridos resincronizados; no hubo instalación pesada ni inferencia.
+
+## Autenticación GPT
+
+El runtime del usuario recibió 401 invalid_api_key desde OpenAI. La corrección requiere una clave aceptada por OpenAI en Secretos Colab, fuera del control local. Se añadió validate_openai_access para mostrar diagnóstico sin repetir fragmentos de clave, y se movió esa comprobación antes de cargar modelos GPU. Se sincronizaron notebook y módulo. Se agregó regresión con excepción 401 simulada; no se leyó ninguna clave ni se hicieron llamadas API de inferencia.

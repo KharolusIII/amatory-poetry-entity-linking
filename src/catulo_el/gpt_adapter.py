@@ -10,6 +10,28 @@ class BudgetExceeded(RuntimeError):
     pass
 
 
+def validate_openai_access(client, model):
+    """Check credentials without inference or copying server key fragments to output."""
+    try:
+        client.models.retrieve(model)
+    except Exception as exc:
+        status = getattr(exc, 'status_code', None)
+        if status == 401:
+            raise RuntimeError(
+                'OpenAI rechazo OPENAI_API_KEY. Reemplace ese secreto de Colab por una clave '
+                'de https://platform.openai.com/api-keys y habilite su acceso. '
+                'Una clave de otro proveedor no autentica contra api.openai.com. '
+                'No se envio ninguna solicitud de inferencia.'
+            ) from None
+        if status in (403, 404):
+            raise RuntimeError(
+                f'No hay acceso al modelo {model} (HTTP {status}). Revise los permisos del '
+                'proyecto y la disponibilidad del modelo para su cuenta.'
+            ) from None
+        raise RuntimeError('No se pudo comprobar acceso a OpenAI. Revise la conexion y los permisos; '
+                           'no se envio inferencia.') from None
+
+
 class GPTDecisionRanker:
     def __init__(self, client, ledger_path, *, model='gpt-6.1-sol', max_usd=5.0):
         if model != 'gpt-6.1-sol' or not 0 < max_usd <= 5:
