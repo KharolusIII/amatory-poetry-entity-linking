@@ -2,3 +2,4 @@
 __pycache__/
 .pytest_cache/
 *.egg-info/
+/runs/ejs2027_pipeline_v2/

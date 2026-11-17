@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "catulo-el"
-version = "0.1.0"
+version = "0.2.0a2"
 description = "Modular entity linking research scaffold for Catullus"
 requires-python = ">=3.10"
 dependencies = []
@@ -17,6 +17,7 @@ laya = ["laya>=0.4"]
 notebook = ["ipykernel>=6", "pandas>=2"]
 test = ["pytest>=8"]
 full = ["openpyxl>=3.1"]
+ejs2027 = ["openpyxl>=3.1", "matplotlib>=3.8", "certifi"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

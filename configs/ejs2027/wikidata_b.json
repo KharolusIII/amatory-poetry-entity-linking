@@ -1,0 +1,6 @@
+{
+  "languages": ["la", "en"],
+  "per_query": 15,
+  "morphology": true,
+  "orthography": ["uv_initial", "ij_initial", "ae_e"]
+}

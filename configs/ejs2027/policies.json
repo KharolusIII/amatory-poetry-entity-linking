@@ -1,0 +1,9 @@
+{
+  "STRICT": {"require_human": true, "fields": ["exact"]},
+  "HUMAN_ANY_OF": {"require_human": true, "fields": ["exact", "accepted"]},
+  "RELATIONAL_FALLBACK": {"require_human": true, "fields": ["exact", "accepted"], "approved_relations": true},
+  "EXPERIMENTAL_SENSITIVITY": {"require_human": false, "fields": ["exact", "accepted", "proposed"]},
+  "FULL690_FALLBACK_ON": {"require_human": false, "fields": ["accepted"]},
+  "FULL690_FALLBACK_OFF": {"require_human": false, "fields": ["exact"]},
+  "JAIIO_ORIGINAL": {"require_human": false, "fields": ["accepted"]}
+}

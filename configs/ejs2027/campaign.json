@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "reference_version": "SADIO_OPERATIONAL_V1",
+  "reference_policy": "FULL690_FALLBACK_ON",
+  "evaluation_scope": "exploratory",
+  "seed": 20261117,
+  "bootstrap_replicates": 10000,
+  "position_seeds": [20261117, 20261118, 20261119],
+  "device": "cpu",
+  "candidate_sizes": [15, 30, 50],
+  "shortlist_sizes": [5, 10, 15],
+  "ranker": {
+    "model": "sentence-transformers/LaBSE",
+    "weights": {"embedding": 0.45, "type": 0.25, "string": 0.15, "latin": 0.05, "history": 1.0},
+    "threshold": 0.30,
+    "history": {"mode": "legacy", "missing": 0.0, "out_of_period": -0.2}
+  },
+  "history_grid": [
+    {"mode": "legacy", "missing": 0.0, "out_of_period": -0.2},
+    {"mode": "legacy", "missing": 0.0, "out_of_period": -0.05},
+    {"mode": "legacy", "missing": -0.03, "out_of_period": -0.1}
+  ],
+  "threshold_grid": [0.20, 0.30, 0.40],
+  "weight_profiles": [
+    {"embedding": 1.0, "type": 1.0, "string": 1.0, "latin": 1.0, "history": 1.0},
+    {"embedding": 1.3, "type": 0.9, "string": 0.9, "latin": 0.9, "history": 0.8},
+    {"embedding": 0.8, "type": 1.3, "string": 1.0, "latin": 0.9, "history": 1.0},
+    {"embedding": 0.8, "type": 1.0, "string": 1.3, "latin": 1.3, "history": 1.0}
+  ],
+  "cascade_grid": {
+    "min_score": [0.10, 0.25, 0.30, 0.40],
+    "min_margin": [0.00, 0.03, 0.05, 0.10],
+    "min_ranked": [1, 3],
+    "delegate_abstention": [false, true],
+    "development_delegation_limits": [0.30, 0.50, 0.70],
+    "max_delegation": 0.70
+  },
+  "models": {
+    "baseline": "LaBSE",
+    "legacy": "jaiio_legacy",
+    "local_primary": "kev-9b",
+    "local_optional": "kev-4b",
+    "api": "gpt-6-luna"
+  },
+  "latincy": {
+    "full690": {"spacy": "3.8.18", "model": "3.9.8"},
+    "documented_historical": {"spacy": "3.8.14", "model": "3.9.0"}
+  },
+  "paid": {
+    "PAID_EXECUTION_AUTHORIZED": false,
+    "BUDGET_USD": null,
+    "max_output_tokens": 1024,
+    "usd_per_million_input": 0.25,
+    "usd_per_million_output": 1.0,
+    "rates_basis": "FULL690 conservative planning rates, not verified billing tariff"
+  }
+}

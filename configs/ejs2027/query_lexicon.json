@@ -1,0 +1,19 @@
+{
+  "hymenaee": [
+    {
+      "form": "Hymenaeus",
+      "kind": "documented_inflection",
+      "evidence": "Carmen 61, lines 4–5 in the archived TXT; Lewis and Short, s.v. Hymenaeus",
+      "types": ["PERSON"],
+      "languages": ["la", "en"]
+    }
+  ],
+  "hespere": [
+    {
+      "form": "Hesperus",
+      "kind": "documented_inflection",
+      "evidence": "Carmen 62, lines 24, 31, 38 and 42 in the archived TXT; Lewis and Short, s.v. Hesperus",
+      "languages": ["la", "en"]
+    }
+  ]
+}
