@@ -1,0 +1,21 @@
+{
+  "fecha": "2026-11-17",
+  "controles_consistencia": 30,
+  "controles_fallidos": [],
+  "pruebas_automatizadas": "12 passed; py -3.11 -m pytest auditoria_post_full690/tests -q",
+  "fuentes_criticas_originales_reverificadas_sha256": [
+    "prepared.json",
+    "evaluation.json",
+    "referencia/dummy_full.jsonl",
+    "referencia/manifest.json",
+    "referencia/Auditoria_GT_Catulo_SADIO_IA_trazable_2026-11-05.xlsx"
+  ],
+  "paginas_pdf": 16,
+  "marcadores_pdf": 11,
+  "inferencia_nueva": false,
+  "api_paga": false,
+  "cambios_pipeline": false,
+  "cambios_referencia": false,
+  "commits": false,
+  "push": false
+}
