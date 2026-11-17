@@ -1,0 +1,24 @@
+{
+  "run": "H:\\Mi unidad\\A___Doctorado\\Tareas_PLN\\04_PLN_y_TEI\\Entity Linking\\Journal SADIO\\runs\\full690_246b9b34c6",
+  "source_hashes": {
+    "evaluation.json": "bbacc123ec9b4a729f18da1601bfa770c9f1f4a9a7fc0822e501502634d25466",
+    "overview.csv": "d9fcce09af562d8da355a039b146993bf820a256028e0de34fb35ca9d58f301d",
+    "ner.json": "b0ba556b1f21197793607e77083a1358c98b5d7d1b016048de86a161cb93225c",
+    "input_manifest.json": "de031e86f0d3726e2e64945c8490ba9e26a1f2292e97396be17334231748633a",
+    "campaign_plan.json": "a28634deec0106f4b74587b2a4d52d0f1371b10870b37af8548a30ff5f841f86",
+    "gpt_precalculation.json": "732d501fb7c44933f49a78eb64cbe8feb775fbf4dd0cec3bdeef81440fd8a625"
+  },
+  "dataset_sha256": "246b9b34c662b5bf61496577a0ae287d5bbb1cec1630ed2df7d4725b38cdfd57",
+  "local_code_revision": "76a622a3bf3b00e7e40099d602981de8068718b8",
+  "completion": {
+    "planned_variants": 31,
+    "observed_variants": 31,
+    "observed_variant_orders": 93,
+    "planned_variant_orders": 93,
+    "incomplete_variant_orders": [],
+    "fully_complete": true
+  },
+  "holm_family_size": 30,
+  "report_date": "2026-11-17",
+  "no_api_calls_during_report": true
+}
