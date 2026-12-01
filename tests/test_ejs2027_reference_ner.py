@@ -61,6 +61,28 @@ def test_import_all_formats_and_freeze(tmp_path):
         validate(rows, texts={"P": "Amor"})
 
 
+def test_approved_el_exclusion_retains_the_ner_span(tmp_path):
+    m = Mention("m1", "P", "Roma", "LOC", "test", 0, 4)
+    pending = ReferenceRow(m, "PENDING", "OPERATIONAL", proposed=("Q1",))
+    source = tmp_path / "source.jsonl"
+    source.write_bytes(json_bytes(asdict(pending)))
+    args = {"sources": [source], "approval": "Approved EL exclusion", "texts": {"P": "Roma"},
+            "baseline": [pending]}
+    destination = tmp_path / "frozen.json"
+    with pytest.raises(ValueError, match="Human review missing"):
+        freeze(destination, [pending], "SADIO_HUMAN_REVIEWED_V2", **args)
+    with pytest.raises(ValueError, match="no accepted targets"):
+        freeze(destination, [replace(pending, accepted=("Q1",))], "SADIO_HUMAN_REVIEWED_V2",
+               approved_el_exclusions={"m1": "Unresolved identity"}, **args)
+    freeze(destination, [pending], "SADIO_HUMAN_REVIEWED_V2",
+           approved_el_exclusions={"m1": "Unresolved identity"}, **args)
+    rows, metadata = read_frozen(destination)
+    assert metadata["approved_el_exclusions"] == {"m1": "Unresolved identity"}
+    assert metadata["checks"]["pending_validation"] == []
+    assert accepted_targets(rows[0], POLICIES["HUMAN_ANY_OF"]) == (None, ())
+    assert evaluate_ner(rows, [m])["metrics"]["typed_any_of"]["matches"] == 1
+
+
 def test_nil_and_repeated_occurrences_keep_ids():
     t = {"P": "Hymen, o Hymen!\n\nHymenaee!"}
     m = Mention("x", "P", "Hymen", "PERSON", "test")

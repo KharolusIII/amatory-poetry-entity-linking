@@ -7,6 +7,7 @@ from time import perf_counter
 from ..contracts import Mention
 from .context import dependency_diagnostics, window
 from .references import accepted_targets
+from .entity_types import matches_type
 
 
 def source_offsets(source, parsed, *, normalize_uv=False):
@@ -74,7 +75,7 @@ def _span(m):
     return m.poem_id, m.start, m.end
 
 
-def _match(gold, predicted, mode):
+def _match(gold, predicted, mode, type_view="exact"):
     """Find one-to-one overlap matches; exact spans have priority as tie breakers."""
     by_poem = defaultdict(list)
     for index, mention in enumerate(predicted):
@@ -85,7 +86,9 @@ def _match(gold, predicted, mode):
         for index, p in by_poem[g.poem_id]:
             overlap = min(g.end, p.end) - max(g.start, p.start)
             exact = _span(g) == _span(p)
-            if mode == "partial" and overlap > 0 or exact and (mode != "typed" or p.entity_type == g.entity_type):
+            if mode == "partial" and overlap > 0 or exact and (
+                mode != "typed" or matches_type(g.entity_type, p.entity_type, type_view)
+            ):
                 union = max(g.end, p.end) - min(g.start, p.start)
                 eligible.append((not exact, -overlap / union, index))
         choices.append([i for _, _, i in sorted(eligible)])
@@ -116,25 +119,33 @@ def _prf(correct, n_gold, n_pred, complete):
 
 
 def evaluate_ner(rows, predicted, *, complete=False):
-    known = [r.mention for r in rows if r.mention.start is not None]
+    eligible = [r for r in rows if r.status != "EXCLUDED"]
+    known = [r.mention for r in eligible if r.mention.start is not None]
     by_span = defaultdict(list)
     for m in known:
         by_span[_span(m)].append(m)
     spans = [group[0] for group in by_span.values()]
     typed = [group[0] for group in by_span.values()
              if len({m.entity_type for m in group}) == 1 and group[0].entity_type != "UNKNOWN"]
-    if complete and (len(known) != len(rows) or len(spans) != len(typed) or len(spans) != len(known)):
+    if complete and (len(known) != len(eligible) or len(spans) != len(typed) or len(spans) != len(known)):
         raise ValueError("Complete NER evaluation requires unique, typed and verified references")
     summary = {}
     for mode, gold in (("typed", typed), ("exact", spans), ("partial", spans)):
         pairs = _match(gold, predicted, mode)
         summary[mode] = _prf(len(pairs), len(gold), len(predicted), complete)
+    summary["typed_any_of"] = _prf(len(_match(typed, predicted, "typed", "any_of")),
+                                  len(typed), len(predicted), complete)
+    if any(";" in mention.entity_type for mention in typed):
+        for view in ("literal", "contextual"):
+            summary[f"typed_{view}"] = _prf(len(_match(typed, predicted, "typed", view)),
+                                            len(typed), len(predicted), complete)
     pairs = _match(typed, predicted, "exact")
     confusion = Counter((typed[g].entity_type, predicted[p].entity_type) for g, p in pairs)
     partial = _match(spans, predicted, "partial")
     exact_pred = {p for _, p in _match(spans, predicted, "exact")}
     overlap_pred = {p for _, p in partial}
-    return {"metrics": summary, "missing_offsets": len(rows) - len(known),
+    return {"metrics": summary, "missing_offsets": len(eligible) - len(known),
+            "excluded_reference": len(rows) - len(eligible),
             "duplicate_offsets": len(known) - len(spans), "complete": complete,
             "confusion": [{"reference": g, "prediction": p, "count": n}
                           for (g, p), n in sorted(confusion.items())],
@@ -147,12 +158,14 @@ def evaluate_ner(rows, predicted, *, complete=False):
             "nonexact_prediction_ids": [m.id for p, m in enumerate(predicted) if p not in exact_pred]}
 
 
-def evaluate_end_to_end(rows, predicted, outcomes, policy, *, complete=False):
+def evaluate_end_to_end(rows, predicted, outcomes, policy, *, complete=False, type_view="any_of"):
     # Conflicting or duplicate reference spans remain unadjudicated.
-    span_counts = Counter(_span(r.mention) for r in rows if r.mention.start is not None)
-    gold = [r for r in rows if span_counts[_span(r.mention)] == 1 and accepted_targets(r, policy)[0]]
-    if complete and (len(gold) != len(rows) or any(not r.occurrence_reviewed or r.mention.entity_type == "UNKNOWN"
-                                                   for r in rows)):
+    eligible = [r for r in rows if r.status != "EXCLUDED"]
+    span_counts = Counter(_span(r.mention) for r in eligible if r.mention.start is not None)
+    scorable = [r for r in eligible if accepted_targets(r, policy)[0]]
+    gold = [r for r in scorable if span_counts[_span(r.mention)] == 1]
+    if complete and (len(gold) != len(eligible) or any(not r.occurrence_reviewed or r.mention.entity_type == "UNKNOWN"
+                                                       for r in eligible)):
         raise ValueError("Complete end-to-end evaluation requires verified, scorable spans")
     pairs = dict(_match([r.mention for r in gold], predicted, "exact"))
     errors = Counter()
@@ -164,10 +177,12 @@ def evaluate_end_to_end(rows, predicted, outcomes, policy, *, complete=False):
             continue
         mention = predicted[pairs[g]]
         result = outcomes[mention.id]
-        if row.mention.entity_type != mention.entity_type:
+        if not matches_type(row.mention.entity_type, mention.entity_type, type_view):
             errors["type"] += 1
         elif result["status"] == target_status and (not targets or result["qid"] in targets):
             correct += 1
+        elif target_status == "NIL":
+            errors["nil"] += 1
         elif target_status == "LINKED" and not set(targets).intersection(result["retrieved"]):
             errors["retrieval"] += 1
         elif target_status == "LINKED" and not set(targets).intersection(result["offered"]):
@@ -175,4 +190,9 @@ def evaluate_end_to_end(rows, predicted, outcomes, policy, *, complete=False):
         else:
             errors["disambiguation"] += 1
     return {"metrics": _prf(correct, len(gold), len(predicted), complete), "errors": dict(errors),
-            "unverified_reference": len(rows) - len(gold), "complete": complete}
+            "type_view": type_view,
+            "unverified_reference": len(eligible) - len(gold), "excluded_reference": len(rows) - len(eligible),
+            "unscorable_reference": len(eligible) - len(scorable),
+            "missing_offsets_with_target": sum(r.mention.start is None for r in scorable),
+            "ambiguous_offsets_with_target": sum(span_counts[_span(r.mention)] > 1 for r in scorable),
+            "complete": complete}

@@ -4,7 +4,7 @@ from types import SimpleNamespace
 import pytest
 from catulo_el.contracts import Candidate, DecisionStatus, Mention, RankedCandidate
 from catulo_el.decisions import DecisionResult
-from catulo_el.dummy_data import load_dummy
+from catulo_el.dummy_data import DEFAULT_DIR, STEM, load_dummy
 from catulo_el.evaluation import GoldRecord, evaluate_linking, evaluate_ner
 from catulo_el.hybrids import (GeoFallbackPolicy, HybridCascade, HybridRerank,
                                UncertaintyPolicy, candidate_order_sensitivity, load_variant_matrix,
@@ -117,6 +117,7 @@ def test_synthetic_evaluation_separates_ner_el_and_geography():
     assert set(report["by_poem"]) == {"Synthetic_Poem_001", "Synthetic_Poem_002"}
 
 
+@pytest.mark.skipif(not (DEFAULT_DIR / (STEM + ".jsonl")).is_file(), reason="Private exploratory dataset")
 def test_dummy_cannot_be_used_as_quality_gold():
     rows, _, _ = load_dummy()
     with pytest.raises(ValueError, match="human-validated"):

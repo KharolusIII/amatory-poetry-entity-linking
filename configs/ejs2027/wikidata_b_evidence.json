@@ -1,0 +1,24 @@
+{
+  "languages": ["la", "en"],
+  "per_query": 15,
+  "morphology": true,
+  "orthography": ["uv_initial", "ij_initial", "ae_e"],
+  "orthography_contextual": true,
+  "include_lexicon": false,
+  "max_queries": 12,
+  "fusion": "rrf_forms",
+  "trace_search": true,
+  "evidence": {
+    "depth": 2,
+    "max_classes": 250,
+    "blocked_roots": ["Q16521", "Q4167410", "Q4167836"],
+    "properties": {
+      "P9736": "external-id",
+      "P1584": "external-id",
+      "P1559": "monolingualtext",
+      "P1449": "monolingualtext",
+      "P1317": "time",
+      "P571": "time"
+    }
+  }
+}

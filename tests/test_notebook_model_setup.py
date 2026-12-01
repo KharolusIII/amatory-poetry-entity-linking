@@ -2,6 +2,13 @@ import ast
 import json
 from pathlib import Path
 
+import pytest
+
+
+pytestmark = pytest.mark.skipif(
+    not Path('notebooks/Catulo_SADIO_v2_Colab.ipynb').is_file(), reason="Historical private notebook"
+)
+
 
 def test_full_notebook_uses_authorized_luna_only_and_resume_profile():
     notebook=json.loads(Path('notebooks/Catulo_SADIO_v2_Colab.ipynb').read_text(encoding='utf-8'))

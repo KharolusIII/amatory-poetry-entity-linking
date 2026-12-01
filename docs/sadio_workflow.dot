@@ -1,0 +1,34 @@
+digraph SADIO {
+  graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.28, ranksep=0.42];
+  node [shape=box, style="rounded,filled", fillcolor="#eff6fa", color="#295477", fontname="Arial", margin="0.16,0.11"];
+  edge [color="#4e687b", fontname="Arial", fontsize=10];
+  txt [label="108 TXT de Catulo"];
+  gt [label="GT auditado\nspans, tipos y QID aceptados", fillcolor="#fdf1da", color="#956420"];
+  mention [label="EL con mención suministrada"];
+  ner [label="LatinCy\nNER a partir del TXT"];
+  query [label="Wikidata\nsuperficie, lema y variantes"];
+  r0 [label="R0\nmejor posición"];
+  r1 [label="R1\nfusión por forma"];
+  rank [label="LaBSE + forma + tipo\n+ evidencia latina e histórica"];
+  direct [label="Selección directa\nhasta 15 candidatos"];
+  rerank [label="Kev o Luna\nreranking de 5 o 10"];
+  cascade [label="Cascada simulada\nLaBSE con delegación"];
+  eval [label="Evaluación\nNER | EL positivo | end-to-end en C61", fillcolor="#e9f4e9", color="#386744"];
+  archive [label="Predicciones JAIIO\ncomparación pareada", fillcolor="#fdf1da", color="#956420"];
+  {rank=same; txt; gt;}
+  {rank=same; ner; mention;}
+  {rank=same; r0; r1;}
+  {rank=same; direct; rerank; cascade;}
+  txt -> ner;
+  gt -> mention [label="solo span y tipo"];
+  ner -> query [label="C61"];
+  mention -> query;
+  query -> {r0 r1};
+  {r0 r1} -> rank;
+  {r0 r1} -> direct;
+  rank -> {rerank cascade eval};
+  rerank -> cascade [style=dashed, constraint=false];
+  {direct rerank cascade archive} -> eval;
+  gt -> eval [constraint=false, style=dashed];
+  ner -> eval [constraint=false, style=dashed];
+}

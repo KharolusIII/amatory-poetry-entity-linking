@@ -20,7 +20,7 @@ PAIRS = (
 )
 
 
-def csv_table(path, rows):
+def csv_table(path, rows, *, immutable=True):
     rows = list(rows)
     if not rows:
         return
@@ -31,12 +31,13 @@ def csv_table(path, rows):
     from .storage import json_bytes
     writer.writerows({k: json_bytes(v).decode().strip() if isinstance(v, (dict, list)) else v
                       for k, v in row.items()} for row in rows)
-    write_bytes(path, buffer.getvalue().encode("utf-8-sig"))
+    write_bytes(path, buffer.getvalue().encode("utf-8-sig"), immutable=immutable)
 
 
 def resource_summary(outcomes):
     records = list(outcomes.values())
     latencies = [r["latency_ms"] for r in records if r.get("latency_ms") is not None]
+    uncached = [r["latency_ms"] for r in records if r.get("latency_ms") is not None and r.get("cache_hit") is False]
     statuses = Counter(str(r.get("cache_hit")) for r in records)
     payloads = [r["payload_group"] for r in records if r.get("payload_group")]
     events = {}
@@ -47,6 +48,8 @@ def resource_summary(outcomes):
     known_cost = fsum(costs) if costs and all(c is not None for c in costs) else None
     return {"n": len(records), "recorded_latencies": len(latencies),
             "median_latency_ms": median(latencies) if latencies else None,
+            "median_uncached_latency_ms": median(uncached) if uncached else None,
+            "recorded_uncached_latencies": len(uncached),
             "sum_recorded_latency_ms": fsum(latencies) if latencies else None,
             "process_cpu_ms": fsum(r["cpu_ms"] for r in records if r.get("cpu_ms") is not None)
             if any(r.get("cpu_ms") is not None for r in records) else None,
@@ -94,7 +97,7 @@ def _meta(reference, config, retriever, run_hash, created):
 
 
 def write_report(destination, rows, outcomes, reference, policies, config, *, retriever, order="original",
-                 pairs=PAIRS, figures=False, metadata=None):
+                 pairs=PAIRS, figures=False, metadata=None, immutable=True):
     path = Path(destination)
     config_name = config["reference_policy"]
     comparison = {}
@@ -133,7 +136,7 @@ def write_report(destination, rows, outcomes, reference, policies, config, *, re
                        "retriever": retriever, "order": order})
     info = _meta(reference, config, retriever, run_hash, utc_now())
     data["metadata"] = info
-    write_json(path / "report.json", data)
+    write_json(path / "report.json", data, immutable=immutable)
     tables = defaultdict(list)
     for (policy, model), _ in comparison.items():
         result = data["groups"][f"{policy}/{model}"]
@@ -151,13 +154,13 @@ def write_report(destination, rows, outcomes, reference, policies, config, *, re
                              "fallback": config_name in ("FULL690_FALLBACK_ON", "RELATIONAL_FALLBACK"), **resource}
                             for model, resource in data["resources"].items()]
     for name, table in tables.items():
-        csv_table(path / f"{name}.csv", table)
+        csv_table(path / f"{name}.csv", table, immutable=immutable)
     if figures:
-        plot_report(path, {k: data["groups"][f"{config_name}/{k}"] for k in outcomes}, info)
+        plot_report(path, {k: data["groups"][f"{config_name}/{k}"] for k in outcomes}, info, immutable=immutable)
     return data
 
 
-def plot_report(path, grouped, metadata):
+def plot_report(path, grouped, metadata, *, immutable=True):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -220,5 +223,5 @@ def plot_report(path, grouped, metadata):
         with matplotlib.rc_context({"svg.hashsalt": metadata["run_sha256"]}):
             figure.savefig(buffer, format="svg", metadata={"Date": metadata["created_utc"]})
         svg = b"\n".join(line.rstrip() for line in buffer.getvalue().splitlines()) + b"\n"
-        write_bytes(path / f"{name}.svg", svg)
+        write_bytes(path / f"{name}.svg", svg, immutable=immutable)
         plt.close(figure)

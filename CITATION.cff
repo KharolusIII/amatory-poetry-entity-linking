@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite el trabajo de JAIIO como antecedente y la versión de la rama SADIO que utilizó."
+title: "Catulo — reconocimiento y enlace de entidades para SADIO"
+version: "0.2.0"
+repository-code: "https://github.com/KharolusIII/amatory-poetry-entity-linking"
+authors:
+  - family-names: Nusch
+    given-names: Carlos Javier
+  - family-names: Tanevitch
+    given-names: Luciana
+  - family-names: Torres
+    given-names: Diego
+  - family-names: del Rio Riande
+    given-names: Gimena
+  - family-names: Cagnina
+    given-names: Leticia Cecilia
+  - family-names: Antonelli
+    given-names: Leandro
+  - family-names: Errecalde
+    given-names: Marcelo Luis

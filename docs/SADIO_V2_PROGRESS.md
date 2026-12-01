@@ -113,14 +113,14 @@ Verificación local: sintaxis de la celda, comando de instalación interceptado 
 
 ## Sincronización con Drive
 
-Se actualizó la notebook para buscar el paquete en /content/Catulo_SADIO_v2, en Drive/MyDrive/A___Doctorado/Tareas_PLN/04_PLN_y_TEI/Entity Linking/Journal SADIO (incluida la estructura Catulo_SADIO_v2_Colab_offline/Catulo_SADIO_v2) y en H:/Mi unidad con la misma ruta. Drive requiere activar MOUNT_DRIVE; REPO_DIR permite seleccionar otra ubicación.
+La notebook actual y las instrucciones de almacenamiento se encuentran en [la guía SADIO](SADIO_FINAL.md).
 
 Se copiaron los archivos v2 a Journal SADIO y al proyecto anidado existente, con copias sueltas de notebook en ambas carpetas solicitadas y ZIP actualizado. Se verificaron hashes de las copias, sin borrar archivos externos. /content es una ruta del runtime Colab, no un directorio accesible desde Windows; la notebook la resolverá allí. La propagación remota depende del cliente de Google Drive.
 
 
 ## Drive unico y prueba completa del dummy
 
-Journal SADIO es la raiz unica: src, configs, data, docs, pyproject y una notebook suelta. Las copias previas y la notebook ejecutada se respaldaron en C:/Users/carlo/Desktop/SADIO_backups. Se movieron las copias anidadas fuera de Drive; quedo una carpeta antigua vacia bloqueada por Drive. El control automatico rechazo borrados. La inspeccion recursiva confirma una sola notebook.
+La rama de SADIO conserva el punto de entrada común documentado en la guía de reproducción.
 
 Anadidos src/catulo_el/dummy_run.py y tests/test_full_dummy_run.py. Notebook actualizada para recorrer 96 filas con candidatos sinteticos y LexicalRanker, conservar IDs/procedencia/subset y exportar CSV, JSONL, snapshot y manifiesto con hashes en carpeta nueva. Sin QID provisional para retrieval ni metricas gold. TXT historicos copiados sin alterar bytes a data/poems/Catulo en Drive: 50 poemas y 96 menciones con texto, sin offsets inventados. No se ejecutaron modelos reales.
 

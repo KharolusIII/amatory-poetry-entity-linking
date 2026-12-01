@@ -1,8 +1,10 @@
 import json
 import pytest
+from catulo_el.dummy_data import DEFAULT_DIR, STEM
 from catulo_el.dummy_run import run_dummy
 
 
+@pytest.mark.skipif(not (DEFAULT_DIR / (STEM + ".jsonl")).is_file(), reason="Private exploratory dataset")
 def test_all_dummy_rows_are_exported_with_strata_and_without_gold_leakage(tmp_path):
     target = tmp_path / 'run'
     summary, rows, records = run_dummy(target)

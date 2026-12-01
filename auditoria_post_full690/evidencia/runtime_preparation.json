@@ -1,9 +1,0 @@
-{
-  "spacy": "3.8.18",
-  "la-core-web-lg": "3.9.8",
-  "torch": "2.14.1+cu130",
-  "sentence-transformers": "5.7.0",
-  "rapidfuzz": "3.14.6",
-  "laya": null,
-  "openai": "2.54.0"
-}

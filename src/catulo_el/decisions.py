@@ -21,7 +21,7 @@ class DecisionRanker(Protocol):
     def decide(self, mention: Mention, candidates: tuple[Candidate, ...]) -> DecisionResult: ...
 
 
-def choice_question(mention: Mention, candidates: tuple[Candidate, ...], include_nil=False):
+def choice_question(mention: Mention, candidates: tuple[Candidate, ...], include_nil=False, *, legacy_nil_instruction=False):
     if mention.context is None:
         raise ValueError("Decision model requires text context")
     qids = [candidate.qid for candidate in candidates]
@@ -29,12 +29,16 @@ def choice_question(mention: Mention, candidates: tuple[Candidate, ...], include
         raise ValueError("Candidate QIDs must be unique")
     criteria = {c.qid: f"{c.labels[0]}: {c.descriptions[0] if c.descriptions else ''}" for c in candidates}
     criteria[NO_CANDIDATE] = "No listed Wikidata item refers to this mention in this context."
+    instructions = "Choose the Wikidata QID that best refers to the mention in context, or NO_CANDIDATE."
     if include_nil:
         criteria['NIL'] = 'The textual referent has no Wikidata item. Distinguish from a missing candidate in this list.'
+        if not legacy_nil_instruction:
+            instructions = ("Choose the best listed Wikidata QID for the referent in context. "
+                            "Choose NIL if the referent has no Wikidata item. "
+                            "Choose NO_CANDIDATE if none of the listed items fits and the referent may have a Wikidata item.")
     state = {"poem_id": mention.poem_id, "mention": mention.surface,
              "entity_type": mention.entity_type, "context": mention.context}
-    question = {"type": "choice", "instructions": "Choose the Wikidata QID that best refers to the mention in context, or NO_CANDIDATE.",
-                "criteria": criteria}
+    question = {"type": "choice", "instructions": instructions, "criteria": criteria}
     return state, {"entity_link": question}
 
 

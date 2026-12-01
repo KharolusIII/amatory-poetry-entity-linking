@@ -12,6 +12,7 @@ from catulo_el.offline import FIXTURE
 from catulo_el.labse import LaBSERanker
 
 
+@pytest.mark.skipif(not Path("data/full").is_dir(), reason="Private provisional data")
 def test_full_reference_has_explicit_policy_and_expected_counts():
     rows,manifest=load_full('data/full')
     assert len(rows)==690 and len({r['record_id'] for r in rows})==690

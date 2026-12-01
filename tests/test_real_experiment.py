@@ -5,7 +5,7 @@ import pytest
 
 from catulo_el.contracts import Candidate, DecisionStatus, RankedCandidate
 from catulo_el.decisions import DecisionResult
-from catulo_el.dummy_data import DEFAULT_DIR
+from catulo_el.dummy_data import DEFAULT_DIR, STEM
 from catulo_el.gpt_adapter import GPTDecisionRanker, BudgetExceeded
 from catulo_el.offline import FIXTURE
 from catulo_el.real_run import read_reference, reference_match, run_real_experiment
@@ -48,6 +48,7 @@ def test_reference_match_does_not_guess_duplicate_surfaces():
     assert reference_match(row, ref*2) is None
 
 
+@pytest.mark.skipif(not (DEFAULT_DIR / (STEM + ".jsonl")).is_file(), reason="Private exploratory dataset")
 def test_full_real_orchestration_with_injected_models(tmp_path, monkeypatch):
     import catulo_el.real_run as module
     class NLP:

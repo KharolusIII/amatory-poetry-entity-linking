@@ -7,6 +7,11 @@ from types import ModuleType, SimpleNamespace
 import pytest
 
 
+pytestmark = pytest.mark.skipif(
+    not Path('notebooks/Catulo_SADIO_v2_Colab.ipynb').is_file(), reason="Historical private notebook"
+)
+
+
 def bootstrap():
     notebook=json.loads(Path('notebooks/Catulo_SADIO_v2_Colab.ipynb').read_text(encoding='utf-8'))
     source=''.join(next(c['source'] for c in notebook['cells']

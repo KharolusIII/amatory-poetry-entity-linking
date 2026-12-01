@@ -44,11 +44,11 @@ def input_hash(mentions, pools):
                    "pools": {m.id: [asdict(c) for c in pools[m.id]] for m in mentions}})
 
 
-def model_signals(mentions, pools, destination, *, checkpoint, device, batch_size=16, batch_mentions=30):
+def model_signals(mentions, pools, destination, *, checkpoint, device, batch_size=16, batch_mentions=30, type_view="exact"):
     import torch
     if device == "cuda":
         torch.cuda.reset_peak_memory_stats()
-    ranker = LaBSESignals(model_path=checkpoint, device=device)
+    ranker = LaBSESignals(model_path=checkpoint, device=device, type_view=type_view)
     started, cpu_started = perf_counter(), process_time()
     features, embedded = {}, 0
     for index in range(0, len(mentions), batch_mentions):
@@ -66,7 +66,7 @@ def model_signals(mentions, pools, destination, *, checkpoint, device, batch_siz
                 "gpu": torch.cuda.get_device_name() if device == "cuda" else None,
                 "platform": platform.platform(), "torch": version("torch"),
                 "sentence-transformers": version("sentence-transformers"), "rapidfuzz": version("rapidfuzz"),
-                "unique_embeddings": embedded}
+                "unique_embeddings": embedded, "type_view": type_view}
     write_features(destination, features, metadata)
     return features, metadata
 

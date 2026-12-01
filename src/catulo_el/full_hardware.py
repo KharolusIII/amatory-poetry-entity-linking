@@ -77,29 +77,40 @@ def run_full_kev(repo,run_dir,checkpoints=KEV_MODELS):
         gc.collect()
 
 
-def run_full_laya(repo,run_dir,models=LAYA_MODELS):
-    import torch
+def load_laya_decider(name):
+    """Load one historical Laya/Vega variant for either campaign."""
+    require_campaign_gpu(models=(name,))
     import laya
     from .laya_adapter import LayaMultilingualDecisionRanker
+
+    if name == "laya_vega4b":
+        agent = laya.load(vegaml="4b", device="cuda")
+    else:
+        subfolder = {"laya_english": None, "laya_multilingual": "multilingual",
+                     "laya_typed": "typed-decisions"}[name]
+        agent = laya.Agent("convaiinnovations/laya", subfolder=subfolder, device="cuda")
+
+    class BoundAgent:
+        def predict(self, state, questions):
+            result = (agent.predict(state, questions) if name == "laya_vega4b"
+                      else agent.predict(state, questions, max_len=8192))
+            if result.get("truncated") or (result.get("usage") or {}).get("truncated"):
+                raise ValueError("Laya truncated the input; inspect the decision payload")
+            return result
+
+    return LayaMultilingualDecisionRanker(BoundAgent(), checkpoint=name, include_nil=True)
+
+
+def run_full_laya(repo,run_dir,models=LAYA_MODELS):
+    import torch
     require_campaign_gpu(models=models)
     for name in models:
         if _model_complete(repo,run_dir,name):
             print(name,'already complete; skipping model load',flush=True)
             continue
-        if name=='laya_vega4b':
-            agent=laya.load(vegaml='4b',device='cuda')
-        else:
-            subfolder={'laya_english':None,'laya_multilingual':'multilingual','laya_typed':'typed-decisions'}[name]
-            agent=laya.Agent('convaiinnovations/laya',subfolder=subfolder,device='cuda')
-        class BoundAgent:
-            def predict(self,state,questions):
-                result=agent.predict(state,questions) if name=='laya_vega4b' else agent.predict(state,questions,max_len=8192)
-                if result.get('truncated') or (result.get('usage') or {}).get('truncated'):
-                    raise ValueError('Laya truncated the input; results not accepted silently')
-                return result
-        adapter=LayaMultilingualDecisionRanker(BoundAgent(),checkpoint=name,include_nil=True)
+        adapter=load_laya_decider(name)
         try:
             run_full_decider(repo,run_dir,name,adapter)
         finally:
-            del adapter,agent
+            del adapter
             gc.collect();torch.cuda.empty_cache()

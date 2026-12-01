@@ -2,10 +2,34 @@
 from collections import Counter
 import re
 
+_UV = str.maketrans({"v": "u", "V": "U"})
+
 
 def occurrences(text, surface):
     pattern = rf"(?<!\w){re.escape(surface)}(?!\w)"
     return [(m.start(), m.end()) for m in re.finditer(pattern, text, re.IGNORECASE)]
+
+
+def boundary_proposals(text, surface, exact):
+    """Find review candidates under length-preserving orthography or boundary normalization."""
+    trimmed = surface.strip()
+    if not trimmed:
+        return []
+    literal = set(exact)
+    alternatives = []
+    for start, end in occurrences(text.translate(_UV), trimmed.translate(_UV)):
+        if (start, end) in literal:
+            continue
+        observed = text[start:end]
+        transformations = []
+        if trimmed != surface:
+            transformations.append("trimmed_boundaries")
+        if observed.lower() != trimmed.lower():
+            transformations.append("u_v")
+        if transformations:
+            alternatives.append({"start": start, "end": end, "observed": observed,
+                                 "line": text.count("\n", 0, start) + 1, "transformations": transformations})
+    return alternatives
 
 
 def occurrence_audit(rows, texts):
@@ -20,6 +44,7 @@ def occurrence_audit(rows, texts):
         duplicated = occupied[(m.poem_id, *persisted)] > 1
         report.append({"mention_id": m.id, "poem_id": m.poem_id, "surface": m.surface,
                        "start": m.start, "end": m.end, "possible_offsets": possible,
+                       "boundary_proposals": boundary_proposals(text, m.surface, possible) if m.start is None else [],
                        "unassigned_offsets": [p for p in possible if not occupied[(m.poem_id, *p)]],
                        "repeated": len(possible) > 1, "duplicate_persisted_span": duplicated,
                        "occurrence_reviewed": row.occurrence_reviewed,

@@ -1,28 +1,62 @@
 from dataclasses import replace
+from email.utils import formatdate
+from io import BytesIO
+import json
 from pathlib import Path
 from types import SimpleNamespace
+from urllib.error import HTTPError
 
 import pytest
 
 from catulo_el.contracts import Candidate, DecisionStatus, Mention, RankedCandidate
 from catulo_el.decisions import DecisionResult
+from catulo_el.ejs2027 import retrieval
 from catulo_el.ejs2027.budget import PaidDecider, precalculate, request
 from catulo_el.ejs2027.campaign import run_linking
 from catulo_el.ejs2027.historical import (
     EXPECTED, EXPECTED_LUNA_ERRORS, historical_pool, load_predictions, replay,
 )
-from catulo_el.ejs2027.hybrid import Cascade, execute, position_sensitivity
+from catulo_el.ejs2027.hybrid import Cascade, execute, position_sensitivity, prompt
 from catulo_el.ejs2027.metrics import aggregate, evaluate_rows
 from catulo_el.ejs2027.ranking import Signals, materialize
 from catulo_el.ejs2027.references import load_policies, operational_rows
-from catulo_el.ejs2027.retrieval import WikidataB, read_snapshot, retrieve_snapshot
+from catulo_el.ejs2027.retrieval import VerifiedTransport, WikidataB, WikidataPaused, read_snapshot, retrieve_snapshot
 from catulo_el.ejs2027.statistics import exact_mcnemar, group_split, holm, paired_poems
-from catulo_el.ejs2027.storage import read_json
+from catulo_el.ejs2027.storage import read_json, write_json
+from catulo_el.ejs2027.wikidata_wait import TEMPORARY_FAILURE, wait_for_snapshot
 from catulo_el.gpt_adapter import BudgetExceeded
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = read_json(ROOT / "configs/ejs2027/campaign.json")
 POLICY = load_policies(ROOT / "configs/ejs2027/policies.json")["FULL690_FALLBACK_ON"]
+
+
+def test_documented_enclitic_queries_preserve_the_mention_and_the_offsets():
+    config = read_json(ROOT / 'configs/ejs2027/wikidata_b.json')
+    lexicon = {'arabasve': [{'form': 'Arabas', 'kind': 'documented_enclitic_segmentation',
+                            'evidence': 'Test example: Arabas plus the enclitic -ve'},
+                           {'form': 'Arabs', 'kind': 'documented_inflection', 'evidence': 'Test example: lemma'}]}
+    mention = Mention('m','Catulo_Carmen_011','Arabasve','LOC','test',129,137,lemma='Arabasue')
+    plan = retrieval.query_plan(mention, config, lexicon)
+    assert {(q.value, q.language) for q in plan if q.origin == 'documented_enclitic_segmentation'} == {
+        ('Arabas','la'), ('Arabas','en')}
+    assert {(q.value, q.language) for q in plan if q.origin == 'documented_inflection'} == {
+        ('Arabs','la'), ('Arabs','en')}
+    assert (mention.surface, mention.lemma, mention.start, mention.end) == ('Arabasve','Arabasue',129,137)
+    other = replace(mention, surface='Neque', lemma='neque', start=0, end=5)
+    assert not any(q.origin == 'documented_enclitic_segmentation' for q in retrieval.query_plan(other, config, lexicon))
+
+
+def test_nil_instructions_preserve_historical_payloads():
+    mention = Mention("m", "p", "Roma", "LOC", "test", context="Roma.")
+    current = json.loads(prompt(mention, ()))["questions"]["entity_link"]
+    historical = json.loads(prompt(mention, (), legacy_nil_instruction=True))["questions"]["entity_link"]
+    assert current["criteria"] == historical["criteria"]
+    assert "Choose NIL if the referent has no Wikidata item" in current["instructions"]
+    assert "NIL" not in historical["instructions"]
+    without_nil = json.loads(prompt(mention, (), include_nil=False))["questions"]["entity_link"]
+    assert "NIL" not in without_nil["criteria"]
+    assert without_nil["instructions"] == historical["instructions"]
 
 
 class FakeWiki:
@@ -38,6 +72,94 @@ class FakeWiki:
         return {"entities": {q: {"lastrevid": 1, "labels": {"la": {"value": "Roma"}},
                                  "aliases": {"en": [{"value": "Rome"}]}, "claims": {}}
                              for q in params["ids"].split("|")}}
+
+
+def test_wikidata_pauses_resume_then_reuse_successful_request(monkeypatch, tmp_path):
+    class Response(BytesIO):
+        status = 200
+
+    now = 1800000000
+    responses = iter(((b'{"error":{"code":"maxlag","lag":6.2}}', {"Retry-After": "5"}),
+                      (b'{"error":{"code":"cirrussearch-too-busy-error"}}', {
+                          "Retry-After": formatdate(now + 127, usegmt=True)}),
+                      (b'{"search":[]}', {})))
+
+    def reply(*args, **kwargs):
+        body, headers = next(responses)
+        response = Response(body)
+        response.headers = headers
+        return response
+
+    monkeypatch.setattr(retrieval, "urlopen", reply)
+    monkeypatch.setattr(retrieval, "time", lambda: now)
+    pause_path = tmp_path / "pause.json"
+    config = read_json(ROOT / "configs/ejs2027/wikidata_b.json")
+
+    def probe():
+        transport = VerifiedTransport(pause_path=pause_path)
+        retriever = WikidataB(config, {}, "Test (contact)", cache_dir=tmp_path, transport=transport, network=True)
+        retriever.client.request_delay = 0
+        return transport, retriever
+
+    params = {"action": "wbsearchentities", "search": "veneres", "maxlag": 5}
+    for reason, seconds in (("maxlag", 7), ("cirrussearch-too-busy-error", 120)):
+        transport, retriever = probe()
+        with pytest.raises(WikidataPaused, match=f"{reason}.+{seconds} seconds"):
+            retriever._search(params)
+        with pytest.raises(WikidataPaused, match=reason):
+            retriever._search(params)
+        assert transport.network_calls == 1
+        now += seconds
+    transport, retriever = probe()
+    assert retriever._search(params)[0] == {"search": []}
+    assert transport.network_calls == 1
+    transport, retriever = probe()
+    assert retriever._search(params)[0] == {"search": []}
+    assert transport.network_calls == 0
+    state = read_json(pause_path)
+    assert state["streak"] == 0
+    assert [r["error_code"] for r in state["events"]] == ["maxlag", "cirrussearch-too-busy-error"]
+    key, = tmp_path.glob(f"{state['events'][0]['cache_key']}.json")
+    assert read_json(key) == {"search": []}
+
+
+def test_wikidata_retry_after_date_survives_new_transport(monkeypatch, tmp_path):
+    now = 1800000000
+    calls = []
+    cache = tmp_path / "pause.json"
+    monkeypatch.setattr(retrieval, "time", lambda: now)
+
+    def throttled(request, **kwargs):
+        calls.append(request)
+        raise HTTPError(request.full_url, 429, "Too Many Requests",
+                        {"Retry-After": formatdate(now + 121, usegmt=True)}, None)
+
+    monkeypatch.setattr(retrieval, "urlopen", throttled)
+    for remaining in (121, 101):
+        with pytest.raises(WikidataPaused, match=f"HTTP 429.+{remaining} seconds"):
+            VerifiedTransport(pause_path=cache).get(retrieval.ENDPOINT, {"maxlag": 5}, "Test (contact)", 15)
+        now += 20
+    assert len(calls) == 1
+
+
+def test_wikidata_cirrus_search_overload_defers_without_an_immediate_retry(monkeypatch, tmp_path):
+    class Response(BytesIO):
+        status = 200
+        headers = {}
+
+    calls = []
+
+    def overloaded(request, **kwargs):
+        calls.append(request)
+        return Response(b'{"error":{"code":"cirrussearch-too-busy-error"}}')
+
+    monkeypatch.setattr(retrieval, "urlopen", overloaded)
+    monkeypatch.setattr(retrieval, "time", lambda: 1800000000)
+    pause = tmp_path / "pause.json"
+    for _ in range(2):
+        with pytest.raises(WikidataPaused, match="cirrussearch-too-busy-error.+30 seconds"):
+            VerifiedTransport(pause_path=pause).get(retrieval.ENDPOINT, {"maxlag": 5}, "Test (contact)", 15)
+    assert len(calls) == 1
 
 
 def test_retrieval_expands_all_queries_and_resumes(tmp_path):
@@ -60,6 +182,93 @@ def test_retrieval_expands_all_queries_and_resumes(tmp_path):
     assert len(api.calls) == before
     with pytest.raises(ValueError, match="changed"):
         retrieve_snapshot((replace(mention, lemma="Hymen"),), retriever, tmp_path)
+
+
+def test_wikidata_b_batches_enrichment_without_reordering_mentions(tmp_path):
+    class BatchAPI:
+        def __init__(self):
+            self.actions = []
+            self.busy = True
+
+        def get(self, endpoint, params, user_agent, timeout):
+            self.actions.append(params["action"])
+            if params["action"] == "wbsearchentities":
+                qids = {"veneres": ("Q2", "Q1"), "sarapim": ("Q1", "Q3")}[params["search"]]
+                return {"search": [{"id": qid} for qid in qids]}
+            assert params["ids"] == "Q2|Q1|Q3"
+            if self.busy:
+                raise WikidataPaused("test pause")
+            return {"entities": {qid: {"lastrevid": 5} for qid in ("Q1", "Q2", "Q3")}}
+
+    mentions = tuple(Mention(form.lower(), "p", form, "PERSON", "test") for form in ("Veneres", "Sarapim"))
+    config = {"languages": ["la"], "per_query": 15, "morphology": False, "orthography": []}
+    api = BatchAPI()
+    retriever = WikidataB(config, {}, "Test (contact)", transport=api)
+    with pytest.raises(WikidataPaused, match="test pause"):
+        retrieve_snapshot(mentions, retriever, tmp_path)
+    assert len(list((tmp_path / "searches").glob("*.json"))) == 2
+    assert not (tmp_path / "snapshot.json").exists()
+    api.busy = False
+    path = retrieve_snapshot(mentions, WikidataB(config, {}, "Test (contact)", transport=api), tmp_path)
+    pools, _ = read_snapshot(path, 15)
+    assert [c.qid for c in pools["veneres"]] == ["Q2", "Q1"]
+    assert [c.qid for c in pools["sarapim"]] == ["Q1", "Q3"]
+    assert api.actions == ["wbsearchentities"] * 2 + ["wbgetentities"] * 2
+
+
+def test_wikidata_retry_window_respects_server_pause_and_restores_snapshot(tmp_path):
+    start = 1800000000
+    now = start
+    store = tmp_path / "drive"
+    snapshot = tmp_path / "runtime" / "snapshot.json"
+    starts = []
+    config = read_json(ROOT / "configs/ejs2027/wikidata_b.json")
+
+    def sleep_for(seconds):
+        nonlocal now
+        now += seconds
+
+    def attempt(timeout):
+        starts.append(now)
+        assert timeout == start + 705 * 60 - now
+        if len(starts) == 1:
+            write_json(store / "request-cache/pause.json", {"resume_after": now + 185})
+            return TEMPORARY_FAILURE
+        mention = Mention("m", "p", "Roma", "LOC", "test")
+        retrieve_snapshot((mention,), WikidataB(config, {}, "Test (contact)", transport=FakeWiki()),
+                          snapshot.parent)
+        return 0
+
+    assert wait_for_snapshot(attempt, snapshot, store, minutes=705, clock=lambda: now,
+                             sleeper=sleep_for) == snapshot
+    assert starts == [start, start + 185]
+    status = read_json(store / "estado.json")
+    assert status["status"] == "complete"
+    assert status["deadline"] == start + 42300
+    snapshot.unlink()
+    assert wait_for_snapshot(lambda _: pytest.fail("unexpected request"), snapshot, store,
+                             minutes=705, clock=lambda: now) == snapshot
+    assert snapshot.read_bytes() == (store / "snapshot.json").read_bytes()
+
+
+def test_wikidata_retry_window_preserves_deadline_after_interruption(tmp_path):
+    start = 1800000000
+    store = tmp_path / "drive"
+    snapshot = tmp_path / "runtime" / "snapshot.json"
+
+    def disconnected(_):
+        raise KeyboardInterrupt
+
+    with pytest.raises(KeyboardInterrupt):
+        wait_for_snapshot(lambda _: TEMPORARY_FAILURE, snapshot, store, minutes=705,
+                          clock=lambda: start, sleeper=disconnected)
+    before = read_json(store / "estado.json")
+    assert before["attempts"] == 1 and before["status"] == "waiting"
+    assert wait_for_snapshot(lambda _: pytest.fail("request after deadline"), snapshot, store,
+                             minutes=705, clock=lambda: start + 42300) is None
+    after = read_json(store / "estado.json")
+    assert after["deadline"] == before["deadline"]
+    assert after["status"] == "expired"
 
 
 class First:
@@ -139,6 +348,8 @@ def test_budget_authorization_cache_charges_and_uncertain_resume(tmp_path):
         PaidDecider(client, ledger, "mock", authorized).decide(changed, pool)
 
 
+@pytest.mark.skipif(not (ROOT / "auditoria_post_full690/evidencia/prepared.json").is_file(),
+                    reason="Private historical campaign")
 def test_statistics_and_historical_full690_regression():
     evidence = ROOT / "auditoria_post_full690/evidencia"
     rows = operational_rows(ROOT / "data/full", evidence / "prepared.json")

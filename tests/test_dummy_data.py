@@ -11,6 +11,12 @@ EXPECTED_HASHES = {
 }
 
 
+private_fixture = pytest.mark.skipif(
+    not (DEFAULT_DIR / (STEM + ".jsonl")).is_file(), reason="Private exploratory dataset"
+)
+
+
+@private_fixture
 def test_read_counts_ids_and_original_bytes():
     rows, manifest, texts = load_dummy()
     assert len(rows) == len({r["record_id"] for r in rows}) == 96
@@ -20,6 +26,7 @@ def test_read_counts_ids_and_original_bytes():
     assert all(r["source"]["sha256"] == manifest["source_sha256"] for r in rows)
 
 
+@private_fixture
 def test_reject_duplicate_and_schema_change():
     rows, manifest, _ = load_dummy()
     duplicate = [dict(row) for row in rows]
@@ -32,6 +39,7 @@ def test_reject_duplicate_and_schema_change():
         validate_dummy(bad, manifest)
 
 
+@private_fixture
 def test_provisional_labels_cannot_publish_or_supply_context():
     rows, _, _ = load_dummy()
     with pytest.raises(ValueError, match="human-validated"):
@@ -41,6 +49,7 @@ def test_provisional_labels_cannot_publish_or_supply_context():
     assert all(not r["nil_confirmed"] and not r["gold_exact_qids"] for r in rows)
 
 
+@private_fixture
 def test_poems_dir_adds_text_without_inventing_offsets(tmp_path):
     rows, _, _ = load_dummy()
     poem_id = rows[0]["poem_id"]

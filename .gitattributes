@@ -4,3 +4,4 @@ auditoria_post_full690/** -text
 docs/reports/ejs2027/*.csv -text
 docs/reports/ejs2027/*.json -text
 docs/reports/ejs2027/*.svg -text
+data/sadio/*.tsv text eol=lf

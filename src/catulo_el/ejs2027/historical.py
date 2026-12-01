@@ -88,7 +88,7 @@ def replay(rows, pools, predictions, variant, order, *, reference_rank=None, his
         if mode in {"direct", "rerank", "cascade"} and route != "primary_only":
             by_qid = {c.qid: c for c in pool}
             original = historical_mentions[m.id] if historical_mentions is not None else m
-            payload = prompt_hash(prompt(original, tuple(by_qid[q] for q in offered)))
+            payload = prompt_hash(prompt(original, tuple(by_qid[q] for q in offered), legacy_nil_instruction=True))
         raw = result.get("raw_response") or {}
         usage = raw.get("usage") or {}
         outcome = {"status": result["status"], "qid": result["qid"], "retrieved": initial,

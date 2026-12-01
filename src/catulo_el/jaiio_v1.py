@@ -5,6 +5,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import re
+from tempfile import NamedTemporaryFile
 import time
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
@@ -109,7 +110,15 @@ class WikidataCandidateGenerator:
                     time.sleep(self.backoff * 2 ** attempt)
             if path:
                 path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_text(json.dumps(result, sort_keys=True), encoding="utf-8")
+                temporary = None
+                try:
+                    with NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False) as stream:
+                        temporary = Path(stream.name)
+                        json.dump(result, stream, sort_keys=True)
+                    temporary.replace(path)
+                finally:
+                    if temporary is not None:
+                        temporary.unlink(missing_ok=True)
         self._cache[key] = result
         return result
 

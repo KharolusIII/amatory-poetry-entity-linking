@@ -7,6 +7,7 @@ from time import perf_counter
 
 from ..contracts import RankedCandidate
 from ..labse import LaBSERanker, ThresholdPolicy, _dot, _normalize
+from .entity_types import project_type
 from .metrics import aggregate, evaluate_rows
 from .storage import digest, read_json, write_json
 
@@ -24,7 +25,7 @@ class Signals:
 
 
 class LaBSESignals:
-    def __init__(self, *, encoder=None, model_path=None, device="cpu", similarity=None):
+    def __init__(self, *, encoder=None, model_path=None, device="cpu", similarity=None, type_view="exact"):
         tick = perf_counter()
         if encoder is None:
             if not model_path or not Path(model_path).is_dir():
@@ -34,6 +35,7 @@ class LaBSESignals:
         self.initialization_seconds = perf_counter() - tick
         self.ranker = LaBSERanker(encoder=encoder, similarity=similarity)
         self.encoder = encoder
+        self.type_view = type_view
 
     @staticmethod
     def _mention_text(mention):
@@ -73,7 +75,7 @@ class LaBSESignals:
             if (mention.author == "Catulo" and c.birth_year is not None and c.death_year is not None
                     and c.birth_year <= c.death_year):
                 overlap = min(-54, c.death_year) - max(-84, c.birth_year)
-            features.append(Signals(c.qid, cosine, self.ranker._type_score(mention.entity_type, c.p31),
+            features.append(Signals(c.qid, cosine, self.ranker._type_score(project_type(mention.entity_type, self.type_view), c.p31),
                                     self.ranker._string_score(mention, c),
                                     self.ranker._latin_bonus(self._description(c)), overlap))
         return tuple(features)
@@ -171,7 +173,9 @@ def calibrate(rows, pools, features, policy, roles, config):
     finalist = max(calibrated, key=lambda label: objective(calibrated[label]["selection"]))
     return {"fixed": historical, "recalibrated": calibrated, "finalist": finalist,
             "held_out": score(groups["held_out_evaluation"], calibrated[finalist]["setting"]),
-            "scope": "exploratory_reuse_of_previously_examined_FULL690"}
+            "scope": ("exploratory_reuse_of_previously_examined_FIRST50"
+                      if config.get("reference_version") == "FIRST50_DEV"
+                      else "exploratory_reuse_of_previously_examined_FULL690")}
 
 
 def write_features(path, features, provenance):

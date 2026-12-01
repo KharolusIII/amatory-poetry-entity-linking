@@ -23,11 +23,13 @@ def evaluate_rows(rows, outcomes, policy, *, slices_by_id=None):
         if len(targets) > 1:
             labels.add("multiple_accepted_qids")
         base = {"mention_id": m.id, "poem_id": m.poem_id, "entity_type": m.entity_type,
+                "reference_status": row.status,
                 "gold": gold, "targets": list(targets), "groups": sorted(labels),
                 "referent_id": (f"reviewed:{row.referent_id}" if row.referent_id else
                                 f"singleton_qid:{targets[0]}" if len(targets) == 1 else None)}
         if result is None or gold is None:
-            reports.append({**base, "scored": False, "reason": "ineligible" if gold is None else "missing_prediction"})
+            reason = "excluded" if row.status == "EXCLUDED" else "ineligible" if gold is None else "missing_prediction"
+            reports.append({**base, "scored": False, "reason": reason})
             continue
         retrieved, ranked, offered = result["retrieved"], result["ranked"], result["offered"]
         status, qid = result["status"], result["qid"]
@@ -75,12 +77,17 @@ def aggregate(reports):
     statuses = Counter(r["status"] for r in rows)
     errors = Counter(r["error"] for r in rows if r["error"] is not None)
     correct = sum(r["correct"] for r in rows)
+    linked_correct = sum(r["correct"] for r in non_nil)
     nil_count = n - len(non_nil)
     nil_correct = sum(r["correct"] for r in rows if r["gold"] == "NIL")
     result = {"requested": len(reports), "n": n, "correct": correct, "nil": nil_count,
               "missing_predictions": sum(r.get("reason") == "missing_prediction" for r in reports),
               "ineligible": sum(r.get("reason") == "ineligible" for r in reports),
+              "excluded": sum(r.get("reason") == "excluded" for r in reports),
               "accuracy": _ratio(correct, n), "descriptive_small_sample": n < 30,
+              "link_precision": _ratio(linked_correct, statuses["LINKED"]),
+              "link_recall": _ratio(linked_correct, len(non_nil)),
+              "link_f1": _ratio(2 * linked_correct, len(non_nil) + statuses["LINKED"]),
               "coverage": _ratio(statuses["LINKED"], n), "statuses": dict(statuses),
               "errors": {key: errors[key] for key in ("retrieval", "shortlist", "decider", "nil")},
               "conditional_accuracy": _ratio(sum(r["correct"] for r in offered), len(offered)),
@@ -97,6 +104,24 @@ def aggregate(reports):
         result[f"ranking_recall_at_{k}"] = _ratio(
             sum(r["rank"] is not None and r["rank"] <= k for r in rankable), len(rankable))
     return result
+
+
+def shortlist_coverage(reports, sizes):
+    """Describe target availability in a full ranking, before a downstream decision."""
+    eligible = [r for r in reports if r["scored"] and r["gold"] == "LINKED"]
+    if any(not r["rank_evaluable"] for r in eligible):
+        raise ValueError("Shortlist coverage requires the candidate rankings")
+    n = len(eligible)
+    available = sum(r["candidate_rank"] is not None for r in eligible)
+    cuts, previous = {}, set()
+    for size in sorted(set(sizes)):
+        included = {r["mention_id"] for r in eligible if r["rank"] is not None and r["rank"] <= size}
+        cuts[str(size)] = {"n": n, "available_in_candidates": available, "in_shortlist": len(included),
+                           "recall": _ratio(len(included), n),
+                           "lost_from_candidates": available - len(included),
+                           "additional_ids": sorted(included - previous) if cuts else None}
+        previous = included
+    return cuts
 
 
 def summarize(reports):
@@ -119,6 +144,8 @@ def summarize(reports):
     exclusions["without_061_062"] = [r for r in reports if r["poem_id"] not in focus.values()]
     exclusions["without_repeated_payloads"] = [r for r in reports if r.get("payload_group") not in repeated]
     exclusions["without_formulaic_annotations"] = [r for r in reports if "formulaic" not in r["groups"]]
+    if "human:VALIDADA" in groups:
+        exclusions["validated_only"] = groups["human:VALIDADA"]
     output = {"all": aggregate(reports), **facets, "sensitivity": {k: aggregate(v) for k, v in exclusions.items()}}
     for name in ("poem", "payload", "referent"):
         scores = [r["accuracy"] for r in facets[f"by_{name}"].values() if r["accuracy"] is not None]

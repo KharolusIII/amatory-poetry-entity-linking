@@ -44,13 +44,21 @@ def ordered(pool, order, seed=None):
     raise ValueError("Supply original, reverse, or shuffle with a seed")
 
 
-def prompt(mention, candidates, include_nil=True):
-    state, questions = choice_question(mention, candidates, include_nil)
+def prompt(mention, candidates, include_nil=True, *, legacy_nil_instruction=False):
+    state, questions = choice_question(mention, candidates, include_nil,
+                                       legacy_nil_instruction=legacy_nil_instruction)
     return json.dumps({"state": state, "questions": questions}, ensure_ascii=False)
 
 
 def prompt_hash(text):
     return sha256(text.encode("utf-8")).hexdigest()
+
+
+def decision_prompt_hash(mention, offered, decider):
+    payload = getattr(decider, "choice_payload", None)
+    if payload is not None:
+        return prompt_hash(json.dumps(payload(mention, offered), ensure_ascii=False))
+    return prompt_hash(prompt(mention, offered, getattr(decider, "include_nil", True)))
 
 
 def decision_input(candidates, ranked, mode, shortlist_size, *, order="original", seed=None):
@@ -71,7 +79,7 @@ def execute(mention, candidates, ranked, decider, *, mode, shortlist_size=5, cas
     payload, metadata, usage, response_id = None, {}, {}, None
     include_nil = getattr(decider, "include_nil", True)
     if delegate and (offered or include_nil):
-        payload = prompt_hash(prompt(mention, offered, include_nil))
+        payload = decision_prompt_hash(mention, offered, decider)
         if decider is None:
             raise ValueError("A decision adapter is required")
         chosen = decider.decide(mention, offered)
@@ -99,10 +107,9 @@ def execute(mention, candidates, ranked, decider, *, mode, shortlist_size=5, cas
 def position_sensitivity(mention, candidates, ranked, decider, seeds, *, shortlist_size=5):
     orders = [("original", None), ("reverse", None), *(("shuffle", seed) for seed in seeds)]
     results, used = [], {}
-    include_nil = getattr(decider, "include_nil", True)
     for order, seed in orders:
         offered = decision_input(candidates, ranked, "rerank", shortlist_size, order=order, seed=seed)
-        key = prompt_hash(prompt(mention, offered, include_nil))
+        key = decision_prompt_hash(mention, offered, decider)
         cached = key in used
         if not cached:
             used[key] = execute(mention, candidates, ranked, decider, mode="rerank",

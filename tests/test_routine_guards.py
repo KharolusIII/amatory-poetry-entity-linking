@@ -1,9 +1,10 @@
 import pytest
 from catulo_el.cli import main
 from catulo_el.contracts import Candidate
-from catulo_el.dummy_data import load_dummy, require_publishable_gold, validate_dummy
+from catulo_el.dummy_data import DEFAULT_DIR, STEM, load_dummy, require_publishable_gold, validate_dummy
 from catulo_el.kev_adapter import KevDecisionRanker
 
+@pytest.mark.skipif(not (DEFAULT_DIR / (STEM + ".jsonl")).is_file(), reason="Private exploratory dataset")
 def test_duplicate_id_and_unvalidated_empty_or_multiple_qids_are_not_gold():
     rows, manifest, _ = load_dummy()
     duplicate = [dict(row) for row in rows]

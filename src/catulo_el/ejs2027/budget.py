@@ -7,6 +7,7 @@ import sqlite3
 
 from ..decisions import parse_choice
 from ..gpt_adapter import BudgetExceeded, QuotaUnavailable
+from ..kev_adapter import CANDIDATE_ONLY, P1, decision_payload, p1_payload
 from .hybrid import prompt, prompt_hash
 from .storage import digest, utc_now
 
@@ -26,13 +27,23 @@ def request(mention, candidates, model, config):
     max_output = config["max_output_tokens"]
     if type(max_output) is not int or max_output <= 0:
         raise ValueError("Output token cap must be a positive integer")
-    return {"model": model, "input": prompt(mention, candidates), "reasoning": {"effort": "low"},
+    choices = [c.qid for c in candidates] + ["NO_CANDIDATE"]
+    if config.get("choice_prompt") != CANDIDATE_ONLY:
+        choices.append("NIL")
+    return {"model": model, "input": choice_text(mention, candidates, config), "reasoning": {"effort": "low"},
             "max_output_tokens": max_output, "store": False, "service_tier": "default",
             "text": {"format": {"type": "json_schema", "name": "entity_link_choice", "strict": True,
                                 "schema": {"type": "object", "properties": {
-                                    "choice": {"type": "string", "enum": [c.qid for c in candidates]
-                                               + ["NO_CANDIDATE", "NIL"]}},
+                                    "choice": {"type": "string", "enum": choices}},
                                     "required": ["choice"], "additionalProperties": False}}}}
+
+
+def choice_text(mention, candidates, config):
+    if config.get("choice_prompt") == P1:
+        return json.dumps(p1_payload(mention, candidates), ensure_ascii=False)
+    if config.get("choice_prompt") == CANDIDATE_ONLY:
+        return json.dumps(decision_payload(mention, candidates, allow_nil=False), ensure_ascii=False)
+    return prompt(mention, candidates)
 
 
 def _profiles(config):
@@ -60,7 +71,7 @@ def precalculate(requests, config):
 class PaidDecider:
     include_nil = True
 
-    def __init__(self, client, ledger, model, config):
+    def __init__(self, client, ledger, model, config, *, checkpoint=None):
         if config.get("PAID_EXECUTION_AUTHORIZED") is not True or config.get("BUDGET_USD") is None:
             raise PermissionError("The EJS2027 campaign has no authorized API budget")
         self.limit = int(_price(config["BUDGET_USD"]) * 1_000_000)
@@ -68,6 +79,8 @@ class PaidDecider:
             raise ValueError("Budget must authorize at least one microdollar")
         _profiles(config)
         self.config, self.model, self.client = config, model, client
+        self.include_nil = config.get("choice_prompt") != CANDIDATE_ONLY
+        self.checkpoint = checkpoint
         self.ledger = Path(ledger)
         self.ledger.parent.mkdir(parents=True, exist_ok=True)
         with closing(sqlite3.connect(self.ledger)) as db, db:
@@ -87,12 +100,16 @@ class PaidDecider:
                     status, amount, raw = cached
                     if status == "received":
                         return self._parse(mention, candidates, json.loads(raw), key, amount, True)
-                    raise RuntimeError(f"Existing request is {status}; inspect the ledger before reconciling")
+                    if status != "rejected_quota" or self.config.get("retry_rejected_quota") is not True:
+                        raise RuntimeError(f"Existing request is {status}; inspect the ledger before reconciling")
+                    db.execute("DELETE FROM calls WHERE request=?", (key,))
                 committed = db.execute("SELECT COALESCE(SUM(microusd), 0) FROM calls").fetchone()[0]
                 if committed + estimate > self.limit:
                     raise BudgetExceeded("The new campaign budget does not cover this request")
                 db.execute("INSERT INTO calls VALUES(?,?,?,?,?,NULL)",
                            (key, "reserved", estimate, prompt_hash(payload["input"]), utc_now()))
+            if self.checkpoint is not None:
+                self.checkpoint()
             try:
                 raw = self.client.responses.create(**payload).model_dump(mode="json")
             except Exception as exc:
@@ -111,7 +128,12 @@ class PaidDecider:
             with db:
                 db.execute("UPDATE calls SET status='received', microusd=?, response=? WHERE request=?",
                            (amount, json.dumps(raw), key))
+            if self.checkpoint is not None:
+                self.checkpoint()
         return self._parse(mention, candidates, raw, key, amount, False)
+
+    def choice_payload(self, mention, candidates):
+        return json.loads(choice_text(mention, candidates, self.config))
 
     def _parse(self, mention, candidates, raw, key, amount, cached):
         from dataclasses import replace
@@ -121,7 +143,7 @@ class PaidDecider:
                           for c in item.get("content", []) if c.get("type") == "output_text")
         choice = json.loads(content)["choice"]
         result = parse_choice(mention, candidates, "openai", self.model,
-                              {"answers": {"entity_link": {"choice": choice}}}, include_nil=True)
+                              {"answers": {"entity_link": {"choice": choice}}}, include_nil=self.include_nil)
         metadata = {**result.metadata, "cache_hit": cached, "charge_event": key,
                     "cost_usd": 0.0 if cached else amount / 1_000_000}
         return replace(result, raw_response=raw, metadata=metadata)
