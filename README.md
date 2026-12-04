@@ -1,12 +1,12 @@
 # Reconocimiento y enlace de entidades en la poesía de Catulo
 
-La rama de SADIO reúne la campaña final para comparar reconocimiento de entidades (NER), recuperación de candidatos en Wikidata y desambiguación. Evalúa LatinCy, LaBSE, Kev-9B y GPT-6 Luna junto con las predicciones archivadas de JAIIO 2026.
+`research/journal-sadio-ejs2027` es la rama de referencia del artículo y reúne el código, la notebook de la campaña final y el GT público. La campaña compara reconocimiento de entidades (NER), recuperación de candidatos en Wikidata y desambiguación. Evalúa LatinCy, LaBSE, Kev-9B y GPT-6 Luna junto con las predicciones archivadas de JAIIO 2026.
 
 | Recurso | Acceso |
 | --- | --- |
 | Colab | [Campaña maestra](notebooks/Catulo_EJS_Colab_Campana_Maestra.ipynb) |
 | Terminal y configuración | [Cómo reproducir el flujo](docs/SADIO_FINAL.md) |
-| Referencia auditada | [TSV de 734 ocurrencias](data/sadio/gt_final.tsv) · [Esquema](data/sadio/README.md) |
+| Referencia auditada | [TSV de 734 ocurrencias](data/sadio/gt_final.tsv) · [Esquema y procedencia](data/sadio/README.md) · [Manifiesto de integridad](data/sadio/manifest.json) |
 | Antecedente JAIIO | [Tag jaiio-2026](https://github.com/KharolusIII/amatory-poetry-entity-linking/tree/jaiio-2026) · [GT de 723 filas](ground_truth_with_spans.csv) |
 | Citas y atribución | [Créditos](NOTICE.md) · [Datos bibliográficos](CITATION.cff) |
 
