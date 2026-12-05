@@ -24,7 +24,7 @@ from .references import QID, ReferenceRow, validate
 from .storage import digest, read_json, read_poems, utc_now, write_json
 
 
-PUBLIC_VERSION = 'CATULO_GT_CIERRE_20261201_PUBLIC'
+PUBLIC_VERSION = 'CATULO_GT_REVISION_20261205_PUBLIC'
 GT = Path('data/sadio/gt_final.tsv')
 FIELDS = ('id', 'poema', 'entidad', 'tipo', 'inicio', 'fin', 'decision', 'qid_aceptados')
 POLICY = {'require_human': False, 'fields': ['accepted']}

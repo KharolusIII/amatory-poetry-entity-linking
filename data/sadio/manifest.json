@@ -1,8 +1,8 @@
 {
-  "version": "CATULO_GT_CIERRE_20261201_PUBLIC",
+  "version": "CATULO_GT_REVISION_20261205_PUBLIC",
   "rows": 734,
   "linked": 648,
-  "gt_sha256": "fc1a3dffd1d72debe27ba330d1711ac518237db05ae77acf1da40904e7b11622",
+  "gt_sha256": "7a8031cd62cfccdd57186a83b80430be283c095582ad148bce748c3caf575bd6",
   "poems_sha256": {
     "Catulo_Carmen_001": "d1bc21b7dd5ffb5ec0a8c9ca98a1615c9c0bccd3279605f64c0e4041c000c8eb",
     "Catulo_Carmen_003": "d1984511e6ae6ce713ae6a64a4f5b3d47e8a9449e3a612689c4fa68746841775",
